@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-11-28T16:39:27.661Z",
-  "news_generated_at": "2026-11-28T16:39:27.661Z",
+  "generated_at": "2026-11-28T17:43:46.346Z",
+  "news_generated_at": "2026-11-28T17:43:46.346Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,21 +18,21 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 160,
+    "headlines_naming_a_company": 157,
     "companies_on_roster": 10,
     "companies_with_headlines": 9,
-    "negative_pair_share": 0.12
+    "negative_pair_share": 0.148
   },
   "glance": {
     "leading": {
       "id": "anthropic",
       "name": "Anthropic",
-      "index": 1.7
+      "index": 0.5
     },
     "trailing": {
-      "id": "google",
-      "name": "Google",
-      "index": -6
+      "id": "amazon",
+      "name": "Amazon",
+      "index": -12.3
     },
     "most_discussed": {
       "id": "nvidia",
@@ -44,10 +44,23 @@
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 7,
-      "index": 0,
-      "mean_headline": 0,
+      "headlines": 8,
+      "index": -4,
+      "mean_headline": -0.5,
       "sample": [
+        {
+          "id": "1b1e1a94e6b939d7",
+          "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T16:49:58.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "d794ddca45c10ff3",
           "title": "OpenAI Apple Countersuit: 2 Services, 0 Rulings",
@@ -130,10 +143,21 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 32,
-      "index": -2.5,
+      "headlines": 31,
+      "index": -2.6,
       "mean_headline": -0.3,
       "sample": [
+        {
+          "id": "7ada186f85826990",
+          "title": "OpenAI’s AI Hodge Proof Is Still Unverified, FT Reports",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNG5aQlIyb3JSZGFDV0VFQzdFQ2NqZnZ2SlBtbGNmMFIyWGkxVi0yWUJaLVIwRS1sM3h6LWhtR1o5Y0xJeVJ2ZHNFU0xPVExNd0tIakR4T3BzT2VwMVdYYkhwdF9QZjFoYlNyYXF1N1p3WE1LdkNPcXZNR3V6N0xWc2w1aUQ5eGdtRjM3VDhhUlBUWmhkQWwycWF6eUxGRHVYVlFfUW5hLXEyejNPMVVSM1FIU3dwSlZyd2xMN29YUTQtNk93aFc3TFRkTWlVVjlUb1Y1MjlmWDFOVzdfUzdiMzd3VHJaMmRlQy1ZQjNRUW1STFl3MU9DTUY4dUdTNXNRRnJHTkVvNDBMSXdra1E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T17:33:39.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "81f37edf240a8361",
           "title": "OpenAI retires the Flex API tier, no discount on GPT-6.2 Astra and Sol",
@@ -210,17 +234,6 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "52b0065fc9e8e72c",
-          "title": "Stony Brook University And OpenAI Study How AI Collaboration Changes Human Creativity",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbnV0YzhoR3NMLWMxTWk5VDRnRVRpbjl2Yi1rRVYzSTJOazVhYU42NG9jUXNLSHFMLUx5V2dsTW9VRER0OWFSbWxMcmFkNGhaNlVpd2IwSEJNck9DVndMV2hna2ZjMDFveTdTUFlKTUViUWwwQ3Z1QVpkNnJ5YjFveFIxYlB5V0Z2N1lvNkViUXF5dndGMEkzOERKRjdKc3hEV1Y0SW1rRHk?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-11-28T13:34:22.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
@@ -231,6 +244,28 @@
       "index": -2.8,
       "mean_headline": -0.3,
       "sample": [
+        {
+          "id": "465b126ef9183384",
+          "title": "Opinion | Zohran Mamdani Has a Nvidia Revelation",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdnl6N1ExaU5KTHh3TnFTYzlHN1JBYk9OdkdSa3d4RE1TRklBcndIMGpXWlBRZTFHWnZrZTduQkxsLVVoQ3pqTzlMT2pJRVQ3SHhPaGdkY1dTdEQ3UlRBNU5XUWRudlhsSDQwdFB4Q3owYjVYeFlpMlgxajhxVUFSRg?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-11-28T17:35:48.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "cd0e2aeaa1516689",
+          "title": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbDZBZGpzZjRlUjBiejNzazFTdEFqUmRxV0QtMW11MEdYampNcUs3QVYzOGN1RlZrNF9VbURDRUZuM05jdW4xXzVIS1IyS29QMU1ZTHZVcHJjLW9IMjZmYzhXRW1YeGhvam5nRkJkVlFZdmIzNXBuZWxrbWthOXVpQk5QT1RSMkNKUTlvREQtcHJRUQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T17:29:43.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "6348d64f13231c0c",
           "title": "Why Nvidia could not quit Jensen Huang",
@@ -300,55 +335,55 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "637273ebba1f612a",
-          "title": "European rabbis warn of AI-fueled antisemitism; Nvidia halts server shipments to Southeast Asia: The week's highlights",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMUpfc0hRZEpuTVdzMkR3UzBseFFQdHc5NTZTOFdkTFdmbnk4TU5sam1WaGJrUE1rSmlUSGU4UGpHQW96QTNqTzJlZDMtRVpkc3QwMEhCblBLeXhMZ3dVX09PTU4yamw5cTZ2Vk1fNl93WVdhTi1BejR5UTl5ZEFzZnpGMWRiZGdXQVhsOXRJbVpnR0trVTZYbkxuSEY0VXhFa2hyazdmNDdYZHJ6SWtSa2JVc3diekpMR083bmFuVHBkWE4zcUk2U29xbG1oaDFWVFdzMkl2Q3c5bFNkdUtnWDdNMXJLQmNJRzNVOWVOUGx6dV92RFZ1QnJqd2o?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-11-28T14:40:58.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "465b126ef9183384",
-          "title": "Opinion | Zohran Mamdani Has a Nvidia Revelation",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdnl6N1ExaU5KTHh3TnFTYzlHN1JBYk9OdkdSa3d4RE1TRklBcndIMGpXWlBRZTFHWnZrZTduQkxsLVVoQ3pqTzlMT2pJRVQ3SHhPaGdkY1dTdEQ3UlRBNU5XUWRudlhsSDQwdFB4Q3owYjVYeFlpMlgxajhxVUFSRg?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-11-28T14:35:48.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 38,
-      "index": 1.7,
-      "mean_headline": 0.2,
+      "headlines": 34,
+      "index": 0.5,
+      "mean_headline": 0.1,
       "sample": [
         {
-          "id": "8a08106c7565af68",
-          "title": "Nasdaq 100 Shakeup Coming: Anthropic, GM In; CoreWeave Out. What About Strategy?",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1dsMlN6TFJWZmpoRms0RGQxQ3BFY2RJVHlyWVVNbkVHTFVTRncxU3oybDltcGJGNG9rT2libDBWcmFwelJYVC16UUhXUVM2VURhUU84RVBtSFkzTjRtVDJzY3VfT3dGb3A4SVI0Zm9DaEc5YzdZcjZLRW02TTNHTEx1bjg0aEZGU0kxZTM2UHZZMnM?oc=5",
+          "id": "c51addd96b6c25a2",
+          "title": "Elon Musk Anthropic U-Turn: Musk Softens Stance on AI Rival",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1hpTHdUMlVScmpiOER3SGRjUFZHR2NodWtXRjhlYzlUMmdwZVhDaXIyS21nMFdQRGZJT04wZHlEa09kUGh0N1pNcXZfa3o0VTBhVDNxTldWLTRJX2V5cUJRVEFfR1BZdkllU1BoeUd1N1VMWm1LbW1XMDZpM0h0Rm5TdFZ3ZkZlMGFybzhFTTRMdw?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-11-28T16:31:00.000Z",
+          "published_at": "2026-11-28T17:33:35.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "c51addd96b6c25a2",
-          "title": "Elon Musk Anthropic U-Turn: Musk Softens Stance on AI Rival",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1hpTHdUMlVScmpiOER3SGRjUFZHR2NodWtXRjhlYzlUMmdwZVhDaXIyS21nMFdQRGZJT04wZHlEa09kUGh0N1pNcXZfa3o0VTBhVDNxTldWLTRJX2V5cUJRVEFfR1BZdkllU1BoeUd1N1VMWm1LbW1XMDZpM0h0Rm5TdFZ3ZkZlMGFybzhFTTRMdw?oc=5",
+          "id": "342f5fe85af6617b",
+          "title": "Leopold’s fund says Anthropic could be the world’s most profitable company by 2027",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wODB5M1BRQ2Q3cEhKZWlNRHZUamltT3NQV25ZZFZaZVVQZWRPSHVIVTNTRmhNZE84emtZaS1QNjZqOHBzNldIbTVPaFAxTkdBREhBSFVMQ1A5RUNVZjV5VVdsTmEyeEh6STZGdE1Zb0JBYVlhMWNJUGlpZw?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-11-28T16:02:53.000Z",
+          "published_at": "2026-11-28T17:23:53.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0f03308ac523e20f",
+          "title": "Anthropic: Claude has not been trained to sabotage work",
+          "url": "https://twitter.com/edwinarbus/status/2126507795642187855",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-11-28T17:09:03.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8a08106c7565af68",
+          "title": "Nasdaq 100 Shakeup Coming: Anthropic, GM In; CoreWeave Out. What About Strategy?",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1dsMlN6TFJWZmpoRms0RGQxQ3BFY2RJVHlyWVVNbkVHTFVTRncxU3oybDltcGJGNG9rT2libDBWcmFwelJYVC16UUhXUVM2VURhUU84RVBtSFkzTjRtVDJzY3VfT3dGb3A4SVI0Zm9DaEc5YzdZcjZLRW02TTNHTEx1bjg0aEZGU0kxZTM2UHZZMnM?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T16:31:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -397,38 +432,29 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "74746c86bfd56546",
-          "title": "UK MP Liam Byrne demands Anthropic's unredacted METR report by Dec. 4",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVnU4NHVMNHkxYVRSRVNYSzlTcGlHc0pzUktTNDBoQ2N0dWJzWDh5cFlOTzh3MTdrdGtJVjc3b2ROVHE4bWkxbmNBZmJwWW12MVAxVzJNNERNUXI5YUp1QWxTaVdEcE5GZktnQW5KYWtWVmQ4UHRLRnFMeUQ2dk1SRE9Qd2g2WnpyVFZCaTAtUWVadw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-11-28T14:26:08.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "3cb85bb3292768e4",
-          "title": "Anthropic shares tested in first weekend of 24/7 trading",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xMk0xNEpCS29zU19IM0RCWFBmanVnWndIQUFTR2psdlBCZjlBTmlCa09wMml4RUoxYmZuRkJocHF3cElZMHYzaGFzdmRib09FVWE4ZmFKekE5QWF5bkZhSlF4QXFONjZNVzZUYTNYOVNwZzVKNDhQMThpSQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-11-28T14:20:10.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "meta",
       "name": "Meta",
-      "headlines": 9,
-      "index": -0.9,
-      "mean_headline": -0.1,
+      "headlines": 10,
+      "index": -4,
+      "mean_headline": -0.5,
       "sample": [
+        {
+          "id": "1b1e1a94e6b939d7",
+          "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T16:49:58.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "a89e59d076a72377",
           "title": "Meta, Amazon, Google and OpenAI all want to help pick your holiday gifts. Whose advice will shoppers take? Read The Big Take: bloom.bg/48Mw0Ax 📷: Andrej Sokolow/picture alliance via Getty",
@@ -509,17 +535,6 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "4fd213eda966dcac",
-          "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-          "url": "https://wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains",
-          "source": "wired-ai",
-          "published_at": "2026-11-26T10:51:27.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
@@ -534,16 +549,38 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 16,
-      "index": -6,
+      "headlines": 17,
+      "index": -5.6,
       "mean_headline": -0.7,
       "sample": [
+        {
+          "id": "d9a4ed87b4632d0b",
+          "title": "Google told to cease building Belgian datacentre over lack of planning permit",
+          "url": "https://theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+          "source": "guardian-ai",
+          "published_at": "2026-11-28T17:09:41.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "3bd00d0d9e6a3fd3",
           "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
           "url": "https://infoq.com/news/2026/11/google-long-context-training",
           "source": "infoq-ai",
           "published_at": "2026-11-28T16:00:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "edf7a4f6159c1146",
+          "title": "LA schools block Google's AI features, consider dropping tech giant's products",
+          "url": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
+          "source": "hn-ai",
+          "published_at": "2026-11-28T14:56:01.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -605,40 +642,29 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "ccc1a3ddaeaa6071",
-          "title": "As Google threatens to cut schools' search access, Los Angeles blocks AI features",
-          "url": "https://bsky.app/profile/apnews.com/post/3n3d3gn7qkp2a",
-          "source": "bluesky-ai",
-          "published_at": "2026-11-27T21:00:22.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "cut"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "73b15803f6b43194",
-          "title": "Bots de compras con IA amenazan el dominio de Amazon y Google",
-          "url": "https://bloomberg.com/news/features/2026-11-27/bots-de-compras-con-ia-amenazan-el-dominio-de-amazon-y-google",
-          "source": "bloomberg-tech",
-          "published_at": "2026-11-27T20:02:48.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 7,
-      "index": -2.3,
-      "mean_headline": -0.3,
+      "headlines": 8,
+      "index": -6,
+      "mean_headline": -0.7,
       "sample": [
+        {
+          "id": "1b1e1a94e6b939d7",
+          "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T16:49:58.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "d899c255c36fe7a3",
           "title": "\"Better than any human being\": Microsoft co-founder Bill Gates admits AI coding, starting with Claude Code, beats every human, and wants the US to decide if open-source AI should even be allowed",
@@ -729,10 +755,36 @@
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 12,
-      "index": -6,
-      "mean_headline": -0.7,
+      "headlines": 13,
+      "index": -12.3,
+      "mean_headline": -1.5,
       "sample": [
+        {
+          "id": "7990845cfede949c",
+          "title": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLWNpUTY1cGw3cTdEdjVpaFdPZ25oWDc5dnIwdHB5TEltTXdJcUNXRmZLcGRmZDNreHNvb2hISmdJTUd4NmR5MVA3T21GYlNmRGQzUHV6RWhiNk9tZW0yMjJ1Zm9JYU9VWDV4VmllMm5uR1lQNUs4dWtZdUM5NS14Q01RSlhXWFNUWjJIalRta05pZ2VyRFlaS3ZycTdHcGt6TlBVbGE0UEJncnctS250RG1sbjgwUDV0bldGdTktd29KZnVwd09ZXzlKWVY?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T17:05:29.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "down"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "1b1e1a94e6b939d7",
+          "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T16:49:58.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "b3b51e52e7dd444f",
           "title": "Why Amazon’s Rival to Starlink Is Struggling to Catch Up With SpaceX",
@@ -741,19 +793,6 @@
           "published_at": "2026-11-28T14:31:30.000Z",
           "score": 0,
           "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "363e43e6a699f90f",
-          "title": "Amazon Autos Plans to Launch Services in U.K. in Early 2027",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM2pVMDVTbmVZOHkwaGZ0d1dHVEVObExKaTJMaVFIb1dfdGZHQ0N5WWotVzNreXhoMWs4SWphNHlYT29zU3RIbHdnZF91SGswdTdlcUtUN20yRW1OZFk3Z2swZGgxYlF5eEwxVmEwbVVsRHVIV1lHdWt3ZzU5VjlXMkFFNW43MXVPcHRpVnJ1eldNUi00Y2wyZU14STQwQ2JsU0pRYg?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-11-28T04:34:06.000Z",
-          "score": 3,
-          "positive": [
-            "launch"
-          ],
           "negative": [],
           "clickbait": []
         },
@@ -813,19 +852,6 @@
             "cut"
           ],
           "clickbait": []
-        },
-        {
-          "id": "43d5afe1fee92b5d",
-          "title": "Sources: the US Air Force recently discovered a breach of Cloud One, which combines Microsoft, Amazon, Oracle, and Google clouds to power Air Force applications (Reuters)",
-          "url": "https://techmeme.com/261127/p4",
-          "source": "techmeme",
-          "published_at": "2026-11-27T12:10:01.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "breach"
-          ],
-          "clickbait": []
         }
       ]
     },
@@ -837,11 +863,11 @@
       "mean_headline": 0,
       "sample": [
         {
-          "id": "3b431cc7cdee4449",
-          "title": "DeepSeek Model Found Escapable by Skilled Attackers",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbFFQRTNMWlBPMEhTb0JGb3FHZTNSMm9OemxRZ1FiNjlaOUdvOV9XeGZIempPUVRZZUVDSnVLLVVrR2FZRXhDLUc0WkxuRk1EQWNxTkdlb3pYVVo2c3Y0Z052UE9wQ0Zsb3F6emlfa21SaEdqS01scFZOZEhHRW1LZnpfcnNoVFYxdHAwSmR5cTJQZGdUQmhDSGxR?oc=5",
+          "id": "24725e38d16c4764",
+          "title": "China's Zhihu Opens Content API to DeepSeek, Pursuing Equity Stake and Data Supply in Tandem",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43M19UTlhWYUNab3hhLS1MNFJLY05lcmgwX21EX1JISVRxMXFaNHdEQUM3dnl1N0pDVWRTdGp2ZXR2Nnl1MnFSQWNTek9OOElKbnd3TE5rM1ZabUZrOEJVTGRvSVlZWlhzTmRLTUZiY0RRMDItZnc?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-11-28T14:19:10.000Z",
+          "published_at": "2026-11-28T17:05:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -865,27 +891,49 @@
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 38,
-      "index": 1.7,
-      "mean_headline": 0.2,
+      "headlines": 34,
+      "index": 0.5,
+      "mean_headline": 0.1,
       "sample": [
         {
-          "id": "8a08106c7565af68",
-          "title": "Nasdaq 100 Shakeup Coming: Anthropic, GM In; CoreWeave Out. What About Strategy?",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1dsMlN6TFJWZmpoRms0RGQxQ3BFY2RJVHlyWVVNbkVHTFVTRncxU3oybDltcGJGNG9rT2libDBWcmFwelJYVC16UUhXUVM2VURhUU84RVBtSFkzTjRtVDJzY3VfT3dGb3A4SVI0Zm9DaEc5YzdZcjZLRW02TTNHTEx1bjg0aEZGU0kxZTM2UHZZMnM?oc=5",
+          "id": "c51addd96b6c25a2",
+          "title": "Elon Musk Anthropic U-Turn: Musk Softens Stance on AI Rival",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1hpTHdUMlVScmpiOER3SGRjUFZHR2NodWtXRjhlYzlUMmdwZVhDaXIyS21nMFdQRGZJT04wZHlEa09kUGh0N1pNcXZfa3o0VTBhVDNxTldWLTRJX2V5cUJRVEFfR1BZdkllU1BoeUd1N1VMWm1LbW1XMDZpM0h0Rm5TdFZ3ZkZlMGFybzhFTTRMdw?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-11-28T16:31:00.000Z",
+          "published_at": "2026-11-28T17:33:35.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "c51addd96b6c25a2",
-          "title": "Elon Musk Anthropic U-Turn: Musk Softens Stance on AI Rival",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1hpTHdUMlVScmpiOER3SGRjUFZHR2NodWtXRjhlYzlUMmdwZVhDaXIyS21nMFdQRGZJT04wZHlEa09kUGh0N1pNcXZfa3o0VTBhVDNxTldWLTRJX2V5cUJRVEFfR1BZdkllU1BoeUd1N1VMWm1LbW1XMDZpM0h0Rm5TdFZ3ZkZlMGFybzhFTTRMdw?oc=5",
+          "id": "342f5fe85af6617b",
+          "title": "Leopold’s fund says Anthropic could be the world’s most profitable company by 2027",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wODB5M1BRQ2Q3cEhKZWlNRHZUamltT3NQV25ZZFZaZVVQZWRPSHVIVTNTRmhNZE84emtZaS1QNjZqOHBzNldIbTVPaFAxTkdBREhBSFVMQ1A5RUNVZjV5VVdsTmEyeEh6STZGdE1Zb0JBYVlhMWNJUGlpZw?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-11-28T16:02:53.000Z",
+          "published_at": "2026-11-28T17:23:53.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0f03308ac523e20f",
+          "title": "Anthropic: Claude has not been trained to sabotage work",
+          "url": "https://twitter.com/edwinarbus/status/2126507795642187855",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-11-28T17:09:03.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8a08106c7565af68",
+          "title": "Nasdaq 100 Shakeup Coming: Anthropic, GM In; CoreWeave Out. What About Strategy?",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1dsMlN6TFJWZmpoRms0RGQxQ3BFY2RJVHlyWVVNbkVHTFVTRncxU3oybDltcGJGNG9rT2libDBWcmFwelJYVC16UUhXUVM2VURhUU84RVBtSFkzTjRtVDJzY3VfT3dGb3A4SVI0Zm9DaEc5YzdZcjZLRW02TTNHTEx1bjg0aEZGU0kxZTM2UHZZMnM?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T16:31:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -934,24 +982,231 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
+        }
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "headlines": 2,
+      "index": 0,
+      "mean_headline": 0,
+      "sample": [
         {
-          "id": "74746c86bfd56546",
-          "title": "UK MP Liam Byrne demands Anthropic's unredacted METR report by Dec. 4",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVnU4NHVMNHkxYVRSRVNYSzlTcGlHc0pzUktTNDBoQ2N0dWJzWDh5cFlOTzh3MTdrdGtJVjc3b2ROVHE4bWkxbmNBZmJwWW12MVAxVzJNNERNUXI5YUp1QWxTaVdEcE5GZktnQW5KYWtWVmQ4UHRLRnFMeUQ2dk1SRE9Qd2g2WnpyVFZCaTAtUWVadw?oc=5",
+          "id": "24725e38d16c4764",
+          "title": "China's Zhihu Opens Content API to DeepSeek, Pursuing Equity Stake and Data Supply in Tandem",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43M19UTlhWYUNab3hhLS1MNFJLY05lcmgwX21EX1JISVRxMXFaNHdEQUM3dnl1N0pDVWRTdGp2ZXR2Nnl1MnFSQWNTek9OOElKbnd3TE5rM1ZabUZrOEJVTGRvSVlZWlhzTmRLTUZiY0RRMDItZnc?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-11-28T14:26:08.000Z",
+          "published_at": "2026-11-28T17:05:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "3cb85bb3292768e4",
-          "title": "Anthropic shares tested in first weekend of 24/7 trading",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xMk0xNEpCS29zU19IM0RCWFBmanVnWndIQUFTR2psdlBCZjlBTmlCa09wMml4RUoxYmZuRkJocHF3cElZMHYzaGFzdmRib09FVWE4ZmFKekE5QWF5bkZhSlF4QXFONjZNVzZUYTNYOVNwZzVKNDhQMThpSQ?oc=5",
+          "id": "0dc04abb1314cbe9",
+          "title": "DeepSeek is China’s latest developer to worry about losing control of AI",
+          "url": "https://scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai",
+          "source": "scmp-tech",
+          "published_at": "2026-11-28T02:00:11.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "headlines": 31,
+      "index": -2.6,
+      "mean_headline": -0.3,
+      "sample": [
+        {
+          "id": "7ada186f85826990",
+          "title": "OpenAI’s AI Hodge Proof Is Still Unverified, FT Reports",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNG5aQlIyb3JSZGFDV0VFQzdFQ2NqZnZ2SlBtbGNmMFIyWGkxVi0yWUJaLVIwRS1sM3h6LWhtR1o5Y0xJeVJ2ZHNFU0xPVExNd0tIakR4T3BzT2VwMVdYYkhwdF9QZjFoYlNyYXF1N1p3WE1LdkNPcXZNR3V6N0xWc2w1aUQ5eGdtRjM3VDhhUlBUWmhkQWwycWF6eUxGRHVYVlFfUW5hLXEyejNPMVVSM1FIU3dwSlZyd2xMN29YUTQtNk93aFc3TFRkTWlVVjlUb1Y1MjlmWDFOVzdfUzdiMzd3VHJaMmRlQy1ZQjNRUW1STFl3MU9DTUY4dUdTNXNRRnJHTkVvNDBMSXdra1E?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-11-28T14:20:10.000Z",
+          "published_at": "2026-11-28T17:33:39.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "81f37edf240a8361",
+          "title": "OpenAI retires the Flex API tier, no discount on GPT-6.2 Astra and Sol",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RYlY5Z1VQVFhzcExObjZoaE15T0VMcDB1ZFVpSktpUEl4cWp5RWlhTTdIekNzazJHNkE1ZFBjZEhTNUtnSGEtbUs0R3BUT1RsZXZiOVhPam9OUHkxbkQzM3FOYUVTVDhITFRFeVloTUw1cTZjdDlpNDRORTg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T16:15:35.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "be5bd63d3d6736f5",
+          "title": "Saudi Engineer Accused of Bugging OpenAI to Be Released on $1 Million Bond",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUdJQnh3YWdwSlhUalhNT3RVdVJmamprVFRUdFVKQXFxSEpjU0JVNEYtSDFNQXREcUVsRE4xUWVOQ2h1RFhXaWVOdlU0amtCa1k0MkVmZXdmajlpdFBjWElKZjRqLVlucF94NWVHV0NkSmRrWFYtcjlLVFFNZHpQc3lGWUdydUVXT0JBWl9MRFNGR0Fnd2h0d2hiSWwyUkRRbEVLVWd4VHFDMFk?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-11-28T16:09:38.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "3a1c64ab8b546266",
+          "title": "OpenAI Somewhat Embeds Good Evaluators",
+          "url": "https://lesswrong.com/posts/MeWzKaS3NLjgTEAs8/openai-somewhat-embeds-good-evaluators",
+          "source": "lesswrong",
+          "published_at": "2026-11-28T15:50:58.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "d794ddca45c10ff3",
+          "title": "OpenAI Apple Countersuit: 2 Services, 0 Rulings",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVRJMFBDS0NyaDN6NzVIOU9ZZnpUZXAxbTJVR0VsVU9EYWxMeHI4ODM0V2ZuZEs2bmJnREJ6TFBtU0dKYVhkSFNacTE3cG9ZdGJacENzd3VlMUpvY0ZDRHVFWF90ekhXdGxzVkg2SE9zMjlOdnBJVFdqRTNCOXVLOXI5R1R3dGY5bl9GWjVvWEJJNm5pTWtIYmt3?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T15:39:53.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "53f865330b62aaef",
+          "title": "OpenAI offers ChatGPT Business credits to owners of eligible Lenovo PCs",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMDBZWktjS2JPVjdfaXNIbDg0ZkNsejN4YjVXT2c2dkNxemlJV2IwT0lvei1ET1RCOW80TktfMWRSdjdlMjhVbWZ1UndOdFlCLUtkdkh5anpHRExUYjc4SzJKMVc4SGR1QWlOcEFpM2VLd0ZvRElMUVl4Y3hPQkpMdzNqWURrOU0?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T15:08:27.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "407cf07bf2829756",
+          "title": "OpenAI Says Apple Is Trying to Block Its Upcoming it’s AI Devices",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU1hKODZNRlI0VFpYYXJXN1podlRMX2JfSk1jYVllQlhXaDh3VjNWZHNMWjRSdjRidmVhbktweE5EY194STBNRVcxRVBGbE5NcE5Yd2VCQkVObDB6a3UweWtpbUNRMHBfSWg5UDZEc05yYkphdUhFMWNVYnc3VUFDSnpKTWcwRGg2VzMxRHNzb3VkUFRJWWEwRUhBUHdobTg0SVHSAacBQVVfeXFMTktCekNqMEV2d3owcnhpd0dNaS01M2RnWjRiR013YlBLcXY1eDBLbGRhS1RaTUsxQldoa2JwQnlZYXBpQ2U1TjFucDk1RHVqSTIybTZMZlB2Y3pkajNXS081aWlrQ0V6Z2hESGF5bXFXVlVCYlBoZE9JTUJlYlM4SXItNkdUNlVSeXZFZUNZSnJRcmV1TW5ZVkt2VkZqWDJOSi1VY21UVEU?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T15:02:37.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "b159b3e4f8b9ee84",
+          "title": "Lenovo preloads ChatGPT on Windows 11 PCs with OpenAI credits",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZFROMndvMkNERjdPcE9ZQmZQX3dHNFNjbjhRSGpmbHJYZHpUaHR6UWQ3QnNqSzdjY0YzdlptMDl6aHR4RlcwNmJvWDNISl8wVS1jRzlqaWZkSS1NWThYdk5yMndQNF9UX2FKTDlzd1U0NVJJZEVJc21RMlVkMVN3SHBGSGR0d1AxbDZFbEM5cWh1ZXZlSXppaE1lU0xSaldyZFlBdkhQUU0wZw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T14:59:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA",
+      "headlines": 60,
+      "index": -2.8,
+      "mean_headline": -0.3,
+      "sample": [
+        {
+          "id": "465b126ef9183384",
+          "title": "Opinion | Zohran Mamdani Has a Nvidia Revelation",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdnl6N1ExaU5KTHh3TnFTYzlHN1JBYk9OdkdSa3d4RE1TRklBcndIMGpXWlBRZTFHWnZrZTduQkxsLVVoQ3pqTzlMT2pJRVQ3SHhPaGdkY1dTdEQ3UlRBNU5XUWRudlhsSDQwdFB4Q3owYjVYeFlpMlgxajhxVUFSRg?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-11-28T17:35:48.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "cd0e2aeaa1516689",
+          "title": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbDZBZGpzZjRlUjBiejNzazFTdEFqUmRxV0QtMW11MEdYampNcUs3QVYzOGN1RlZrNF9VbURDRUZuM05jdW4xXzVIS1IyS29QMU1ZTHZVcHJjLW9IMjZmYzhXRW1YeGhvam5nRkJkVlFZdmIzNXBuZWxrbWthOXVpQk5QT1RSMkNKUTlvREQtcHJRUQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T17:29:43.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "6348d64f13231c0c",
+          "title": "Why Nvidia could not quit Jensen Huang",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OeUVGUTVRSUtDczQ1T2dGN04xaUhNeDl0RkhZZUc2a3BETEVFcm1Jc2NnNGFkbU1PMG5MdmxuYzJUSlQ1UEhHeHBrY2lJVFl0WlQ5eS12QzRabzNfbEN4d2h2SUhkUWVoSmZyUlJ3elBuQkhBRFlUaktZTUtMOGc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T16:00:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0b41aafeec5f0386",
+          "title": "AI: Nvidia is Not the Problem",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBROFBvTGcxdV9GNjR5UEZYNEl4NTh6NHJzRUw2NjVwSGY1ZDlwcFh3ZWpGNkh2aXpRSzJFRTd5dlRSdm5RRi1nWGZZTTd1UXI2YUVGbHZOLUoxSHNkMUpKOVEtUXozd2xHSXJURg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T15:54:20.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "6069ba8ac13162cb",
+          "title": "Nvidia H100 rental prices could soar with AI advancements, predicts investor",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaUtmQ2pTRnZsTmNlYWRCMW90WG5vNkY0NHVTbXdhVmNaVVRzY0VQc2JHVk5fdnpHWXhCTGhsY3pxcXBtcnlYREVzSW1EQTlvVXpIeWpuTFZWVkNXSjZoQU8ybV9iWUYtR08xN040d3NJSWVxcXE3YVc4a3lnYmFGRW5JZndKeW0wRE5ZaldZNXItRHMtSU05WUM4R1RuQjRxX0twZHVR?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T15:33:32.000Z",
+          "score": 3,
+          "positive": [
+            "soar"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "d640cdda48767c41",
+          "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMnN1Qkh4anJiLTlnS2huakZXUWFsU05xYUU2aWZQejA1NTY0SWQ5RUZvNFJvQnhicndFbUVXN1NUaWFxQ25TRFBiR3B1eG5tdXYyTWdYcHdxT0JVZWxqeTA5c0UtcGpRSE9yUVYzTmdLbGI2TzY4SWF1YzctOUxVcUh3TlRTNURycHZXeUlPNTd4U3JHSXVDUHR2NEs3YUVYNjVfRm5YTkFLNVNackhwQjh1TkRPZlQyMjFtZDV2c1BVRWNHU2pWdHZOOWZ1MjhaOEg2Z3MzNWRfdDNhckxqaHhLcm1jQTRfbEFIZW5UQ2h4YkkzU1V4S1RWTjM0Y1U4NE9yWjl3OA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T15:22:32.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "banned"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "7446bf057565243c",
+          "title": "Inside Nvidia, Not Everyone Is Celebrating Jensen Huang’s Return",
+          "url": "https://bsky.app/profile/wired.com/post/3n3exvcjmpo2h",
+          "source": "bluesky-ai",
+          "published_at": "2026-11-28T15:02:17.894Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0b9579896e69a680",
+          "title": "Dell stock jumps 6.7% despite Nvidia's AI chip shipment pause to parts of Asia.",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZzlqVXhTNlE1MHJDRlI5TkI3R0dxRmFuLV9LZTRFdW5TcmtoSWV0am45Q2FzbTdsbTB5eHNrMDJyMnhJZE9fc0N0WGdxOGdtWkpJVW02b3doenFDV1pIQmlWbk1rbWxFcWludFJzUGtIYXV1WDVDTXRhNHplQVpHZFdiQTc1OEQzTUt5UnBtZFA0UExwcnJERmphM2c3eWJIcUxZag?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T14:45:17.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -962,10 +1217,23 @@
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 7,
-      "index": 0,
-      "mean_headline": 0,
+      "headlines": 8,
+      "index": -4,
+      "mean_headline": -0.5,
       "sample": [
+        {
+          "id": "1b1e1a94e6b939d7",
+          "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T16:49:58.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "d794ddca45c10ff3",
           "title": "OpenAI Apple Countersuit: 2 Services, 0 Rulings",
@@ -1046,43 +1314,25 @@
       ]
     },
     {
-      "id": "deepseek",
-      "name": "DeepSeek",
-      "headlines": 2,
-      "index": 0,
-      "mean_headline": 0,
-      "sample": [
-        {
-          "id": "3b431cc7cdee4449",
-          "title": "DeepSeek Model Found Escapable by Skilled Attackers",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbFFQRTNMWlBPMEhTb0JGb3FHZTNSMm9OemxRZ1FiNjlaOUdvOV9XeGZIempPUVRZZUVDSnVLLVVrR2FZRXhDLUc0WkxuRk1EQWNxTkdlb3pYVVo2c3Y0Z052UE9wQ0Zsb3F6emlfa21SaEdqS01scFZOZEhHRW1LZnpfcnNoVFYxdHAwSmR5cTJQZGdUQmhDSGxR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-11-28T14:19:10.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "0dc04abb1314cbe9",
-          "title": "DeepSeek is China’s latest developer to worry about losing control of AI",
-          "url": "https://scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai",
-          "source": "scmp-tech",
-          "published_at": "2026-11-28T02:00:11.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
       "id": "meta",
       "name": "Meta",
-      "headlines": 9,
-      "index": -0.9,
-      "mean_headline": -0.1,
+      "headlines": 10,
+      "index": -4,
+      "mean_headline": -0.5,
       "sample": [
+        {
+          "id": "1b1e1a94e6b939d7",
+          "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T16:49:58.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "a89e59d076a72377",
           "title": "Meta, Amazon, Google and OpenAI all want to help pick your holiday gifts. Whose advice will shoppers take? Read The Big Take: bloom.bg/48Mw0Ax 📷: Andrej Sokolow/picture alliance via Getty",
@@ -1163,13 +1413,101 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "headlines": 17,
+      "index": -5.6,
+      "mean_headline": -0.7,
+      "sample": [
+        {
+          "id": "d9a4ed87b4632d0b",
+          "title": "Google told to cease building Belgian datacentre over lack of planning permit",
+          "url": "https://theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+          "source": "guardian-ai",
+          "published_at": "2026-11-28T17:09:41.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
         },
         {
-          "id": "4fd213eda966dcac",
-          "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-          "url": "https://wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains",
-          "source": "wired-ai",
-          "published_at": "2026-11-26T10:51:27.000Z",
+          "id": "3bd00d0d9e6a3fd3",
+          "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+          "url": "https://infoq.com/news/2026/11/google-long-context-training",
+          "source": "infoq-ai",
+          "published_at": "2026-11-28T16:00:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "edf7a4f6159c1146",
+          "title": "LA schools block Google's AI features, consider dropping tech giant's products",
+          "url": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
+          "source": "hn-ai",
+          "published_at": "2026-11-28T14:56:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "263cd486d3d09909",
+          "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa0p4QWdjN1VOcUJBaUZCQjRlRU1DWlJUVi1VWHZ0SmRwdWRTVGYyVm4xNTNzaXpsMXlocGhNbEJpNmE3Y0Uya05wLTF6c1dkczlzcENRNnIxZGNfcVNkZXFycDdBaUZTSnFKVmVVTUF1Nm83d19SUFpXazFsTUVMeGVHSldBSUtMcUlsVDZUd2poQUJ2TU01R0pLRGNyN3dvWVp2T2Y3bHowUmoydlBQMmp1NWk4V2MtS0hpaHVxNE9BbTZka1l6anNQWXY1ai1B?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T11:12:30.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "fail"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "bf0861d6bd2aff6b",
+          "title": "Musk Says Google Is Interested in Renting More Computing Capacity from SpaceX",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaMF9rY1RvYlZTbWtuZkVQcEotS1pNNjJrQi16dnBpMlVtMjJJYk8tR3d0NHF3S2FoXzQtQzl0MjgtTmJtSkwxMlUwRjl5ZVc2RUpr?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T09:13:42.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "6a7691a1ae0d594e",
+          "title": "Google adding official Google AI plan support to Pi coding agent",
+          "url": "https://github.com/earendil-works/pi/pull/12614",
+          "source": "hn-ai",
+          "published_at": "2026-11-28T05:42:49.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "6701a27ec7be3a87",
+          "title": "Google DeepMind's AI safety researcher: \"I'm not optimistic\"",
+          "url": "https://twitter.com/alexmichael/status/2125976282303471643",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-11-27T23:59:13.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "a89e59d076a72377",
+          "title": "Meta, Amazon, Google and OpenAI all want to help pick your holiday gifts. Whose advice will shoppers take? Read The Big Take: bloom.bg/48Mw0Ax 📷: Andrej Sokolow/picture alliance via Getty",
+          "url": "https://bsky.app/profile/bloomberg.com/post/3n3dbbykeqa2a",
+          "source": "bluesky-ai",
+          "published_at": "2026-11-27T22:45:08.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1180,10 +1518,23 @@
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 7,
-      "index": -2.3,
-      "mean_headline": -0.3,
+      "headlines": 8,
+      "index": -6,
+      "mean_headline": -0.7,
       "sample": [
+        {
+          "id": "1b1e1a94e6b939d7",
+          "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-11-28T16:49:58.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "d899c255c36fe7a3",
           "title": "\"Better than any human being\": Microsoft co-founder Bill Gates admits AI coding, starting with Claude Code, beats every human, and wants the US to decide if open-source AI should even be allowed",
@@ -1272,210 +1623,38 @@
       ]
     },
     {
-      "id": "openai",
-      "name": "OpenAI",
-      "headlines": 32,
-      "index": -2.5,
-      "mean_headline": -0.3,
+      "id": "amazon",
+      "name": "Amazon",
+      "headlines": 13,
+      "index": -12.3,
+      "mean_headline": -1.5,
       "sample": [
         {
-          "id": "81f37edf240a8361",
-          "title": "OpenAI retires the Flex API tier, no discount on GPT-6.2 Astra and Sol",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RYlY5Z1VQVFhzcExObjZoaE15T0VMcDB1ZFVpSktpUEl4cWp5RWlhTTdIekNzazJHNkE1ZFBjZEhTNUtnSGEtbUs0R3BUT1RsZXZiOVhPam9OUHkxbkQzM3FOYUVTVDhITFRFeVloTUw1cTZjdDlpNDRORTg?oc=5",
+          "id": "7990845cfede949c",
+          "title": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLWNpUTY1cGw3cTdEdjVpaFdPZ25oWDc5dnIwdHB5TEltTXdJcUNXRmZLcGRmZDNreHNvb2hISmdJTUd4NmR5MVA3T21GYlNmRGQzUHV6RWhiNk9tZW0yMjJ1Zm9JYU9VWDV4VmllMm5uR1lQNUs4dWtZdUM5NS14Q01RSlhXWFNUWjJIalRta05pZ2VyRFlaS3ZycTdHcGt6TlBVbGE0UEJncnctS250RG1sbjgwUDV0bldGdTktd29KZnVwd09ZXzlKWVY?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-11-28T16:15:35.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "be5bd63d3d6736f5",
-          "title": "Saudi Engineer Accused of Bugging OpenAI to Be Released on $1 Million Bond",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUdJQnh3YWdwSlhUalhNT3RVdVJmamprVFRUdFVKQXFxSEpjU0JVNEYtSDFNQXREcUVsRE4xUWVOQ2h1RFhXaWVOdlU0amtCa1k0MkVmZXdmajlpdFBjWElKZjRqLVlucF94NWVHV0NkSmRrWFYtcjlLVFFNZHpQc3lGWUdydUVXT0JBWl9MRFNGR0Fnd2h0d2hiSWwyUkRRbEVLVWd4VHFDMFk?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-11-28T16:09:38.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "3a1c64ab8b546266",
-          "title": "OpenAI Somewhat Embeds Good Evaluators",
-          "url": "https://lesswrong.com/posts/MeWzKaS3NLjgTEAs8/openai-somewhat-embeds-good-evaluators",
-          "source": "lesswrong",
-          "published_at": "2026-11-28T15:50:58.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "d794ddca45c10ff3",
-          "title": "OpenAI Apple Countersuit: 2 Services, 0 Rulings",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeVRJMFBDS0NyaDN6NzVIOU9ZZnpUZXAxbTJVR0VsVU9EYWxMeHI4ODM0V2ZuZEs2bmJnREJ6TFBtU0dKYVhkSFNacTE3cG9ZdGJacENzd3VlMUpvY0ZDRHVFWF90ekhXdGxzVkg2SE9zMjlOdnBJVFdqRTNCOXVLOXI5R1R3dGY5bl9GWjVvWEJJNm5pTWtIYmt3?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-11-28T15:39:53.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "53f865330b62aaef",
-          "title": "OpenAI offers ChatGPT Business credits to owners of eligible Lenovo PCs",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMDBZWktjS2JPVjdfaXNIbDg0ZkNsejN4YjVXT2c2dkNxemlJV2IwT0lvei1ET1RCOW80TktfMWRSdjdlMjhVbWZ1UndOdFlCLUtkdkh5anpHRExUYjc4SzJKMVc4SGR1QWlOcEFpM2VLd0ZvRElMUVl4Y3hPQkpMdzNqWURrOU0?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-11-28T15:08:27.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "407cf07bf2829756",
-          "title": "OpenAI Says Apple Is Trying to Block Its Upcoming it’s AI Devices",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU1hKODZNRlI0VFpYYXJXN1podlRMX2JfSk1jYVllQlhXaDh3VjNWZHNMWjRSdjRidmVhbktweE5EY194STBNRVcxRVBGbE5NcE5Yd2VCQkVObDB6a3UweWtpbUNRMHBfSWg5UDZEc05yYkphdUhFMWNVYnc3VUFDSnpKTWcwRGg2VzMxRHNzb3VkUFRJWWEwRUhBUHdobTg0SVHSAacBQVVfeXFMTktCekNqMEV2d3owcnhpd0dNaS01M2RnWjRiR013YlBLcXY1eDBLbGRhS1RaTUsxQldoa2JwQnlZYXBpQ2U1TjFucDk1RHVqSTIybTZMZlB2Y3pkajNXS081aWlrQ0V6Z2hESGF5bXFXVlVCYlBoZE9JTUJlYlM4SXItNkdUNlVSeXZFZUNZSnJRcmV1TW5ZVkt2VkZqWDJOSi1VY21UVEU?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-11-28T15:02:37.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b159b3e4f8b9ee84",
-          "title": "Lenovo preloads ChatGPT on Windows 11 PCs with OpenAI credits",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZFROMndvMkNERjdPcE9ZQmZQX3dHNFNjbjhRSGpmbHJYZHpUaHR6UWQ3QnNqSzdjY0YzdlptMDl6aHR4RlcwNmJvWDNISl8wVS1jRzlqaWZkSS1NWThYdk5yMndQNF9UX2FKTDlzd1U0NVJJZEVJc21RMlVkMVN3SHBGSGR0d1AxbDZFbEM5cWh1ZXZlSXppaE1lU0xSaldyZFlBdkhQUU0wZw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-11-28T14:59:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "52b0065fc9e8e72c",
-          "title": "Stony Brook University And OpenAI Study How AI Collaboration Changes Human Creativity",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbnV0YzhoR3NMLWMxTWk5VDRnRVRpbjl2Yi1rRVYzSTJOazVhYU42NG9jUXNLSHFMLUx5V2dsTW9VRER0OWFSbWxMcmFkNGhaNlVpd2IwSEJNck9DVndMV2hna2ZjMDFveTdTUFlKTUViUWwwQ3Z1QVpkNnJ5YjFveFIxYlB5V0Z2N1lvNkViUXF5dndGMEkzOERKRjdKc3hEV1Y0SW1rRHk?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-11-28T13:34:22.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "nvidia",
-      "name": "NVIDIA",
-      "headlines": 60,
-      "index": -2.8,
-      "mean_headline": -0.3,
-      "sample": [
-        {
-          "id": "6348d64f13231c0c",
-          "title": "Why Nvidia could not quit Jensen Huang",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OeUVGUTVRSUtDczQ1T2dGN04xaUhNeDl0RkhZZUc2a3BETEVFcm1Jc2NnNGFkbU1PMG5MdmxuYzJUSlQ1UEhHeHBrY2lJVFl0WlQ5eS12QzRabzNfbEN4d2h2SUhkUWVoSmZyUlJ3elBuQkhBRFlUaktZTUtMOGc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-11-28T16:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "0b41aafeec5f0386",
-          "title": "AI: Nvidia is Not the Problem",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBROFBvTGcxdV9GNjR5UEZYNEl4NTh6NHJzRUw2NjVwSGY1ZDlwcFh3ZWpGNkh2aXpRSzJFRTd5dlRSdm5RRi1nWGZZTTd1UXI2YUVGbHZOLUoxSHNkMUpKOVEtUXozd2xHSXJURg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-11-28T15:54:20.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "6069ba8ac13162cb",
-          "title": "Nvidia H100 rental prices could soar with AI advancements, predicts investor",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaUtmQ2pTRnZsTmNlYWRCMW90WG5vNkY0NHVTbXdhVmNaVVRzY0VQc2JHVk5fdnpHWXhCTGhsY3pxcXBtcnlYREVzSW1EQTlvVXpIeWpuTFZWVkNXSjZoQU8ybV9iWUYtR08xN040d3NJSWVxcXE3YVc4a3lnYmFGRW5JZndKeW0wRE5ZaldZNXItRHMtSU05WUM4R1RuQjRxX0twZHVR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-11-28T15:33:32.000Z",
-          "score": 3,
-          "positive": [
-            "soar"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "d640cdda48767c41",
-          "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMnN1Qkh4anJiLTlnS2huakZXUWFsU05xYUU2aWZQejA1NTY0SWQ5RUZvNFJvQnhicndFbUVXN1NUaWFxQ25TRFBiR3B1eG5tdXYyTWdYcHdxT0JVZWxqeTA5c0UtcGpRSE9yUVYzTmdLbGI2TzY4SWF1YzctOUxVcUh3TlRTNURycHZXeUlPNTd4U3JHSXVDUHR2NEs3YUVYNjVfRm5YTkFLNVNackhwQjh1TkRPZlQyMjFtZDV2c1BVRWNHU2pWdHZOOWZ1MjhaOEg2Z3MzNWRfdDNhckxqaHhLcm1jQTRfbEFIZW5UQ2h4YkkzU1V4S1RWTjM0Y1U4NE9yWjl3OA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-11-28T15:22:32.000Z",
+          "published_at": "2026-11-28T17:05:29.000Z",
           "score": -4,
           "positive": [],
           "negative": [
-            "banned"
+            "down"
           ],
           "clickbait": []
         },
         {
-          "id": "7446bf057565243c",
-          "title": "Inside Nvidia, Not Everyone Is Celebrating Jensen Huang’s Return",
-          "url": "https://bsky.app/profile/wired.com/post/3n3exvcjmpo2h",
-          "source": "bluesky-ai",
-          "published_at": "2026-11-28T15:02:17.894Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "0b9579896e69a680",
-          "title": "Dell stock jumps 6.7% despite Nvidia's AI chip shipment pause to parts of Asia.",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZzlqVXhTNlE1MHJDRlI5TkI3R0dxRmFuLV9LZTRFdW5TcmtoSWV0am45Q2FzbTdsbTB5eHNrMDJyMnhJZE9fc0N0WGdxOGdtWkpJVW02b3doenFDV1pIQmlWbk1rbWxFcWludFJzUGtIYXV1WDVDTXRhNHplQVpHZFdiQTc1OEQzTUt5UnBtZFA0UExwcnJERmphM2c3eWJIcUxZag?oc=5",
+          "id": "1b1e1a94e6b939d7",
+          "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-11-28T14:45:17.000Z",
-          "score": 0,
+          "published_at": "2026-11-28T16:49:58.000Z",
+          "score": -4,
           "positive": [],
-          "negative": [],
+          "negative": [
+            "layoffs"
+          ],
           "clickbait": []
         },
-        {
-          "id": "637273ebba1f612a",
-          "title": "European rabbis warn of AI-fueled antisemitism; Nvidia halts server shipments to Southeast Asia: The week's highlights",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMUpfc0hRZEpuTVdzMkR3UzBseFFQdHc5NTZTOFdkTFdmbnk4TU5sam1WaGJrUE1rSmlUSGU4UGpHQW96QTNqTzJlZDMtRVpkc3QwMEhCblBLeXhMZ3dVX09PTU4yamw5cTZ2Vk1fNl93WVdhTi1BejR5UTl5ZEFzZnpGMWRiZGdXQVhsOXRJbVpnR0trVTZYbkxuSEY0VXhFa2hyazdmNDdYZHJ6SWtSa2JVc3diekpMR083bmFuVHBkWE4zcUk2U29xbG1oaDFWVFdzMkl2Q3c5bFNkdUtnWDdNMXJLQmNJRzNVOWVOUGx6dV92RFZ1QnJqd2o?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-11-28T14:40:58.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "465b126ef9183384",
-          "title": "Opinion | Zohran Mamdani Has a Nvidia Revelation",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdnl6N1ExaU5KTHh3TnFTYzlHN1JBYk9OdkdSa3d4RE1TRklBcndIMGpXWlBRZTFHWnZrZTduQkxsLVVoQ3pqTzlMT2pJRVQ3SHhPaGdkY1dTdEQ3UlRBNU5XUWRudlhsSDQwdFB4Q3owYjVYeFlpMlgxajhxVUFSRg?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-11-28T14:35:48.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "amazon",
-      "name": "Amazon",
-      "headlines": 12,
-      "index": -6,
-      "mean_headline": -0.7,
-      "sample": [
         {
           "id": "b3b51e52e7dd444f",
           "title": "Why Amazon’s Rival to Starlink Is Struggling to Catch Up With SpaceX",
@@ -1484,19 +1663,6 @@
           "published_at": "2026-11-28T14:31:30.000Z",
           "score": 0,
           "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "363e43e6a699f90f",
-          "title": "Amazon Autos Plans to Launch Services in U.K. in Early 2027",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM2pVMDVTbmVZOHkwaGZ0d1dHVEVObExKaTJMaVFIb1dfdGZHQ0N5WWotVzNreXhoMWs4SWphNHlYT29zU3RIbHdnZF91SGswdTdlcUtUN20yRW1OZFk3Z2swZGgxYlF5eEwxVmEwbVVsRHVIV1lHdWt3ZzU5VjlXMkFFNW43MXVPcHRpVnJ1eldNUi00Y2wyZU14STQwQ2JsU0pRYg?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-11-28T04:34:06.000Z",
-          "score": 3,
-          "positive": [
-            "launch"
-          ],
           "negative": [],
           "clickbait": []
         },
@@ -1555,120 +1721,6 @@
           "negative": [
             "cut"
           ],
-          "clickbait": []
-        },
-        {
-          "id": "43d5afe1fee92b5d",
-          "title": "Sources: the US Air Force recently discovered a breach of Cloud One, which combines Microsoft, Amazon, Oracle, and Google clouds to power Air Force applications (Reuters)",
-          "url": "https://techmeme.com/261127/p4",
-          "source": "techmeme",
-          "published_at": "2026-11-27T12:10:01.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "breach"
-          ],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "google",
-      "name": "Google",
-      "headlines": 16,
-      "index": -6,
-      "mean_headline": -0.7,
-      "sample": [
-        {
-          "id": "3bd00d0d9e6a3fd3",
-          "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
-          "url": "https://infoq.com/news/2026/11/google-long-context-training",
-          "source": "infoq-ai",
-          "published_at": "2026-11-28T16:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "263cd486d3d09909",
-          "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa0p4QWdjN1VOcUJBaUZCQjRlRU1DWlJUVi1VWHZ0SmRwdWRTVGYyVm4xNTNzaXpsMXlocGhNbEJpNmE3Y0Uya05wLTF6c1dkczlzcENRNnIxZGNfcVNkZXFycDdBaUZTSnFKVmVVTUF1Nm83d19SUFpXazFsTUVMeGVHSldBSUtMcUlsVDZUd2poQUJ2TU01R0pLRGNyN3dvWVp2T2Y3bHowUmoydlBQMmp1NWk4V2MtS0hpaHVxNE9BbTZka1l6anNQWXY1ai1B?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-11-28T11:12:30.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "fail"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "bf0861d6bd2aff6b",
-          "title": "Musk Says Google Is Interested in Renting More Computing Capacity from SpaceX",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaMF9rY1RvYlZTbWtuZkVQcEotS1pNNjJrQi16dnBpMlVtMjJJYk8tR3d0NHF3S2FoXzQtQzl0MjgtTmJtSkwxMlUwRjl5ZVc2RUpr?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-11-28T09:13:42.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "6a7691a1ae0d594e",
-          "title": "Google adding official Google AI plan support to Pi coding agent",
-          "url": "https://github.com/earendil-works/pi/pull/12614",
-          "source": "hn-ai",
-          "published_at": "2026-11-28T05:42:49.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "6701a27ec7be3a87",
-          "title": "Google DeepMind's AI safety researcher: \"I'm not optimistic\"",
-          "url": "https://twitter.com/alexmichael/status/2125976282303471643",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-11-27T23:59:13.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a89e59d076a72377",
-          "title": "Meta, Amazon, Google and OpenAI all want to help pick your holiday gifts. Whose advice will shoppers take? Read The Big Take: bloom.bg/48Mw0Ax 📷: Andrej Sokolow/picture alliance via Getty",
-          "url": "https://bsky.app/profile/bloomberg.com/post/3n3dbbykeqa2a",
-          "source": "bluesky-ai",
-          "published_at": "2026-11-27T22:45:08.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ccc1a3ddaeaa6071",
-          "title": "As Google threatens to cut schools' search access, Los Angeles blocks AI features",
-          "url": "https://bsky.app/profile/apnews.com/post/3n3d3gn7qkp2a",
-          "source": "bluesky-ai",
-          "published_at": "2026-11-27T21:00:22.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "cut"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "73b15803f6b43194",
-          "title": "Bots de compras con IA amenazan el dominio de Amazon y Google",
-          "url": "https://bloomberg.com/news/features/2026-11-27/bots-de-compras-con-ia-amenazan-el-dominio-de-amazon-y-google",
-          "source": "bloomberg-tech",
-          "published_at": "2026-11-27T20:02:48.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
           "clickbait": []
         }
       ]
