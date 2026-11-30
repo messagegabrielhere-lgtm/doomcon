@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T15:28:30.923Z",
+  "generated_at": "2026-11-30T16:26:17.295Z",
   "rules": {
     "version": "1.1.0",
     "window_hours": 6,
@@ -47,7 +47,7 @@
       "ycombinator.com"
     ]
   },
-  "live": 13,
+  "live": 12,
   "fresh": "b1f2bca331265",
   "clusters": [
     {
@@ -152,18 +152,23 @@
       "outlet": "ft.com",
       "outlets": [
         "ft.com",
-        "reuters.com"
+        "reuters.com",
+        "theguardian.com"
       ],
       "tier1_outlets": [
         "ft.com",
-        "reuters.com"
+        "reuters.com",
+        "theguardian.com"
       ],
-      "corroboration": 2,
+      "corroboration": 3,
       "sources": [
         "ft-ai",
+        "guardian-ai",
+        "techmeme",
         "wires-ai"
       ],
       "rule": [
+        "two outlets within 20 min",
         "tier-one outlet plus one more"
       ],
       "earliest_published_at": "2026-11-30T14:50:50.000Z",
@@ -172,7 +177,8 @@
       "breaking_at": "2026-11-30T15:28:30.923Z",
       "item_ids": [
         "8103bf8953addb2c",
-        "e19b568ea26870a0"
+        "e19b568ea26870a0",
+        "e4d68fd6418d7186"
       ],
       "sightings": [
         {
@@ -196,7 +202,23 @@
           "outlet": "ft.com",
           "title": "Cyber attack on UK pensions department was ‘AI-enabled’, says Burnham",
           "url": "https://ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
-          "published_at": "2026-11-30T15:27:51.000Z",
+          "published_at": "2026-11-30T15:28:30.923Z",
+          "tier1": true
+        },
+        {
+          "source": "techmeme",
+          "outlet": "techmeme.com",
+          "title": "UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was \"AI-enabled\" and he is \"drawing a line in the sand\" on AI control (Financial Times)",
+          "url": "https://techmeme.com/261130/p27",
+          "published_at": "2026-11-30T15:28:30.923Z",
+          "tier1": false
+        },
+        {
+          "source": "guardian-ai",
+          "outlet": "theguardian.com",
+          "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
+          "url": "https://theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
+          "published_at": "2026-11-30T15:45:27.000Z",
           "tier1": true
         }
       ],
@@ -204,16 +226,17 @@
     },
     {
       "id": "b87c6dc319c11",
-      "title": "A cryptographer says he \"obtained a copy of the cryptanalytic result that Anthropic plans to publish this week\" and \"the result does not concern RSA\" (Nadim Kobeissi/@kaepora)",
-      "url": "https://techmeme.com/261130/p15",
-      "source": "techmeme",
-      "outlet": "techmeme.com",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "source": "hn-fresh-ai",
+      "outlet": "twitter.com",
       "outlets": [
         "bsky.app",
-        "theblock.co"
+        "theblock.co",
+        "twitter.com"
       ],
       "tier1_outlets": [],
-      "corroboration": 2,
+      "corroboration": 3,
       "sources": [
         "gnews-ai",
         "hn-fresh-ai",
@@ -228,6 +251,7 @@
       "breaking_at": "2026-11-30T15:28:30.923Z",
       "item_ids": [
         "78faadf02022df96",
+        "7e71db0ab743dfa7",
         "b07b083ff0b007ad",
         "d71fb8e1319f9fa7"
       ],
@@ -254,6 +278,14 @@
           "title": "Anthropic's Forthcoming Cryptanalytic Result",
           "url": "https://bsky.app/profile/nadim.computer/post/3n3jrvxsn422c",
           "published_at": "2026-11-30T14:31:24.000Z",
+          "tier1": false
+        },
+        {
+          "source": "hn-fresh-ai",
+          "outlet": "twitter.com",
+          "title": "Cryptanalytic result from Anthropic: paper title leaked",
+          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+          "published_at": "2026-11-30T15:41:36.000Z",
           "tier1": false
         }
       ],
@@ -359,10 +391,10 @@
     },
     {
       "id": "bfc8e4d4160c7",
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
-      "source": "techcrunch-ai",
-      "outlet": "techcrunch.com",
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "url": "https://theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "source": "verge-ai",
+      "outlet": "theverge.com",
       "outlets": [
         "techcrunch.com",
         "theverge.com"
@@ -423,6 +455,14 @@
           "url": "https://theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
           "published_at": "2026-11-30T15:15:41.000Z",
           "tier1": true
+        },
+        {
+          "source": "bluesky-ai",
+          "outlet": "theverge.com",
+          "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+          "url": "https://bsky.app/profile/theverge.com/post/3n3k2pgzu7324",
+          "published_at": "2026-11-30T15:28:30.923Z",
+          "tier1": true
         }
       ],
       "live": true
@@ -477,42 +517,67 @@
     },
     {
       "id": "b42d46f2a3d0d",
-      "title": "Anthropic delays next model launch to improve safety and security",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbm1NaVZNeG1yTUxlb1hFUEF3RTZuNHFCd1c5XzFqTlNNZTk4TkRjeHU3b3piclpDWEdSc29jc1I4M252LV9jUnh6anNUX1FURTlGeVNQMmE3YmlFSWdNSGNla3U5WEE1VEk5eFkzdUFhdEtwZHFzZExhQVVPV1Y3UTJUa2E?oc=5",
+      "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd1N5b2paTUc1SjRia2ZLRXpmbnJCZ1VqX1ppMy1lUkpIMC02YkJVdG9oMTdfVzF0NkVyNTRZMk1WMnB0bXNlSlNtQzduYnhiMVFGTV9wRUEyZXI0QU1CUEt4cWdSSUhWRlM5elRMaEhTbXZfSXdvTTRxZGYtY0JhSEZLY2V4TUxQZy1LZmx1N1BFc1JKMElTcDdabjJTVXU5VVBuek95TloyVXhnMExXbkhaSUU3QUZJYXFDOGxnSEtsWWc?oc=5",
       "source": "wires-ai",
-      "outlet": "ft.com",
+      "outlet": "reuters.com",
       "outlets": [
-        "933thedrive.com",
         "aa.com.tr",
+        "afp.com",
+        "apnews.com",
         "arbiterz.com",
         "axios.com",
+        "bizjournals.com",
+        "bloomberg.com",
+        "breakingthenews.net",
         "businessupturn.com",
+        "cnbc.com",
         "cryptobriefing.com",
         "digg.com",
         "forbes.com",
+        "fortune.com",
+        "france24.com",
         "ft.com",
         "investing.com",
         "investors.com",
-        "oninvest.com",
+        "marketscreener.com",
+        "nbcnews.com",
+        "nvidia.com",
+        "pluang.com",
         "reuters.com",
         "streetinsider.com",
         "superpowerdaily.com",
+        "techbuzz.ai",
+        "techcrunch.com",
         "the-decoder.com",
+        "thedefiant.io",
         "theverge.com",
-        "ua.news"
+        "tokenpost.com",
+        "ua.news",
+        "virginiabusiness.com",
+        "wsj.com",
+        "yahoo.com"
       ],
       "tier1_outlets": [
+        "apnews.com",
         "axios.com",
+        "bloomberg.com",
+        "cnbc.com",
         "ft.com",
+        "nvidia.com",
         "reuters.com",
-        "theverge.com"
+        "techcrunch.com",
+        "theverge.com",
+        "wsj.com"
       ],
-      "corroboration": 18,
+      "corroboration": 35,
       "sources": [
+        "bloomberg-tech",
         "bluesky-ai",
         "ft-ai",
         "gnews-ai",
         "hn-fresh-ai",
+        "techcrunch-ai",
         "techmeme",
         "the-decoder",
         "verge-ai",
@@ -520,28 +585,149 @@
       ],
       "rule": [
         "two outlets within 20 min",
-        "tier-one outlet plus one more"
+        "tier-one outlet plus one more",
+        "tier-one escalation signal"
       ],
-      "earliest_published_at": "2026-11-30T13:42:10.000Z",
-      "first_seen_at": "2026-11-30T13:46:05.110Z",
-      "latency_s": 235,
+      "earliest_published_at": "2026-11-30T11:38:52.000Z",
+      "first_seen_at": "2026-11-26T12:24:29.189Z",
+      "latency_s": 0,
+      "clock_skew": true,
       "breaking_at": "2026-11-30T14:42:09.208Z",
       "item_ids": [
+        "0602796e1228df7f",
+        "0a0ad432c6615660",
+        "0a61cbf3625461f5",
+        "0b709ad255aedd23",
         "0d9f69048a0363c9",
+        "1412da8eb45d1833",
+        "158f4239c8bfc8ae",
+        "1d255fc2de33607a",
+        "213f624e469ac8f8",
+        "23b448ecc4c4a1c2",
+        "291da15072940bb7",
+        "30d50fb40a552b97",
+        "33ef1bf67b9aaa81",
+        "37abc126bd0297dd",
         "4164e0b62a7ac578",
+        "41696a41cdcbfae4",
+        "44262681ed304eff",
+        "4ef24963a38af0ab",
         "4f2fd44d2b411e5d",
+        "570930f820ad7b85",
+        "57506212e34313a1",
+        "59dfaf9552262262",
+        "5cf8a32ca56ccf12",
         "6ad38fab4532504b",
+        "6e350e91ddb662d1",
+        "71b69787d722f23b",
         "72ecdaf21a8d7848",
+        "7446bf057565243c",
+        "759e542e6eca9666",
+        "76fdcd91719b2e73",
+        "779cb8513783b7fc",
+        "7a6fa901d6d814c7",
+        "7b7c38ce942297c5",
+        "7f2cf07d0cdce6fb",
+        "85ed71ceeb776cae",
+        "8cbb8cefdc477246",
+        "8e3d8b961c2a0b8e",
         "8fecbf1a5877e7be",
+        "95bb97946be2bf07",
         "a07e1c07b5af1fe6",
+        "a1fa10b628e7cdaf",
+        "a57ec04319890ea4",
+        "a85143eb625e5a96",
+        "ab534a9f94d36bb9",
+        "aee6bd9df8dadcb6",
+        "b0f15c006da9c15c",
+        "b1ae6a4f830a2293",
+        "b1c3698ee4cd6745",
+        "b45d702fb4558096",
+        "b831f7f90dcee142",
+        "ba1f286488472d62",
+        "bcbe51f2c966a65a",
+        "beb4ae753f17d522",
+        "c2743c6e388f5239",
+        "ccef6176116b2339",
+        "d094c0e4531d815e",
+        "d3aa090376db6808",
         "d4123183991cf7b8",
+        "d90fd194fe1f9418",
         "dac82746d048cd5d",
+        "dc75c1a072fb8aa9",
+        "e6ec8203e011647f",
         "ea8e26eb1d713427",
+        "f22b0881e1b11af2",
+        "f6baf16a960b8623",
         "f8bfe84f154d82e0",
-        "fc995e23f350ca94",
+        "fc0ffd3619d90dd0",
         "fdf79bb407cca683"
       ],
       "sightings": [
+        {
+          "source": "wires-ai",
+          "outlet": "reuters.com",
+          "title": "AI Weekly: Huang's Nvidia return, Musk's mega donation",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iWkg4NzBDRWRiYkVaNzY2VlBucV8xSTdNRkNYdE9KOGhtRTdpZlkwc2FsZnVCZXZRdmxRQnBnN040LVpycEdGNjM3WHo0VWNqNFI1U2dpanpreVd1?oc=5",
+          "published_at": "2026-11-30T11:38:52.000Z",
+          "tier1": true
+        },
+        {
+          "source": "wires-ai",
+          "outlet": "reuters.com",
+          "title": "UK's Burnham warns AI could outpace human control, calls for global action",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTktSDRxUHBQYktiMnl2LUlud3pPaVloSmJoOGhBU0Z2SmduQ2xvVzdlWmdPZ0pQNzRCb1FOb1pMSTloUUx2YW5CZXNmdjBXbDB0Q2p0eGJzVXJLUnp2cVUyam5jQVdla2VGMUNhTjV4Y3pGR1pMZmY1ZnUxcU5UQlhLVWhVT01nRUpnXzNYZXFHaUlpLTNHUnlKMFdWM3Fv?oc=5",
+          "published_at": "2026-11-30T11:48:36.757Z",
+          "tier1": true
+        },
+        {
+          "source": "wires-ai",
+          "outlet": "reuters.com",
+          "title": "AI Weekly: Huang's Nvidia return, Musk's mega donation",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZNUhrcHFqOGcxOHhsU0MyV1d4NHd2dW1xZmVKTlkxYmxZSzh6NlRlblBWVXdlUFBacnRQbFFTaGRGV05FZlB0cHNxNkJGelM5amZxU1VmcUk0U2Z4?oc=5",
+          "published_at": "2026-11-30T11:48:36.757Z",
+          "tier1": true
+        },
+        {
+          "source": "wires-ai",
+          "outlet": "bloomberg.com",
+          "title": "Emerging Stocks Extend Rally on AI Rebound, India’s Rupee Gains",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSkxNVkZxVEFNQktONWwzRWc1bjhZQVR4RTUxNDNlaElRNXFja2hSekpuLTdYY3VJbzJKZHF5UEtyMlNlejVxSVhBWWstY3UyUmpkQzZPTEdTdEFiZFlpVnVDd2xUY0pQQXdDOC10ajJEUmgwZnI0WlRpNEQwOW9Bb1JaR0pmdTU1RENsdC1QVnNPenpnQ1NsNEV5T0FtVU4xV2d0NWlYY29qYkFob1pwVTRBdw?oc=5",
+          "published_at": "2026-11-30T12:21:42.000Z",
+          "tier1": true
+        },
+        {
+          "source": "techmeme",
+          "outlet": "techmeme.com",
+          "title": "Jensen Huang is set to testify about Alice Huang and Nvidia's China sales at closed-door House hearings on Tuesday and a public Senate hearing on Thursday (Financial Times)",
+          "url": "https://techmeme.com/261130/p16",
+          "published_at": "2026-11-30T12:25:01.000Z",
+          "tier1": false
+        },
+        {
+          "source": "wires-ai",
+          "outlet": "bloomberg.com",
+          "title": "Watch Stocks Rise as AI Rally Continues; Huang Faces Congress This Week",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbGZIUThKdWZEU0lvX3VqRFJ6dnV2aDA5dE5zU0NBdXQ1cWpMMFpqTTdVR1FIZUE1WkM4bTdkZFluem0xUFpUaE9ZNV9JX2xBSUZRNzd6R1p3N212bHFXUWVRUTRnTzhKMW9CcE9fb21ScTdHWEx4WEszQ21TZWR2VzE3bFAzZnZp?oc=5",
+          "published_at": "2026-11-30T12:44:03.000Z",
+          "tier1": true
+        },
+        {
+          "source": "wires-ai",
+          "outlet": "apnews.com",
+          "title": "US futures rise as Nvidia’s Jensen Huang heads to the Hill",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdFR5T1daeTNONDl5dlFqX3NsMFJXOExocXhMbU9SYWRKY05lMklNYWlHaHNra0hyUUhIWFpwYzJuTS05RnFjOW5xc2NEcEV0dHZHbDR0WmwzTS1VaFlZcDJTcFc3QzZDWnRFM1hxRks2TlJYU1lIN2F1TUd3THFuWWZVVFM?oc=5",
+          "published_at": "2026-11-30T13:20:53.000Z",
+          "tier1": true
+        },
+        {
+          "source": "wires-ai",
+          "outlet": "wsj.com",
+          "title": "U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbVl6RnJ2VVVpRTJfdFlXQ3UwVDNlNnJUTVF4bFJXUFFkR0lLQjNobGVJc2RocWI4Rmh3eDlBOW5Nb3JmSmJPRVZfY0NQZ3J2VE5BeF9MdmNfVVd3Vmt5azRRV2F2UmpXc1MtNVRJZzhXQjI3Y2ZwTTJSUjVYX3hoRXJhRHFYUzNxQ3V0TlZSUGZmR2tLRnZZR3BoZkxjaU5YNnZhYm12WDRUQQ?oc=5",
+          "published_at": "2026-11-30T13:27:00.000Z",
+          "tier1": true
+        },
         {
           "source": "techmeme",
           "outlet": "techmeme.com",
@@ -560,82 +746,18 @@
         },
         {
           "source": "gnews-ai",
-          "outlet": "businessupturn.com",
-          "title": "Who gets to stop a dangerous AI model? Anthropic CEO pushes five-point safety law",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNTZHVzVYaWpGeGxOeVAycnBRUW44TFlHWUY2alFvWjU2UWdvUnFEbTdRQUNJd0Nka1FJcTdUNWxoODBNVnJhbUtWcDB1ZUg1Z05GV2dtSFdVdUF2WFE1RXdpTHdrZGVSalhKc201MklkWmlQVkxyNkxMNHBRYzZQQlBJOFM4UTNYY2JIaFRCblRqbTJtVVdiZ3ZTQU1meTZvNVNHUDlnWTU2dTdIVWU1UVpJZjJJaWxwYWtrVGJ6ODVDcmM3?oc=5",
-          "published_at": "2026-11-30T13:56:00.000Z",
+          "outlet": "tokenpost.com",
+          "title": "Anthropic CEO Says AI Governance Should Remain Under Human Control",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qalNrRk43OWwtWVNqTFBxRXA2WVJReWc5VmxkY1BwUkNVNnJUTjFCVmRqY0JBMm5aNmJNbzJpX1Z5Y2VMSF96cWw0SW0yRXF2SFFRTWFyMUI2WE0?oc=5",
+          "published_at": "2026-11-30T13:46:40.000Z",
           "tier1": false
-        },
-        {
-          "source": "techmeme",
-          "outlet": "techmeme.com",
-          "title": "Dario Amodei says Anthropic \"delayed the pretraining of our next model by at least six weeks\" until January to \"improve\" model weight security and its alignment (Deborah Sophia/Reuters)",
-          "url": "https://techmeme.com/261130/p21",
-          "published_at": "2026-11-30T14:05:43.000Z",
-          "tier1": false
-        },
-        {
-          "source": "wires-ai",
-          "outlet": "reuters.com",
-          "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd1N5b2paTUc1SjRia2ZLRXpmbnJCZ1VqX1ppMy1lUkpIMC02YkJVdG9oMTdfVzF0NkVyNTRZMk1WMnB0bXNlSlNtQzduYnhiMVFGTV9wRUEyZXI0QU1CUEt4cWdSSUhWRlM5elRMaEhTbXZfSXdvTTRxZGYtY0JhSEZLY2V4TUxQZy1LZmx1N1BFc1JKMElTcDdabjJTVXU5VVBuek95TloyVXhnMExXbkhaSUU3QUZJYXFDOGxnSEtsWWc?oc=5",
-          "published_at": "2026-11-30T14:07:49.000Z",
-          "tier1": true
-        },
-        {
-          "source": "wires-ai",
-          "outlet": "ft.com",
-          "title": "Anthropic delays next model launch to improve safety and security",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbm1NaVZNeG1yTUxlb1hFUEF3RTZuNHFCd1c5XzFqTlNNZTk4TkRjeHU3b3piclpDWEdSc29jc1I4M252LV9jUnh6anNUX1FURTlGeVNQMmE3YmlFSWdNSGNla3U5WEE1VEk5eFkzdUFhdEtwZHFzZExhQVVPV1Y3UTJUa2E?oc=5",
-          "published_at": "2026-11-30T14:09:41.000Z",
-          "tier1": true
         },
         {
           "source": "gnews-ai",
           "outlet": "cryptobriefing.com",
-          "title": "Anthropic CEO proposes AI \"speed limit\" to curb rapid self-improvement",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYzdxa19wUjNPNDl3a3cwc291M21sSEpveHFuR3pMbW9XR2hTaF8tdlFRWmh2Nk1Cdk04aXllZWRzaTVXdmFGaUY1TGVFREp4UkE0ejNuSm1jVFRjZlFmc1k2N1FrSHBPX1R2MXRVX0V0OWZUc0gtTmFpMnFSbHlOS3dkWkdRNjZ0a0dyZmRpZVZPWk9kQ1F0YldkWVA?oc=5",
-          "published_at": "2026-11-30T14:11:54.000Z",
-          "tier1": false
-        },
-        {
-          "source": "gnews-ai",
-          "outlet": "axios.com",
-          "title": "Anthropic CEO reveals training delay, calls for AI guardrails in new essay",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVS3V0enUyMDd2cU1lcmhraWNTbzBaUG9qWmxqbjVmRkdTMHBDeEhhZDN5M0l5aUVmWTJRV3NzZ0ZNaEFnM2diWlpobThSTWZEaTJrNkhGdWVLRDVLazhaRUJfUnhZR1lsWnB6VWxnVmp3VE0?oc=5",
-          "published_at": "2026-11-30T14:14:29.000Z",
-          "tier1": true
-        },
-        {
-          "source": "gnews-ai",
-          "outlet": "oninvest.com",
-          "title": "Anthropic has postponed the launch of a new AI model to improve safety",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXV3TXdRazN1clpjVHNRR2RBUHZwUVBHbEtEWXUtdmktQzlpUWpPcUtrdUhJLWJDUEdkZUxwckVrek9TRzRUcjhDUEVhQkoxZVg4WUFVNDd2Um9jZGVHbURhaVRwcklxRnRsWkszcU9nZElBcDgybUl4LWNISVk1Z3ltYzc2akJJZ1VPRTRNQU5PU2IwbFlKMTVOR3l2RnhnLWJEMQ?oc=5",
-          "published_at": "2026-11-30T14:28:58.000Z",
-          "tier1": false
-        },
-        {
-          "source": "gnews-ai",
-          "outlet": "aa.com.tr",
-          "title": "Anthropic delays training next AI model by at least 6 weeks over safety",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTk5FZHJoRWgwUEh0bTRacUozRTlqck5kYUx6TXRSbEJ2cDA5RjJvWkxsckdoX0JJQUxvRFpSUEwyOXRIT29MN3RSVHlwRWtEUzlOYlc3RlFUYTlVVHNNbXpCa3dRMUlfd0twQk52bzVWTlRkM1dZQThLb1I4dVg3R25Jb0NvdDFPNzFfcTlwS3RETjJsRTcyUHh4YTVLMU9ZWG5OT0ZvUjIzdm1kYmpMLUs5TlVCMWkySjRjT1J3bDE?oc=5",
-          "published_at": "2026-11-30T14:30:07.000Z",
-          "tier1": false
-        },
-        {
-          "source": "gnews-ai",
-          "outlet": "933thedrive.com",
-          "title": "Anthropic CEO Amodei outlines plan to put ‘speed limit’ on AI improving itself",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS1pYbmpQUkd0clNwYmRWX0ZoRFRRWXR2d2dwVGFGSzZnaXhHNGo4LThoekhpT21XRWVPUEs2U2pXTlVITUdtdWc3Z2x5RW1NQ1h0UUF0a0hOSTJudGxlYlR4UGVUVnBIOExlUGxvYlZiaG12ZC1aak1JZ3RKVmFSbl96U0ZzZlZTaEs4VzI3cDBPdkJUWVRFZENEcS1ia1dzVWt1ODU3U0FhQ2g3d09kMmhxdnFZUUIzcWNIQ1N0SVFsanFZ?oc=5",
-          "published_at": "2026-11-30T14:30:52.000Z",
-          "tier1": false
-        },
-        {
-          "source": "gnews-ai",
-          "outlet": "arbiterz.com",
-          "title": "Anthropic Delays Next AI Model Training by Six Weeks to Tighten Safety Measures",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQjFFdElhVFZ5YlRsZDNxa3ZRd2dCbWhEc0F4eTNXTFFSMi1KdE9LT21SMk9LWFU1OHlabWFlRHJTZUlzTzBXSEhoMU05LU1QdUpOTkJ6aTEtRDJhSkNRVExoZ2FLcFlTRGo1THh3WTJlR255ZlotVHNlS1hobXk2OURobXlZYTUtMmZweXBuNFUtYzNhZllKTjZfOXh2ZE9KM0lR?oc=5",
-          "published_at": "2026-11-30T14:35:16.000Z",
+          "title": "Anthropic delays AI model release by six weeks, impacting market sentiment",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUGNmR3hocnA0S18xWkRPakgydm9yVjRpR0NjV1FheENBZ21uVC05QmtSRERVS0N3NktkUkRfWGc3RUlkR19OQVE3aXZkMDItdk9EeVMtZ1AwVDFxUWxoQnFoQVVSc3RIOFBfQVFEN0loblYtMjVyU0QwczJPS3RFaDVnSmI4WlMwR3hVdU9OZUcxSU9aVWg5MUtSaG45cTFGV2hV?oc=5",
+          "published_at": "2026-11-30T13:53:50.000Z",
           "tier1": false
         }
       ],
@@ -698,7 +820,7 @@
           "tier1": false
         }
       ],
-      "live": true
+      "live": false
     },
     {
       "id": "bd6a0719ee05b",
@@ -808,58 +930,63 @@
     },
     {
       "id": "b1f782cb546b2",
-      "title": "AWS Launches Quick Docs, Sheets and Slides",
-      "url": "https://aboutamazon.com/news/aws/aws-quick-ai-for-work",
-      "source": "hn-fresh-ai",
-      "outlet": "aboutamazon.com",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+      "source": "techcrunch-ai",
+      "outlet": "techcrunch.com",
       "outlets": [
-        "aboutamazon.com",
-        "aimagazine.com",
-        "sqmagazine.co.uk"
+        "mashable.com",
+        "techcrunch.com"
       ],
-      "tier1_outlets": [],
-      "corroboration": 3,
+      "tier1_outlets": [
+        "techcrunch.com"
+      ],
+      "corroboration": 2,
       "sources": [
+        "bluesky-ai",
         "gnews-ai",
-        "hn-fresh-ai"
+        "techcrunch-ai"
       ],
       "rule": [
-        "two outlets within 20 min"
+        "tier-one outlet plus one more"
       ],
-      "earliest_published_at": "2026-11-30T09:02:38.000Z",
+      "earliest_published_at": "2026-11-30T13:47:50.000Z",
       "first_seen_at": "2026-11-30T09:16:34.706Z",
-      "latency_s": 837,
+      "latency_s": 0,
+      "clock_skew": true,
       "breaking_at": "2026-11-30T12:47:00.131Z",
       "item_ids": [
-        "ca0c2ff71fe8314f"
+        "85e8ca34c90fa036",
+        "ca0c2ff71fe8314f",
+        "ea6136d6eebd7a10"
       ],
       "sightings": [
         {
-          "source": "hn-fresh-ai",
-          "outlet": "aboutamazon.com",
-          "title": "AWS Launches Quick Docs, Sheets and Slides",
-          "url": "https://aboutamazon.com/news/aws/aws-quick-ai-for-work",
-          "published_at": "2026-11-30T09:02:38.000Z",
-          "tier1": false
+          "source": "techcrunch-ai",
+          "outlet": "techcrunch.com",
+          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+          "published_at": "2026-11-30T13:47:50.000Z",
+          "tier1": true
+        },
+        {
+          "source": "bluesky-ai",
+          "outlet": "techcrunch.com",
+          "title": "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google",
+          "url": "https://bsky.app/profile/techcrunch.com/post/3n3jupeqs3i2a",
+          "published_at": "2026-11-30T13:48:37.000Z",
+          "tier1": true
         },
         {
           "source": "gnews-ai",
-          "outlet": "aimagazine.com",
-          "title": "AWS Quick Brings AI Agents Into Docs, Sheets and Slides",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2h2MXFRSEp3R01JU0hSMkVUcTVBc19EUWdxNWJhUl9SMDQ4YTlyaWN5U2JlZXJ3bENmMlBKbUM4eklsY1RibEcySTRYZHlQSkVibEZEWkQ1b01kTVVXVlR2OGlHRDFXSVZ1Wk5pMTZLRmpPMDBMemNoeFpJVjlRbFRnaDU?oc=5",
-          "published_at": "2026-11-30T09:16:34.706Z",
-          "tier1": false
-        },
-        {
-          "source": "gnews-ai",
-          "outlet": "sqmagazine.co.uk",
-          "title": "AWS Takes On Microsoft Office With AI-Native Quick Docs, Sheets, Slides",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4VFI3ZWFGb1RObmdGekhDRUxwYVZtWEM3ckZHS1RQQ0hqUnJYRVRBSzZ5OFVVMFYzY3pRdDY3aEpIdG5qcjZsOEoxZDZaSVMtakY0Ui11XzFiQXRVQ09BVTJPRTdKZWF6QXZMcw?oc=5",
-          "published_at": "2026-11-30T09:16:34.706Z",
+          "outlet": "mashable.com",
+          "title": "Amazon Quick Docs, Sheets, and Slides: Features and release dates",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GaGJNaEloU0g3SjBqSHdfajRXZFpMRFY1R1F0Rlh5bjNqdzU5cHVGWmJ6RVJTOTMybE8yeDk0TTU4U0hmMmNrSzNLUUplWTJ6TVZRTnQ0clFENENuOFFpNlAtTTY3b0ZlVFRuWmxsN1ZlRmh0UGNHQw?oc=5",
+          "published_at": "2026-11-30T16:07:30.000Z",
           "tier1": false
         }
       ],
-      "live": false
+      "live": true
     },
     {
       "id": "b64329e279fcb",
@@ -1116,7 +1243,7 @@
           "tier1": true
         }
       ],
-      "live": true
+      "live": false
     },
     {
       "id": "b78a83c48a0d5",
