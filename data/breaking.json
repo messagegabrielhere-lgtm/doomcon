@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T03:48:38.730Z",
+  "generated_at": "2026-11-30T04:37:47.122Z",
   "rules": {
     "version": "1.1.0",
     "window_hours": 6,
@@ -47,7 +47,7 @@
       "ycombinator.com"
     ]
   },
-  "live": 6,
+  "live": 4,
   "fresh": "b0e60ed2674d2",
   "clusters": [
     {
@@ -133,7 +133,7 @@
           "tier1": false
         }
       ],
-      "live": true
+      "live": false
     },
     {
       "id": "b0e60ed2674d2",
@@ -284,7 +284,7 @@
           "tier1": false
         }
       ],
-      "live": true
+      "live": false
     },
     {
       "id": "ba29a76350bfa",
@@ -1085,28 +1085,31 @@
       "source": "wires-ai",
       "outlet": "bloomberg.com",
       "outlets": [
+        "businesstoday.com.my",
+        "digitimes.com",
         "indiatimes.com",
+        "marketscreener.com",
         "reuters.com",
         "shattered.io",
-        "theglobeandmail.com",
-        "theverge.com",
-        "washingtonpost.com"
+        "washingtonpost.com",
+        "wsj.com"
       ],
       "tier1_outlets": [
         "reuters.com",
-        "theverge.com",
-        "washingtonpost.com"
+        "washingtonpost.com",
+        "wsj.com"
       ],
-      "corroboration": 6,
+      "corroboration": 8,
       "sources": [
         "bluesky-ai",
         "gnews-ai",
         "wires-ai"
       ],
       "rule": [
+        "two outlets within 20 min",
         "tier-one outlet plus one more"
       ],
-      "earliest_published_at": "2026-11-29T21:49:00.783Z",
+      "earliest_published_at": "2026-11-29T23:30:02.194Z",
       "first_seen_at": "2026-11-25T21:27:18.833Z",
       "latency_s": 0,
       "clock_skew": true,
@@ -1116,33 +1119,34 @@
         "158f4239c8bfc8ae",
         "1882def6929240cc",
         "1d255fc2de33607a",
+        "222e5d95ded74438",
+        "2ff23f75b633daba",
         "332ceecec7706b8c",
+        "33b3d08d99aeb285",
+        "400c8653c5003f6b",
         "4299e48048ba5469",
         "45e47c320070c79c",
+        "4d663fd285a66ce5",
+        "50e0b480668e11bd",
+        "62363c3d7a0bb3d0",
         "676b0b7a35d4e1b2",
         "6e1e60bac0bed46b",
         "7446bf057565243c",
         "7a6fa901d6d814c7",
         "7f2cf07d0cdce6fb",
         "8cbb8cefdc477246",
+        "a1fa10b628e7cdaf",
         "a57ec04319890ea4",
         "b0f15c006da9c15c",
         "b1ae6a4f830a2293",
+        "baa9f22cdd7b160f",
         "beb4ae753f17d522",
-        "d0744ad6f0f64913",
+        "c4382ce371e647cc",
         "f22b0881e1b11af2",
         "f920edb80ef11257",
         "fc0ffd3619d90dd0"
       ],
       "sightings": [
-        {
-          "source": "bluesky-ai",
-          "outlet": "theverge.com",
-          "title": "Huang will testify behind closed doors Tuesday before facing a public Senate hearing on Thursday www.theverge.com/ai-artificia...",
-          "url": "https://bsky.app/profile/theverge.com/post/3n3i73hzux42z",
-          "published_at": "2026-11-29T21:49:00.783Z",
-          "tier1": true
-        },
         {
           "source": "bluesky-ai",
           "outlet": "washingtonpost.com",
@@ -1160,12 +1164,12 @@
           "tier1": true
         },
         {
-          "source": "gnews-ai",
-          "outlet": "theglobeandmail.com",
-          "title": "3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOV2VUNzhpNkF4b3FBZ1NBaUVPQV9lLWxHS1hEREI3TkVGOFFtaXJfXzlqOEtqS0luSnRqYzhZR1h5YzlsSkpoR1FTZ04wU1lRWVE2QmtwcHpnVlMyQmplOEZYcVlYdDl1RjFsN2NwWmUyX25BWWlNeFJhTnVNRkRoYzk2dUUwVDBXbjAtdnNXZGM3TUlKWThwWEJQMVRsN083b2Q2MnpvNGRUUTR2Ym9zaUUwUkNIU3VOdThtUnpiRE16VUVoMXNlLVg3NWJjelBrdFlySWxWd1hwMVN0WHVOMm95dWMyQlZEQzFDaXZnd2ZJM2M5RHZYMmtKZ3FTdw?oc=5",
-          "published_at": "2026-11-30T01:22:29.000Z",
-          "tier1": false
+          "source": "wires-ai",
+          "outlet": "wsj.com",
+          "title": "Nvidia Tells Partners to Pause Shipments to Southeast Asia",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGFER2Vpbl9JMXo5TFF1MFdQemdLcWFENFE0eGhwRS1pWkVyVTJvMFQ3RnRxUURGSjBxbHVMVVlyYzk0N3ZVU0tfb0tJa3NJREFmSzNmbkVWd0xxdDlvLUlqNzQ1bnBmUExWNWxmVTczRG1UNEQzd3NReXh5N2xTU3IwbkRwcDJFT1BXYzExU3NLMVNkZ3RR?oc=5",
+          "published_at": "2026-11-30T01:58:18.240Z",
+          "tier1": true
         },
         {
           "source": "gnews-ai",
@@ -1181,6 +1185,30 @@
           "title": "Trump Hails Jensen Huang As The Untouchable Kingpin Of NVIDIA's AI Empire",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZjJOV1VHSTZ5RjRGdThvSDVhTlJhenJLZjA0bldWU2UtTlhIZkpyNERBbmtYQlpXcGJzcE1ZV3Y5bkI0azFaajljQU05V3NRQTJSWmFXMnhDWEtOTWhIQ0NYMmpyS2oySVgtXzIybE5JSmNybHFoYllVSFVUWDVvZE1VUEhCVXlPSW9ydlNnOUxjYlJYaHcwRnFjYWJGWFNCTkNxQUhxd1lDUUh6QmkxWnFPTDJmbEhwZndOVVEtUUdTdjc0NHkzVHp4MGU5X0lPVW1faU5mRHktUDFXNmdITGk1aFFHZEtV0gHuAUFVX3lxTE1STmd2OHEzNzFtT05MamFWMjBpV0V6M2lKdzBJWnZybVVXTGNKaHhPQjhFYW42dTBGWl9LZG05UVN6bHA4cTRNMnJxSWptbVlUMFZSU0Fjd3ptOGpOUTFqU3RoaW1GVlNTVm5wLURSeVFGYUc2S25zWWpCZjZnVUFBNk1CMElsSW5ocXk3OHZqQlJuZmNjNFBfS0JZb3hzekUxMk0wNjJSUGxEeTBmXzhnQm5PQmlqV0tRbE9DT0FhSXoycXBDc2JhM3AtSVM0Q3JiX2drOFcwbEduMkZ4Ym52OGxSdHNHcU5HYjg5S1E?oc=5",
           "published_at": "2026-11-30T03:05:13.000Z",
+          "tier1": false
+        },
+        {
+          "source": "gnews-ai",
+          "outlet": "businesstoday.com.my",
+          "title": "Gigabyte Traces Nvidia AI Servers Found In Shanghai To Malaysian Customer",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcEQxSWdrNDVxd01jYXo1NW9PNVVldTNwSW1ROFlWUEhSU2lONVVKUFJwcmhmUEdwd1o4SDE2UHN3N2FtN29tbXFTbnJmSEQ4ZjhveklLakROQVNqcnJHNHdlajlUQ3NqRXk1N0FYMERzSkpfUmIybDNzd0J3bGxDckozYjVneDFzaG9GVnJ6aXBEYlVPVmplLVB3SHhPMlk4RHQtaWRPU2ViTFROTExScUxCcy00ZHpwUnc?oc=5",
+          "published_at": "2026-11-30T03:05:54.000Z",
+          "tier1": false
+        },
+        {
+          "source": "gnews-ai",
+          "outlet": "digitimes.com",
+          "title": "Nvidia's Southeast Asia AI server freeze cuts China's GPU rental route, rewrites who gets its chips",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQy1WeVYxOHplVm0yaDB1am8yTnVkdDhaQVNaSGxqRkxQNVY5a0Z3Slh1ZHY2QWdmNFRNcldtWHdlU21BdUZBY1hSMklFUy1QT0ZSZWJJU0hSV3ZTMDdCc0Q0RjUybHVkR0E4Z242b3RHa3FmWEVHZ3ctd18xLWRnYjZ3eE1MZ0MzcllvTWNFRlQ?oc=5",
+          "published_at": "2026-11-30T04:00:29.000Z",
+          "tier1": false
+        },
+        {
+          "source": "gnews-ai",
+          "outlet": "marketscreener.com",
+          "title": "Gigabyte Technology Links AI Servers With Restricted Nvidia Chips in Shanghai to Malaysia Deliveries",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcWM4TE1ndi1heU0tRzRiOFNDVzQwSW9qQnlseGozWV96cWpaX2xNX0NoMzdudDdNUUI1elRWYUVaTVBqYVVkVXlhQ2tsM3c2N1pYSFQ1U2RvVUN5UWZNaUswS3BYMWVoSm9kbVAtVDRvSXVGbEVBM3FWTnk5SjhJeXlHTTB1NXJHcVVZSVFhRFEyam95Mnc5NmdjYzZXbUtQU2lCWUo4bVAxZkFCYnlCOWhadjNhUU5HOGpVLVJyTjFUNFA0S096aE92Mlo1UTgwa09Sd2RnUmpoU0FITHVnZUtxTnF4Q1Et?oc=5",
+          "published_at": "2026-11-30T04:33:12.000Z",
           "tier1": false
         }
       ],
