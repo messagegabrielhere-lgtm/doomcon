@@ -316,6 +316,24 @@ def opt_screen(syms, trends, earn=(), budget=150, workers=6):
 def regime_label(spy, vix):
     return "RISK-OFF" if (not spy["above50"] or vix > 25) else ("MIXED" if not spy["above20"] else "RISK-ON")
 
+DIP_MIN_N = 20
+def dip_evidence(md):
+    """Trades and average return of the RULES sec 4.12 row (TQQQ any RISK-OFF day, 6%/12%/10d) in research/rebound.md."""
+    m = re.search(r"\|\s*BASE every RISK-OFF day\s*\|\s*6%/12%/10d\s*\|\s*(\d+)\s*\|[^|]*\|\s*([+-]?[\d.]+)%", md or "")
+    return {"n": int(m.group(1)), "avg": float(m.group(2))} if m else None
+
+def dip_state(spy, ev):
+    """DIP LONG is on only where it was tested (SPY under its 50-day) and while the weekly backtest still pays."""
+    below = spy.get("above50") is False
+    ok = bool(ev and ev["n"] >= DIP_MIN_N and ev["avg"] > 0)
+    why = "SPY < 50d" if below else "SPY not under its 50d"
+    ev_s = f"evidence n={ev['n']} avg {ev['avg']:+.2f}%" if ev else "evidence missing"
+    return {"on": below and ok, "why": why, "ev": ev_s}
+
+def dip_line(d):
+    return (f"DIP LONG (RULES sec 4.12: TQQQ at the CLOSE pass, GTC OCO -6%/+12%, sell after 10 sessions): "
+            f"{'ON' if d['on'] else 'OFF'} ({d['why']}; {d['ev']})")
+
 def gap_line(spy, watch):
     """Live price vs the last regular close for the index pair and the overnight inverse ETFs (RULES sec 7 trigger)."""
     rows = [(k, v) for k, v in (("SPY", spy or {}), ("QQQ", (watch or {}).get("QQQ") or {}), ("SQQQ", (watch or {}).get("SQQQ") or {}),
@@ -431,13 +449,14 @@ def stocks():
     def ev_watch(s):
         try:
             px = cboe_px(s); t = tech(s, px=px)
+            if px: PX["stock"].setdefault(s, px)          # ETFs are not in the screener table: shadow.py marks them from here
             return s, {"px": px, "rsi": t["rsi"], "above20": t["above20"], "above50": t["above50"], "prev": t.get("prev")}
         except Exception as e: return s, {"err": type(e).__name__}
     # Parallel (was sequential and hit the 240 s budget before finishing the put list); map() keeps candidate order.
     with ThreadPoolExecutor(max_workers=6) as ex:
         longs = [r for r in ex.map(ev_long, longc) if r]
         puts = [r for r in ex.map(ev_put, putc) if r]
-        watch = dict(ex.map(ev_watch, ("MARA", "RIOT", "COIN", "MSTR", "IBIT", "SQQQ", "TZA", "SPXU", "SOXS", "QQQ", "RGTI")))
+        watch = dict(ex.map(ev_watch, ("MARA", "RIOT", "COIN", "MSTR", "IBIT", "SQQQ", "TZA", "SPXU", "SOXS", "QQQ", "RGTI", "TQQQ")))
     log(f"stocks checked: longs {len(longs)}/{len(longc)}, puts {len(puts)}/{len(putc)}, budget left {bud.end - time.time():.0f}s")
     def mvr(side):
         pool = [r for r in (longc if side == "up" else putc) if r["sym"] in movers[side] and (r.get("px") or 0) >= 5 and abs(r.get("d") or 0) >= 1 and ((r["d"] > 0) == (side == "up"))]
@@ -804,6 +823,9 @@ def main():
         res["opts"] = opt_screen(cand, trends, earn, budget=max(15, min(150, left - 30))) if left > 45 else {"rows": [], "scanned": 0, "errs": 0, "n": len(cand), "skipped": "time"}
         log("end opts")
     except Exception as e: ERRS.append(f"opts {type(e).__name__}: {str(e)[:60]}"); res["opts"] = {}
+    try: md = (ROOT / "research" / "rebound.md").read_text()
+    except Exception: md = ""
+    res["dip"] = dip_state(((st.get("regime") or {}).get("spy")) or {}, dip_evidence(md))
     res["errors"] = ERRS
     (OUT / "scan.json").write_text(json.dumps(res, indent=1, default=str))
     (OUT / "prices.json").write_text(json.dumps({"utc": res["utc"], **PX}))
@@ -816,6 +838,7 @@ def main():
     if sn: L.append("SESSION " + sn)
     gl = gap_line(spy, s.get("watch"))
     if gl: L.append(gl)
+    L.append(dip_line(res["dip"]))
     b = c.get("btc", {})
     L.append(f"BTC {f(b.get('px'),0)} vs midnight-ET mark {f(b.get('mark_midnight_et'),0)} ({f(b.get('vs_mark'))}%) 1h {f(b.get('h1'))}% {'ABOVE' if b.get('above_sma20_1h') else 'BELOW'} 1h-SMA20 {f(b.get('sma20_1h'),0)}")
     L.append(f"CRYPTO {c.get('n')} ok/{c.get('n_err')} miss. LONG 5-20% (PASS=1h<=8% rising): " + ("; ".join(f"{r['sym']} +{f(r['d'],1)}% spr {f(r['spr'],1)} 1h {f(r.get('h1'),1)}{' PASS' if r.get('pass') else ''}" for r in c.get("longs", [])[:6]) or "none"))

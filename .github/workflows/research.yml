@@ -2,6 +2,8 @@ name: research
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '41 21 * * 0'   # Sundays: refresh rebound.md, which turns RULES sec 4.12 DIP LONG on or off
 
 permissions:
   contents: write

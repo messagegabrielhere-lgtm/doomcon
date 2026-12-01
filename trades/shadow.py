@@ -45,6 +45,9 @@ def candidates(scan):
                 volx=band(r.get("volx"), (1.5,), ("<1.5x", "1.5x+")),
                 trend="above50" if r.get("above50") else "above20" if r.get("above20") else "below20",
                 day=band(abs(r.get("d") or 0), (5, 10), ("<5%", "5-10%", "10%+")))))
+    tq = (st.get("watch") or {}).get("TQQQ") or {}
+    if (scan.get("dip") or {}).get("on") and tq.get("px"):      # RULES sec 4.12 forward test
+        out.append(("stock", "TQQQ", 1, "dip_long", tq["px"], dict(ctx)))
     for r in (cr.get("longs") or [])[:PER_SETUP]:
         out.append(("crypto", r["sym"], 1, "coin_long_pass" if r.get("pass") else "coin_long", r.get("px"),
                     dict(ctx, day=band(r.get("d"), (10,), ("5-10%", "10%+")))))
