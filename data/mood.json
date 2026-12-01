@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-01T03:10:21.087Z",
-  "news_generated_at": "2026-12-01T03:10:21.087Z",
+  "generated_at": "2026-12-01T04:05:25.857Z",
+  "news_generated_at": "2026-12-01T04:05:25.857Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,36 +18,60 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 229,
+    "headlines_naming_a_company": 230,
     "companies_on_roster": 10,
     "companies_with_headlines": 9,
-    "negative_pair_share": 0.107
+    "negative_pair_share": 0.116
   },
   "glance": {
     "leading": {
       "id": "deepseek",
       "name": "DeepSeek",
-      "index": 16
+      "index": 18
     },
     "trailing": {
       "id": "openai",
       "name": "OpenAI",
-      "index": -5.7
+      "index": -5
     },
     "most_discussed": {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 90
+      "headlines": 89
     }
   },
   "companies": [
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 9,
-      "index": 10.7,
-      "mean_headline": 1.3,
+      "headlines": 12,
+      "index": 2.7,
+      "mean_headline": 0.3,
       "sample": [
+        {
+          "id": "a6ba5df2c0b45b51",
+          "title": "3 AI Hardware Stocks Retail Investors Are Watching After The Apple OpenAI Legal Fight",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KRElRdzdZM1JWMUhrM2xST0ZqaGFTdzRvSkZHaUVFV3Fid1BEbkUzUlJWSVhJM0dzaTlmQXNjV3hHSHluQ2VPWmFGQ2ZDeDhPT09PYlRDbnU?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:23:05.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "10c1f24ce776dd1e",
+          "title": "Filing: Apple says it has identified 481+ trade secrets stolen by OpenAI in a talent raid, calling them \"the tip of the iceberg\", and seeks to amend its lawsuit (Madlin Mekelburg/Bloomberg)",
+          "url": "https://techmeme.com/261130/p53",
+          "source": "techmeme",
+          "published_at": "2026-12-01T01:15:01.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "lawsuit"
+          ],
+          "clickbait": []
+        },
         {
           "id": "f09c4b9bf1112e70",
           "title": "Apple Alleges OpenAI Stole 481 Secrets, Calls Out Hardware Chief",
@@ -119,40 +143,51 @@
           ],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "da3fa1774ecc0343",
-          "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-          "url": "https://bsky.app/profile/arstechnica.com/post/3n3jxni2owe2j",
-          "source": "bluesky-ai",
-          "published_at": "2026-11-30T14:40:03.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b9e68e1224400103",
-          "title": "Apple partners with the AP, BBC, CNN, The Guardian, WaPo, Condé, and others to integrate their reporting into Siri AI responses with source attribution links (Apple)",
-          "url": "https://techmeme.com/261130/p23",
-          "source": "techmeme",
-          "published_at": "2026-11-30T14:15:01.000Z",
-          "score": 3,
-          "positive": [
-            "partners"
-          ],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 24,
-      "index": -5.7,
-      "mean_headline": -0.7,
+      "headlines": 27,
+      "index": -5,
+      "mean_headline": -0.6,
       "sample": [
+        {
+          "id": "f1512872ab6678ca",
+          "title": "OpenAI, Elon Musk's Wild Plan to Set Artificial Intelligence Free",
+          "url": "https://wired.com/2016/04/openai-elon-musk-sam-altman-plan-to-set-artificial-intelligence-free",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-01T03:32:12.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "857663f933ea5b62",
+          "title": "Anthropic and OpenAI Executives Call for AI Regulation as Model Delays Continue",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYXl0ZENhZnFhb1VGa3N4LVZVeC1pRlZDOHB5MGxQSVRub2s4M3Vxdk0zRzhtNm83bmxzckJMQlgyNEVOZTZLbkVVWnJPc1hpVXVodF9nNy1jeDFzZ2doY1ZjdWxxUVJJNDFQOWpxSE9IUUJ4cG1xamJjeThOSGtsT2FmdmZaQ1duOE5CWngtSEN2bkZUTUFSTWpObHBUNU1qUFZCSVJ2TUdTLTVWTmRpd09MSQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:27:11.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "delays"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "a6ba5df2c0b45b51",
+          "title": "3 AI Hardware Stocks Retail Investors Are Watching After The Apple OpenAI Legal Fight",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KRElRdzdZM1JWMUhrM2xST0ZqaGFTdzRvSkZHaUVFV3Fid1BEbkUzUlJWSVhJM0dzaTlmQXNjV3hHSHluQ2VPWmFGQ2ZDeDhPT09PYlRDbnU?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:23:05.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "e51be1d290745c0b",
           "title": "\"I love people more\": OpenAI CEO Sam Altman calls for limits on superintelligence",
@@ -209,61 +244,79 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "896e48701e86d078",
-          "title": "Anthropic delays AI model release; OpenAI warns of risk of losing control of superintelligence",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVHhOSzYxQUFfTmFQUlB2VDJ0ZDZQZHBjMHlaZzZObVNwU0V4V1hBN1F5OEN1amlUbnBXcndaRDlDTTlhR0g2R01OWlprT1FGYnZ3U1RwVDlpZkNTUkN4TjQ0NTVselZjeFdUUG5Xb3laZDNKTlZ2TEJSdG1wVDRDLW4wcnlqbzJQLUF6Zmhac3lyY1hya1RHbnlJUk5pNHhNX25lOEpOV0ljSV9CeVJYa01JNm1JOXBJXzBDdWFPSGRnTkV6NDdRYjgyRE9TV0l4Y1NSaV9SQ1Nwa2FLSVE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:39:35.000Z",
-          "score": -12,
-          "positive": [],
-          "negative": [
-            "delays",
-            "risk",
-            "warns"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "19ca127c377947d4",
-          "title": "Internal message: OpenAI's Mark Chen told researchers to stop using its AI on math that might break cryptography, as a breakthrough could \"melt the internet\" (The Information)",
-          "url": "https://techmeme.com/261130/p52",
-          "source": "techmeme",
-          "published_at": "2026-12-01T00:30:09.000Z",
-          "score": 3,
-          "positive": [
-            "breakthrough"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ba7216f6746da664",
-          "title": "OpenAI’s dots are everything Siri AI should (and could) be",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb1NFLXBaWkRfc1dHNVdBZVZrSmFtMnhpQXdZQUJKRDdfX1RPUVJua1ExWmhpam5wTmkzU0dBcHlZSlo2ZzFKYkExd2J2M0k1YU5GU04tMW1sVkpyMDV1NUxrbUpCR2dYd3h4c2pCcDl0dXhTdHF5ZVQ3TjVIQ0RSM3kxQThJYVJOMHcyZVBWTm0?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:18:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 63,
-      "index": 1.5,
-      "mean_headline": 0.2,
+      "headlines": 61,
+      "index": 2.5,
+      "mean_headline": 0.3,
       "sample": [
+        {
+          "id": "5ebc2d30267813f7",
+          "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2RzZHYyUTJpcnY5VHhDcEFFQXgwN2dSTG1kWkk4dUJmRUVBRVF6LXgtRWRFUDFkOWNYbVZ4bDJldlFRbjFlSno0cUtwN2dpdVF2XzJNZVM4U0NBS01xeGtnZURMb1g3VU9kSzJ5V0dob3k1Zkd6eDZIblZiZXp1dG5HS0Y3dFVQSUNKbk9uOExoQmVuQ1Y5cXZfS0RlMks1c1hNUjltdzZ2NDZBRmhxVllfNHNZSFloMUM4?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:34:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "59e9ceecbe11d49b",
+          "title": "Anthropic’s record IPO puts Amazon, Alphabet, Nvidia and Microsoft in the spotlight",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4TElPeUFRUXNNSHJwWDNkUEt4YW10NlFtLXE1UG5ncjVWLU0wRF9yZXd1VzlVWGRLSDJ3UExIeEN5TG0xdWRua00wblh4LXQ5TEFqazZBaFpTMVNVVm1lRUlSWV9TMjZIS1pXSWxPY01nSEhhSXM5aWtVZTBkc2s?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:07:19.000Z",
+          "score": 3,
+          "positive": [
+            "record"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "343fef4bfcdd33d1",
           "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2RrbS1BdkVqQnA4RjNvdVRNdnRkalBOVkNnSzZGQ3QtMEotOENvOXJDajVEVFlfLUM0SlROaUppTDJVYWRCU0dYTnFmY1ZjaUJ0b3RTejhETXdMMHBCQlZCa05BSjFjVkFlWVBwYmFIZ2lRM0ZxNnpaUU5ndVRjNGhodVdkZExDemg0V213bWJVZDZwMmFfWFdNNVFyaDFabUZMVmJYNTZTeFNHYXl3ZnhaTEtSM0xDZ01odVpkNVY?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-01T03:00:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "3f7c983792c837c2",
+          "title": "Nvidia brings 200k GPUs to Israel in $20B AI infrastructure push",
+          "url": "https://calcalistech.com/ctechnews/article/dxjgchqry",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-01T02:52:42.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "43483d7164aeb266",
+          "title": "Letter: Nvidia’s novel twist on the French rule of succession",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42SGxOcDYtaHRRUlh3LVp3U3E4SWdiZ2pSaVpockYwakl4ZU9OZVZKQTJoZndSR3ctTGxuM2trZVpub29jV0VLY2J0YzNqV0dEQjNEMzljRldqWnd5THNoSkpmaTBMSkxTVThiZ1BDVW8?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-01T02:26:11.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "b5b055f9bc2808f7",
+          "title": "Nvidia CEO to Avoid Intelligence Committee Scrutiny in Hearing",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT1RNVG1UY0JXMTlUYTVKSTRBeXNFME9jS3RNeVFhSUR6cldiaVFHeWhlVnlvSXo5c3c1MkJUUUFCZnMta1FTdEd4MmpBOURfTjdDRG9VYmw0Q1JqcWRzUmN4RmlROFdQYzNHV2t5M0J1TF9RN2pVaVFRX0pLYjZJMERQdUdZZ2hpY1QtVlJyR1FqVlpDUVhZaGRabGVEY1ViNjV0ZWN2YWdnSHYwNjZfSkJxdw?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-01T02:23:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -281,70 +334,11 @@
           "clickbait": []
         },
         {
-          "id": "ba9cead1300110ac",
-          "title": "Nvidia-backed Sakana AI: Foundation Models Depreciating at Record Pace, but Building Your Own Still Pays",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHLXk2cXpWNVVyekdsNDRybWhpS3dzVDdBM3Njbk5pSE5EWjRVUW1LRV9QRDJ4V1hKc25TRHRXYnpLUElGWURMSjNjZ0MydWJXM1RTUGJzVjZ6S2l5UDNrNWhYU3ZvTGNCdEowWldhQjh6bkdSa1E?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T01:45:00.000Z",
-          "score": 3,
-          "positive": [
-            "record"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5434df54b00b8950",
-          "title": "Jim Cramer Says Anthropic, Not Nvidia, Is ‘the Key to this Market’: ANT Stock Jumps Nearly 16% After Rocky IPO Start",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeE9IazZMMWRYTVZ5RU1TTzBUXzhzUnJ2UGZ5YWRTdWhSNWljYkxuVC1zR3duNUVPM3d5RGN4SUFFblkyNmJJUGhQNzlPTWJyWm9FSHFyWGl2Qmtkemo3Wm82RGVIOWRrV0ZpRGJ3UHROZVh6a3hwQjlMY3BVM2p4b1Q0cEtjUmhFUnRTSWlwNUdJbFNsenVEM2huYmNhd1IzelN2bHliX0RTZUVBakU0?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T01:31:36.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "cb23fdba87003bfd",
-          "title": "Nvidia's Huang faces US Congress grilling over spy scandal",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYnVoUlRXdGQxcW45NVlpT0JSUDIzOER5UW16Q01fa21vRDNON1FMazQxT3RCYmh3dkluZ1dTS0NqU2lSdk5XbDF3QTZiY2xmMl93Sy1vVmwtNU5Qb1RIX2ViQm5kUFREQ3JUMXUzNVdjREIzRTNmY205TTZsSmRkTVFtbVNCTmE4bE5xY0EzZ3JOcHNnYjB2emRWVU9KZ2IwYzA4RUZzc2w?oc=5",
+          "id": "7259a46dcc067f67",
+          "title": "Rubio Navigates Nvidia Scandal as Both China Hawk and Trump Loyalist",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0JHSG44b0tBOGxCWldJelBhc0s0TFV4VHZxOTBHekZ2bHBzWHNGbFZEaHFNU054LW1LY3cya1hSNTdHYklGby01SE5kQTVKTFJzYnhGcDN1eWFzTXhucjJnaTY1Y1ZrdUtNdE1RWi1LOExzcUxoQzZvNUFaNzBORWxhYmlqQ0JDaW14NGpiQ0w4V080WWx3cWo0eGVpc016em1ZUEw5MXZic1N0SE4zYUNBZw?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-01T01:25:18.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5ebc2d30267813f7",
-          "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2RzZHYyUTJpcnY5VHhDcEFFQXgwN2dSTG1kWkk4dUJmRUVBRVF6LXgtRWRFUDFkOWNYbVZ4bDJldlFRbjFlSno0cUtwN2dpdVF2XzJNZVM4U0NBS01xeGtnZURMb1g3VU9kSzJ5V0dob3k1Zkd6eDZIblZiZXp1dG5HS0Y3dFVQSUNKbk9uOExoQmVuQ1Y5cXZfS0RlMks1c1hNUjltdzZ2NDZBRmhxVllfNHNZSFloMUM4?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T01:24:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ac9251244f1052ee",
-          "title": "Nvidia Tightens Chip Export Verification, Anthropic Delays New Model as AI Regulatory Pressure Mounts",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHZXV3TVJsNWU0aXU1LXNFTkJCS0wwZzFpSEpvTm1jVFk2cVZkQWhCeDFjZ05SRDlKR01LX2xUdlQwRTMwdDVsMXhlVk5hRkI5bDd2VjFnb1BRRWdMeE43RXRNN0V1RnhwWlJ6QlFTdl84UWlIamc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:36:00.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "delays"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "ab797397477368d5",
-          "title": "With Trainium4 Chips, Amazon Hopes to Compete With Nvidia",
-          "url": "https://bloomberg.com/news/articles/2026-12-01/with-trainium4-chips-amazon-hopes-to-compete-with-nvidia",
-          "source": "bloomberg-tech",
-          "published_at": "2026-12-01T00:33:53.000Z",
+          "published_at": "2026-12-01T02:01:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -355,98 +349,100 @@
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 90,
-      "index": -3.9,
-      "mean_headline": -0.5,
+      "headlines": 89,
+      "index": -3.2,
+      "mean_headline": -0.4,
       "sample": [
         {
-          "id": "92a602cb07bdab86",
-          "title": "Anthropic says AI could crack encryption protecting the internet",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX0RHVDZIS01LaTJETkJBckJuT0dWeG1jSWxaakY3Z3NPdWg5clRQTmc0dXRJREI3ZFFNNHQxbi11b0otSmYyNnl2Uk1uUzlEZXF3ek5ieDNPVVVhSmE1NjZ3bkR0dl9JVDBGWTRfb1E5V2JjSGtXaHo3WkRtNEJ6SEtHeG05ay0xNTJhdVM3MGRhaTM1ZDlfeUhGUmxwRFVjNmZ6VEhHYlZCcWNqUnJhbg?oc=5",
+          "id": "6128386e1616ea4d",
+          "title": "Anthropic says AI found a theoretical way to solve math behind post-quantum encryption",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Pam1aM1Y2VXpWMFIzcVBxdTJiYXdFUVlCTjNlMHBBNVlhc1g0R0hUU0Fndm8tOGpmYUpHcXk0X2dtUlRHMl95ek95MTNOR3NZcUE?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-01T03:01:45.000Z",
+          "published_at": "2026-12-01T04:01:04.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "343fef4bfcdd33d1",
-          "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2RrbS1BdkVqQnA4RjNvdVRNdnRkalBOVkNnSzZGQ3QtMEotOENvOXJDajVEVFlfLUM0SlROaUppTDJVYWRCU0dYTnFmY1ZjaUJ0b3RTejhETXdMMHBCQlZCa05BSjFjVkFlWVBwYmFIZ2lRM0ZxNnpaUU5ndVRjNGhodVdkZExDemg0V213bWJVZDZwMmFfWFdNNVFyaDFabUZMVmJYNTZTeFNHYXl3ZnhaTEtSM0xDZ01odVpkNVY?oc=5",
+          "id": "920494a83e67e434",
+          "title": "Anthropic’s AI finds theoretical ways to attack data-protecting encryption",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96QVJ5bkNsQ0JvUnVoTEo3ODRRVy1kVUpLd1VYOUVWRC03aUVPMXp2MHJ2LXQwaXVFYVllSEk0X2JmMTBLTWVTTXk0QzAyczRsamZqbzJaNXNkTXZYYW9DVXpkM2NxYTFiNFI5enE0bmxsblRPWnlMMlN2OA?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-01T03:00:00.000Z",
+          "published_at": "2026-12-01T04:01:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "12296313cf0f863c",
-          "title": "SpaceX vs. Anthropic: Which Is the Better Recent IPO to Buy?",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVHlkUFJHeGdfVnBtV0xreEtmYjFNQ3JxOHV1ZlktSmU0eFJFbzlXQ0hSN0NKU3lpUWIwOHFmT2JUT255UnVEcmNMeDlkZ0xPTVFlUXRFWkFsLVlBbnZqa2hYbDhaZXdNUUhid3dTUnFuQ2VkSFNnR1hpMVBtMmlVT0xFZlpJOHJJamkyS3IzdWZmbXlDbXI0enRveGtQYVRXLUE?oc=5",
+          "id": "df53c4a5cc7130b0",
+          "title": "Anthropic will wait 14 days before using new AI models to help build successors, CEO says",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fQ25PdVhLM3FoQWgxeTNVbzl3STZfT3lsT3BXQlc0R2RBQ2I3VlJlejlFNVZYMnVrVnByUUFVZS1vdFlBM3RtVXhPaGJVUndQaXc?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-01T02:47:00.000Z",
+          "published_at": "2026-12-01T04:00:13.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "5a09441fec4565be",
-          "title": "Anthropic (ANT) Is Making a Triumphant Return to the $100 Level",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTkg3R1RSOTdPbW5OVF9UdmxraGtvSWUtQjVaM0dBUmpXR2xBZjFpZ3J4dEowUFlDdk9tT2p0YTZXVDJ3MU9wdXEzcUlGeGREZ2NTa0NFUTR6ZUFBVk5Vd0llN0xwcEh3Q1E5aFViVXgxNTVkWGJ0QWZBdHJwU01VNENSLWd3ck1qeUw2SnhRTGg?oc=5",
+          "id": "26f795944a89d57d",
+          "title": "Anthropic Papers Dispel Apocalyptic Cryptography Rumors",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX29sMFNwNU10YnBiVlhjYVhVLUdxeEFrY0xtdjdOUmcyZWdUNVZpLWtRRXBUVEZ6M29yS1VjLU5PVjRHRm5RMldYQU5WalR1dDZZNW1BNnlxeThkUHVnczQ0a0owMVJVSEt0MzRRVUhwTDNmNjhHMXMwS2hOSTAtREd4ZW9NOE5QeXpjRzF5cVRNQzRtSFk0bVVDVzVYM3dlaE9EVlItN2w1UQ?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-01T02:45:00.000Z",
+          "published_at": "2026-12-01T03:54:35.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "af6dbdeae64c5f72",
-          "title": "Anthropic's AI Finds Weakness in Post-Quantum Cryptography, but Says Current Security Unaffected",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mUXZoSWdUTVVDcUlIV2pmeGlNd2k0Vkp3NWwydElvTDVrejFvNDR5LXVMQkN1LWsxQVlSOFI2RG1CNm5MSndkX0p4VHcydTV3MVAyNE81ZV9RbXJKNnVYWFlyTEpMT3VONGpaa2ZyNUZTaDcyOFE?oc=5",
+          "id": "9e0f1032f52d1c76",
+          "title": "Anthropic Set to Reveal AI-Found Flaw in Quantum-Resistant Encryption",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQU9GckU4QnZPT3dCY3JHMnNUc2ctRjhpTjNVT2kweHRCQ3FlcVRQYVg4bk9NdS15dGthZGJoNFNWUmU4a0dJd1R4SkxSTUtNc3hBMEdhYlVNblMwelBfQThxS2tQM3Q1NjljckVzb0RabDIxSjZURDU0cGh6dzVDYVhXQW5lal9sMWt5d0JGMHNpRU1Dd1E?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-01T02:42:41.000Z",
+          "published_at": "2026-12-01T03:49:19.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "c235af5153077a33",
-          "title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption By Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRVJFaFpZUkc2T1BxZm0xaGNaMXRqQmNuNnFIcjN3Z2diRWJWN2poWHljMkdXWWFoWDJ6ZDA3X0t2cmRWam90XzFUWkVnVlFzZ2hnTGNLLUQ5YzRYSW1MUkV2dXZCQVR4d003blc0OVY3OGNXVHQ1ckIxRUZtTEJYc3k0QldGZWpESlh5OGI3YWl3X3ZYOER6dFR4d2xoNm9LUm04N1I4LUVkdEE3bVZJcDN2S080amRsSHBrcFc3RmpwbWU0SFVZSEExeHhObHFzbDgtQnBJaVdzRHd4Umg2b01qMDZkenc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T02:37:30.000Z",
-          "score": 3,
-          "positive": [
-            "raises"
+          "id": "4fa6e1d34291baa6",
+          "title": "Anthropic Delays AI Model, Renews Calls for Safeguards",
+          "url": "https://bloomberg.com/news/videos/2026-12-01/anthropic-delays-ai-model-renews-calls-for-safeguards-video",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-01T03:42:33.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "delays"
           ],
-          "negative": [],
           "clickbait": []
         },
         {
-          "id": "58ccdcc0347c60e7",
-          "title": "Did Anthropic Just Find A Way to Break the Internet’s Encryption? Cryptographers Reveal What AI’s Latest",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN19hb3VOZmJRNE9vTE1EQkV2ZGRHZkdZNGhMZnk2eFZpY2ZvWW8yODhScWdPdEQxY0htOXJBT1o4cGxMclQ2VlRzdFdxZ3drYUhOUEJuYk93d0JPNjZwUmRZQ3VyMkZyRlNtUnN6SGNEbVE5bTFCZ2xzU3dQT0Vmb2N2WkZ1NUpBaEFCRDc4WDcwczViQ21sc2F3?oc=5",
+          "id": "5ebc2d30267813f7",
+          "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2RzZHYyUTJpcnY5VHhDcEFFQXgwN2dSTG1kWkk4dUJmRUVBRVF6LXgtRWRFUDFkOWNYbVZ4bDJldlFRbjFlSno0cUtwN2dpdVF2XzJNZVM4U0NBS01xeGtnZURMb1g3VU9kSzJ5V0dob3k1Zkd6eDZIblZiZXp1dG5HS0Y3dFVQSUNKbk9uOExoQmVuQ1Y5cXZfS0RlMks1c1hNUjltdzZ2NDZBRmhxVllfNHNZSFloMUM4?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-01T02:20:19.000Z",
+          "published_at": "2026-12-01T03:34:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "34875120291cca22",
-          "title": "On ChatGPT's 4th birthday, OpenAI joins Anthropic in calling for AI limits",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCU3RCdXVjX204QS00bnFJVlFVdFRwR28xZE9uYmJiMWtLSzFLWG92R1ZScFdkcFduSzRnVzZvaHNEZ09EdHRJdUd4b0laSy1uS2dvNmxoTUQ4SWdpM0dKOGdBODZlYjBjcl9lUGV2ZTV6Skp1TjVKbXB0SGpjdw?oc=5",
+          "id": "857663f933ea5b62",
+          "title": "Anthropic and OpenAI Executives Call for AI Regulation as Model Delays Continue",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYXl0ZENhZnFhb1VGa3N4LVZVeC1pRlZDOHB5MGxQSVRub2s4M3Vxdk0zRzhtNm83bmxzckJMQlgyNEVOZTZLbkVVWnJPc1hpVXVodF9nNy1jeDFzZ2doY1ZjdWxxUVJJNDFQOWpxSE9IUUJ4cG1xamJjeThOSGtsT2FmdmZaQ1duOE5CWngtSEN2bkZUTUFSTWpObHBUNU1qUFZCSVJ2TUdTLTVWTmRpd09MSQ?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-01T02:17:56.000Z",
-          "score": 0,
+          "published_at": "2026-12-01T03:27:11.000Z",
+          "score": -4,
           "positive": [],
-          "negative": [],
+          "negative": [
+            "delays"
+          ],
           "clickbait": []
         }
       ]
@@ -515,10 +511,47 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 30,
-      "index": -0.5,
+      "headlines": 27,
+      "index": -0.6,
       "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "5c724a41f318bd1c",
+          "title": "Google DeepMind resignations and the debate over military AI",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYWFoNWdIWFBCNWRMMHB6TDJmakRoZkxjeUkycG5sekY3ZEkwUmdYSU8zMUtBOUdBZ2FyRE1FWkwtTENfUjFSUXNkVFNLb0N4MjBKOHhTZEMwMmlhamZCMkRpWUV5SFdTTEozbS1sa3NNVkcwR1lHUkYwc0FQQjBkR1dfbEV1Z0pWamNDT0RjVQ?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-01T03:11:51.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "75f8d34bb37b91b6",
+          "title": "\"AI Building AI\" Becomes Reality: Google Ships Four Models in Seven Weeks as Anthropic Voluntarily Delays Training by Six Weeks",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RQlpyZmVHSmxxSG03bzNLOXJlTktMNFJqTkE3aW5tS0M4ZUlpekptN1oxMGVRYjVkX2JDSjg3czFmLWNpekFJMG9yRFZqUVdjcUhPVTFWZThoQnlFWEtRNDBiaE9OclRFV1RmOTAzQWFsQnVOakE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:08:21.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "delays"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "59e9ceecbe11d49b",
+          "title": "Anthropic’s record IPO puts Amazon, Alphabet, Nvidia and Microsoft in the spotlight",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4TElPeUFRUXNNSHJwWDNkUEt4YW10NlFtLXE1UG5ncjVWLU0wRF9yZXd1VzlVWGRLSDJ3UExIeEN5TG0xdWRua00wblh4LXQ5TEFqazZBaFpTMVNVVm1lRUlSWV9TMjZIS1pXSWxPY01nSEhhSXM5aWtVZTBkc2s?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:07:19.000Z",
+          "score": 3,
+          "positive": [
+            "record"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "343fef4bfcdd33d1",
           "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
@@ -557,57 +590,22 @@
           "clickbait": []
         },
         {
-          "id": "b8a89d7739907245",
-          "title": "Recursive Self-Improvement: DeepMind's 4 Gemini Releases",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZnlpbno2bzhfbzNuZ2NtS3lzQmhoalZNUElDMXp0Q0NyUHhtMzhTcHBGZXg4bHhfMmZWTmxrc1M4bDNBYUx6bjJIUXY2LXRwRGZZandMUnRBcGgtLUc4UUxqSEs4RlBXdDBmbmRQUXpoMjRlcmRva25COVR0VldlUHl5dXJzR1J3LW93TmFXdlZqVWZ1OGVtMFpNenhGTXpwZVVuUjNNSEQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:54:54.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "e45e9952eed8457e",
-          "title": "AWS Challenges Microsoft and Google With AI Document Tool Quik Docs",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMGVlOWNOUlcwU0ZlX2VWUGVDRk5saHlpQ21uTmNiajd4eTNvQ1UyR1lRcmVpRlVtMm9rcmFEWWdUMExWUVBDZk00YWUzZy1iLXJpUUJUVF9QMElMZUNRLTVRTkVvel81eGZNbFdVWmg5VTY0Z0RfUXBwSk1SUnUtZGltdGlGYWJi?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:52:59.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "9876c919789cfa0b",
-          "title": "Google vs. Microsoft: How a $10,000 AI-era bet played out over 3 years",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYllFRzU5WDNmZUhfVmRRcUJ5a0RmVDZmdjd6M2pXUW01YlpwMTFoWVhxR1k2YVVob3RiQ3RXUzZYZHRnazlKTkw1ZWFxYmhkU1BUNVRHRlZvNURFVURkZFJPY2QtSGxNeEFlQkFwRll4bWcxaGNuVnlVVldIZVF3QzN5dkFrd1N2ZkhYZjZLYmJ3QU54RUdIZmZ5aWlwSlpBdkdmejNKUDRPdG9FLUtfZDhlUzQyVi1QRlhXVkx4Y0ZZSW5xNXVqUF94UV8?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:36:48.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "0fc487be88680f92",
-          "title": "Jefferies has named Google the leader in the AI model race. What is known about its new Gemini Neon?",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY2RQdTdpWkg2SXQ2TTBBNVRuTGVJQUh5SnNJSkwxNjFxZjM1MTRhRktQeWZUMjB5T0UzNEE5MmZ4UGlrbnZVX0pLTWltaGN2TEtaVUdMaWJLb1FQbTQ5SnNmUzVqVHFiN1pRakttRGhWTUE4VnJ2Z3BrZTI3UkhGNW0tWEZoQXk4X2VtY2VSck1wSS1uNlRPU3hqMXJnMXRZRGdGRC12TW1wYy1zWWVqcUJ3Z3RSQ09zU0VZYUh0TFhVbWN5NFVBWF9R?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:29:53.000Z",
-          "score": 3,
-          "positive": [
-            "leader"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "6d0e586377c64c48",
           "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5",
           "source": "wires-ai",
           "published_at": "2026-11-30T23:51:41.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "68f4e8d9a98f2a3c",
+          "title": "Sources: Blackstone and Alphabet's neocloud Crux AI, which buys chips to lease compute, has approached banks about boosting an existing $22B loan to up to $29B (Bloomberg)",
+          "url": "https://techmeme.com/261130/p44",
+          "source": "techmeme",
+          "published_at": "2026-11-30T20:55:08.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -618,38 +616,29 @@
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 12,
-      "index": 7.3,
-      "mean_headline": 0.9,
+      "headlines": 11,
+      "index": 10.2,
+      "mean_headline": 1.3,
       "sample": [
+        {
+          "id": "59e9ceecbe11d49b",
+          "title": "Anthropic’s record IPO puts Amazon, Alphabet, Nvidia and Microsoft in the spotlight",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4TElPeUFRUXNNSHJwWDNkUEt4YW10NlFtLXE1UG5ncjVWLU0wRF9yZXd1VzlVWGRLSDJ3UExIeEN5TG0xdWRua00wblh4LXQ5TEFqazZBaFpTMVNVVm1lRUlSWV9TMjZIS1pXSWxPY01nSEhhSXM5aWtVZTBkc2s?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:07:19.000Z",
+          "score": 3,
+          "positive": [
+            "record"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "343fef4bfcdd33d1",
           "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2RrbS1BdkVqQnA4RjNvdVRNdnRkalBOVkNnSzZGQ3QtMEotOENvOXJDajVEVFlfLUM0SlROaUppTDJVYWRCU0dYTnFmY1ZjaUJ0b3RTejhETXdMMHBCQlZCa05BSjFjVkFlWVBwYmFIZ2lRM0ZxNnpaUU5ndVRjNGhodVdkZExDemg0V213bWJVZDZwMmFfWFdNNVFyaDFabUZMVmJYNTZTeFNHYXl3ZnhaTEtSM0xDZ01odVpkNVY?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-01T03:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "e45e9952eed8457e",
-          "title": "AWS Challenges Microsoft and Google With AI Document Tool Quik Docs",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMGVlOWNOUlcwU0ZlX2VWUGVDRk5saHlpQ21uTmNiajd4eTNvQ1UyR1lRcmVpRlVtMm9rcmFEWWdUMExWUVBDZk00YWUzZy1iLXJpUUJUVF9QMElMZUNRLTVRTkVvel81eGZNbFdVWmg5VTY0Z0RfUXBwSk1SUnUtZGltdGlGYWJi?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:52:59.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "9876c919789cfa0b",
-          "title": "Google vs. Microsoft: How a $10,000 AI-era bet played out over 3 years",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYllFRzU5WDNmZUhfVmRRcUJ5a0RmVDZmdjd6M2pXUW01YlpwMTFoWVhxR1k2YVVob3RiQ3RXUzZYZHRnazlKTkw1ZWFxYmhkU1BUNVRHRlZvNURFVURkZFJPY2QtSGxNeEFlQkFwRll4bWcxaGNuVnlVVldIZVF3QzN5dkFrd1N2ZkhYZjZLYmJ3QU54RUdIZmZ5aWlwSlpBdkdmejNKUDRPdG9FLUtfZDhlUzQyVi1QRlhXVkx4Y0ZZSW5xNXVqUF94UV8?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:36:48.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -713,16 +702,111 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        },
+        {
+          "id": "9f39c093294452dd",
+          "title": "AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google (Todd Bishop/GeekWire)",
+          "url": "https://techmeme.com/261130/p8",
+          "source": "techmeme",
+          "published_at": "2026-11-30T10:45:01.000Z",
+          "score": 6,
+          "positive": [
+            "launching",
+            "unveils"
+          ],
+          "negative": [],
+          "clickbait": []
         }
       ]
     },
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 27,
-      "index": 5.9,
-      "mean_headline": 0.7,
+      "headlines": 32,
+      "index": 6.5,
+      "mean_headline": 0.8,
       "sample": [
+        {
+          "id": "b3b51e52e7dd444f",
+          "title": "Why Amazon’s Rival to Starlink Is Struggling to Catch Up With SpaceX",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWUtZX1p5dVJja3JzN1l2Q1p3VFc2UF9wSEhpNFJqQWZ0ZjJEWkFNV25HR1dLNDJLSXpDckRMN19JZWk5QWhFRGR3YWlwQWtDSDBaSjZLRTI4ZjVmZTFTUUpIOHM1Qm5uSURj?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-01T04:01:39.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "88a0a1be5db31c4e",
+          "title": "AWS Gives Coding Agents Shared Memory and Concurrency Bug Checks",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM1Z5dHVwU192NkRZSzNadHg5VDJBdUQxUC16RU5kaEdJZmYxQVlJZF9uSmJTenZKUXVKTjhEWUVDWDU5b0lGX1V2cm9PcWdEaUZTMFYyOXJqMXNhWjFEVWxNem1EakcxMTl4bTRUcDltYUpha3Q3QjBKaE9nelFIMzVXdVRFY25EU0xDbmZGSQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:55:04.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "90a3f31e869f0962",
+          "title": "AWS’s Kiro Crew goes multiplayer with shared AI agent crews",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lQnQzbm5LT1psaFBhSlVDaG5ET09tSTd0UmxiMEtaSlluZjU4eHMyNjQ3YlMzTWtucVdPeVZGOUE2RGVvbHdNRzJTdk92XzBvMjd3QkhhV3B3ejR0UnFn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:34:19.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "d8331957c2545f5c",
+          "title": "AWS says its new tool finds the bugs the best AI models miss",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TOW5OSS1jOGx2RnZZdXZBNEx2aDdBbGRfZU1ReFpEd0w2Yk9qbFY3ek1RMGlZN3I5ZEE0UlNyam1NMzNGRjNVT1NoRmZhcjg1bUx3Q1p6WjBxZHQ3bzlB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:34:19.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "e2de3924e4b81b19",
+          "title": "Amazon's AWS unveils new software bugfinder at annual conference",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUkRwczlKcmJFZXY2Q3ZZWHdoRmNtdnJmamNnaHQtX1h5aHdBNVNQbUY5MVZQc25aUzF5aVRIRTl6LUFuT3Z0VUVqTDhxSGRrTFdKNjJoVUhFQndzcmRIN0swbEVsandXQU1jZHNrWTZIQ0R0Z0ladktYWlBDQVlqV3NyUE1IZ1hBd0FkSDVGVHFYeW1fcDdQRDBpZlEtN0g1Q1dTOXBxSnZBMFE?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-01T03:32:00.000Z",
+          "score": 3,
+          "positive": [
+            "unveils"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "7b8e82c366f7dded",
+          "title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRUl5V291X1FacC1qcG15cEVHNjl6b2NLelFyLU1TaEVyR1lMaU5QeU9CVzlqY0NPbXRhWVhod1ZKUFFPYnNZdnduUzVMZlhDQ3BMYWV0UVJJczZmSDVUb3c1aE9GM0pzMVRWRnBGNGsyUGhhSU0zX1g4Vk9Ob2psMjlkUmdVR3hVN2pjRDRqelN2WHcxQ2g0dGd6N3VObHk0RERuUHMyZkhpWGtUZDRicnAzMUNoYnVBdzZuM1R6SEVqbHV2LTh0WEI4TDlFUDBaY0NkRU94WQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:30:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "59e9ceecbe11d49b",
+          "title": "Anthropic’s record IPO puts Amazon, Alphabet, Nvidia and Microsoft in the spotlight",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4TElPeUFRUXNNSHJwWDNkUEt4YW10NlFtLXE1UG5ncjVWLU0wRF9yZXd1VzlVWGRLSDJ3UExIeEN5TG0xdWRua00wblh4LXQ5TEFqazZBaFpTMVNVVm1lRUlSWV9TMjZIS1pXSWxPY01nSEhhSXM5aWtVZTBkc2s?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:07:19.000Z",
+          "score": 3,
+          "positive": [
+            "record"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "456284e96b24c68b",
           "title": "How Drug Lords Transformed the Amazon Into an Underworld Crossroads",
@@ -733,97 +817,29 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "343fef4bfcdd33d1",
-          "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2RrbS1BdkVqQnA4RjNvdVRNdnRkalBOVkNnSzZGQ3QtMEotOENvOXJDajVEVFlfLUM0SlROaUppTDJVYWRCU0dYTnFmY1ZjaUJ0b3RTejhETXdMMHBCQlZCa05BSjFjVkFlWVBwYmFIZ2lRM0ZxNnpaUU5ndVRjNGhodVdkZExDemg0V213bWJVZDZwMmFfWFdNNVFyaDFabUZMVmJYNTZTeFNHYXl3ZnhaTEtSM0xDZ01odVpkNVY?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T03:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "4abda7176abeffb6",
-          "title": "AWS Launches AI Agents That Predict Returns and Process Refunds",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeEszSTZZY1RTeFJISi1EWlNuMFNPWUtHWEZlblUxYUpFU05Dc1g1MlhrZUg1YV9HX0JDcEdvaTFRXzJxZzU5ZVBvOXQzb1hNWDdMOFhJdUNBYWJkR1lhUlpyYmlqLTZmQWpLVWxlaXZubXFDRmt0clllUWtneHR6d2pjbFJidkhMWDJVWkVlVFFVTmxnaS1fQlhuNnJvbWNPSWprVUdpRmNxcEwtdmtBblFTUzQ3WUh4QzhlMFRR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T01:41:58.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "e45e9952eed8457e",
-          "title": "AWS Challenges Microsoft and Google With AI Document Tool Quik Docs",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMGVlOWNOUlcwU0ZlX2VWUGVDRk5saHlpQ21uTmNiajd4eTNvQ1UyR1lRcmVpRlVtMm9rcmFEWWdUMExWUVBDZk00YWUzZy1iLXJpUUJUVF9QMElMZUNRLTVRTkVvel81eGZNbFdVWmg5VTY0Z0RfUXBwSk1SUnUtZGltdGlGYWJi?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:52:59.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "d7ff4831fdca3192",
-          "title": "Amazon Wants to Be an AI Chip Contender",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQzI3a0FuSkNUZHBnMG1ycjJGajNWdnhSNUpsSkQtUTdxS3doUGQzZy11djRINy1BT2Q1NEhxZzB4Z19NTXZrc3VGQWNQaVRVODlXM2xwTkZ6Z3QtbFd3SFlnQUFDc1lEZ1JCQnVrakJUMk1YVEpDN21WYVROQUVRT2o4NnhnYUhneFk0UzVKR3ZGOEVoTi1jUmpvVkwtQUpybXFORFgxSlREMW8?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-01T00:35:11.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ab797397477368d5",
-          "title": "With Trainium4 Chips, Amazon Hopes to Compete With Nvidia",
-          "url": "https://bloomberg.com/news/articles/2026-12-01/with-trainium4-chips-amazon-hopes-to-compete-with-nvidia",
-          "source": "bloomberg-tech",
-          "published_at": "2026-12-01T00:33:53.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b3b51e52e7dd444f",
-          "title": "Why Amazon’s Rival to Starlink Is Struggling to Catch Up With SpaceX",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWUtZX1p5dVJja3JzN1l2Q1p3VFc2UF9wSEhpNFJqQWZ0ZjJEWkFNV25HR1dLNDJLSXpDckRMN19JZWk5QWhFRGR3YWlwQWtDSDBaSjZLRTI4ZjVmZTFTUUpIOHM1Qm5uSURj?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-11-30T22:01:37.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "1a884e85867eed10",
-          "title": "Amazon's Eero debuts Eero Enterprise, a cloud-managed Wi-Fi and networking system for medium and large businesses, and new hardware including its first switches (Todd Bishop/GeekWire)",
-          "url": "https://techmeme.com/261130/p47",
-          "source": "techmeme",
-          "published_at": "2026-11-30T22:00:01.000Z",
-          "score": 3,
-          "positive": [
-            "debuts"
-          ],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "headlines": 3,
-      "index": 16,
-      "mean_headline": 2,
+      "headlines": 4,
+      "index": 18,
+      "mean_headline": 2.3,
       "sample": [
+        {
+          "id": "45b5d3644a030d6a",
+          "title": "DeepSeek seen hiring for office AI agents and chip design By Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPejFuS3ZXMGJQZWxINVJ5dkFHRHRza1VQeWlGQlRoVXdsdXFwUlBSVXNqVUlTc25BckJzZklNUWNGakJQYWIzbGN4UVNIU1RjdVJWSUpKTzNjOFhuRHltcWVrWDNuRzE3NnpBTWFsYmMxeHhTM09HNENuTlFuWHRwYklzUVF6VllmQ29pV0ZlRmhSRkZaamctOWFNdmIyQm9LN1R3RWhGenBXVmJlZEdHU0tWU1RuV184Z2c?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:56:45.000Z",
+          "score": 3,
+          "positive": [
+            "hiring"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "0d20c3b9d58beefc",
           "title": "DeepSeek expands development of AI agents for office work",
@@ -868,10 +884,23 @@
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "headlines": 3,
-      "index": 16,
-      "mean_headline": 2,
+      "headlines": 4,
+      "index": 18,
+      "mean_headline": 2.3,
       "sample": [
+        {
+          "id": "45b5d3644a030d6a",
+          "title": "DeepSeek seen hiring for office AI agents and chip design By Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPejFuS3ZXMGJQZWxINVJ5dkFHRHRza1VQeWlGQlRoVXdsdXFwUlBSVXNqVUlTc25BckJzZklNUWNGakJQYWIzbGN4UVNIU1RjdVJWSUpKTzNjOFhuRHltcWVrWDNuRzE3NnpBTWFsYmMxeHhTM09HNENuTlFuWHRwYklzUVF6VllmQ29pV0ZlRmhSRkZaamctOWFNdmIyQm9LN1R3RWhGenBXVmJlZEdHU0tWU1RuV184Z2c?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:56:45.000Z",
+          "score": 3,
+          "positive": [
+            "hiring"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "0d20c3b9d58beefc",
           "title": "DeepSeek expands development of AI agents for office work",
@@ -912,12 +941,243 @@
       ]
     },
     {
-      "id": "apple",
-      "name": "Apple",
-      "headlines": 9,
-      "index": 10.7,
+      "id": "microsoft",
+      "name": "Microsoft",
+      "headlines": 11,
+      "index": 10.2,
       "mean_headline": 1.3,
       "sample": [
+        {
+          "id": "59e9ceecbe11d49b",
+          "title": "Anthropic’s record IPO puts Amazon, Alphabet, Nvidia and Microsoft in the spotlight",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4TElPeUFRUXNNSHJwWDNkUEt4YW10NlFtLXE1UG5ncjVWLU0wRF9yZXd1VzlVWGRLSDJ3UExIeEN5TG0xdWRua00wblh4LXQ5TEFqazZBaFpTMVNVVm1lRUlSWV9TMjZIS1pXSWxPY01nSEhhSXM5aWtVZTBkc2s?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:07:19.000Z",
+          "score": 3,
+          "positive": [
+            "record"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "343fef4bfcdd33d1",
+          "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2RrbS1BdkVqQnA4RjNvdVRNdnRkalBOVkNnSzZGQ3QtMEotOENvOXJDajVEVFlfLUM0SlROaUppTDJVYWRCU0dYTnFmY1ZjaUJ0b3RTejhETXdMMHBCQlZCa05BSjFjVkFlWVBwYmFIZ2lRM0ZxNnpaUU5ndVRjNGhodVdkZExDemg0V213bWJVZDZwMmFfWFdNNVFyaDFabUZMVmJYNTZTeFNHYXl3ZnhaTEtSM0xDZ01odVpkNVY?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:00:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "a7e3eba952a5c2ca",
+          "title": "Anthropic status: Claude for Microsoft 365 add-in missing for some users",
+          "url": "https://status.claude.com/incidents/3vbyqgnswwxq",
+          "source": "anthropic-status",
+          "published_at": "2026-11-30T20:45:25.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "1dabc36c287f222c",
+          "title": "Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeVRoZmNMcVJQSkF3VE1jcVRiRTVjQ2Q5NGhFQTBfVktLeU5iTWJ4WEk3d1d2aS01UXBqbzBKOEZFTExTOTktNmR0amhZR1NfRGFnSndWM3dKVFFZMXFfQVRzZlVOOEMzdGlqVUVUOGdPazlzRXF1a0JhUXJ0TEdVUzdvNEhEQzZEWUZlNDJQVTM5eEV6ak5Yd0ZMMFlmbmRaX1JHc3pwWmktSEdQMzdsX0xDODc5eTBuNlZfdjlZd2NQZUZ2bHFDNE93?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-11-30T18:01:09.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "85e8ca34c90fa036",
+          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+          "source": "techcrunch-ai",
+          "published_at": "2026-11-30T13:47:50.000Z",
+          "score": 3,
+          "positive": [
+            "launches"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "458f317b9907aa19",
+          "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+          "url": "https://bsky.app/profile/theverge.com/post/3n3jto5ytgf2u",
+          "source": "bluesky-ai",
+          "published_at": "2026-11-30T13:14:30.000Z",
+          "score": 3,
+          "positive": [
+            "launches"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "792fd23aa385bab9",
+          "title": "Microsoft binning Telnet client in future Windows release",
+          "url": "https://theregister.com/os-platforms/2026/11/30/microsoft-binning-telnet-client-in-future-windows-release/5313254",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-11-30T12:47:49.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "9f39c093294452dd",
+          "title": "AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google (Todd Bishop/GeekWire)",
+          "url": "https://techmeme.com/261130/p8",
+          "source": "techmeme",
+          "published_at": "2026-11-30T10:45:01.000Z",
+          "score": 6,
+          "positive": [
+            "launching",
+            "unveils"
+          ],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "headlines": 32,
+      "index": 6.5,
+      "mean_headline": 0.8,
+      "sample": [
+        {
+          "id": "b3b51e52e7dd444f",
+          "title": "Why Amazon’s Rival to Starlink Is Struggling to Catch Up With SpaceX",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWUtZX1p5dVJja3JzN1l2Q1p3VFc2UF9wSEhpNFJqQWZ0ZjJEWkFNV25HR1dLNDJLSXpDckRMN19JZWk5QWhFRGR3YWlwQWtDSDBaSjZLRTI4ZjVmZTFTUUpIOHM1Qm5uSURj?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-01T04:01:39.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "88a0a1be5db31c4e",
+          "title": "AWS Gives Coding Agents Shared Memory and Concurrency Bug Checks",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM1Z5dHVwU192NkRZSzNadHg5VDJBdUQxUC16RU5kaEdJZmYxQVlJZF9uSmJTenZKUXVKTjhEWUVDWDU5b0lGX1V2cm9PcWdEaUZTMFYyOXJqMXNhWjFEVWxNem1EakcxMTl4bTRUcDltYUpha3Q3QjBKaE9nelFIMzVXdVRFY25EU0xDbmZGSQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:55:04.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "90a3f31e869f0962",
+          "title": "AWS’s Kiro Crew goes multiplayer with shared AI agent crews",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lQnQzbm5LT1psaFBhSlVDaG5ET09tSTd0UmxiMEtaSlluZjU4eHMyNjQ3YlMzTWtucVdPeVZGOUE2RGVvbHdNRzJTdk92XzBvMjd3QkhhV3B3ejR0UnFn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:34:19.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "d8331957c2545f5c",
+          "title": "AWS says its new tool finds the bugs the best AI models miss",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TOW5OSS1jOGx2RnZZdXZBNEx2aDdBbGRfZU1ReFpEd0w2Yk9qbFY3ek1RMGlZN3I5ZEE0UlNyam1NMzNGRjNVT1NoRmZhcjg1bUx3Q1p6WjBxZHQ3bzlB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:34:19.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "e2de3924e4b81b19",
+          "title": "Amazon's AWS unveils new software bugfinder at annual conference",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUkRwczlKcmJFZXY2Q3ZZWHdoRmNtdnJmamNnaHQtX1h5aHdBNVNQbUY5MVZQc25aUzF5aVRIRTl6LUFuT3Z0VUVqTDhxSGRrTFdKNjJoVUhFQndzcmRIN0swbEVsandXQU1jZHNrWTZIQ0R0Z0ladktYWlBDQVlqV3NyUE1IZ1hBd0FkSDVGVHFYeW1fcDdQRDBpZlEtN0g1Q1dTOXBxSnZBMFE?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-01T03:32:00.000Z",
+          "score": 3,
+          "positive": [
+            "unveils"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "7b8e82c366f7dded",
+          "title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRUl5V291X1FacC1qcG15cEVHNjl6b2NLelFyLU1TaEVyR1lMaU5QeU9CVzlqY0NPbXRhWVhod1ZKUFFPYnNZdnduUzVMZlhDQ3BMYWV0UVJJczZmSDVUb3c1aE9GM0pzMVRWRnBGNGsyUGhhSU0zX1g4Vk9Ob2psMjlkUmdVR3hVN2pjRDRqelN2WHcxQ2g0dGd6N3VObHk0RERuUHMyZkhpWGtUZDRicnAzMUNoYnVBdzZuM1R6SEVqbHV2LTh0WEI4TDlFUDBaY0NkRU94WQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:30:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "59e9ceecbe11d49b",
+          "title": "Anthropic’s record IPO puts Amazon, Alphabet, Nvidia and Microsoft in the spotlight",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4TElPeUFRUXNNSHJwWDNkUEt4YW10NlFtLXE1UG5ncjVWLU0wRF9yZXd1VzlVWGRLSDJ3UExIeEN5TG0xdWRua00wblh4LXQ5TEFqazZBaFpTMVNVVm1lRUlSWV9TMjZIS1pXSWxPY01nSEhhSXM5aWtVZTBkc2s?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:07:19.000Z",
+          "score": 3,
+          "positive": [
+            "record"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "456284e96b24c68b",
+          "title": "How Drug Lords Transformed the Amazon Into an Underworld Crossroads",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkhEMlJvcmdYRzhCNzNlVGQyN0oza1dOWVF2UkdLY3NsTmFOUm5oNWd4ZE1CSlpMR3JSU1J0a0U1MkxvNUtNZDJYUmNDM1lScjJLTEZqbFBVaG04b040RE54ZGdlbFUxZ05GV2NkR3BNcDFSb0pzT2RrOHpWODhPam9TQ0VyM1owT2phLW8yaEthbXpvYUJMTzV2dWxlWmlGQnNabkdGblQtNko5cmRocQ?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-01T03:01:20.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "headlines": 12,
+      "index": 2.7,
+      "mean_headline": 0.3,
+      "sample": [
+        {
+          "id": "a6ba5df2c0b45b51",
+          "title": "3 AI Hardware Stocks Retail Investors Are Watching After The Apple OpenAI Legal Fight",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KRElRdzdZM1JWMUhrM2xST0ZqaGFTdzRvSkZHaUVFV3Fid1BEbkUzUlJWSVhJM0dzaTlmQXNjV3hHSHluQ2VPWmFGQ2ZDeDhPT09PYlRDbnU?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:23:05.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "10c1f24ce776dd1e",
+          "title": "Filing: Apple says it has identified 481+ trade secrets stolen by OpenAI in a talent raid, calling them \"the tip of the iceberg\", and seeks to amend its lawsuit (Madlin Mekelburg/Bloomberg)",
+          "url": "https://techmeme.com/261130/p53",
+          "source": "techmeme",
+          "published_at": "2026-12-01T01:15:01.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "lawsuit"
+          ],
+          "clickbait": []
+        },
         {
           "id": "f09c4b9bf1112e70",
           "title": "Apple Alleges OpenAI Stole 481 Secrets, Calls Out Hardware Chief",
@@ -989,248 +1249,79 @@
           ],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "da3fa1774ecc0343",
-          "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-          "url": "https://bsky.app/profile/arstechnica.com/post/3n3jxni2owe2j",
-          "source": "bluesky-ai",
-          "published_at": "2026-11-30T14:40:03.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b9e68e1224400103",
-          "title": "Apple partners with the AP, BBC, CNN, The Guardian, WaPo, Condé, and others to integrate their reporting into Siri AI responses with source attribution links (Apple)",
-          "url": "https://techmeme.com/261130/p23",
-          "source": "techmeme",
-          "published_at": "2026-11-30T14:15:01.000Z",
-          "score": 3,
-          "positive": [
-            "partners"
-          ],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "microsoft",
-      "name": "Microsoft",
-      "headlines": 12,
-      "index": 7.3,
-      "mean_headline": 0.9,
-      "sample": [
-        {
-          "id": "343fef4bfcdd33d1",
-          "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2RrbS1BdkVqQnA4RjNvdVRNdnRkalBOVkNnSzZGQ3QtMEotOENvOXJDajVEVFlfLUM0SlROaUppTDJVYWRCU0dYTnFmY1ZjaUJ0b3RTejhETXdMMHBCQlZCa05BSjFjVkFlWVBwYmFIZ2lRM0ZxNnpaUU5ndVRjNGhodVdkZExDemg0V213bWJVZDZwMmFfWFdNNVFyaDFabUZMVmJYNTZTeFNHYXl3ZnhaTEtSM0xDZ01odVpkNVY?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T03:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "e45e9952eed8457e",
-          "title": "AWS Challenges Microsoft and Google With AI Document Tool Quik Docs",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMGVlOWNOUlcwU0ZlX2VWUGVDRk5saHlpQ21uTmNiajd4eTNvQ1UyR1lRcmVpRlVtMm9rcmFEWWdUMExWUVBDZk00YWUzZy1iLXJpUUJUVF9QMElMZUNRLTVRTkVvel81eGZNbFdVWmg5VTY0Z0RfUXBwSk1SUnUtZGltdGlGYWJi?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:52:59.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "9876c919789cfa0b",
-          "title": "Google vs. Microsoft: How a $10,000 AI-era bet played out over 3 years",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYllFRzU5WDNmZUhfVmRRcUJ5a0RmVDZmdjd6M2pXUW01YlpwMTFoWVhxR1k2YVVob3RiQ3RXUzZYZHRnazlKTkw1ZWFxYmhkU1BUNVRHRlZvNURFVURkZFJPY2QtSGxNeEFlQkFwRll4bWcxaGNuVnlVVldIZVF3QzN5dkFrd1N2ZkhYZjZLYmJ3QU54RUdIZmZ5aWlwSlpBdkdmejNKUDRPdG9FLUtfZDhlUzQyVi1QRlhXVkx4Y0ZZSW5xNXVqUF94UV8?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:36:48.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a7e3eba952a5c2ca",
-          "title": "Anthropic status: Claude for Microsoft 365 add-in missing for some users",
-          "url": "https://status.claude.com/incidents/3vbyqgnswwxq",
-          "source": "anthropic-status",
-          "published_at": "2026-11-30T20:45:25.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "1dabc36c287f222c",
-          "title": "Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeVRoZmNMcVJQSkF3VE1jcVRiRTVjQ2Q5NGhFQTBfVktLeU5iTWJ4WEk3d1d2aS01UXBqbzBKOEZFTExTOTktNmR0amhZR1NfRGFnSndWM3dKVFFZMXFfQVRzZlVOOEMzdGlqVUVUOGdPazlzRXF1a0JhUXJ0TEdVUzdvNEhEQzZEWUZlNDJQVTM5eEV6ak5Yd0ZMMFlmbmRaX1JHc3pwWmktSEdQMzdsX0xDODc5eTBuNlZfdjlZd2NQZUZ2bHFDNE93?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-11-30T18:01:09.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "85e8ca34c90fa036",
-          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
-          "source": "techcrunch-ai",
-          "published_at": "2026-11-30T13:47:50.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "458f317b9907aa19",
-          "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-          "url": "https://bsky.app/profile/theverge.com/post/3n3jto5ytgf2u",
-          "source": "bluesky-ai",
-          "published_at": "2026-11-30T13:14:30.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "792fd23aa385bab9",
-          "title": "Microsoft binning Telnet client in future Windows release",
-          "url": "https://theregister.com/os-platforms/2026/11/30/microsoft-binning-telnet-client-in-future-windows-release/5313254",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-11-30T12:47:49.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "amazon",
-      "name": "Amazon",
-      "headlines": 27,
-      "index": 5.9,
-      "mean_headline": 0.7,
-      "sample": [
-        {
-          "id": "456284e96b24c68b",
-          "title": "How Drug Lords Transformed the Amazon Into an Underworld Crossroads",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkhEMlJvcmdYRzhCNzNlVGQyN0oza1dOWVF2UkdLY3NsTmFOUm5oNWd4ZE1CSlpMR3JSU1J0a0U1MkxvNUtNZDJYUmNDM1lScjJLTEZqbFBVaG04b040RE54ZGdlbFUxZ05GV2NkR3BNcDFSb0pzT2RrOHpWODhPam9TQ0VyM1owT2phLW8yaEthbXpvYUJMTzV2dWxlWmlGQnNabkdGblQtNko5cmRocQ?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-01T03:01:20.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "343fef4bfcdd33d1",
-          "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2RrbS1BdkVqQnA4RjNvdVRNdnRkalBOVkNnSzZGQ3QtMEotOENvOXJDajVEVFlfLUM0SlROaUppTDJVYWRCU0dYTnFmY1ZjaUJ0b3RTejhETXdMMHBCQlZCa05BSjFjVkFlWVBwYmFIZ2lRM0ZxNnpaUU5ndVRjNGhodVdkZExDemg0V213bWJVZDZwMmFfWFdNNVFyaDFabUZMVmJYNTZTeFNHYXl3ZnhaTEtSM0xDZ01odVpkNVY?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T03:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "4abda7176abeffb6",
-          "title": "AWS Launches AI Agents That Predict Returns and Process Refunds",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeEszSTZZY1RTeFJISi1EWlNuMFNPWUtHWEZlblUxYUpFU05Dc1g1MlhrZUg1YV9HX0JDcEdvaTFRXzJxZzU5ZVBvOXQzb1hNWDdMOFhJdUNBYWJkR1lhUlpyYmlqLTZmQWpLVWxlaXZubXFDRmt0clllUWtneHR6d2pjbFJidkhMWDJVWkVlVFFVTmxnaS1fQlhuNnJvbWNPSWprVUdpRmNxcEwtdmtBblFTUzQ3WUh4QzhlMFRR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T01:41:58.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "e45e9952eed8457e",
-          "title": "AWS Challenges Microsoft and Google With AI Document Tool Quik Docs",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMGVlOWNOUlcwU0ZlX2VWUGVDRk5saHlpQ21uTmNiajd4eTNvQ1UyR1lRcmVpRlVtMm9rcmFEWWdUMExWUVBDZk00YWUzZy1iLXJpUUJUVF9QMElMZUNRLTVRTkVvel81eGZNbFdVWmg5VTY0Z0RfUXBwSk1SUnUtZGltdGlGYWJi?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:52:59.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "d7ff4831fdca3192",
-          "title": "Amazon Wants to Be an AI Chip Contender",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQzI3a0FuSkNUZHBnMG1ycjJGajNWdnhSNUpsSkQtUTdxS3doUGQzZy11djRINy1BT2Q1NEhxZzB4Z19NTXZrc3VGQWNQaVRVODlXM2xwTkZ6Z3QtbFd3SFlnQUFDc1lEZ1JCQnVrakJUMk1YVEpDN21WYVROQUVRT2o4NnhnYUhneFk0UzVKR3ZGOEVoTi1jUmpvVkwtQUpybXFORFgxSlREMW8?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-01T00:35:11.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ab797397477368d5",
-          "title": "With Trainium4 Chips, Amazon Hopes to Compete With Nvidia",
-          "url": "https://bloomberg.com/news/articles/2026-12-01/with-trainium4-chips-amazon-hopes-to-compete-with-nvidia",
-          "source": "bloomberg-tech",
-          "published_at": "2026-12-01T00:33:53.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b3b51e52e7dd444f",
-          "title": "Why Amazon’s Rival to Starlink Is Struggling to Catch Up With SpaceX",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWUtZX1p5dVJja3JzN1l2Q1p3VFc2UF9wSEhpNFJqQWZ0ZjJEWkFNV25HR1dLNDJLSXpDckRMN19JZWk5QWhFRGR3YWlwQWtDSDBaSjZLRTI4ZjVmZTFTUUpIOHM1Qm5uSURj?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-11-30T22:01:37.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "1a884e85867eed10",
-          "title": "Amazon's Eero debuts Eero Enterprise, a cloud-managed Wi-Fi and networking system for medium and large businesses, and new hardware including its first switches (Todd Bishop/GeekWire)",
-          "url": "https://techmeme.com/261130/p47",
-          "source": "techmeme",
-          "published_at": "2026-11-30T22:00:01.000Z",
-          "score": 3,
-          "positive": [
-            "debuts"
-          ],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 63,
-      "index": 1.5,
-      "mean_headline": 0.2,
+      "headlines": 61,
+      "index": 2.5,
+      "mean_headline": 0.3,
       "sample": [
+        {
+          "id": "5ebc2d30267813f7",
+          "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2RzZHYyUTJpcnY5VHhDcEFFQXgwN2dSTG1kWkk4dUJmRUVBRVF6LXgtRWRFUDFkOWNYbVZ4bDJldlFRbjFlSno0cUtwN2dpdVF2XzJNZVM4U0NBS01xeGtnZURMb1g3VU9kSzJ5V0dob3k1Zkd6eDZIblZiZXp1dG5HS0Y3dFVQSUNKbk9uOExoQmVuQ1Y5cXZfS0RlMks1c1hNUjltdzZ2NDZBRmhxVllfNHNZSFloMUM4?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:34:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "59e9ceecbe11d49b",
+          "title": "Anthropic’s record IPO puts Amazon, Alphabet, Nvidia and Microsoft in the spotlight",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4TElPeUFRUXNNSHJwWDNkUEt4YW10NlFtLXE1UG5ncjVWLU0wRF9yZXd1VzlVWGRLSDJ3UExIeEN5TG0xdWRua00wblh4LXQ5TEFqazZBaFpTMVNVVm1lRUlSWV9TMjZIS1pXSWxPY01nSEhhSXM5aWtVZTBkc2s?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:07:19.000Z",
+          "score": 3,
+          "positive": [
+            "record"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "343fef4bfcdd33d1",
           "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2RrbS1BdkVqQnA4RjNvdVRNdnRkalBOVkNnSzZGQ3QtMEotOENvOXJDajVEVFlfLUM0SlROaUppTDJVYWRCU0dYTnFmY1ZjaUJ0b3RTejhETXdMMHBCQlZCa05BSjFjVkFlWVBwYmFIZ2lRM0ZxNnpaUU5ndVRjNGhodVdkZExDemg0V213bWJVZDZwMmFfWFdNNVFyaDFabUZMVmJYNTZTeFNHYXl3ZnhaTEtSM0xDZ01odVpkNVY?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-01T03:00:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "3f7c983792c837c2",
+          "title": "Nvidia brings 200k GPUs to Israel in $20B AI infrastructure push",
+          "url": "https://calcalistech.com/ctechnews/article/dxjgchqry",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-01T02:52:42.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "43483d7164aeb266",
+          "title": "Letter: Nvidia’s novel twist on the French rule of succession",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42SGxOcDYtaHRRUlh3LVp3U3E4SWdiZ2pSaVpockYwakl4ZU9OZVZKQTJoZndSR3ctTGxuM2trZVpub29jV0VLY2J0YzNqV0dEQjNEMzljRldqWnd5THNoSkpmaTBMSkxTVThiZ1BDVW8?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-01T02:26:11.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "b5b055f9bc2808f7",
+          "title": "Nvidia CEO to Avoid Intelligence Committee Scrutiny in Hearing",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT1RNVG1UY0JXMTlUYTVKSTRBeXNFME9jS3RNeVFhSUR6cldiaVFHeWhlVnlvSXo5c3c1MkJUUUFCZnMta1FTdEd4MmpBOURfTjdDRG9VYmw0Q1JqcWRzUmN4RmlROFdQYzNHV2t5M0J1TF9RN2pVaVFRX0pLYjZJMERQdUdZZ2hpY1QtVlJyR1FqVlpDUVhZaGRabGVEY1ViNjV0ZWN2YWdnSHYwNjZfSkJxdw?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-01T02:23:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1248,70 +1339,11 @@
           "clickbait": []
         },
         {
-          "id": "ba9cead1300110ac",
-          "title": "Nvidia-backed Sakana AI: Foundation Models Depreciating at Record Pace, but Building Your Own Still Pays",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHLXk2cXpWNVVyekdsNDRybWhpS3dzVDdBM3Njbk5pSE5EWjRVUW1LRV9QRDJ4V1hKc25TRHRXYnpLUElGWURMSjNjZ0MydWJXM1RTUGJzVjZ6S2l5UDNrNWhYU3ZvTGNCdEowWldhQjh6bkdSa1E?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T01:45:00.000Z",
-          "score": 3,
-          "positive": [
-            "record"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5434df54b00b8950",
-          "title": "Jim Cramer Says Anthropic, Not Nvidia, Is ‘the Key to this Market’: ANT Stock Jumps Nearly 16% After Rocky IPO Start",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeE9IazZMMWRYTVZ5RU1TTzBUXzhzUnJ2UGZ5YWRTdWhSNWljYkxuVC1zR3duNUVPM3d5RGN4SUFFblkyNmJJUGhQNzlPTWJyWm9FSHFyWGl2Qmtkemo3Wm82RGVIOWRrV0ZpRGJ3UHROZVh6a3hwQjlMY3BVM2p4b1Q0cEtjUmhFUnRTSWlwNUdJbFNsenVEM2huYmNhd1IzelN2bHliX0RTZUVBakU0?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T01:31:36.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "cb23fdba87003bfd",
-          "title": "Nvidia's Huang faces US Congress grilling over spy scandal",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYnVoUlRXdGQxcW45NVlpT0JSUDIzOER5UW16Q01fa21vRDNON1FMazQxT3RCYmh3dkluZ1dTS0NqU2lSdk5XbDF3QTZiY2xmMl93Sy1vVmwtNU5Qb1RIX2ViQm5kUFREQ3JUMXUzNVdjREIzRTNmY205TTZsSmRkTVFtbVNCTmE4bE5xY0EzZ3JOcHNnYjB2emRWVU9KZ2IwYzA4RUZzc2w?oc=5",
+          "id": "7259a46dcc067f67",
+          "title": "Rubio Navigates Nvidia Scandal as Both China Hawk and Trump Loyalist",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0JHSG44b0tBOGxCWldJelBhc0s0TFV4VHZxOTBHekZ2bHBzWHNGbFZEaHFNU054LW1LY3cya1hSNTdHYklGby01SE5kQTVKTFJzYnhGcDN1eWFzTXhucjJnaTY1Y1ZrdUtNdE1RWi1LOExzcUxoQzZvNUFaNzBORWxhYmlqQ0JDaW14NGpiQ0w4V080WWx3cWo0eGVpc016em1ZUEw5MXZic1N0SE4zYUNBZw?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-01T01:25:18.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5ebc2d30267813f7",
-          "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2RzZHYyUTJpcnY5VHhDcEFFQXgwN2dSTG1kWkk4dUJmRUVBRVF6LXgtRWRFUDFkOWNYbVZ4bDJldlFRbjFlSno0cUtwN2dpdVF2XzJNZVM4U0NBS01xeGtnZURMb1g3VU9kSzJ5V0dob3k1Zkd6eDZIblZiZXp1dG5HS0Y3dFVQSUNKbk9uOExoQmVuQ1Y5cXZfS0RlMks1c1hNUjltdzZ2NDZBRmhxVllfNHNZSFloMUM4?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T01:24:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ac9251244f1052ee",
-          "title": "Nvidia Tightens Chip Export Verification, Anthropic Delays New Model as AI Regulatory Pressure Mounts",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHZXV3TVJsNWU0aXU1LXNFTkJCS0wwZzFpSEpvTm1jVFk2cVZkQWhCeDFjZ05SRDlKR01LX2xUdlQwRTMwdDVsMXhlVk5hRkI5bDd2VjFnb1BRRWdMeE43RXRNN0V1RnhwWlJ6QlFTdl84UWlIamc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:36:00.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "delays"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "ab797397477368d5",
-          "title": "With Trainium4 Chips, Amazon Hopes to Compete With Nvidia",
-          "url": "https://bloomberg.com/news/articles/2026-12-01/with-trainium4-chips-amazon-hopes-to-compete-with-nvidia",
-          "source": "bloomberg-tech",
-          "published_at": "2026-12-01T00:33:53.000Z",
+          "published_at": "2026-12-01T02:01:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1375,10 +1407,47 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 30,
-      "index": -0.5,
+      "headlines": 27,
+      "index": -0.6,
       "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "5c724a41f318bd1c",
+          "title": "Google DeepMind resignations and the debate over military AI",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYWFoNWdIWFBCNWRMMHB6TDJmakRoZkxjeUkycG5sekY3ZEkwUmdYSU8zMUtBOUdBZ2FyRE1FWkwtTENfUjFSUXNkVFNLb0N4MjBKOHhTZEMwMmlhamZCMkRpWUV5SFdTTEozbS1sa3NNVkcwR1lHUkYwc0FQQjBkR1dfbEV1Z0pWamNDT0RjVQ?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-01T03:11:51.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "75f8d34bb37b91b6",
+          "title": "\"AI Building AI\" Becomes Reality: Google Ships Four Models in Seven Weeks as Anthropic Voluntarily Delays Training by Six Weeks",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RQlpyZmVHSmxxSG03bzNLOXJlTktMNFJqTkE3aW5tS0M4ZUlpekptN1oxMGVRYjVkX2JDSjg3czFmLWNpekFJMG9yRFZqUVdjcUhPVTFWZThoQnlFWEtRNDBiaE9OclRFV1RmOTAzQWFsQnVOakE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:08:21.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "delays"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "59e9ceecbe11d49b",
+          "title": "Anthropic’s record IPO puts Amazon, Alphabet, Nvidia and Microsoft in the spotlight",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4TElPeUFRUXNNSHJwWDNkUEt4YW10NlFtLXE1UG5ncjVWLU0wRF9yZXd1VzlVWGRLSDJ3UExIeEN5TG0xdWRua00wblh4LXQ5TEFqazZBaFpTMVNVVm1lRUlSWV9TMjZIS1pXSWxPY01nSEhhSXM5aWtVZTBkc2s?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:07:19.000Z",
+          "score": 3,
+          "positive": [
+            "record"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "343fef4bfcdd33d1",
           "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
@@ -1417,57 +1486,22 @@
           "clickbait": []
         },
         {
-          "id": "b8a89d7739907245",
-          "title": "Recursive Self-Improvement: DeepMind's 4 Gemini Releases",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZnlpbno2bzhfbzNuZ2NtS3lzQmhoalZNUElDMXp0Q0NyUHhtMzhTcHBGZXg4bHhfMmZWTmxrc1M4bDNBYUx6bjJIUXY2LXRwRGZZandMUnRBcGgtLUc4UUxqSEs4RlBXdDBmbmRQUXpoMjRlcmRva25COVR0VldlUHl5dXJzR1J3LW93TmFXdlZqVWZ1OGVtMFpNenhGTXpwZVVuUjNNSEQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:54:54.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "e45e9952eed8457e",
-          "title": "AWS Challenges Microsoft and Google With AI Document Tool Quik Docs",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMGVlOWNOUlcwU0ZlX2VWUGVDRk5saHlpQ21uTmNiajd4eTNvQ1UyR1lRcmVpRlVtMm9rcmFEWWdUMExWUVBDZk00YWUzZy1iLXJpUUJUVF9QMElMZUNRLTVRTkVvel81eGZNbFdVWmg5VTY0Z0RfUXBwSk1SUnUtZGltdGlGYWJi?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:52:59.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "9876c919789cfa0b",
-          "title": "Google vs. Microsoft: How a $10,000 AI-era bet played out over 3 years",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYllFRzU5WDNmZUhfVmRRcUJ5a0RmVDZmdjd6M2pXUW01YlpwMTFoWVhxR1k2YVVob3RiQ3RXUzZYZHRnazlKTkw1ZWFxYmhkU1BUNVRHRlZvNURFVURkZFJPY2QtSGxNeEFlQkFwRll4bWcxaGNuVnlVVldIZVF3QzN5dkFrd1N2ZkhYZjZLYmJ3QU54RUdIZmZ5aWlwSlpBdkdmejNKUDRPdG9FLUtfZDhlUzQyVi1QRlhXVkx4Y0ZZSW5xNXVqUF94UV8?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:36:48.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "0fc487be88680f92",
-          "title": "Jefferies has named Google the leader in the AI model race. What is known about its new Gemini Neon?",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY2RQdTdpWkg2SXQ2TTBBNVRuTGVJQUh5SnNJSkwxNjFxZjM1MTRhRktQeWZUMjB5T0UzNEE5MmZ4UGlrbnZVX0pLTWltaGN2TEtaVUdMaWJLb1FQbTQ5SnNmUzVqVHFiN1pRakttRGhWTUE4VnJ2Z3BrZTI3UkhGNW0tWEZoQXk4X2VtY2VSck1wSS1uNlRPU3hqMXJnMXRZRGdGRC12TW1wYy1zWWVqcUJ3Z3RSQ09zU0VZYUh0TFhVbWN5NFVBWF9R?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:29:53.000Z",
-          "score": 3,
-          "positive": [
-            "leader"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "6d0e586377c64c48",
           "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5",
           "source": "wires-ai",
           "published_at": "2026-11-30T23:51:41.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "68f4e8d9a98f2a3c",
+          "title": "Sources: Blackstone and Alphabet's neocloud Crux AI, which buys chips to lease compute, has approached banks about boosting an existing $22B loan to up to $29B (Bloomberg)",
+          "url": "https://techmeme.com/261130/p44",
+          "source": "techmeme",
+          "published_at": "2026-11-30T20:55:08.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1478,98 +1512,100 @@
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 90,
-      "index": -3.9,
-      "mean_headline": -0.5,
+      "headlines": 89,
+      "index": -3.2,
+      "mean_headline": -0.4,
       "sample": [
         {
-          "id": "92a602cb07bdab86",
-          "title": "Anthropic says AI could crack encryption protecting the internet",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX0RHVDZIS01LaTJETkJBckJuT0dWeG1jSWxaakY3Z3NPdWg5clRQTmc0dXRJREI3ZFFNNHQxbi11b0otSmYyNnl2Uk1uUzlEZXF3ek5ieDNPVVVhSmE1NjZ3bkR0dl9JVDBGWTRfb1E5V2JjSGtXaHo3WkRtNEJ6SEtHeG05ay0xNTJhdVM3MGRhaTM1ZDlfeUhGUmxwRFVjNmZ6VEhHYlZCcWNqUnJhbg?oc=5",
+          "id": "6128386e1616ea4d",
+          "title": "Anthropic says AI found a theoretical way to solve math behind post-quantum encryption",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Pam1aM1Y2VXpWMFIzcVBxdTJiYXdFUVlCTjNlMHBBNVlhc1g0R0hUU0Fndm8tOGpmYUpHcXk0X2dtUlRHMl95ek95MTNOR3NZcUE?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-01T03:01:45.000Z",
+          "published_at": "2026-12-01T04:01:04.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "343fef4bfcdd33d1",
-          "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2RrbS1BdkVqQnA4RjNvdVRNdnRkalBOVkNnSzZGQ3QtMEotOENvOXJDajVEVFlfLUM0SlROaUppTDJVYWRCU0dYTnFmY1ZjaUJ0b3RTejhETXdMMHBCQlZCa05BSjFjVkFlWVBwYmFIZ2lRM0ZxNnpaUU5ndVRjNGhodVdkZExDemg0V213bWJVZDZwMmFfWFdNNVFyaDFabUZMVmJYNTZTeFNHYXl3ZnhaTEtSM0xDZ01odVpkNVY?oc=5",
+          "id": "920494a83e67e434",
+          "title": "Anthropic’s AI finds theoretical ways to attack data-protecting encryption",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96QVJ5bkNsQ0JvUnVoTEo3ODRRVy1kVUpLd1VYOUVWRC03aUVPMXp2MHJ2LXQwaXVFYVllSEk0X2JmMTBLTWVTTXk0QzAyczRsamZqbzJaNXNkTXZYYW9DVXpkM2NxYTFiNFI5enE0bmxsblRPWnlMMlN2OA?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-01T03:00:00.000Z",
+          "published_at": "2026-12-01T04:01:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "12296313cf0f863c",
-          "title": "SpaceX vs. Anthropic: Which Is the Better Recent IPO to Buy?",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVHlkUFJHeGdfVnBtV0xreEtmYjFNQ3JxOHV1ZlktSmU0eFJFbzlXQ0hSN0NKU3lpUWIwOHFmT2JUT255UnVEcmNMeDlkZ0xPTVFlUXRFWkFsLVlBbnZqa2hYbDhaZXdNUUhid3dTUnFuQ2VkSFNnR1hpMVBtMmlVT0xFZlpJOHJJamkyS3IzdWZmbXlDbXI0enRveGtQYVRXLUE?oc=5",
+          "id": "df53c4a5cc7130b0",
+          "title": "Anthropic will wait 14 days before using new AI models to help build successors, CEO says",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fQ25PdVhLM3FoQWgxeTNVbzl3STZfT3lsT3BXQlc0R2RBQ2I3VlJlejlFNVZYMnVrVnByUUFVZS1vdFlBM3RtVXhPaGJVUndQaXc?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-01T02:47:00.000Z",
+          "published_at": "2026-12-01T04:00:13.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "5a09441fec4565be",
-          "title": "Anthropic (ANT) Is Making a Triumphant Return to the $100 Level",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTkg3R1RSOTdPbW5OVF9UdmxraGtvSWUtQjVaM0dBUmpXR2xBZjFpZ3J4dEowUFlDdk9tT2p0YTZXVDJ3MU9wdXEzcUlGeGREZ2NTa0NFUTR6ZUFBVk5Vd0llN0xwcEh3Q1E5aFViVXgxNTVkWGJ0QWZBdHJwU01VNENSLWd3ck1qeUw2SnhRTGg?oc=5",
+          "id": "26f795944a89d57d",
+          "title": "Anthropic Papers Dispel Apocalyptic Cryptography Rumors",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX29sMFNwNU10YnBiVlhjYVhVLUdxeEFrY0xtdjdOUmcyZWdUNVZpLWtRRXBUVEZ6M29yS1VjLU5PVjRHRm5RMldYQU5WalR1dDZZNW1BNnlxeThkUHVnczQ0a0owMVJVSEt0MzRRVUhwTDNmNjhHMXMwS2hOSTAtREd4ZW9NOE5QeXpjRzF5cVRNQzRtSFk0bVVDVzVYM3dlaE9EVlItN2w1UQ?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-01T02:45:00.000Z",
+          "published_at": "2026-12-01T03:54:35.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "af6dbdeae64c5f72",
-          "title": "Anthropic's AI Finds Weakness in Post-Quantum Cryptography, but Says Current Security Unaffected",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mUXZoSWdUTVVDcUlIV2pmeGlNd2k0Vkp3NWwydElvTDVrejFvNDR5LXVMQkN1LWsxQVlSOFI2RG1CNm5MSndkX0p4VHcydTV3MVAyNE81ZV9RbXJKNnVYWFlyTEpMT3VONGpaa2ZyNUZTaDcyOFE?oc=5",
+          "id": "9e0f1032f52d1c76",
+          "title": "Anthropic Set to Reveal AI-Found Flaw in Quantum-Resistant Encryption",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQU9GckU4QnZPT3dCY3JHMnNUc2ctRjhpTjNVT2kweHRCQ3FlcVRQYVg4bk9NdS15dGthZGJoNFNWUmU4a0dJd1R4SkxSTUtNc3hBMEdhYlVNblMwelBfQThxS2tQM3Q1NjljckVzb0RabDIxSjZURDU0cGh6dzVDYVhXQW5lal9sMWt5d0JGMHNpRU1Dd1E?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-01T02:42:41.000Z",
+          "published_at": "2026-12-01T03:49:19.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "c235af5153077a33",
-          "title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption By Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRVJFaFpZUkc2T1BxZm0xaGNaMXRqQmNuNnFIcjN3Z2diRWJWN2poWHljMkdXWWFoWDJ6ZDA3X0t2cmRWam90XzFUWkVnVlFzZ2hnTGNLLUQ5YzRYSW1MUkV2dXZCQVR4d003blc0OVY3OGNXVHQ1ckIxRUZtTEJYc3k0QldGZWpESlh5OGI3YWl3X3ZYOER6dFR4d2xoNm9LUm04N1I4LUVkdEE3bVZJcDN2S080amRsSHBrcFc3RmpwbWU0SFVZSEExeHhObHFzbDgtQnBJaVdzRHd4Umg2b01qMDZkenc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T02:37:30.000Z",
-          "score": 3,
-          "positive": [
-            "raises"
+          "id": "4fa6e1d34291baa6",
+          "title": "Anthropic Delays AI Model, Renews Calls for Safeguards",
+          "url": "https://bloomberg.com/news/videos/2026-12-01/anthropic-delays-ai-model-renews-calls-for-safeguards-video",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-01T03:42:33.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "delays"
           ],
-          "negative": [],
           "clickbait": []
         },
         {
-          "id": "58ccdcc0347c60e7",
-          "title": "Did Anthropic Just Find A Way to Break the Internet’s Encryption? Cryptographers Reveal What AI’s Latest",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN19hb3VOZmJRNE9vTE1EQkV2ZGRHZkdZNGhMZnk2eFZpY2ZvWW8yODhScWdPdEQxY0htOXJBT1o4cGxMclQ2VlRzdFdxZ3drYUhOUEJuYk93d0JPNjZwUmRZQ3VyMkZyRlNtUnN6SGNEbVE5bTFCZ2xzU3dQT0Vmb2N2WkZ1NUpBaEFCRDc4WDcwczViQ21sc2F3?oc=5",
+          "id": "5ebc2d30267813f7",
+          "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2RzZHYyUTJpcnY5VHhDcEFFQXgwN2dSTG1kWkk4dUJmRUVBRVF6LXgtRWRFUDFkOWNYbVZ4bDJldlFRbjFlSno0cUtwN2dpdVF2XzJNZVM4U0NBS01xeGtnZURMb1g3VU9kSzJ5V0dob3k1Zkd6eDZIblZiZXp1dG5HS0Y3dFVQSUNKbk9uOExoQmVuQ1Y5cXZfS0RlMks1c1hNUjltdzZ2NDZBRmhxVllfNHNZSFloMUM4?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-01T02:20:19.000Z",
+          "published_at": "2026-12-01T03:34:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "34875120291cca22",
-          "title": "On ChatGPT's 4th birthday, OpenAI joins Anthropic in calling for AI limits",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCU3RCdXVjX204QS00bnFJVlFVdFRwR28xZE9uYmJiMWtLSzFLWG92R1ZScFdkcFduSzRnVzZvaHNEZ09EdHRJdUd4b0laSy1uS2dvNmxoTUQ4SWdpM0dKOGdBODZlYjBjcl9lUGV2ZTV6Skp1TjVKbXB0SGpjdw?oc=5",
+          "id": "857663f933ea5b62",
+          "title": "Anthropic and OpenAI Executives Call for AI Regulation as Model Delays Continue",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYXl0ZENhZnFhb1VGa3N4LVZVeC1pRlZDOHB5MGxQSVRub2s4M3Vxdk0zRzhtNm83bmxzckJMQlgyNEVOZTZLbkVVWnJPc1hpVXVodF9nNy1jeDFzZ2doY1ZjdWxxUVJJNDFQOWpxSE9IUUJ4cG1xamJjeThOSGtsT2FmdmZaQ1duOE5CWngtSEN2bkZUTUFSTWpObHBUNU1qUFZCSVJ2TUdTLTVWTmRpd09MSQ?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-01T02:17:56.000Z",
-          "score": 0,
+          "published_at": "2026-12-01T03:27:11.000Z",
+          "score": -4,
           "positive": [],
-          "negative": [],
+          "negative": [
+            "delays"
+          ],
           "clickbait": []
         }
       ]
@@ -1577,10 +1613,45 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 24,
-      "index": -5.7,
-      "mean_headline": -0.7,
+      "headlines": 27,
+      "index": -5,
+      "mean_headline": -0.6,
       "sample": [
+        {
+          "id": "f1512872ab6678ca",
+          "title": "OpenAI, Elon Musk's Wild Plan to Set Artificial Intelligence Free",
+          "url": "https://wired.com/2016/04/openai-elon-musk-sam-altman-plan-to-set-artificial-intelligence-free",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-01T03:32:12.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "857663f933ea5b62",
+          "title": "Anthropic and OpenAI Executives Call for AI Regulation as Model Delays Continue",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYXl0ZENhZnFhb1VGa3N4LVZVeC1pRlZDOHB5MGxQSVRub2s4M3Vxdk0zRzhtNm83bmxzckJMQlgyNEVOZTZLbkVVWnJPc1hpVXVodF9nNy1jeDFzZ2doY1ZjdWxxUVJJNDFQOWpxSE9IUUJ4cG1xamJjeThOSGtsT2FmdmZaQ1duOE5CWngtSEN2bkZUTUFSTWpObHBUNU1qUFZCSVJ2TUdTLTVWTmRpd09MSQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:27:11.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "delays"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "a6ba5df2c0b45b51",
+          "title": "3 AI Hardware Stocks Retail Investors Are Watching After The Apple OpenAI Legal Fight",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KRElRdzdZM1JWMUhrM2xST0ZqaGFTdzRvSkZHaUVFV3Fid1BEbkUzUlJWSVhJM0dzaTlmQXNjV3hHSHluQ2VPWmFGQ2ZDeDhPT09PYlRDbnU?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-01T03:23:05.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "e51be1d290745c0b",
           "title": "\"I love people more\": OpenAI CEO Sam Altman calls for limits on superintelligence",
@@ -1633,45 +1704,6 @@
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOWhOOEJJeTdmWjJKdTFtYjI0NWxRcGtDQ2ItRXRiYnRybGdiX18yTDFpcGlJR0R4Z1M2VXdCU05rOXJDNkJycnlZR3ZBb1c1OXoxV241X1hMUlN6ZmQtSG1Rd3NrczFTdVM3UjNFemhVYjBaM3l0TjdQUm45X1hVdmQ1ZkRLcEpHdms2MThSaV9mTDVtR3ozd3RUM1pvblNoMEowQmV2TXMxMGxoVW5CaGtpck8tUEdn?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-01T01:41:54.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "896e48701e86d078",
-          "title": "Anthropic delays AI model release; OpenAI warns of risk of losing control of superintelligence",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVHhOSzYxQUFfTmFQUlB2VDJ0ZDZQZHBjMHlaZzZObVNwU0V4V1hBN1F5OEN1amlUbnBXcndaRDlDTTlhR0g2R01OWlprT1FGYnZ3U1RwVDlpZkNTUkN4TjQ0NTVselZjeFdUUG5Xb3laZDNKTlZ2TEJSdG1wVDRDLW4wcnlqbzJQLUF6Zmhac3lyY1hya1RHbnlJUk5pNHhNX25lOEpOV0ljSV9CeVJYa01JNm1JOXBJXzBDdWFPSGRnTkV6NDdRYjgyRE9TV0l4Y1NSaV9SQ1Nwa2FLSVE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:39:35.000Z",
-          "score": -12,
-          "positive": [],
-          "negative": [
-            "delays",
-            "risk",
-            "warns"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "19ca127c377947d4",
-          "title": "Internal message: OpenAI's Mark Chen told researchers to stop using its AI on math that might break cryptography, as a breakthrough could \"melt the internet\" (The Information)",
-          "url": "https://techmeme.com/261130/p52",
-          "source": "techmeme",
-          "published_at": "2026-12-01T00:30:09.000Z",
-          "score": 3,
-          "positive": [
-            "breakthrough"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ba7216f6746da664",
-          "title": "OpenAI’s dots are everything Siri AI should (and could) be",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb1NFLXBaWkRfc1dHNVdBZVZrSmFtMnhpQXdZQUJKRDdfX1RPUVJua1ExWmhpam5wTmkzU0dBcHlZSlo2ZzFKYkExd2J2M0k1YU5GU04tMW1sVkpyMDV1NUxrbUpCR2dYd3h4c2pCcDl0dXhTdHF5ZVQ3TjVIQ0RSM3kxQThJYVJOMHcyZVBWTm0?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-01T00:18:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
