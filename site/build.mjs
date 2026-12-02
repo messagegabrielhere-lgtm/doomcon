@@ -8,6 +8,7 @@
 // which belongs to the collector.
 
 import { stampAll, stampFiles } from './sitebar.mjs';
+import { stubOrphanItems } from './itemStub.mjs';
 import { flattenRooms } from './siteheader.mjs';
 import { readFile, writeFile, mkdir, readdir, copyFile, rm, stat } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
@@ -2669,6 +2670,12 @@ async function main() {
     console.log(`[build] room share cards: ${n} pages repointed`);
   }
 
+  if (itemPage.hasItems(ctx)) {
+    const keep = new Set(['index.html', ...itemArchiveHubNames(ctx)]);
+    for (const it of [...ctx.news.items, ...(ctx.itemArchive || [])]) if (it && it.id) keep.add(`${itemPage.slugFor(it)}.html`);
+    const stubbed = await stubOrphanItems(args.out, keep);
+    if (stubbed) console.log(`[build] orphan item pages: ${stubbed} rewritten as stubs (Pages 10 GB limit)`);
+  }
   await healOrphanItemLinks(args.out, written);
   await selfCheck(args.out, state, ctx);
   // Last: the refresh bar and disclosure on every page, dated by the data.

@@ -331,7 +331,8 @@ export const disclosureHtml = () => `\n<aside class="site-disclosure" ${MARK} ro
 
 // Add the bar and, unless the page carries its own, the disclosure.
 export function stamp(html, asOf, rel = '') {
-  if (html.includes(MARK) || !/<\/body>/i.test(html)) return html;
+  // data-siren-stub: archived-story stubs (site/itemStub.mjs) stay ~1.5 KB.
+  if (html.includes(MARK) || html.includes('data-siren-stub') || !/<\/body>/i.test(html)) return html;
   const own = html.includes('class="legal-note"');
   // Monetisation, all off until site/monetize.mjs has an ID: one async ad on
   // long reading pages, and the sponsor's line on every page.
