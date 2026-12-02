@@ -974,7 +974,11 @@ function seriesBuilder(history) {
 function cardResolver(dataDir, outDir) {
   return (id) => {
     if (!id) return null;
-    for (const rel of [`cards/${id}.png`, 'cards/current.png']) {
+    // cards/state.png (site/cardpng.mjs) is the live reading card, redrawn
+    // every reading, and a PNG X and crawlers display. Before it, the homepage,
+    // /news, /flock and /map fell through to cards/current.svg, which X shows
+    // as a bare link (2026-12-02).
+    for (const rel of [`cards/${id}.png`, 'cards/current.png', 'cards/state.png']) {
       if (existsSync(path.join(outDir, rel)) || existsSync(path.join(dataDir, rel))) return `/${rel}`;
     }
     for (const rel of [`cards/${id}.svg`, 'cards/current.svg']) {
