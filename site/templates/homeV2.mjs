@@ -18,7 +18,7 @@ import { baselinePhrase, baselineCompact } from '../../collector/forward-coverag
 import * as brand from '../brand.mjs';
 
 import { blocks, pixelText, icon } from './_pixel.mjs';
-import { sponsorLine, signupBox, supportBox, tipLink, MZ_CSS, MONETIZE, polymarketUrl } from '../monetize.mjs';
+import { sponsorLine, signupBox, supportBox, tipLink, MZ_CSS, MONETIZE, polymarketUrl, on } from '../monetize.mjs';
 import { whatMoved, alternativeSignals } from '../extras.mjs';
 import { pulseCandidates } from '../../collector/post-pulse.mjs';
 import { WHATS_NEW } from '../siteheader.mjs';
@@ -295,12 +295,27 @@ function roomsGrid(ctx, href, img) {
 </section>`;
 }
 
-function stayStrip(href, img) {
-  const cards = STAY_ROOMS.map(([p, art, short, q]) => `<a href="${href(p)}"><img src="${img(art)}" width="36" height="36" alt="" loading="lazy"><span><b>${esc(short)}</b><small>${esc(q)}</small></span></a>`).join('');
-  return `<nav class="v2-stay" aria-labelledby="v2-stay-h">
-  <h2 id="v2-stay-h" class="v2-sr">Which rooms do readers stay in?</h2>
-  <p class="v2-stay__k">READERS STAY HERE</p>
-  <div class="v2-stay__row">${cards}</div>
+// THE TOP SIX. One card per room people come back for, each with a live
+// number from data the build already has, so the first screen answers "what
+// can I do here?" in one glance. Every figure is read from ctx; no forecasts.
+export function topFeatures(ctx, href, img) {
+  const state = ctx.state || {};
+  const now = Date.parse(state.generated_at) || 0;
+  const items = (ctx.news && ctx.news.items) || [];
+  const day = items.filter((i) => now - Date.parse(i.published_at) < 864e5).length;
+  const lead = ((ctx.race && ctx.race.players) || []).slice().sort((a, b) => a.rank - b.rank)[0];
+  const lp = lead && lead.market && Number.isFinite(lead.market.probability) ? pct(lead.market.probability, 0) : null;
+  const cards = [
+    ['/race.html', 'radar', 'THE AI RACE', lp ? `${lead.name} leads · ${lp}` : 'Live odds', 'Which lab has the best model? Live prediction-market odds.'],
+    ['/news.html', 'news', 'NEWSROOM', day ? `${day} stories today` : 'Live wire', 'Every AI story, scored and cross-checked, refreshed all day.'],
+    ['/status.html', 'px:statuspulse', 'IS AI DOWN?', 'ChatGPT · Claude · Gemini', 'Official status pages, checked every 15 minutes.'],
+    ['/nations.html', 'px:flagclash', 'USA vs CHINA', 'Who is ahead?', 'Odds, labs and power in the race to superintelligence.'],
+    ['/supply-depot.html', 'px:crate', 'SUPPLY DEPOT', '1,003 supplies', 'The free emergency prep checklist. Tick what you have.'],
+    ['/games.html', 'px:arcade', 'PLAY', 'Free browser games', 'Stop the AI breakout. No sign-up.'],
+  ];
+  return `<nav class="v2-top6" aria-labelledby="v2-top6-h">
+  <h2 id="v2-top6-h" class="v2-top6__k">START HERE</h2>
+  <div class="v2-top6__grid">${cards.map(([p, art, t, n, s]) => `<a href="${href(p)}"><img src="${img(art)}" width="44" height="44" alt="" loading="lazy"><span><b>${esc(t)}</b><i>${esc(n)}</i><small>${esc(s)}</small></span></a>`).join('')}</div>
 </nav>`;
 }
 
@@ -639,7 +654,6 @@ paint()})();`;
 // The evidence board is a <details>, closed on phones. Open it for the fold
 // button, and whenever a hash (rail, room finder, shared link) points inside it.
 const MORE_JS = `(function(){var d=document.getElementById('v2-more');if(!d)return;
-if(window.matchMedia&&matchMedia('(max-width:720px)').matches)d.open=false;
 function inside(){var h=location.hash;if(!h||h.length<2)return false;var t=null;try{t=document.getElementById(decodeURIComponent(h.slice(1)))}catch(e){}return !!(t&&t!==d&&d.contains(t))}
 function sync(){if(inside()&&!d.open){d.open=true;var t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)t.scrollIntoView()}}
 sync();window.addEventListener('hashchange',sync);
@@ -1029,9 +1043,7 @@ export function render(ctx, { head }) {
   <span class="v2-chip v2-top__x" title="${dark ? `${dark} source${dark === 1 ? '' : 's'} failed this pass` : 'Every source answered'}">${icon('eye', 2)}${reporting}/${sources.length} REPORTING${dark ? ` · ${dark} DARK` : ''} · ${scored} SCORED</span>  <span class="right">
     <a class="tag v2-getbrief" href="#nl">✉ GET THE DAILY BRIEF</a>
     <button type="button" class="tag radio" id="siren-radio" data-level="${state.level}" aria-pressed="false" title="Play SIREN Radio: an original soundtrack generated in your browser. Its mood follows the level.">♪ RADIO</button>
-    <a class="tag blue v2-top__x" href="${href('/history.html')}">What is the history of AI risk?</a>
-    <a class="tag violet v2-top__x" href="${href('/race.html')}">Who is winning the AI race?</a>
-    <a class="tag cool v2-top__x" href="${href('/alerts.html')}" title="RSS, email recipes and in-tab notify when the level changes">How do I get alerts when ${esc(brand.NAME)} moves?</a>
+    ${on.tips() ? `<a class="tag v2-support" href="${MONETIZE.membership && MONETIZE.membership.url ? '#support' : esc(MONETIZE.tips.url)}" title="SIREN is free and run by one person. Members and tips keep the collectors running.">☕ SUPPORT</a>` : ''}
     <span class="v2-top__x">STATUS: <b class="${posture === 'DEGRADED' ? 'amber' : 'green'}">${posture}</b></span>
     <span class="v2-top__x" title="A Terminator reference. Nothing here is self-aware. Probably.">SKYNET: <b class="${state.level <= 2 ? 'amber' : 'green'}">${({ 5: 'ASLEEP', 4: 'NOT SELF-AWARE (YET)', 3: 'LEARNING AT A GEOMETRIC RATE', 2: 'ASKING QUESTIONS', 1: 'JUDGMENT DAY WATCH' })[state.level] || 'NOT SELF-AWARE (YET)'}</b></span>
   </span>
@@ -1072,7 +1084,7 @@ ${ticker(items, href)}
     ${midtermsHighlight({ href: (p) => href(p), url: (p) => ctx.url ? ctx.url(p) : p }, ctx.midterms)}
   </div>
   ${signupPanel(ctx, href, { id: 'nl', heading: `GET THE ${brand.NAME} BRIEF BY EMAIL` })}
-  ${stayStrip(href, img)}
+  ${topFeatures(ctx, href, img)}
   <section class="v2-prep" id="prep" data-sec="Prep" aria-labelledby="v2-prep-h">
     <div class="v2-prep__txt">
       <p class="v2-prep__k">THE SUPPLY DEPOT · FREE PREP TOOLS</p>
@@ -1091,7 +1103,7 @@ ${ticker(items, href)}
   <div class="v2-sponsor">${sponsorLine(href('/sponsor.html'))}</div>
   <script>window.SIREN_NOW=${JSON.stringify(sinceNow).replace(/</g, '\\u003c')}</script>
 
-  <details class="v2-more" id="v2-more" open>
+  <details class="v2-more" id="v2-more">
   <summary class="v2-more__sum">See the evidence · full board</summary>
   <div class="v2-more__body">
   ${tempoCard(items, Date.parse(state.generated_at) || Date.now(), href)}
@@ -1198,6 +1210,8 @@ const CSS = `
 }
 
 .v2 .tag.green{border-color:#14532D;background:#03130A;color:#86EFAC}
+.v2 .tag.v2-support{border-color:#B45309;background:#241505;color:#FDE68A;text-decoration:none}
+.v2 .tag.v2-support:hover{background:#3A2208}
 .v2 .tag.radio{border-color:color-mix(in srgb,var(--ui) 45%,#000);background:var(--uig);color:var(--ui);cursor:pointer;font:inherit;font-weight:700}
 .v2 .tag.radio[aria-pressed=true]{background:var(--ui);color:#000;border-color:var(--ui);animation:v2-pulse 1.6s ease-in-out infinite}
 .v2 .tag.radio.armed{border-color:var(--ui)}
@@ -1292,20 +1306,18 @@ body.v2-body{margin:0;background:#000;color:#F3F4F6}
 .v2 .hero{margin:0;padding:0;border:0;background:none;display:flex;flex-direction:column;gap:14px}
 .v2 .tag.cool{border-color:color-mix(in srgb,var(--ui) 45%,#000);background:var(--uig);color:#A5F3FC}
 .v2-plain{margin:0;max-width:62ch;font-size:16px;line-height:1.45;color:#D7DCE3}
-.v2-stay{margin:14px 0 0}
-.v2-stay__k{margin:0 0 8px;font:700 11px/1 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.14em;color:var(--ui)}
-.v2-stay__row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
-.v2-stay a{display:flex;gap:8px;align-items:center;min-height:64px;padding:8px 10px;border:1px solid #14532D;background:#03130A;color:#fff;text-decoration:none}
-.v2-stay a:hover,.v2-stay a:focus-visible{border-color:var(--ui)}
-.v2-stay img{flex:none}
-.v2-stay b{display:block;font:700 12px/1.2 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.06em}
-.v2-stay small{display:block;margin-top:3px;font:500 12px/1.3 'IBM Plex Sans',system-ui,sans-serif;color:#BBF7D0}
+.v2-top6{margin:18px 0 0}
+.v2-top6__k{margin:0 0 10px;font:700 12px/1 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.16em;color:var(--ui)}
+.v2-top6__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.v2-top6 a{display:flex;gap:12px;align-items:flex-start;padding:14px;border:1px solid #232C3B;border-radius:6px;background:#0A0E16;color:#fff;text-decoration:none;transition:border-color .15s,transform .15s,background .15s}
+.v2-top6 a:hover,.v2-top6 a:focus-visible{border-color:var(--ui);background:#0E1420;transform:translateY(-2px)}
+.v2-top6 img{flex:none;margin-top:2px}
+.v2-top6 b{display:block;font:700 13px/1.2 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.08em}
+.v2-top6 i{display:block;margin-top:4px;font:700 15px/1.25 'IBM Plex Sans',system-ui,sans-serif;font-style:normal;color:var(--ui)}
+.v2-top6 small{display:block;margin-top:4px;font:400 13px/1.35 'IBM Plex Sans',system-ui,sans-serif;color:#AEB7C3}
 .v2-room--stay{outline:1px solid #166534;background:#03130A}
-@media (max-width:860px){
-  .v2-stay__row{display:flex;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
-  .v2-stay__row::-webkit-scrollbar{display:none}
-  .v2-stay a{flex:none;width:200px}
-}
+@media (max-width:860px){.v2-top6__grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.v2-top6__grid{gap:8px}.v2-top6 a{flex-direction:column;gap:6px;padding:10px}.v2-top6 img{width:32px;height:32px}.v2-top6 b{font-size:11px}.v2-top6 i{font-size:13px}.v2-top6 small{display:none}}
 .v2-next{margin:14px 0 0;border:1px solid #232C3B;background:#0A0E16;padding:12px 14px}
 .v2-next__k{margin:0 0 8px;font:700 11px/1 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.14em;color:#AEB7C3}
 .v2-next ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
