@@ -42,7 +42,9 @@ export const MONETIZE = {
   ads: { provider: null, publisher: null, serve: null, placement: null },
 
   // One sponsor at a time. Shown on every page and on the homepage strip.
-  sponsor: { name: null, url: null, line: null, until: null },
+  // `audience` is the reach line the homepage pitch quotes while the slot is
+  // open; keep it to a number you can show a buyer (GoatCounter / GA4).
+  sponsor: { name: null, url: null, line: null, until: null, audience: '30,000+ visitors' },
 
   // Polymarket links on the markets strip. `ref` is your referral query string
   // from polymarket.com (Profile → Referrals), e.g. 'via=yourname'. null = plain
@@ -83,10 +85,14 @@ const SITE_NAME = 'SIREN';
 const esc = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 /** "Supported by X" — or, with no sponsor, a quiet house line that sells the slot. */
-export function sponsorLine(sponsorHref, { house = true } = {}) {
+export function sponsorLine(sponsorHref, { house = true, pitch = false } = {}) {
   const s = MONETIZE.sponsor;
   if (on.sponsor()) {
     return `<span class="mz-sp">Supported by <a href="${esc(s.url)}" rel="sponsored noopener">${esc(s.name)}</a>${s.line ? ` · ${esc(s.line)}` : ''} <a class="mz-what" href="${esc(sponsorHref)}">(sponsor)</a></span>`;
+  }
+  if (house && pitch) {
+    const aud = s.audience ? ` Reach ${esc(s.audience)} who follow AI closely.` : '';
+    return `<a class="mz-spon" href="${esc(sponsorHref)}"><b>YOUR BRAND HERE</b><span>One sponsor at a time, on every page.${aud} Sponsors never touch the number.</span><i>SPONSOR SIREN →</i></a>`;
   }
   return house ? `<span class="mz-sp">This spot is open: <a href="${esc(sponsorHref)}">sponsor SIREN</a></span>` : '';
 }
@@ -239,6 +245,7 @@ export const AD_PAGES = new Set([
 
 /** Shared CSS for the bits above; self-contained so any page can carry it. */
 export const MZ_CSS = `<style>
+.mz-spon{display:flex;text-align:left;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:12px 14px;border:1px dashed #4ADE80;border-radius:6px;background:#07130C;color:#D7DCE3;text-decoration:none;font:400 14px/1.4 "IBM Plex Sans",system-ui,sans-serif}.mz-spon b{font:700 12px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.14em;color:#4ADE80}.mz-spon span{flex:1 1 280px}.mz-spon i{font:700 12px/1 "IBM Plex Mono",ui-monospace,monospace;font-style:normal;letter-spacing:.08em;color:#4ADE80}.mz-spon:hover{border-style:solid}
 .mz-sp{font:500 12px/1.5 "IBM Plex Mono",ui-monospace,monospace;color:#AEB7C3}.mz-sp a{color:#4ADE80}.mz-sp .mz-what{color:#6B7686;text-decoration:none}
 .mz-nl{display:grid;gap:8px;max-width:520px}.mz-nl label{font:600 12px/1 "IBM Plex Mono",monospace;letter-spacing:.14em;color:#4ADE80;text-transform:uppercase}
 .mz-nl div{display:flex;gap:8px;flex-wrap:wrap}.mz-nl input{flex:1 1 220px;padding:11px 12px;background:#000;color:#fff;border:1px solid #232C3B;border-radius:4px;font:400 15px/1 "IBM Plex Sans",sans-serif}

@@ -57,8 +57,8 @@ describe('home: phone fold', () => {
     assert.match(html, /"pillars":\{"capability":62,"compute":71,"attention":55,"governance":40,"markets":null\}/);
   });
 
-  it('opens the evidence board for in-board hashes', () => {
-    assert.match(html, /<details class="v2-more" id="v2-more" open>/);
+  it('keeps the evidence board folded, and opens it for in-board hashes', () => {
+    assert.match(html, /<details class="v2-more" id="v2-more">/);
     assert.match(html, /d\.contains\(t\)/);
   });
 
