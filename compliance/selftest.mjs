@@ -65,8 +65,13 @@ const CASES = {
     bad: [
       F('a.mjs', "const k = 'sk-ant-api03-ABCDEFGHIJKLMNOPQRSTUVWX'"),
       F('b.mjs', "const t = 'npm_ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789abcd'"),
+      F('c.mjs', "fetch(u, { headers: { Authorization: 'Bearer sk-proj-ABCDEFGHIJKLMNOPQRSTUVWXYZ012345' } })"),
     ],
-    good: [F('a.mjs', 'const k = process.env.ANTHROPIC_API_KEY')],
+    good: [
+      F('a.mjs', 'const k = process.env.ANTHROPIC_API_KEY'),
+      // "sk-" inside "risk-" in a news URL slug is not a key (2026-12-02).
+      F('item.html', '<a href="https://apnews.com/article/chatgpt-openai-hugging-face-ai-risk-1dd7b0c4e5f6a7b8c9d0e1f2a3b4c5d6">AP</a>'),
+    ],
   },
   'owner-pii': {
     bad: [F('a.md', 'contact jane.private@example.org')],

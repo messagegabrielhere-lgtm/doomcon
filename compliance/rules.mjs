@@ -262,7 +262,11 @@ export const RULES = [
     fix: 'Revoke and rotate the key now, then move it to a GitHub Actions secret. Removing it from the file does not remove it from git history.',
     check: ({ files }) =>
       files.filter((f) => !/\.example$|example\./i.test(f.path)).flatMap((f) =>
-        hits(f.text, /(sk-ant-[A-Za-z0-9_-]{20,}|sk-(proj-)?[A-Za-z0-9]{32,}|xai-[A-Za-z0-9_]{20,}|npm_[A-Za-z0-9]{36,}|hf_[A-Za-z0-9]{20,}|sk_live_[A-Za-z0-9]{20,}|rk_live_[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{50,}|gh[ousr]_[A-Za-z0-9]{36}|xox[baprs]-[A-Za-z0-9-]{10,}|hooks\.slack\.com\/services\/T[A-Z0-9]+\/B[A-Z0-9]+\/[A-Za-z0-9]+|AIza[0-9A-Za-z_-]{35}|-----BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY-----)/)
+        // The lookbehind keeps a key prefix from matching mid-word: an AP News
+        // URL slug "...ai-risk-1dd7b0..." read as an "sk-" key and failed every
+        // full pass from 2026-11-18 to 2026-12-02. Real keys start a token
+        // (after a quote, =, :, space or slash).
+        hits(f.text, /(?<![A-Za-z0-9_-])(sk-ant-[A-Za-z0-9_-]{20,}|sk-(proj-)?[A-Za-z0-9]{32,}|xai-[A-Za-z0-9_]{20,}|npm_[A-Za-z0-9]{36,}|hf_[A-Za-z0-9]{20,}|sk_live_[A-Za-z0-9]{20,}|rk_live_[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{50,}|gh[ousr]_[A-Za-z0-9]{36}|xox[baprs]-[A-Za-z0-9-]{10,}|hooks\.slack\.com\/services\/T[A-Z0-9]+\/B[A-Z0-9]+\/[A-Za-z0-9]+|AIza[0-9A-Za-z_-]{35}|-----BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY-----)/)
           .map((h) => ({ file: f.path, line: h.line, detail: `${h.match.slice(0, 8)}… (redacted)` }))),
   },
 
