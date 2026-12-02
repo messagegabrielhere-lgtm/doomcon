@@ -49,8 +49,10 @@ export const MONETIZE = {
   ads: { provider: null, publisher: null, serve: null, placement: null },
 
   // One sponsor at a time. Shown on every page and on the homepage strip.
-  // `rate` is the published price of the slot on /sponsor.html.
-  sponsor: { name: null, url: null, line: null, until: null, rate: '$50 a week' },
+  // `rate` is the published price of the slot on /sponsor.html. `audience` is
+  // the reach line the homepage sponsor card quotes; keep it to a number you
+  // can show a buyer (GoatCounter / GA4).
+  sponsor: { name: null, url: null, line: null, until: null, rate: '$50 a week', audience: '30,000+ visitors' },
 
   // Polymarket links on the markets strip. `ref` is your referral query string
   // from polymarket.com (Profile → Referrals), e.g. 'via=yourname'. null = plain
@@ -187,7 +189,7 @@ export function supportBox({ agentToolsHref, sponsorHref, img }) {
     <div class="v2-prep__cards">
       <a href="${esc(m.url)}" rel="noopener"><img src="${esc(img('px:badge'))}" width="48" height="48" alt="" loading="lazy"><b>${esc(m.name)} · ${esc(m.price)}</b><small>A monthly membership on Ko-fi.</small><ul class="v2-fund__perks">${perks}</ul></a>
       <a href="${esc(agentToolsHref)}"><img src="${esc(img('px:agentcode'))}" width="48" height="48" alt="" loading="lazy"><b>Flight Recorder</b><small>A black box for AI agent runs, sold by ${esc(SITE_NAME)} Labs. Pay by card or USDC.</small></a>
-      <a href="${esc(sponsorHref)}"><img src="${esc(img('px:megaphone'))}" width="48" height="48" alt="" loading="lazy"><b>Sponsor the reading${rate ? ` · ${esc(rate)}` : ''}</b><small>One labelled sponsor at a time. No say over the number.</small></a>
+      <a href="${esc(sponsorHref)}"><img src="${esc(img('px:megaphone'))}" width="48" height="48" alt="" loading="lazy"><b>Sponsor the reading${rate ? ` · ${esc(rate)}` : ''}</b><small>${MONETIZE.sponsor.audience ? `Reach ${esc(MONETIZE.sponsor.audience)}. ` : ''}One labelled sponsor at a time. No say over the number.</small></a>
     </div>
   </section>`;
 }

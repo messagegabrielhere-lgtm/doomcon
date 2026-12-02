@@ -46,8 +46,9 @@ describe('home v2 footer', () => {
     assert.match(html, /href="\/instruments\.html#oven">What instruments sit behind the SIREN reading\? →<\/a>/);
     assert.doesNotMatch(html, /href="\/classic\.html#oven"/);
     assert.doesNotMatch(html, /href="\/instruments\.html#oven">full oven with gates →<\/a>/);
-    assert.match(html, /href="\/history\.html">What is the history of AI risk\?<\/a>/);
-    assert.match(html, /href="\/race\.html">Who is winning the AI race\?<\/a>/);
+    // The top bar no longer repeats room links; the START HERE cards and the
+    // rooms grid carry them.
+    assert.match(html, /<nav class="v2-top6"[\s\S]*?href="\/race\.html"/);
     assert.doesNotMatch(html, /href="\/history\.html">HISTORY<\/a>/);
     assert.doesNotMatch(html, /href="\/race\.html">MARKETS<\/a>/);
     assert.doesNotMatch(html, /href="\/race\.html">THE RACE →<\/a>/);
@@ -87,7 +88,7 @@ describe('home v2 footer', () => {
     assert.match(html, />Copy this reading<\/button>/);
     assert.match(html, /data-copy="SIREN 4, ROUTINE\./);
     assert.match(html, /href="\/news\.html"[^>]*>[\s\S]*?Which AI stories has SIREN scored in this window\?<\/a>/);
-    assert.match(html, /class="tag cool v2-top__x"[^>]*href="\/alerts\.html"[^>]*>How do I get alerts when SIREN moves\?<\/a>/);
+    assert.doesNotMatch(html, /class="tag cool v2-top__x"/); // top bar trimmed to clock, freshness, brief, radio, support
     assert.doesNotMatch(html, /href="\/feed-level\.xml"[^>]*>ALERTS<\/a>/);
     assert.doesNotMatch(html, /href="\/alerts\.html">🔔 ALERTS<\/a>/);
     assert.doesNotMatch(html, /href="\/export\.html">⤓ DATA &amp; EMBED<\/a>/);
@@ -174,15 +175,16 @@ describe('home v2 footer', () => {
     assert.match(html, /Activity count vs AGI timeline and control-loss odds/);
   });
 
-  it('highlights the rooms readers stay in, on the score and the phone bar', () => {
+  it('opens with six START HERE cards, each with a live line, then the phone bar', () => {
     const html = render(ctx, { head: '' });
-    const stay = html.match(/<nav class="v2-stay"[\s\S]*?<\/nav>/);
-    assert.ok(stay, 'expected the stay strip');
-    assert.match(stay[0], /Which rooms do readers stay in\?/);
-    assert.match(stay[0], /READERS STAY HERE/);
-    for (const path of ['/news.html', '/charts.html', '/waffle.html', '/day-after.html', '/dispatch.html']) {
-      assert.match(stay[0], new RegExp(`href="${path.replace('.', '\\.')}"`));
+    const top6 = html.match(/<nav class="v2-top6"[\s\S]*?<\/nav>/);
+    assert.ok(top6, 'expected the START HERE strip');
+    assert.match(top6[0], /START HERE/);
+    for (const path of ['/race.html', '/news.html', '/status.html', '/nations.html', '/supply-depot.html', '/games.html']) {
+      assert.match(top6[0], new RegExp(`href="${path.replace('.', '\\.')}"`));
     }
+    assert.equal((top6[0].match(/<a /g) || []).length, 6);
+    assert.ok(html.indexOf('class="v2-top6"') < html.indexOf('id="v2-more"'));
     const tab = html.match(/<nav class="v2-tab"[\s\S]*?<\/nav>/);
     assert.ok(tab, 'expected the phone bar');
     assert.match(tab[0], /href="\/news\.html"/);
@@ -268,3 +270,14 @@ describe('home v2 footer', () => {
 });
 
 
+
+describe('home v2 support block', () => {
+  it('quotes the audience on the sponsor card and points the top SUPPORT tag at it', async () => {
+    const { supportBox } = await import('../monetize.mjs');
+    const box = supportBox({ agentToolsHref: '/agent-tools.html', sponsorHref: '/sponsor.html', img: (n) => n });
+    assert.match(box, /id="support"/);
+    assert.match(box, /Sponsor the reading · \$50 a week<\/b><small>Reach 30,000\+ visitors\. One labelled sponsor/);
+    const html = render(ctx, { head: '' });
+    assert.match(html, /class="tag v2-support" href="#support"/);
+  });
+});
