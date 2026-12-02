@@ -75,7 +75,7 @@ export function about(ctx) {
     [whoQ,
       'One person, independently. It is not affiliated with any AI lab, government body, or the organisations whose scales it borrows its grammar from. It is free to read, carries no display-ad network, and has no investors.'],
     [payQ,
-      'Hosting is free. Some pages carry Amazon Associate links that are paid links and labelled where they appear. There is room for one named sponsor with no say over the number, and a donate link.'],
+      'Hosting is free. Some pages carry Amazon Associate links that are paid links and labelled where they appear. Readers can join the Bunker Pass, a $5 monthly membership on Ko-fi. SIREN Labs sells Flight Recorder, a tool for AI agents. There is room for one named sponsor with no say over the number, and a donate link. None of these can move the number.'],
     [contactQ,
       'Corrections, data sources and press questions go by email, X, or an issue on the repository. A correction that changes a number is recorded in the open.'],
     [termsQ,
@@ -107,7 +107,7 @@ export function about(ctx) {
   <p>Hosting is free. <a href="${esc(ctx.href('/bunker-kit.html'))}">What free tools belong in a bunker kit?</a> and
     <a href="${esc(ctx.href('/library.html'))}">What AI books argue both sides of the case?</a> carry Amazon links that are paid links: as an Amazon Associate,
     ${esc(brand.NAME)} earns from qualifying purchases. They are labelled where they appear. There is room for one named sponsor via
-    <a href="${esc(ctx.href('/sponsor.html'))}">How do you sponsor ${esc(brand.NAME)} without moving the number?</a> — with no say over the number — and a donate link to ${x}.</p>
+    <a href="${esc(ctx.href('/sponsor.html'))}">How do you sponsor ${esc(brand.NAME)} without moving the number?</a> — with no say over the number — and a donate link to ${x}. Readers can also join the Bunker Pass, a $5 monthly membership on Ko-fi, and ${esc(brand.NAME)} Labs sells Flight Recorder, a tool for AI agents. None of these can move the number.</p>
   <h2>${esc(contactQ)}</h2>
   <p>Corrections, data sources and press questions: ${mail}, message ${x} on X, or open an issue on the
     <a href="${esc(brand.REPO_URL)}" rel="noopener">repository</a>. A correction that changes a number is recorded in the open.</p>

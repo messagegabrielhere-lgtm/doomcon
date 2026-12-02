@@ -18,7 +18,7 @@ import { baselinePhrase, baselineCompact } from '../../collector/forward-coverag
 import * as brand from '../brand.mjs';
 
 import { blocks, pixelText, icon } from './_pixel.mjs';
-import { sponsorLine, signupBox, tipLink, MZ_CSS, MONETIZE, polymarketUrl } from '../monetize.mjs';
+import { sponsorLine, signupBox, supportBox, tipLink, MZ_CSS, MONETIZE, polymarketUrl } from '../monetize.mjs';
 import { whatMoved, alternativeSignals } from '../extras.mjs';
 import { pulseCandidates } from '../../collector/post-pulse.mjs';
 import { WHATS_NEW } from '../siteheader.mjs';
@@ -1085,6 +1085,7 @@ ${ticker(items, href)}
       <a href="${href('/survival-llm.html')}"><img src="${img('px:chip')}" width="48" height="48" alt="" loading="lazy"><b>Survival LLM</b><small>A free AI and survival library that works with no internet.</small></a>
     </div>
   </section>
+  ${supportBox({ agentToolsHref: href('/agent-tools.html'), sponsorHref: href('/sponsor.html'), img })}
   ${dash}
   ${readNext(ctx, href, items)}  <div class="v2-since" id="v2-since" hidden role="status"></div>
   <div class="v2-sponsor">${sponsorLine(href('/sponsor.html'))}</div>
@@ -1452,6 +1453,8 @@ body.v2-body{margin:0;background:#000;color:#F3F4F6}
 .v2-prep__cards img{image-rendering:pixelated}
 .v2-prep__cards b{font:700 15px/1.2 "IBM Plex Sans",system-ui,sans-serif;color:#4ADE80}
 .v2-prep__cards small{font-size:13px;line-height:1.4;color:#AEB7C3}
+.v2-fund{border-color:#FFB020;background:#141008}.v2-fund .v2-prep__k,.v2-fund .v2-prep__cards b{color:#FFB020}.v2-fund .v2-prep__cards a:hover,.v2-fund .v2-prep__cards a:focus-visible{border-color:#FFB020}
+.v2-fund__perks{margin:4px 0 0;padding-left:16px;font-size:13px;line-height:1.45;color:#D7DCE3}
 @media (max-width:860px){.v2-prep{grid-template-columns:1fr}}
 @media (max-width:560px){.v2-prep__cards{grid-template-columns:1fr}.v2-prep__cards a{grid-template-columns:48px 1fr;column-gap:12px}.v2-prep__cards a img{grid-row:span 2}}
 .v2-video{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px;align-items:center;margin:28px 0;padding:18px;border:1px solid #232C3B;border-radius:4px;background:#0E131D}

@@ -191,7 +191,7 @@ export function sponsor(ctx) {
     [suitsQ,
       'Prediction markets, research tools, data providers, newsletters, and anyone who wants to be seen next to a number that shows its work. Not suitable: anything that needs the index to say a particular thing.'],
     [startQ,
-      'Message on X with who you are and what you would like to run. One sponsor at a time, month by month.'],
+      `${MONETIZE.sponsor.rate ? `The slot is ${MONETIZE.sponsor.rate}. ` : ''}Message on X with who you are and what you would like to run. One sponsor at a time, booked by the week.`],
     [`Does sponsorship turn ${brand.NAME} into a doom forecast?`,
       `No. ${brand.NAME} measures activity tempo. A sponsor cannot move the level, and sponsorship does not make the index a probability of harm.`],
   ];
@@ -221,7 +221,8 @@ export function sponsor(ctx) {
   <h2>${esc(suitsQ)}</h2>
   <p>Prediction markets, research tools, data providers, newsletters, and anyone who wants to be seen next to a number that shows its work. Not suitable: anything that needs the index to say a particular thing.</p>
   <h2>${esc(startQ)}</h2>
-  <p>Message ${x} on X with who you are and what you would like to run. One sponsor at a time, month by month.</p>
+  ${MONETIZE.sponsor.rate ? `<p><b>The slot is ${esc(MONETIZE.sponsor.rate)}.</b> One sponsor at a time, booked by the week.</p>` : ''}
+  <p>Message ${x} on X with who you are and what you would like to run.</p>
   <p><a class="shp__go" href="${esc(brand.X_URL || ctx.href('/about.html'))}" rel="noopener">Ask about sponsoring</a></p>
   <section class="shp-faq" aria-labelledby="faq">
     <h2 id="faq">What questions do people actually ask?</h2>

@@ -36,13 +36,21 @@ export const MONETIZE = {
   // Tip jar: your Buy Me a Coffee or Ko-fi page URL.
   tips: { url: 'https://ko-fi.com/I0R828E7LP', label: 'Support SIREN on Ko-fi' },
 
+  // Monthly membership, run on Ko-fi (create the tier there at this price).
+  // Perks are only what the operator actually delivers; nothing touches the number.
+  membership: {
+    name: 'Bunker Pass', price: '$5 a month', url: 'https://ko-fi.com/I0R828E7LP/tiers',
+    perks: ['Pays the hosting, data and API bills that keep the hourly reading running', 'A monthly note from the desk on Ko-fi: what changed and what is being built', 'A vote on which room gets built next'],
+  },
+
   // Privacy-friendly ads. provider 'ethicalads' + publisher id, or
   // provider 'carbon' + serve code and placement. Never AdSense: it needs a
   // consent banner and slows every page.
   ads: { provider: null, publisher: null, serve: null, placement: null },
 
   // One sponsor at a time. Shown on every page and on the homepage strip.
-  sponsor: { name: null, url: null, line: null, until: null },
+  // `rate` is the published price of the slot on /sponsor.html.
+  sponsor: { name: null, url: null, line: null, until: null, rate: '$50 a week' },
 
   // Polymarket links on the markets strip. `ref` is your referral query string
   // from polymarket.com (Profile → Referrals), e.g. 'via=yourname'. null = plain
@@ -163,6 +171,26 @@ function done(ok){if(note)note.innerHTML=ok?'<b>Copied '+t+'</b>. In the Blogtro
 function legacy(){var x=document.createElement('textarea');x.value=t;x.style.position='fixed';x.style.opacity='0';document.body.appendChild(x);x.select();var r=false;try{r=document.execCommand('copy')}catch(_){}document.body.removeChild(x);done(r)}
 try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){done(true)},legacy)}else legacy()}catch(_){legacy()}
 });})();</script>`;
+
+/** The homepage "keep it running" block: membership, agent tools, the sponsor slot. */
+export function supportBox({ agentToolsHref, sponsorHref, img }) {
+  const m = MONETIZE.membership;
+  if (!m || !m.url) return '';
+  const rate = MONETIZE.sponsor.rate;
+  const perks = m.perks.map((p) => `<li>${esc(p)}</li>`).join('');
+  return `<section class="v2-prep v2-fund" id="support" data-sec="Support" aria-labelledby="v2-fund-h">
+    <div class="v2-prep__txt">
+      <p class="v2-prep__k">KEEP THE SIREN RUNNING</p>
+      <h2 id="v2-fund-h">Free to read. Paid for in the open.</h2>
+      <p>One person runs ${esc(SITE_NAME)}. No investors, no ad network. These three things pay for it, and none of them can move the number.</p>
+    </div>
+    <div class="v2-prep__cards">
+      <a href="${esc(m.url)}" rel="noopener"><img src="${esc(img('px:badge'))}" width="48" height="48" alt="" loading="lazy"><b>${esc(m.name)} · ${esc(m.price)}</b><small>A monthly membership on Ko-fi.</small><ul class="v2-fund__perks">${perks}</ul></a>
+      <a href="${esc(agentToolsHref)}"><img src="${esc(img('px:agentcode'))}" width="48" height="48" alt="" loading="lazy"><b>Flight Recorder</b><small>A black box for AI agent runs, sold by ${esc(SITE_NAME)} Labs. Pay by card or USDC.</small></a>
+      <a href="${esc(sponsorHref)}"><img src="${esc(img('px:megaphone'))}" width="48" height="48" alt="" loading="lazy"><b>Sponsor the reading${rate ? ` · ${esc(rate)}` : ''}</b><small>One labelled sponsor at a time. No say over the number.</small></a>
+    </div>
+  </section>`;
+}
 
 export function tipLink() {
   return on.tips() ? `<a class="mz-tip" href="${esc(MONETIZE.tips.url)}" rel="noopener">☕ ${esc(MONETIZE.tips.label)}</a>` : '';
