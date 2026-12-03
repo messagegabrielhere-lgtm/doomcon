@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-03T05:53:30.142Z",
-  "news_generated_at": "2026-12-03T05:53:30.142Z",
+  "generated_at": "2026-12-03T06:31:00.926Z",
+  "news_generated_at": "2026-12-03T06:31:00.926Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,16 +18,16 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 213,
+    "headlines_naming_a_company": 212,
     "companies_on_roster": 10,
     "companies_with_headlines": 10,
-    "negative_pair_share": 0.095
+    "negative_pair_share": 0.099
   },
   "glance": {
     "leading": {
       "id": "deepseek",
       "name": "DeepSeek",
-      "index": 24
+      "index": 16
     },
     "trailing": {
       "id": "xai",
@@ -37,7 +37,7 @@
     "most_discussed": {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 92
+      "headlines": 95
     }
   },
   "companies": [
@@ -134,10 +134,21 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 39,
-      "index": 0.8,
-      "mean_headline": 0.1,
+      "headlines": 37,
+      "index": 1.7,
+      "mean_headline": 0.2,
       "sample": [
+        {
+          "id": "8b58978d7ecfa650",
+          "title": "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
+          "url": "https://theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+          "source": "guardian-ai",
+          "published_at": "2026-12-03T06:24:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "8750f50f577b6ab9",
           "title": "Eight major tech giants, including OpenAI and Anthropic, jointly stated that \"superintelligence is shaking up existing cryptography, and network-wide defenses must be rebuilt immediately.\"",
@@ -221,29 +232,52 @@
           ],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "95ac7960caff4013",
-          "title": "OpenAI Reverses Grok Build Cutoff, Restores GPT-6 Models in Deal With SpaceX",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Fc1RZbERKLTRUREJLbWc4TmlENHlpR3N0TjFaVmU1ZXFfTmg2aENMMDdiVWdDRlA3R2lsaG9CRHJhMTNBbGhNMEtYUWFvaU1uVzlUbGRSb0FpeWpaVW1VRG1DS0phWGNuZXBuTmE5d05XUTVLOFE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T04:35:00.000Z",
-          "score": 3,
-          "positive": [
-            "deal"
-          ],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 92,
-      "index": 0.1,
-      "mean_headline": 0,
+      "headlines": 95,
+      "index": 0.6,
+      "mean_headline": 0.1,
       "sample": [
+        {
+          "id": "e86d52507fe85f75",
+          "title": "Rep. Greg Meeks says Nvidia General Counsel Tim Teter told US House committee leaders he had reservations about Jensen Huang's return as CEO (Bloomberg)",
+          "url": "https://techmeme.com/261203/p3",
+          "source": "techmeme",
+          "published_at": "2026-12-03T06:25:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ec83789f23a67ec0",
+          "title": "Nvidia agreed to keep key tech outside US to secure China's approval of Mellanox deal, lawmaker says",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUpoYXpqYVBJZnNHbmRqbzVDNFRPOXJWWElIZlh0UVFkbGg1V2hTbUY4WFBNUEhZLTk5bnQ2amhhSDR1dl9VZnlhQXVOZl8tV0FldlR5amRWTEtIU0lVZVBDdlZWU2F1eF9WOTAtWU1MWThwWmN3VlB2aWZxTlh4WTdJam95bkR4eWY5Zy1wUmhVM25CUUxZbmdldGhadXJ4cnJuYTRFNlR2N05GRzNmUWotdUZZazU5c1gyc1FDb3hwMFA0ZVI4?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-03T06:08:00.000Z",
+          "score": 6,
+          "positive": [
+            "approval",
+            "deal"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "71ca02879127d265",
+          "title": "Nvidia CEO faces public grilling at US Senate",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzc1UUJNVk0yeVRUNDFZMjBqVll1MXJOVHl5bDVQNHRsSUlnalo1ZjhxMDFlWkpHb0JqYzZCaU5wTGZlVzFscUJqTllESkJZeDRZaHpCZEJJek55bnlvNE12b3JrODlzYnVXOUJfbE5KMU5JT256aHQteVltM2QxT0VuVk4zSXY5a2VYQlAyT3IzRzBkX2tv?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-03T05:39:20.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "6051bfb8b4b45e01",
           "title": "Pentagon’s Emil Michael Reportedly Says Nvidia Is Critical To US AI Security: Wants Fewer Chinese AI Models",
@@ -298,51 +332,64 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "25e08d291ae81720",
-          "title": "Arm CEO clinches pay deal worth hundreds of millions of dollars after Nvidia overtures",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeF94anhjek1hT1dXYi1oS1htZFcwMGpUcFd2NWE3S1R3TEo5bmVuT3ZlRmdqN20yY3dMamVFblJ6d0JOTF9JZkpRU3hBTExENl9HeFlDWDBzckxRTUEza09NZXZkcnphRnVPMTZFNzJ3emV1ZXltTkJjckxoTTVaLTd4OWM?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-03T05:00:53.000Z",
-          "score": 3,
-          "positive": [
-            "deal"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "c70ba102b8d473d4",
-          "title": "Chinese AI firms reportedly turn to clustered Nvidia workstation chips as rack project pauses",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONXlpbmUxakdxcTR1aWFhSktEVldiVm9sM3ZFODQyUHpwYUVXSjNfWkZkNFVrRVBYWkNYdXppMVVpZGJpdDBRSDNVREx0a1ZJbndCRGFfd3NjbU1haXJqRHBtWWhoOEU2dDlKM1pCRm9WWWNxb2NvNEF0V1BwODdDSkhITUkzaTZPWkhLM1Jqb3JjNzliY2c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T04:36:52.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f4cf484c078c1416",
-          "title": "Nvidia Export Controls: 3 Questions for AI Teams",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeFNGTjk2RUY5Q0FfUFpXRWwzTW13cmFwMkVWTEcwRjhyV2wwNHZpWFpDUEI4VXUweldNN3NzZmxjbF9uTFA0cS0xdVdzcGxhWjJGYzBRX1d4S3N5dlBicTg4eEZQa2JiZVYyWGhhcTFDQmFfSF90VFlTQzFxcy1uUmVnREtDM3p4OUZXSU0xYkstYmpGYUlVNjVsS1Fkekk?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T04:28:57.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 31,
-      "index": 0,
-      "mean_headline": 0,
+      "headlines": 35,
+      "index": -1.8,
+      "mean_headline": -0.2,
       "sample": [
+        {
+          "id": "8b58978d7ecfa650",
+          "title": "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
+          "url": "https://theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+          "source": "guardian-ai",
+          "published_at": "2026-12-03T06:24:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "1b2458f4c9c25b52",
+          "title": "Anthropic Releases Internal Critique of August 2026 AI Risk Report",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORHV6OWlOS2VqbmVxaUotYkNaX1BZT3h1ZjFhVnZKMFJ5QkhKV0NVaFltRGg4YWdBT1QyQVFUaWJtRERwN0ZTa2MwWGVEcDQycnY3YUFuU0F6bXFENHV4SU9rVWgxWWROemJHQlJuc1JSSl9xZmlQZW9wTWpiX25hakVQcnUwXzZOX1B6WVNLc2E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-03T06:01:15.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "risk"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "cb2752fabad71dfc",
+          "title": "After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Shift",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX0d1dUZjZ1dIUml5bVdYdlpDbWhoQ3Z6dTZSdDJ0YTdkX2pnRlBRTFhwVVp3QkJKelo2Rnd2aWh6VGRNV1RIMXJzbTI4a3F5LXhfbHpIRFoyRkNfWmhmY3FLeDJ0dUNWbTdjNGhOdk9ZaGlxMU9pS0Vvb2hWa3hCUjhUNFF1czA4VEFDSTNVZU9od0FWdDlyU2FXZ05Sa2tqV0VHd2NzZ0JpVVM3dF9qZQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-03T05:52:15.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warning"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "246b731459535734",
+          "title": "NSA tells national security systems to speed up quantum-safe upgrades after Anthropic's cryptography research",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWUFTQzhSV0N5MmszYWFibW1sZURCQklTbFRGb21iV1VXbkh5cUU5V085STVQa0E3eEZmM0hVNHBnNHBndWtWVERnRW81eTZjd3ZhbjR0MTVBOEIxNlIxT0FNU0w4aHUtd3A1M05oTm4ya3cxZE5idmNiZGNld1NfaFRxa1pDSVIyanZnazloTzZvRW1tSkZPQ2p3d2NxeU5QZE1XWUZjcGVXQXJGZEc3aWJtRkpVUm1WWHhTTFB2SFQyVW9YaDl4MVFGaTdDcWRuU3c?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-03T05:50:51.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "8750f50f577b6ab9",
           "title": "Eight major tech giants, including OpenAI and Anthropic, jointly stated that \"superintelligence is shaking up existing cryptography, and network-wide defenses must be rebuilt immediately.\"",
@@ -382,52 +429,6 @@
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRjRkdURjdURrTTlJbGVVLWVJZ1BhbXdyVGItdWxvdWJmRWpQU1hORE8zUy1aVWZ6cjBRRHJncjR6bFQzcUFiSEtPZFhpYVRRSWRqT3N1WHNmOFNpZF9ZS2g1YUpRbWZoQlhOLTZOai1hUkMxaEVBdU9GLWRUVDlxNFdiSVh1bndXTUZ0T2x3cmh1OGw4XzFpMDZScUZiZXRHQ1hFR05TTlNYbUlsaFE?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-03T05:09:42.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f4c489b2666eacdd",
-          "title": "\"Dean of Valuation\" Aswath Damodaran Says Anthropic's Valuation Is Absurd. Is He Right?",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNam9GamNfbjF0U1FEMlFJUElLSUtURGw4SGVIRk9zZDQ0TE40N0VFajVfRTNucGJ4TERBRmI2TmpvOVQ0UmxjTlUwVzMyMnItQkRmczNFQUtaZ3RHSlM1MW5yRDhZbU1zVFIxeU5JYzFFVG5UTEZ2OUlmb1FjUUgwMGxHZ1B6REdtYXRDWVFTZW0zQ0oyYUhqVGpndEdOZnl6NTc5QTZUT3hBRXM5SEM5Wk1TdTA4UXBRRG9LeFktQjBvQ3pu?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T05:00:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a67d5e511bbe507a",
-          "title": "Anthropic, Big Tech support U.S. post-quantum cryptography guidance",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUEl5VTJxbGRza2d5RnlJMDF4QldydGpqdVhUcjNiX3FzVTFQa3RIOEFrTkFfbFZPcDFxY1J5WmNPc1pSN2FEU1BRY1hWOHEzaVRtVExBMWQxZ0paZ3cxa1pTc25VeTNCcTFlaldpNDAwMWdHVmlMNldoM05RdUVGYVBuZ21YeFIxUktnNTBjOXZfTS1nUlJlQjVjd1l2bTlKbHBMcjJXWFd6NGV4YXN1YzZXc0ZuRUNkV2F1cVdTNE11cHJFNEtJ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T04:55:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a2f6b5c810a4e1a5",
-          "title": "Anthropic delays next AI model and calls for speed limits",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkNoUE94V3JuaE9EcjB2SjZ6Y3ZUb2tiS0hOYXl5dWN1UjdIeXluYkFuN2xfTUk2ZnZDVU9LUU5fRmpSN0luY3BKbUpZMzhNbEdzTHhHdENUeWxwMmpZVXoyT0tXS3dORHk5SVZRd1AtY2pES3pRTmx2Vl9YakJVOUNKem5sMjl4UmcxaVB0bmdnMk4xaHdZ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T04:39:56.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "delays"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "cd3a38198f7a5a52",
-          "title": "Anthropic, Amazon, Apple and Five Other Tech Giants Back U.S. Push for Quantum-Proof Encryption",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIZnRuLTN0WjRicXVNU3E1dHlRclR6cElFM2gwVi1lazFxTE1iTWc0eDVneGotQUFDbFBtV09PaF9oWDhnZlE3Rl9nYXZueERwWWRxNVV5U3hoYkFna0R3N2RxTmZSNndYZjBPX2VTbGdzWU83WWc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T04:35:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -572,10 +573,21 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 17,
-      "index": 4.2,
+      "headlines": 18,
+      "index": 4,
       "mean_headline": 0.5,
       "sample": [
+        {
+          "id": "4c1f6ebcf1c53ae3",
+          "title": "Claude Ultra, Google AI Ultra $200 Plans Are Worth Over $10,000 A Month At API Prices, Says SemiAnalysis",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUlpPM2dRMWpYOTE3dkFaTW0tdHM0bzlPVGpJaDRHd214NEZNWlBPa2JyYzFlbVJMSG9wbkYwM09FS1FNNExfUHlwV2JGTWtBc0RlcEItSFJBZ0tib0JwbjQwd2g3aWp4V3Q4emJuM00tcG12V2c5ZjRYYk5Xa3BKZkxvVmxzcVlWUV9UcldPM24za3ZJeUlUSXpvZ0lFR19GaWkyQWxDS05OTk9DTVNMUlVYelBEQmFsbjdxRWtiOWhZSjU5?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-03T06:02:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "edc0250f695fb44d",
           "title": "Google Expands Android Security With AI-Powered Scam Detection In India",
@@ -662,17 +674,6 @@
           ],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "0439fac924068d76",
-          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-          "url": "https://bsky.app/profile/theverge.com/post/3n3pi42bvw62h",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-02T19:01:43.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
@@ -683,6 +684,17 @@
       "index": 8,
       "mean_headline": 1,
       "sample": [
+        {
+          "id": "8b58978d7ecfa650",
+          "title": "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
+          "url": "https://theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+          "source": "guardian-ai",
+          "published_at": "2026-12-03T06:24:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "e65250a38f1414ee",
           "title": "Microsoft AI CEO Pushes Back on Overbuild Fears: “Things Are Just Getting Started”",
@@ -730,17 +742,6 @@
           "clickbait": []
         },
         {
-          "id": "97fa18365ed480b9",
-          "title": "Microsoft boss sets out damage AI-powered cyber attacks cause",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWZLTTJrNzVuVE5aS1ZfekJuMEVBV1V5RkcwSDlUZ2p3WDN5MDFVeHhwXzQ0N240Z2ZQWVVwd2lhU0RZWmlKZ3VIMlh3ZTRxX3Y4MVFBSGNRWGVjbmhLaWFtOVFRTmotamppeExnMUlubWFSV1ZLa3pmRVdoZ3Ewa2lSTWItSU1pdDhQMHJzZmtjZEptSDFuQnQtVFFRQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T04:10:47.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "afa577381fa1aa15",
           "title": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership",
           "url": "https://bsky.app/profile/reuters.com/post/3n3pzrdkfyq2d",
@@ -758,9 +759,9 @@
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 32,
-      "index": 9.5,
-      "mean_headline": 1.2,
+      "headlines": 26,
+      "index": 7.1,
+      "mean_headline": 0.9,
       "sample": [
         {
           "id": "8d2143fb9b276579",
@@ -863,10 +864,21 @@
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "headlines": 2,
-      "index": 24,
-      "mean_headline": 3,
+      "headlines": 3,
+      "index": 16,
+      "mean_headline": 2,
       "sample": [
+        {
+          "id": "6ab26364876c534d",
+          "title": "DeepSeek DeepInfer Ascend 950DT Code & Benchmarks",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT0NtX0wycmYwU3hSMUkzRnNtUEkyU2UweWw2WnNyMm95dTJlSG1GMklqVENXY2FqMEp3TG9PNVd5LXlidHhBZ0hFeGZtb1JPWGVyek9pZFYtbk1wZ3BlRUFNeUppbGdyMi1zSFRuYXZCM0ltNVlTS3VzVi03Q2EwTEY1Qk5UcmlXZXc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-03T06:10:19.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "2d0d0097135ba6c8",
           "title": "Looped DeepSeek-v4.1: Making a 552B Frontier Model Smarter and Faster",
@@ -899,10 +911,21 @@
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "headlines": 2,
-      "index": 24,
-      "mean_headline": 3,
+      "headlines": 3,
+      "index": 16,
+      "mean_headline": 2,
       "sample": [
+        {
+          "id": "6ab26364876c534d",
+          "title": "DeepSeek DeepInfer Ascend 950DT Code & Benchmarks",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT0NtX0wycmYwU3hSMUkzRnNtUEkyU2UweWw2WnNyMm95dTJlSG1GMklqVENXY2FqMEp3TG9PNVd5LXlidHhBZ0hFeGZtb1JPWGVyek9pZFYtbk1wZ3BlRUFNeUppbGdyMi1zSFRuYXZCM0ltNVlTS3VzVi03Q2EwTEY1Qk5UcmlXZXc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-03T06:10:19.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "2d0d0097135ba6c8",
           "title": "Looped DeepSeek-v4.1: Making a 552B Frontier Model Smarter and Faster",
@@ -931,11 +954,90 @@
       ]
     },
     {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "headlines": 6,
+      "index": 8,
+      "mean_headline": 1,
+      "sample": [
+        {
+          "id": "8b58978d7ecfa650",
+          "title": "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
+          "url": "https://theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+          "source": "guardian-ai",
+          "published_at": "2026-12-03T06:24:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "e65250a38f1414ee",
+          "title": "Microsoft AI CEO Pushes Back on Overbuild Fears: “Things Are Just Getting Started”",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLTZuc01ldkVwTVhmdWpxVzAzT3RDeVM4NXRLazgwc0twTGF2aW1sQ052TFB4clpZSW9kc3d0SEZTOXIxc0gtSjFaZHhoSjVwV0dZbEJtWE4tTzZmQ2dUN0h0UkM5MEVEZGVJWU1SRExOOUtkTjRGSFNJQ3Y2REtlTDJKVFRxVnRRd3ZadXVEczZzcHpSbUQzS0tPZzRQQi1fZUFFOG1qWmE0UXRyU1FwQmM4WnFJdHNO?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-03T05:29:12.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "64cf80f79c06f73d",
+          "title": "Do You Want More AI in Windows? Microsoft Is Asking for Permission This Time",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOFJobVhMZ0NCWnQ5cDRnVzNfRTgtT1pSdnBjamNWMkRkNFNQSzlMTjhUUk1NSDVVUkV0N1FkeDhLNHQ3d3ptaUtlV1RVeHJhZ3o3ZGN5U1BVMjlRbWpJUjRreWVSNHJJV2dNeGs3NHFVaHdSSC1acUluQkRkZmFZV2tNSG9YbDRnd0RtM2tVMDhoZzF1czZybDZpVXdzOVBSbk5uWU9mcWhpY05ZTEtLdTlqRG1GS0hEdjRkUXNhN19RbkNJb3pKWkwzZw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-03T04:51:27.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "d2cbffcd644a99a2",
+          "title": "Microsoft AI Partnership Might Change The Case For Investing In V2X (VVX)",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdW9aNnYzdVF5R1RaNklCU2hyYkhMZHlMTmY4aVlWQkdGUkotS0Z4RlpwYldwSDdVeHlrY0w5N1VNemo4MkV1X3Z4dlE5S3R3cVJZRlhRMEVFVXlUdFRfQUZZckF4VkEwTlBGelhQZ0JFSW14RndmTHd4UHJOenJDclc4TEU3LVdzVkd0bVVuVE1aOFd4dTdnZkVfTFZxbjdTVG1j?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-03T04:31:00.000Z",
+          "score": 3,
+          "positive": [
+            "partnership"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "56d51ef0ca7afc62",
+          "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography (Anthropic)",
+          "url": "https://techmeme.com/261202/p51",
+          "source": "techmeme",
+          "published_at": "2026-12-03T04:15:05.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "afa577381fa1aa15",
+          "title": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership",
+          "url": "https://bsky.app/profile/reuters.com/post/3n3pzrdkfyq2d",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-03T00:35:10.000Z",
+          "score": 3,
+          "positive": [
+            "partnership"
+          ],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 32,
-      "index": 9.5,
-      "mean_headline": 1.2,
+      "headlines": 26,
+      "index": 7.1,
+      "mean_headline": 0.9,
       "sample": [
         {
           "id": "8d2143fb9b276579",
@@ -1036,91 +1138,23 @@
       ]
     },
     {
-      "id": "microsoft",
-      "name": "Microsoft",
-      "headlines": 6,
-      "index": 8,
-      "mean_headline": 1,
-      "sample": [
-        {
-          "id": "e65250a38f1414ee",
-          "title": "Microsoft AI CEO Pushes Back on Overbuild Fears: “Things Are Just Getting Started”",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLTZuc01ldkVwTVhmdWpxVzAzT3RDeVM4NXRLazgwc0twTGF2aW1sQ052TFB4clpZSW9kc3d0SEZTOXIxc0gtSjFaZHhoSjVwV0dZbEJtWE4tTzZmQ2dUN0h0UkM5MEVEZGVJWU1SRExOOUtkTjRGSFNJQ3Y2REtlTDJKVFRxVnRRd3ZadXVEczZzcHpSbUQzS0tPZzRQQi1fZUFFOG1qWmE0UXRyU1FwQmM4WnFJdHNO?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T05:29:12.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "64cf80f79c06f73d",
-          "title": "Do You Want More AI in Windows? Microsoft Is Asking for Permission This Time",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOFJobVhMZ0NCWnQ5cDRnVzNfRTgtT1pSdnBjamNWMkRkNFNQSzlMTjhUUk1NSDVVUkV0N1FkeDhLNHQ3d3ptaUtlV1RVeHJhZ3o3ZGN5U1BVMjlRbWpJUjRreWVSNHJJV2dNeGs3NHFVaHdSSC1acUluQkRkZmFZV2tNSG9YbDRnd0RtM2tVMDhoZzF1czZybDZpVXdzOVBSbk5uWU9mcWhpY05ZTEtLdTlqRG1GS0hEdjRkUXNhN19RbkNJb3pKWkwzZw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T04:51:27.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "d2cbffcd644a99a2",
-          "title": "Microsoft AI Partnership Might Change The Case For Investing In V2X (VVX)",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdW9aNnYzdVF5R1RaNklCU2hyYkhMZHlMTmY4aVlWQkdGUkotS0Z4RlpwYldwSDdVeHlrY0w5N1VNemo4MkV1X3Z4dlE5S3R3cVJZRlhRMEVFVXlUdFRfQUZZckF4VkEwTlBGelhQZ0JFSW14RndmTHd4UHJOenJDclc4TEU3LVdzVkd0bVVuVE1aOFd4dTdnZkVfTFZxbjdTVG1j?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T04:31:00.000Z",
-          "score": 3,
-          "positive": [
-            "partnership"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "56d51ef0ca7afc62",
-          "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography (Anthropic)",
-          "url": "https://techmeme.com/261202/p51",
-          "source": "techmeme",
-          "published_at": "2026-12-03T04:15:05.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "97fa18365ed480b9",
-          "title": "Microsoft boss sets out damage AI-powered cyber attacks cause",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWZLTTJrNzVuVE5aS1ZfekJuMEVBV1V5RkcwSDlUZ2p3WDN5MDFVeHhwXzQ0N240Z2ZQWVVwd2lhU0RZWmlKZ3VIMlh3ZTRxX3Y4MVFBSGNRWGVjbmhLaWFtOVFRTmotamppeExnMUlubWFSV1ZLa3pmRVdoZ3Ewa2lSTWItSU1pdDhQMHJzZmtjZEptSDFuQnQtVFFRQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T04:10:47.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "afa577381fa1aa15",
-          "title": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership",
-          "url": "https://bsky.app/profile/reuters.com/post/3n3pzrdkfyq2d",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-03T00:35:10.000Z",
-          "score": 3,
-          "positive": [
-            "partnership"
-          ],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
       "id": "google",
       "name": "Google",
-      "headlines": 17,
-      "index": 4.2,
+      "headlines": 18,
+      "index": 4,
       "mean_headline": 0.5,
       "sample": [
+        {
+          "id": "4c1f6ebcf1c53ae3",
+          "title": "Claude Ultra, Google AI Ultra $200 Plans Are Worth Over $10,000 A Month At API Prices, Says SemiAnalysis",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUlpPM2dRMWpYOTE3dkFaTW0tdHM0bzlPVGpJaDRHd214NEZNWlBPa2JyYzFlbVJMSG9wbkYwM09FS1FNNExfUHlwV2JGTWtBc0RlcEItSFJBZ0tib0JwbjQwd2g3aWp4V3Q4emJuM00tcG12V2c5ZjRYYk5Xa3BKZkxvVmxzcVlWUV9UcldPM24za3ZJeUlUSXpvZ0lFR19GaWkyQWxDS05OTk9DTVNMUlVYelBEQmFsbjdxRWtiOWhZSjU5?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-03T06:02:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "edc0250f695fb44d",
           "title": "Google Expands Android Security With AI-Powered Scam Detection In India",
@@ -1207,27 +1241,27 @@
           ],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "0439fac924068d76",
-          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-          "url": "https://bsky.app/profile/theverge.com/post/3n3pi42bvw62h",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-02T19:01:43.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 39,
-      "index": 0.8,
-      "mean_headline": 0.1,
+      "headlines": 37,
+      "index": 1.7,
+      "mean_headline": 0.2,
       "sample": [
+        {
+          "id": "8b58978d7ecfa650",
+          "title": "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
+          "url": "https://theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+          "source": "guardian-ai",
+          "published_at": "2026-12-03T06:24:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "8750f50f577b6ab9",
           "title": "Eight major tech giants, including OpenAI and Anthropic, jointly stated that \"superintelligence is shaking up existing cryptography, and network-wide defenses must be rebuilt immediately.\"",
@@ -1308,19 +1342,6 @@
           "score": 3,
           "positive": [
             "expands"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "95ac7960caff4013",
-          "title": "OpenAI Reverses Grok Build Cutoff, Restores GPT-6 Models in Deal With SpaceX",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Fc1RZbERKLTRUREJLbWc4TmlENHlpR3N0TjFaVmU1ZXFfTmg2aENMMDdiVWdDRlA3R2lsaG9CRHJhMTNBbGhNMEtYUWFvaU1uVzlUbGRSb0FpeWpaVW1VRG1DS0phWGNuZXBuTmE5d05XUTVLOFE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T04:35:00.000Z",
-          "score": 3,
-          "positive": [
-            "deal"
           ],
           "negative": [],
           "clickbait": []
@@ -1431,10 +1452,46 @@
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 92,
-      "index": 0.1,
-      "mean_headline": 0,
+      "headlines": 95,
+      "index": 0.6,
+      "mean_headline": 0.1,
       "sample": [
+        {
+          "id": "e86d52507fe85f75",
+          "title": "Rep. Greg Meeks says Nvidia General Counsel Tim Teter told US House committee leaders he had reservations about Jensen Huang's return as CEO (Bloomberg)",
+          "url": "https://techmeme.com/261203/p3",
+          "source": "techmeme",
+          "published_at": "2026-12-03T06:25:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ec83789f23a67ec0",
+          "title": "Nvidia agreed to keep key tech outside US to secure China's approval of Mellanox deal, lawmaker says",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUpoYXpqYVBJZnNHbmRqbzVDNFRPOXJWWElIZlh0UVFkbGg1V2hTbUY4WFBNUEhZLTk5bnQ2amhhSDR1dl9VZnlhQXVOZl8tV0FldlR5amRWTEtIU0lVZVBDdlZWU2F1eF9WOTAtWU1MWThwWmN3VlB2aWZxTlh4WTdJam95bkR4eWY5Zy1wUmhVM25CUUxZbmdldGhadXJ4cnJuYTRFNlR2N05GRzNmUWotdUZZazU5c1gyc1FDb3hwMFA0ZVI4?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-03T06:08:00.000Z",
+          "score": 6,
+          "positive": [
+            "approval",
+            "deal"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "71ca02879127d265",
+          "title": "Nvidia CEO faces public grilling at US Senate",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzc1UUJNVk0yeVRUNDFZMjBqVll1MXJOVHl5bDVQNHRsSUlnalo1ZjhxMDFlWkpHb0JqYzZCaU5wTGZlVzFscUJqTllESkJZeDRZaHpCZEJJek55bnlvNE12b3JrODlzYnVXOUJfbE5KMU5JT256aHQteVltM2QxT0VuVk4zSXY5a2VYQlAyT3IzRzBkX2tv?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-03T05:39:20.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "6051bfb8b4b45e01",
           "title": "Pentagon’s Emil Michael Reportedly Says Nvidia Is Critical To US AI Security: Wants Fewer Chinese AI Models",
@@ -1485,140 +1542,6 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
           "source": "wires-ai",
           "published_at": "2026-12-03T05:04:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "25e08d291ae81720",
-          "title": "Arm CEO clinches pay deal worth hundreds of millions of dollars after Nvidia overtures",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeF94anhjek1hT1dXYi1oS1htZFcwMGpUcFd2NWE3S1R3TEo5bmVuT3ZlRmdqN20yY3dMamVFblJ6d0JOTF9JZkpRU3hBTExENl9HeFlDWDBzckxRTUEza09NZXZkcnphRnVPMTZFNzJ3emV1ZXltTkJjckxoTTVaLTd4OWM?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-03T05:00:53.000Z",
-          "score": 3,
-          "positive": [
-            "deal"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "c70ba102b8d473d4",
-          "title": "Chinese AI firms reportedly turn to clustered Nvidia workstation chips as rack project pauses",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONXlpbmUxakdxcTR1aWFhSktEVldiVm9sM3ZFODQyUHpwYUVXSjNfWkZkNFVrRVBYWkNYdXppMVVpZGJpdDBRSDNVREx0a1ZJbndCRGFfd3NjbU1haXJqRHBtWWhoOEU2dDlKM1pCRm9WWWNxb2NvNEF0V1BwODdDSkhITUkzaTZPWkhLM1Jqb3JjNzliY2c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T04:36:52.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f4cf484c078c1416",
-          "title": "Nvidia Export Controls: 3 Questions for AI Teams",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeFNGTjk2RUY5Q0FfUFpXRWwzTW13cmFwMkVWTEcwRjhyV2wwNHZpWFpDUEI4VXUweldNN3NzZmxjbF9uTFA0cS0xdVdzcGxhWjJGYzBRX1d4S3N5dlBicTg4eEZQa2JiZVYyWGhhcTFDQmFfSF90VFlTQzFxcy1uUmVnREtDM3p4OUZXSU0xYkstYmpGYUlVNjVsS1Fkekk?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T04:28:57.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "anthropic",
-      "name": "Anthropic",
-      "headlines": 31,
-      "index": 0,
-      "mean_headline": 0,
-      "sample": [
-        {
-          "id": "8750f50f577b6ab9",
-          "title": "Eight major tech giants, including OpenAI and Anthropic, jointly stated that \"superintelligence is shaking up existing cryptography, and network-wide defenses must be rebuilt immediately.\"",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONkxBZXNKR3dBZWNxU1RmN0ZaT3REZWxIV2ZDTWM2Vzljc0pwb0tzT3F5cmFsR0gzQ1d3clN1NEhjcVhRMHBNd3ZVZnNPV3BIM2VUVzVoNlNZUWw0amZJeGd2NndTYzZ1Tnh4WXNoV2JzeEMzZWY3R0lLaTU0RHpHLXViUmZSYi1teDRiaTZUSlJCVVpUVnA4X2NfSmlTOHpvaC1Dckd2VGZvdHI2cHplRXVB?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T05:42:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a6602db6e0f7a41f",
-          "title": "FILE PHOTO: Illustration shows Anthropic logo",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSmFsWUZ4dTlkR2MxVVJkNEVnaHI5N3U2dW5xX3c1eXlEOUlOSU1vT05EcjNrTFUxdHlRY3NsNlNtYktOazFieVl6djllWlc1Y241eklFNjhZY01fbXpfZmJzOHRvVDBwOERKejE4SGlQekhmYUtQZkV0bG1ScFNOQWkxdEpSZjhYcUg3cnE5Q0dHVVZ0OFFWYU9MTW4xWUFYTlhUaFZoWVZIY3dKY3I1c29rNlRreldKTzFYWUFLQi1Bd052dVRMRFlwN2UzSXY5aFpOWFdDTTJIUQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T05:28:29.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "479968b544f837fd",
-          "title": "Anthropic, OpenAI, Google back US push for quantum-safe encryption",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQay1COWlzZGl1bDRnOFJrNjEwWEliN1ZWeXU3alRqLS00UUNqZmRMYnl4Vi1lR0Jabm5XZzBGbXRpOV9BVXdQM1hLQ0F2Mko4TnNFTURveEx3RENRN1VBQXNhX2RtRVFXUUxRSWFtSVF6Y3pWMGJzTUthM3dsMkdMR0hxdF96MVhVY0ZqWHNtdjRRc1lnUVow?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T05:10:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a27a0183bf84adfe",
-          "title": "AWS brings Anthropic's Claude into customers' own data centers",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRjRkdURjdURrTTlJbGVVLWVJZ1BhbXdyVGItdWxvdWJmRWpQU1hORE8zUy1aVWZ6cjBRRHJncjR6bFQzcUFiSEtPZFhpYVRRSWRqT3N1WHNmOFNpZF9ZS2g1YUpRbWZoQlhOLTZOai1hUkMxaEVBdU9GLWRUVDlxNFdiSVh1bndXTUZ0T2x3cmh1OGw4XzFpMDZScUZiZXRHQ1hFR05TTlNYbUlsaFE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T05:09:42.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f4c489b2666eacdd",
-          "title": "\"Dean of Valuation\" Aswath Damodaran Says Anthropic's Valuation Is Absurd. Is He Right?",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNam9GamNfbjF0U1FEMlFJUElLSUtURGw4SGVIRk9zZDQ0TE40N0VFajVfRTNucGJ4TERBRmI2TmpvOVQ0UmxjTlUwVzMyMnItQkRmczNFQUtaZ3RHSlM1MW5yRDhZbU1zVFIxeU5JYzFFVG5UTEZ2OUlmb1FjUUgwMGxHZ1B6REdtYXRDWVFTZW0zQ0oyYUhqVGpndEdOZnl6NTc5QTZUT3hBRXM5SEM5Wk1TdTA4UXBRRG9LeFktQjBvQ3pu?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T05:00:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a67d5e511bbe507a",
-          "title": "Anthropic, Big Tech support U.S. post-quantum cryptography guidance",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUEl5VTJxbGRza2d5RnlJMDF4QldydGpqdVhUcjNiX3FzVTFQa3RIOEFrTkFfbFZPcDFxY1J5WmNPc1pSN2FEU1BRY1hWOHEzaVRtVExBMWQxZ0paZ3cxa1pTc25VeTNCcTFlaldpNDAwMWdHVmlMNldoM05RdUVGYVBuZ21YeFIxUktnNTBjOXZfTS1nUlJlQjVjd1l2bTlKbHBMcjJXWFd6NGV4YXN1YzZXc0ZuRUNkV2F1cVdTNE11cHJFNEtJ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T04:55:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a2f6b5c810a4e1a5",
-          "title": "Anthropic delays next AI model and calls for speed limits",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkNoUE94V3JuaE9EcjB2SjZ6Y3ZUb2tiS0hOYXl5dWN1UjdIeXluYkFuN2xfTUk2ZnZDVU9LUU5fRmpSN0luY3BKbUpZMzhNbEdzTHhHdENUeWxwMmpZVXoyT0tXS3dORHk5SVZRd1AtY2pES3pRTmx2Vl9YakJVOUNKem5sMjl4UmcxaVB0bmdnMk4xaHdZ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T04:39:56.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "delays"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "cd3a38198f7a5a52",
-          "title": "Anthropic, Amazon, Apple and Five Other Tech Giants Back U.S. Push for Quantum-Proof Encryption",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIZnRuLTN0WjRicXVNU3E1dHlRclR6cElFM2gwVi1lazFxTE1iTWc0eDVneGotQUFDbFBtV09PaF9oWDhnZlE3Rl9nYXZueERwWWRxNVV5U3hoYkFna0R3N2RxTmZSNndYZjBPX2VTbGdzWU83WWc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T04:35:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1709,6 +1632,107 @@
           "url": "https://arxiv.org/abs/2612.03052",
           "source": "arxiv-newest",
           "published_at": "2026-12-02T03:09:03.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "headlines": 35,
+      "index": -1.8,
+      "mean_headline": -0.2,
+      "sample": [
+        {
+          "id": "8b58978d7ecfa650",
+          "title": "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
+          "url": "https://theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+          "source": "guardian-ai",
+          "published_at": "2026-12-03T06:24:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "1b2458f4c9c25b52",
+          "title": "Anthropic Releases Internal Critique of August 2026 AI Risk Report",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORHV6OWlOS2VqbmVxaUotYkNaX1BZT3h1ZjFhVnZKMFJ5QkhKV0NVaFltRGg4YWdBT1QyQVFUaWJtRERwN0ZTa2MwWGVEcDQycnY3YUFuU0F6bXFENHV4SU9rVWgxWWROemJHQlJuc1JSSl9xZmlQZW9wTWpiX25hakVQcnUwXzZOX1B6WVNLc2E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-03T06:01:15.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "risk"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "cb2752fabad71dfc",
+          "title": "After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Shift",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX0d1dUZjZ1dIUml5bVdYdlpDbWhoQ3Z6dTZSdDJ0YTdkX2pnRlBRTFhwVVp3QkJKelo2Rnd2aWh6VGRNV1RIMXJzbTI4a3F5LXhfbHpIRFoyRkNfWmhmY3FLeDJ0dUNWbTdjNGhOdk9ZaGlxMU9pS0Vvb2hWa3hCUjhUNFF1czA4VEFDSTNVZU9od0FWdDlyU2FXZ05Sa2tqV0VHd2NzZ0JpVVM3dF9qZQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-03T05:52:15.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warning"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "246b731459535734",
+          "title": "NSA tells national security systems to speed up quantum-safe upgrades after Anthropic's cryptography research",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWUFTQzhSV0N5MmszYWFibW1sZURCQklTbFRGb21iV1VXbkh5cUU5V085STVQa0E3eEZmM0hVNHBnNHBndWtWVERnRW81eTZjd3ZhbjR0MTVBOEIxNlIxT0FNU0w4aHUtd3A1M05oTm4ya3cxZE5idmNiZGNld1NfaFRxa1pDSVIyanZnazloTzZvRW1tSkZPQ2p3d2NxeU5QZE1XWUZjcGVXQXJGZEc3aWJtRkpVUm1WWHhTTFB2SFQyVW9YaDl4MVFGaTdDcWRuU3c?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-03T05:50:51.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8750f50f577b6ab9",
+          "title": "Eight major tech giants, including OpenAI and Anthropic, jointly stated that \"superintelligence is shaking up existing cryptography, and network-wide defenses must be rebuilt immediately.\"",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONkxBZXNKR3dBZWNxU1RmN0ZaT3REZWxIV2ZDTWM2Vzljc0pwb0tzT3F5cmFsR0gzQ1d3clN1NEhjcVhRMHBNd3ZVZnNPV3BIM2VUVzVoNlNZUWw0amZJeGd2NndTYzZ1Tnh4WXNoV2JzeEMzZWY3R0lLaTU0RHpHLXViUmZSYi1teDRiaTZUSlJCVVpUVnA4X2NfSmlTOHpvaC1Dckd2VGZvdHI2cHplRXVB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-03T05:42:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "a6602db6e0f7a41f",
+          "title": "FILE PHOTO: Illustration shows Anthropic logo",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSmFsWUZ4dTlkR2MxVVJkNEVnaHI5N3U2dW5xX3c1eXlEOUlOSU1vT05EcjNrTFUxdHlRY3NsNlNtYktOazFieVl6djllWlc1Y241eklFNjhZY01fbXpfZmJzOHRvVDBwOERKejE4SGlQekhmYUtQZkV0bG1ScFNOQWkxdEpSZjhYcUg3cnE5Q0dHVVZ0OFFWYU9MTW4xWUFYTlhUaFZoWVZIY3dKY3I1c29rNlRreldKTzFYWUFLQi1Bd052dVRMRFlwN2UzSXY5aFpOWFdDTTJIUQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-03T05:28:29.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "479968b544f837fd",
+          "title": "Anthropic, OpenAI, Google back US push for quantum-safe encryption",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQay1COWlzZGl1bDRnOFJrNjEwWEliN1ZWeXU3alRqLS00UUNqZmRMYnl4Vi1lR0Jabm5XZzBGbXRpOV9BVXdQM1hLQ0F2Mko4TnNFTURveEx3RENRN1VBQXNhX2RtRVFXUUxRSWFtSVF6Y3pWMGJzTUthM3dsMkdMR0hxdF96MVhVY0ZqWHNtdjRRc1lnUVow?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-03T05:10:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "a27a0183bf84adfe",
+          "title": "AWS brings Anthropic's Claude into customers' own data centers",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRjRkdURjdURrTTlJbGVVLWVJZ1BhbXdyVGItdWxvdWJmRWpQU1hORE8zUy1aVWZ6cjBRRHJncjR6bFQzcUFiSEtPZFhpYVRRSWRqT3N1WHNmOFNpZF9ZS2g1YUpRbWZoQlhOLTZOai1hUkMxaEVBdU9GLWRUVDlxNFdiSVh1bndXTUZ0T2x3cmh1OGw4XzFpMDZScUZiZXRHQ1hFR05TTlNYbUlsaFE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-03T05:09:42.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
