@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T15:52:23.125Z",
+  "generated_at": "2026-12-03T16:45:22.755Z",
   "affects_index": false,
   "agent_prs": {
     "ok": true,
-    "total_24h": 3985,
+    "total_24h": 3923,
     "by_agent": [
       {
         "app": "copilot-swe-agent",
         "name": "GitHub Copilot agent",
-        "prs_24h": 19
+        "prs_24h": 20
       },
       {
         "app": "devin-ai-integration",
         "name": "Devin",
-        "prs_24h": 2134
+        "prs_24h": 2092
       },
       {
         "app": "chatgpt-codex-connector",
@@ -24,12 +24,12 @@
       {
         "app": "claude",
         "name": "Claude",
-        "prs_24h": 503
+        "prs_24h": 506
       },
       {
         "app": "cursor",
         "name": "Cursor",
-        "prs_24h": 1329
+        "prs_24h": 1305
       },
       {
         "app": "google-labs-jules",
@@ -37,28 +37,30 @@
         "prs_24h": 0
       }
     ],
-    "branch_total_24h": 185728,
+    "branch_total_24h": 5700,
     "by_branch": [
       {
         "prefix": "codex/",
         "name": "OpenAI Codex",
-        "prs_24h": 48861
+        "prs_24h": null,
+        "error": "HTTP 403 Forbidden from https://api.github.com/search/issues?q=is%3Apr%20head%3Acodex%2F%20created%3A%3E%3D2026-12-02T16"
       },
       {
         "prefix": "claude/",
         "name": "Claude Code",
-        "prs_24h": 119038
+        "prs_24h": null,
+        "error": "HTTP 403 Forbidden from https://api.github.com/search/issues?q=is%3Apr%20head%3Aclaude%2F%20created%3A%3E%3D2026-12-02T1"
       },
       {
         "prefix": "cursor/",
         "name": "Cursor",
-        "prs_24h": 13737
+        "prs_24h": null,
+        "error": "HTTP 403 Forbidden from https://api.github.com/search/issues?q=is%3Apr%20head%3Acursor%2F%20created%3A%3E%3D2026-12-02T1"
       },
       {
         "prefix": "copilot/",
         "name": "GitHub Copilot",
-        "prs_24h": null,
-        "error": "HTTP 403 Forbidden from https://api.github.com/search/issues?q=is%3Apr%20head%3Acopilot%2F%20created%3A%3E%3D2026-12-02T"
+        "prs_24h": 1642
       },
       {
         "prefix": "jules/",
@@ -68,56 +70,60 @@
       {
         "prefix": "devin/",
         "name": "Devin",
-        "prs_24h": 4087
+        "prs_24h": 4053
       }
     ],
     "work": {
-      "sample_size": 194,
+      "sample_size": 155,
       "kinds": [
         {
           "id": "other",
-          "n": 81
+          "n": 59
         },
         {
           "id": "feature",
-          "n": 45
+          "n": 32
         },
         {
           "id": "fix",
-          "n": 24
+          "n": 17
         },
         {
           "id": "tests",
-          "n": 14
+          "n": 11
         },
         {
           "id": "docs",
-          "n": 12
+          "n": 10
         },
         {
           "id": "improve",
-          "n": 5
+          "n": 8
         },
         {
           "id": "ui",
-          "n": 4
-        },
-        {
-          "id": "ci",
-          "n": 4
+          "n": 7
         },
         {
           "id": "refactor",
-          "n": 3
+          "n": 5
         },
         {
           "id": "deps",
+          "n": 3
+        },
+        {
+          "id": "ci",
           "n": 2
+        },
+        {
+          "id": "perf",
+          "n": 1
         }
       ],
       "by_agent": {
         "GitHub Copilot agent": {
-          "feature": 8,
+          "feature": 9,
           "other": 6,
           "docs": 1,
           "ui": 1,
@@ -126,101 +132,97 @@
         },
         "Devin": {
           "tests": 7,
-          "feature": 16,
-          "fix": 10,
-          "docs": 4,
-          "other": 10,
-          "refactor": 2,
-          "ui": 1
-        },
-        "OpenAI Codex": {
-          "ci": 1,
-          "other": 12,
-          "feature": 3,
-          "fix": 1,
-          "ui": 1,
+          "ui": 2,
+          "other": 16,
+          "fix": 8,
+          "docs": 7,
+          "feature": 4,
           "improve": 1,
-          "tests": 1
-        },
-        "Claude": {
-          "deps": 1,
-          "other": 19,
-          "feature": 3,
-          "fix": 3,
-          "docs": 3,
-          "ci": 1
-        },
-        "Cursor": {
-          "other": 22,
-          "refactor": 1,
-          "feature": 9,
-          "docs": 4,
-          "fix": 6,
-          "tests": 3,
-          "improve": 2,
-          "ui": 1,
+          "refactor": 3,
           "ci": 1,
           "deps": 1
+        },
+        "OpenAI Codex": {},
+        "Claude": {
+          "ui": 3,
+          "other": 14,
+          "feature": 5,
+          "fix": 4,
+          "refactor": 1,
+          "perf": 1,
+          "docs": 1,
+          "deps": 1
+        },
+        "Cursor": {
+          "feature": 3,
+          "tests": 2,
+          "other": 22,
+          "improve": 1,
+          "docs": 1,
+          "fix": 1
         },
         "Google Jules": {
           "feature": 4,
           "tests": 1
         },
-        "Claude Code": {
-          "other": 12,
+        "GitHub Copilot": {
+          "feature": 7,
+          "improve": 4,
           "fix": 4,
-          "feature": 2,
+          "refactor": 1,
           "ci": 1,
-          "tests": 1
+          "ui": 1,
+          "other": 1,
+          "deps": 1
         }
       },
       "languages": [
         {
           "name": "TypeScript",
-          "n": 53
+          "n": 48
         },
         {
           "name": "Python",
-          "n": 44
-        },
-        {
-          "name": "JavaScript",
-          "n": 19
+          "n": 38
         },
         {
           "name": "HTML",
-          "n": 13
+          "n": 10
         },
         {
           "name": "C#",
           "n": 10
         },
         {
-          "name": "Rust",
+          "name": "JavaScript",
+          "n": 10
+        },
+        {
+          "name": "Go",
           "n": 5
         },
         {
-          "name": "C",
-          "n": 2
+          "name": "CSS",
+          "n": 4
+        },
+        {
+          "name": "Rust",
+          "n": 3
         },
         {
           "name": "Java",
           "n": 2
         },
         {
-          "name": "Kotlin",
+          "name": "Dart",
           "n": 2
-        },
-        {
-          "name": "Clojure",
-          "n": 2
-        },
-        {
-          "name": "CSS",
-          "n": 1
         },
         {
           "name": "PowerShell",
+          "n": 1
+        },
+        {
+          "name": "Swift",
           "n": 1
         }
       ],
@@ -231,22 +233,18 @@
         },
         {
           "repo": "JackSwingle01/text_survival",
-          "n": 9
-        },
-        {
-          "repo": "COG-GTM/juice-shop",
-          "n": 8
+          "n": 7
         },
         {
           "repo": "burkeholland/urlist-rewrite-test",
           "n": 5
         },
         {
-          "repo": "CosmaNeura/cosmaneura",
-          "n": 5
+          "repo": "yan-test-mb/WordPress-iOS",
+          "n": 4
         },
         {
-          "repo": "Spinnaker-Nordic/delebaad",
+          "repo": "iftheshoefritz/webula",
           "n": 4
         },
         {
@@ -254,334 +252,338 @@
           "n": 4
         },
         {
-          "repo": "wqty123/dsh-browser",
+          "repo": "erentere7867/explainer-studio",
+          "n": 4
+        },
+        {
+          "repo": "simondebbarma/outgrid",
           "n": 3
         }
       ],
       "latest": [
         {
-          "agent": "Cursor",
-          "title": "docs(blog): add \"Detecting agent failures with System One models\" post",
-          "repo": "langfuse/langfuse-docs",
-          "url": "https://github.com/langfuse/langfuse-docs/pull/4695",
-          "at": "2026-12-03T15:53:21Z",
-          "kind": "docs",
-          "language": "MDX"
+          "agent": "Devin",
+          "title": "fix(chat): compaction copies — no blanked chat after a repeated call, no duplicated opening",
+          "repo": "ai-Aquarium/aquarium",
+          "url": "https://github.com/ai-Aquarium/aquarium/pull/1269",
+          "at": "2026-12-03T16:47:25Z",
+          "kind": "fix",
+          "language": "Python"
         },
         {
           "agent": "Devin",
-          "title": "refactor(application): cada flujo de la sesión vive en su slice y ProjectSession solo los compone",
-          "repo": "storrealbac/openleaf",
-          "url": "https://github.com/storrealbac/openleaf/pull/16",
-          "at": "2026-12-03T15:53:21Z",
-          "kind": "refactor",
-          "language": null
+          "title": "Merge duplicate question and attachment loading in CLI",
+          "repo": "erentere7867/explainer-studio",
+          "url": "https://github.com/erentere7867/explainer-studio/pull/16",
+          "at": "2026-12-03T16:47:01Z",
+          "kind": "other",
+          "language": "JavaScript"
         },
         {
-          "agent": "Claude Code",
-          "title": "Accueil : retrait des étiquettes « Référentiel » et « Synthèse »",
-          "repo": "nesqeak/rcp-orl",
-          "url": "https://github.com/nesqeak/rcp-orl/pull/13",
-          "at": "2026-12-03T15:53:16Z",
+          "agent": "Devin",
+          "title": "Drop 14 engine exports with no outside caller",
+          "repo": "erentere7867/explainer-studio",
+          "url": "https://github.com/erentere7867/explainer-studio/pull/15",
+          "at": "2026-12-03T16:46:58Z",
+          "kind": "other",
+          "language": "JavaScript"
+        },
+        {
+          "agent": "Devin",
+          "title": "Remove unused app selectors, re-exports and duplicate upload check",
+          "repo": "erentere7867/explainer-studio",
+          "url": "https://github.com/erentere7867/explainer-studio/pull/14",
+          "at": "2026-12-03T16:46:55Z",
+          "kind": "refactor",
+          "language": "JavaScript"
+        },
+        {
+          "agent": "Devin",
+          "title": "Remove unused JetBrains Mono dependency and empty /vendor route",
+          "repo": "erentere7867/explainer-studio",
+          "url": "https://github.com/erentere7867/explainer-studio/pull/13",
+          "at": "2026-12-03T16:46:49Z",
+          "kind": "refactor",
+          "language": "JavaScript"
+        },
+        {
+          "agent": "Devin",
+          "title": "fix(h5): arrayBufferToBase64 returns empty string for ArrayBuffer input",
+          "repo": "NervJS/taro",
+          "url": "https://github.com/NervJS/taro/pull/19750",
+          "at": "2026-12-03T16:46:30Z",
+          "kind": "fix",
+          "language": "TypeScript"
+        },
+        {
+          "agent": "Devin",
+          "title": "Drop the tables an old GTM app left in the production database",
+          "repo": "StructifyAI/crm",
+          "url": "https://github.com/StructifyAI/crm/pull/131",
+          "at": "2026-12-03T16:46:27Z",
           "kind": "other",
           "language": "TypeScript"
         },
         {
-          "agent": "Claude Code",
-          "title": "fix(packaging): restart PHP pools whose workers run replaced libraries",
-          "repo": "maki-it/hostashi",
-          "url": "https://github.com/maki-it/hostashi/pull/826",
-          "at": "2026-12-03T15:53:14Z",
+          "agent": "Devin",
+          "title": "feat(registry): run production bundling in a dedicated worker",
+          "repo": "bolojs/bolo",
+          "url": "https://github.com/bolojs/bolo/pull/242",
+          "at": "2026-12-03T16:46:27Z",
+          "kind": "feature",
+          "language": "TypeScript"
+        },
+        {
+          "agent": "GitHub Copilot",
+          "title": "feat: calcular-folha exige segundo fator com elevacao na tela - etapa 310",
+          "repo": "adm01-debug/Departamento_Pessoal_V3",
+          "url": "https://github.com/adm01-debug/Departamento_Pessoal_V3/pull/960",
+          "at": "2026-12-03T16:46:19Z",
+          "kind": "feature",
+          "language": "TypeScript"
+        },
+        {
+          "agent": "Devin",
+          "title": "Thay logo StudioCore mới trên website",
+          "repo": "MeiYan1999/StudioCore-test1",
+          "url": "https://github.com/MeiYan1999/StudioCore-test1/pull/80",
+          "at": "2026-12-03T16:45:52Z",
+          "kind": "other",
+          "language": "TypeScript"
+        },
+        {
+          "agent": "Cursor",
+          "title": "Live: Add tests that the login token stays off the websocket URL",
+          "repo": "shaw-andy/grafana",
+          "url": "https://github.com/shaw-andy/grafana/pull/1362",
+          "at": "2026-12-03T16:45:46Z",
+          "kind": "feature",
+          "language": null
+        },
+        {
+          "agent": "Cursor",
+          "title": "CloudMigration: Failing tests for datasource secret disclosure in snapshots",
+          "repo": "shaw-andy/grafana",
+          "url": "https://github.com/shaw-andy/grafana/pull/1361",
+          "at": "2026-12-03T16:45:36Z",
+          "kind": "tests",
+          "language": null
+        },
+        {
+          "agent": "GitHub Copilot",
+          "title": "Support ASF command aliases",
+          "repo": "dotechin/UniqueItemTransferPlugin",
+          "url": "https://github.com/dotechin/UniqueItemTransferPlugin/pull/65",
+          "at": "2026-12-03T16:45:33Z",
+          "kind": "feature",
+          "language": "C#"
+        },
+        {
+          "agent": "Devin",
+          "title": "docs: release automation walkthrough",
+          "repo": "BRATAN-CORP/clap",
+          "url": "https://github.com/BRATAN-CORP/clap/pull/479",
+          "at": "2026-12-03T16:45:26Z",
+          "kind": "docs",
+          "language": "Python"
+        },
+        {
+          "agent": "Devin",
+          "title": "test(playground): port modal cases to e2e",
+          "repo": "sc30gsw/solix-ui",
+          "url": "https://github.com/sc30gsw/solix-ui/pull/84",
+          "at": "2026-12-03T16:45:24Z",
+          "kind": "tests",
+          "language": "TypeScript"
+        },
+        {
+          "agent": "Devin",
+          "title": "test(playground): port modal cases to e2e",
+          "repo": "sc30gsw/solix-ui",
+          "url": "https://github.com/sc30gsw/solix-ui/pull/84",
+          "at": "2026-12-03T16:45:24Z",
+          "kind": "tests",
+          "language": "TypeScript"
+        },
+        {
+          "agent": "GitHub Copilot",
+          "title": "Replace hover motion with color changes",
+          "repo": "ymementen/never-finished",
+          "url": "https://github.com/ymementen/never-finished/pull/12",
+          "at": "2026-12-03T16:45:22Z",
+          "kind": "improve",
+          "language": "HTML"
+        },
+        {
+          "agent": "Devin",
+          "title": "Close mobile navigation on empty search Escape",
+          "repo": "skytuhua-org/Gen-V1",
+          "url": "https://github.com/skytuhua-org/Gen-V1/pull/3407",
+          "at": "2026-12-03T16:45:03Z",
+          "kind": "ui",
+          "language": "TypeScript"
+        },
+        {
+          "agent": "Devin",
+          "title": "vscode: cover dist in command-kind tests",
+          "repo": "BRATAN-CORP/clap",
+          "url": "https://github.com/BRATAN-CORP/clap/pull/478",
+          "at": "2026-12-03T16:45:02Z",
+          "kind": "tests",
+          "language": "Python"
+        },
+        {
+          "agent": "Devin",
+          "title": "spark-server: fix HY4 long tool calls, FP32 first-token grammar sampling, and held-call finish_reason",
+          "repo": "maplepaladin73/atlas",
+          "url": "https://github.com/maplepaladin73/atlas/pull/176",
+          "at": "2026-12-03T16:44:58Z",
+          "kind": "fix",
+          "language": "Rust"
+        },
+        {
+          "agent": "Claude",
+          "title": "The CLI is a text front end over GameHost, sharing one interface with the page",
+          "repo": "JackSwingle01/text_survival",
+          "url": "https://github.com/JackSwingle01/text_survival/pull/629",
+          "at": "2026-12-03T16:44:50Z",
+          "kind": "ui",
+          "language": "C#"
+        },
+        {
+          "agent": "Devin",
+          "title": "test: stabilize interrupted attachment exit",
+          "repo": "skytuhua-org/Gen-V1",
+          "url": "https://github.com/skytuhua-org/Gen-V1/pull/3406",
+          "at": "2026-12-03T16:44:32Z",
+          "kind": "tests",
+          "language": "TypeScript"
+        },
+        {
+          "agent": "Claude",
+          "title": "Rules timing: \"about to fail\", the pending stop of 5.c, Five of Twelve and Archer IV (#2196)",
+          "repo": "iftheshoefritz/webula",
+          "url": "https://github.com/iftheshoefritz/webula/pull/2203",
+          "at": "2026-12-03T16:44:26Z",
+          "kind": "other",
+          "language": "TypeScript"
+        },
+        {
+          "agent": "GitHub Copilot",
+          "title": "[WIP] Add --version flag to incidentdesk command",
+          "repo": "funkrider/incidentdesk",
+          "url": "https://github.com/funkrider/incidentdesk/pull/49",
+          "at": "2026-12-03T16:44:13Z",
+          "kind": "feature",
+          "language": "Python"
+        },
+        {
+          "agent": "Devin",
+          "title": "Buyer: answer endpoint errors with a one-line reason instead of the bare code",
+          "repo": "Gyblos/gyblos-node",
+          "url": "https://github.com/Gyblos/gyblos-node/pull/955",
+          "at": "2026-12-03T16:44:03Z",
+          "kind": "other",
+          "language": "TypeScript"
+        },
+        {
+          "agent": "Devin",
+          "title": "init --ci: release automation on tags",
+          "repo": "BRATAN-CORP/clap",
+          "url": "https://github.com/BRATAN-CORP/clap/pull/477",
+          "at": "2026-12-03T16:44:01Z",
+          "kind": "ci",
+          "language": "Python"
+        },
+        {
+          "agent": "Devin",
+          "title": "test: bound attachment exit interruption",
+          "repo": "skytuhua-org/Gen-V1",
+          "url": "https://github.com/skytuhua-org/Gen-V1/pull/3405",
+          "at": "2026-12-03T16:43:56Z",
+          "kind": "tests",
+          "language": "TypeScript"
+        },
+        {
+          "agent": "Devin",
+          "title": "Android: restore unsaved self-hosted post drafts after process death",
+          "repo": "yan-test-mb/WordPress-iOS",
+          "url": "https://github.com/yan-test-mb/WordPress-iOS/pull/75",
+          "at": "2026-12-03T16:43:45Z",
+          "kind": "other",
+          "language": null
+        },
+        {
+          "agent": "Devin",
+          "title": "Android: restore unsaved self-hosted post drafts after process death",
+          "repo": "yan-test-mb/WordPress-iOS",
+          "url": "https://github.com/yan-test-mb/WordPress-iOS/pull/75",
+          "at": "2026-12-03T16:43:45Z",
+          "kind": "other",
+          "language": null
+        },
+        {
+          "agent": "Devin",
+          "title": "fix(lexers): highlight Rust tuple fields separately",
+          "repo": "alecthomas/chroma",
+          "url": "https://github.com/alecthomas/chroma/pull/1580",
+          "at": "2026-12-03T16:43:38Z",
           "kind": "fix",
           "language": "Go"
         },
         {
-          "agent": "Claude Code",
-          "title": "Gruppenfahrt neu (Gemeinsam, Kreisel, Rennen, Ausreißer) und natürlichere Kurven",
-          "repo": "6s2tkg87cn-ux/kalea-ride",
-          "url": "https://github.com/6s2tkg87cn-ux/kalea-ride/pull/45",
-          "at": "2026-12-03T15:53:14Z",
+          "agent": "Devin",
+          "title": "Desktop: explain buyer startup failures and open the funding flow",
+          "repo": "Gyblos/gyblos-node",
+          "url": "https://github.com/Gyblos/gyblos-node/pull/954",
+          "at": "2026-12-03T16:43:27Z",
           "kind": "other",
-          "language": "HTML"
+          "language": "TypeScript"
         },
         {
-          "agent": "Claude Code",
-          "title": "Add owner hooks as an agent module",
-          "repo": "AG064/argentum",
-          "url": "https://github.com/AG064/argentum/pull/71",
-          "at": "2026-12-03T15:53:13Z",
-          "kind": "feature",
-          "language": "Rust"
+          "agent": "GitHub Copilot",
+          "title": "fix: harden registry verification and streamline contributions",
+          "repo": "frakment/ui",
+          "url": "https://github.com/frakment/ui/pull/96",
+          "at": "2026-12-03T16:43:25Z",
+          "kind": "fix",
+          "language": "TypeScript"
         },
         {
-          "agent": "Claude Code",
-          "title": "a0.2.15: klávesnica podľa zbierky, väčší názov piesne",
-          "repo": "JakuGi/churchTextApp",
-          "url": "https://github.com/JakuGi/churchTextApp/pull/41",
-          "at": "2026-12-03T15:53:13Z",
-          "kind": "other",
+          "agent": "GitHub Copilot",
+          "title": "[WIP] Migrate Top Story Desk to GitHub Pages and Supabase Edge Functions",
+          "repo": "muzamil275/topstorydesk",
+          "url": "https://github.com/muzamil275/topstorydesk/pull/13",
+          "at": "2026-12-03T16:43:21Z",
+          "kind": "refactor",
           "language": "JavaScript"
         },
         {
-          "agent": "Claude Code",
-          "title": "新しいアイコンを、ログイン前でも返す",
-          "repo": "kanouk/flowlog",
-          "url": "https://github.com/kanouk/flowlog/pull/20",
-          "at": "2026-12-03T15:53:13Z",
+          "agent": "Devin",
+          "title": "Desktop: display the running app version instead of 0.1.0",
+          "repo": "Gyblos/gyblos-node",
+          "url": "https://github.com/Gyblos/gyblos-node/pull/953",
+          "at": "2026-12-03T16:43:11Z",
+          "kind": "deps",
+          "language": "TypeScript"
+        },
+        {
+          "agent": "Devin",
+          "title": "Планшет: уведомления о задачах звучат во сне и в фоне",
+          "repo": "baher228/kostroma_shop",
+          "url": "https://github.com/baher228/kostroma_shop/pull/86",
+          "at": "2026-12-03T16:42:52Z",
           "kind": "other",
           "language": "TypeScript"
         },
         {
           "agent": "Cursor",
-          "title": "Retire le prix de la vente de mars 2026",
-          "repo": "Archopoia/villa-caroline",
-          "url": "https://github.com/Archopoia/villa-caroline/pull/28",
-          "at": "2026-12-03T15:53:13Z",
-          "kind": "other",
-          "language": "HTML"
-        },
-        {
-          "agent": "Claude Code",
-          "title": "Model v23: stair and attic fixes",
-          "repo": "unfocusedbunny/house",
-          "url": "https://github.com/unfocusedbunny/house/pull/13",
-          "at": "2026-12-03T15:53:12Z",
-          "kind": "fix",
-          "language": "TypeScript"
-        },
-        {
-          "agent": "Claude Code",
-          "title": "ICD, error-budget model and concept decision matrix (docs/icd_and_science)",
-          "repo": "erfrifrung/engr7001-perception",
-          "url": "https://github.com/erfrifrung/engr7001-perception/pull/10",
-          "at": "2026-12-03T15:53:12Z",
-          "kind": "fix",
-          "language": "Python"
-        },
-        {
-          "agent": "Claude Code",
-          "title": "Model: who collects the rent, LHA by area and bedrooms, direct-let costs",
-          "repo": "pgrahamLC/ecosystem-deals",
-          "url": "https://github.com/pgrahamLC/ecosystem-deals/pull/75",
-          "at": "2026-12-03T15:53:12Z",
-          "kind": "other",
-          "language": "JavaScript"
-        },
-        {
-          "agent": "Claude Code",
-          "title": "Intégrer les 8 Vers et les 8 Robots (visages LED)",
-          "repo": "norrep/cour-des-grands-v1",
-          "url": "https://github.com/norrep/cour-des-grands-v1/pull/23",
-          "at": "2026-12-03T15:53:12Z",
-          "kind": "other",
-          "language": "TypeScript"
-        },
-        {
-          "agent": "Devin",
-          "title": "Make docs code blocks copyable on mobile",
-          "repo": "tinhtute/design",
-          "url": "https://github.com/tinhtute/design/pull/45",
-          "at": "2026-12-03T15:53:12Z",
-          "kind": "docs",
-          "language": null
-        },
-        {
-          "agent": "Claude Code",
-          "title": "5.141.2: PSH 101 com o canal mais fundo",
-          "repo": "mateusvinicius19-svg/Fast-Seal-Creator-5",
-          "url": "https://github.com/mateusvinicius19-svg/Fast-Seal-Creator-5/pull/323",
-          "at": "2026-12-03T15:53:11Z",
-          "kind": "other",
-          "language": "HTML"
-        },
-        {
-          "agent": "Claude Code",
-          "title": "deactivate: 돌던 실행은 최대 14분 스스로 끝나기를 기다림",
-          "repo": "lsyzxc123-tech/oci-auto-retry",
-          "url": "https://github.com/lsyzxc123-tech/oci-auto-retry/pull/12",
-          "at": "2026-12-03T15:53:11Z",
+          "title": "Task 004: warm_lead_score on outreach_attempts",
+          "repo": "brshood/JobSeekrrr",
+          "url": "https://github.com/brshood/JobSeekrrr/pull/35209",
+          "at": "2026-12-03T16:42:44Z",
           "kind": "other",
           "language": "Python"
-        },
-        {
-          "agent": "Claude Code",
-          "title": "MdC Studio: copiar/pegar como Excel, Ctrl+Z y edición más rápida",
-          "repo": "Bavila25/autoMdC",
-          "url": "https://github.com/Bavila25/autoMdC/pull/3",
-          "at": "2026-12-03T15:53:11Z",
-          "kind": "other",
-          "language": "Python"
-        },
-        {
-          "agent": "Claude Code",
-          "title": "Detection: an update that fixes some CVEs of a finding is offered although others have no fix yet",
-          "repo": "HeimGuard/Laravel-MDM-Server",
-          "url": "https://github.com/HeimGuard/Laravel-MDM-Server/pull/179",
-          "at": "2026-12-03T15:53:10Z",
-          "kind": "fix",
-          "language": "PHP"
-        },
-        {
-          "agent": "Claude Code",
-          "title": "feat(debug)!: remove the deprecated StatsTracker class",
-          "repo": "grzott/flare-engine",
-          "url": "https://github.com/grzott/flare-engine/pull/706",
-          "at": "2026-12-03T15:53:10Z",
-          "kind": "feature",
-          "language": "TypeScript"
-        },
-        {
-          "agent": "Claude Code",
-          "title": "ハーネス: 決定の承認コメントを最初に用意し、証跡のない「承認」を検出する",
-          "repo": "biccuri5086-hash/ohuro",
-          "url": "https://github.com/biccuri5086-hash/ohuro/pull/74",
-          "at": "2026-12-03T15:53:09Z",
-          "kind": "other",
-          "language": "JavaScript"
-        },
-        {
-          "agent": "OpenAI Codex",
-          "title": "ci(graph): wire the shared code map refresh",
-          "repo": "JFusco/lattice",
-          "url": "https://github.com/JFusco/lattice/pull/10",
-          "at": "2026-12-03T15:53:08Z",
-          "kind": "ci",
-          "language": "TypeScript"
-        },
-        {
-          "agent": "Claude Code",
-          "title": "Vervollständigung: Platzhalter nach % im Formatstring (#2579)",
-          "repo": "xKnockOut/Atlas-IDE-Expert",
-          "url": "https://github.com/xKnockOut/Atlas-IDE-Expert/pull/3494",
-          "at": "2026-12-03T15:53:08Z",
-          "kind": "other",
-          "language": "Pascal"
-        },
-        {
-          "agent": "Claude Code",
-          "title": "Seguridad para escalar: secretos cifrados, tope al código de equipo y link Probar fijo",
-          "repo": "esgisoc2024-hub/Sistema-para-helader-as-cafeter-a",
-          "url": "https://github.com/esgisoc2024-hub/Sistema-para-helader-as-cafeter-a/pull/13",
-          "at": "2026-12-03T15:53:08Z",
-          "kind": "other",
-          "language": "TypeScript"
-        },
-        {
-          "agent": "Claude Code",
-          "title": "Pull requests - quick checks for licence lines, snippets and line endings",
-          "repo": "r5-operating-system/r5os",
-          "url": "https://github.com/r5-operating-system/r5os/pull/4823",
-          "at": "2026-12-03T15:53:07Z",
-          "kind": "tests",
-          "language": "C++"
-        },
-        {
-          "agent": "OpenAI Codex",
-          "title": "Follow a strip chase across alternating matrix rows",
-          "repo": "tolgraven/tolglow",
-          "url": "https://github.com/tolgraven/tolglow/pull/1100",
-          "at": "2026-12-03T15:53:06Z",
-          "kind": "other",
-          "language": "Clojure"
-        },
-        {
-          "agent": "Claude Code",
-          "title": "Judge the CI fixture board without the live ledger",
-          "repo": "Talonsturgill/TexasAIDispatch",
-          "url": "https://github.com/Talonsturgill/TexasAIDispatch/pull/389",
-          "at": "2026-12-03T15:53:06Z",
-          "kind": "ci",
-          "language": "TypeScript"
-        },
-        {
-          "agent": "OpenAI Codex",
-          "title": "AWAI-3064 Record obsolete OTA signing candidates",
-          "repo": "network-awai/app-itonami-yataverse",
-          "url": "https://github.com/network-awai/app-itonami-yataverse/pull/138",
-          "at": "2026-12-03T15:53:04Z",
-          "kind": "other",
-          "language": "JavaScript"
-        },
-        {
-          "agent": "OpenAI Codex",
-          "title": "AIM 530 — Proposed resolution by local lattices",
-          "repo": "MColbrook/AIM",
-          "url": "https://github.com/MColbrook/AIM/pull/219",
-          "at": "2026-12-03T15:53:03Z",
-          "kind": "other",
-          "language": "TeX"
-        },
-        {
-          "agent": "Devin",
-          "title": "feat: add live terminal cache dashboard",
-          "repo": "bulasmam/cache-guard",
-          "url": "https://github.com/bulasmam/cache-guard/pull/1",
-          "at": "2026-12-03T15:53:03Z",
-          "kind": "feature",
-          "language": null
-        },
-        {
-          "agent": "OpenAI Codex",
-          "title": "feat(d): 12/3 강의실 지도 — odom 격자 매핑 도구와 라이다 0.04 m 판정",
-          "repo": "didgustmd23/EyetoArm",
-          "url": "https://github.com/didgustmd23/EyetoArm/pull/315",
-          "at": "2026-12-03T15:53:00Z",
-          "kind": "feature",
-          "language": "Python"
-        },
-        {
-          "agent": "OpenAI Codex",
-          "title": "Compare C Rust and Proverb runtime on three integer benchmarks",
-          "repo": "nikhilgarg28/proverb",
-          "url": "https://github.com/nikhilgarg28/proverb/pull/63",
-          "at": "2026-12-03T15:52:59Z",
-          "kind": "other",
-          "language": "Rust"
-        },
-        {
-          "agent": "OpenAI Codex",
-          "title": "Give the interview 40% of every frame and restore large headlines",
-          "repo": "yt-feng/bbg-show",
-          "url": "https://github.com/yt-feng/bbg-show/pull/24",
-          "at": "2026-12-03T15:52:58Z",
-          "kind": "other",
-          "language": "Python"
-        },
-        {
-          "agent": "OpenAI Codex",
-          "title": "fix(blob): repair binary copy headers for Python 3.14 replay",
-          "repo": "salesforce/multicloud-py",
-          "url": "https://github.com/salesforce/multicloud-py/pull/53",
-          "at": "2026-12-03T15:52:57Z",
-          "kind": "fix",
-          "language": "Python"
-        },
-        {
-          "agent": "Cursor",
-          "title": "docs(ios): apply the recorded 7a defaults",
-          "repo": "anilsamoil/orbit-photo-director",
-          "url": "https://github.com/anilsamoil/orbit-photo-director/pull/409",
-          "at": "2026-12-03T15:52:57Z",
-          "kind": "docs",
-          "language": "TypeScript"
-        },
-        {
-          "agent": "OpenAI Codex",
-          "title": "Gate the hosted XVibe transition on the sealed checkpoint",
-          "repo": "xpell-ai/xpell-core",
-          "url": "https://github.com/xpell-ai/xpell-core/pull/10",
-          "at": "2026-12-03T15:52:55Z",
-          "kind": "other",
-          "language": "TypeScript"
-        },
-        {
-          "agent": "OpenAI Codex",
-          "title": "Add a manual Gemini shadow provider lab",
-          "repo": "osovlanski/ai-control-plan",
-          "url": "https://github.com/osovlanski/ai-control-plan/pull/339",
-          "at": "2026-12-03T15:52:55Z",
-          "kind": "feature",
-          "language": "TypeScript"
         }
       ]
     },
@@ -632,8 +634,8 @@
   },
   "moltbook": {
     "ok": true,
-    "agents_seen": 29,
+    "agents_seen": 28,
     "posts_seen": 42,
-    "replies_seen": 111562
+    "replies_seen": 110917
   }
 }
