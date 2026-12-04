@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-04T02:09:14.025Z",
-  "news_generated_at": "2026-12-04T02:09:14.025Z",
+  "generated_at": "2026-12-04T02:39:39.629Z",
+  "news_generated_at": "2026-12-04T02:39:39.629Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,16 +18,16 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 231,
+    "headlines_naming_a_company": 233,
     "companies_on_roster": 10,
     "companies_with_headlines": 10,
-    "negative_pair_share": 0.115
+    "negative_pair_share": 0.117
   },
   "glance": {
     "leading": {
       "id": "amazon",
       "name": "Amazon",
-      "index": 4.6
+      "index": 5.5
     },
     "trailing": {
       "id": "apple",
@@ -37,7 +37,7 @@
     "most_discussed": {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 117
+      "headlines": 115
     }
   },
   "companies": [
@@ -123,10 +123,34 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 30,
-      "index": -4,
-      "mean_headline": -0.5,
+      "headlines": 32,
+      "index": -4.7,
+      "mean_headline": -0.6,
       "sample": [
+        {
+          "id": "1d4d76dcb1ef0aaf",
+          "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+          "url": "https://nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+          "source": "nyt-tech",
+          "published_at": "2026-12-04T02:14:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f0715579b5654d5a",
+          "title": "OpenAI revenue misses target, IPO delayed to 2027: WSJ",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc3JRQkdnc2tQZElFVHJMb09JMmUyWmtkX21wY09td2xCSUNSUURhQVVaeDZ1Z3NOdWVrM0dqZjhPNV9VOWtTb1VRSndwMmE0NHJBS0lHdC1WUjJHT2lsa2pXUENYdEVCaVlFYmJGWmhNMnRWRHBfT3pBQVBHaG0tdHU1RGYxckk?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T02:09:34.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "delayed"
+          ],
+          "clickbait": []
+        },
         {
           "id": "1bb9cd7698660960",
           "title": "OpenAI trails fourth-quarter targets with $50B annualized revenue",
@@ -142,7 +166,7 @@
           "id": "cfced532d20caf3e",
           "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
-          "source": "gnews-ai",
+          "source": "wires-ai",
           "published_at": "2026-12-04T01:58:00.000Z",
           "score": 0,
           "positive": [],
@@ -194,46 +218,33 @@
           ],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "e519a37ec37a722b",
-          "title": "OpenAI Foundation launches $100 million AI program with grants and paid fellowships",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2VFZTMwcWozaGtGZUFjaW1ZU2pWa192aE9sNENEY2RHNGVuZzk3S2dWS3FuNzYtN0hDQ2pwWkhLUjlNZ2p4Q2VHcXNmR19WV3BoVDY3OUFQdkl6blgxZlh3Vi13bTNjOTlfY0NsQVdob2hlS01LYUxudHY3M0tuWmtEUGVWcHJnZWEzaDJmYjZSUlI4UXFlS0xqX2N3MUdOS0toSHRWUUdNM3VlNE9mS29YQlByOFltMFBPdGg0ZnA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T00:03:19.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "183d2c50094f0950",
-          "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNEtNeWVNN1pGZ09oZmJGbDJmemFNREpPZkQwUnZDaEtIQ0FCdkxHTUY2ZXVvTDRLVk9KN1JUUmEzT2EwLVFmRlFhVmd1dUxkazhMajJkTWZxMGVWZ1MxZFNDN2gtellyNEE5aWFRVHN5Q01ITFBMUmZZd1d2VjRDN3pITGhsZVByZ20ycEdKcWNBbnotX3c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T20:52:29.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 117,
+      "headlines": 115,
       "index": -0.1,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "9e5459afd925a0ca",
+          "title": "Nvidia AI chips, Iran and China: What it means for U.S. national security",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nS2hCajI1WXpGTE9yaWdJZWJqYW10VXRTbWdIaFdXcHJTSUZSUG52MHdtbW1kUXBxcGtYSkRMNHlHOW95MnFVMm10N1NlTGZjQkwzVDRObnFpSzd0a1dhUlkzaFlUT19zUnJmZExfR1lCRkxycmNJ0gF8QVVfeXFMTWRjaThfb1kyWS1uRHhMdnNnOVVha1hla01rcGhialBnWWlvSUhTaEp2aUpDVjk1T0Z0aFZncWVrY08yUmF3TDBSam5oX21FNnhMNUFsUXBaQ3ZlRDdnVGdFZEtFWUZSaGNHQ203WXc4SHFQUG9rNkE2c1NiNQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T02:24:31.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "96f12473bdf6cefb",
           "title": "Congress embraces oversight of Nvidia after years of deference to Trump",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWRwc3RUaXpta1F4TE1zN3lwNWZxUVdHTTZVTnNXWWYxcElFakJLYnQxeWhUSXItdlJkUTRrZzhhbDliY0h4b0M5X2NYcFJQNDFOc1UzeDJWOUlwZGltWVc1QnI4ZkphOWg1bEtQUTJ5SUZZZng0VzNTVXNSN0RqTkNiaFdlVnBKQkZpVFBnR1dhbk10X1pvWmRmc2VaaDN0bzVJRmxsU19mRE9jQ2l3a0dnTGFPUQ?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-04T01:53:43.000Z",
+          "published_at": "2026-12-04T01:58:51.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -295,25 +306,16 @@
           "clickbait": []
         },
         {
-          "id": "40ec0851fe0d85c3",
-          "title": "The Legal Exposure for Jensen Huang and Nvidia",
-          "url": "https://bloomberg.com/news/videos/2026-12-04/the-legal-exposure-for-jensen-huang-and-nvidia-video",
-          "source": "bloomberg-tech",
-          "published_at": "2026-12-04T00:56:31.000Z",
-          "score": 0,
+          "id": "6bf8cd4a214fffbc",
+          "title": "Nvidia's Huang looks set to survive, but risks mount",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTG9uQ2FJdTJDaGQzV0x4LVBXVWd4WTdtMDNiLURsZDg5TW5lS19KNWlnSU10XzBGSG51clVvbE9nWFBzWGItdEhnM05BNW9talR2MmZ3Qmh2MXdhWmZVTW1udmduWnRCeEVXd05LMm15WEVlOGlBVVNxQWJ3ZE54eGhTQXVMaHJ0S0cyeU9RWTdFTURDNEM4WnBDR2Q1Q2c?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-04T01:25:20.000Z",
+          "score": -4,
           "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "4e858a59a0a17bff",
-          "title": "HPE adds AI governance & billing tools with NVIDIA",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZEwwOThFQTVqY25vYUZZRkRDdVU5ZURSTDlZNFNSVnVtd3RNWHBzeC1FS240cjk2VkZPMXJ1Z3dFaXhtSVl6dlIzUXR0cXRpcWFDVEZYdkdVaUNxOVRHUTQwNnNuYURBLWxzUzJHbjQzNm9jcHdnVElhLVhvVE5VdHFvY0pFWTNQWnc4?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T00:55:22.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
+          "negative": [
+            "risks"
+          ],
           "clickbait": []
         }
       ]
@@ -321,10 +323,49 @@
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 40,
-      "index": -0.4,
-      "mean_headline": 0,
+      "headlines": 41,
+      "index": 0.8,
+      "mean_headline": 0.1,
       "sample": [
+        {
+          "id": "6926404a25f99885",
+          "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObHBjQkx6RnBfalNtZklILVd6cVVIajh5U05aODljTThrMGs1MXlrYzlVQmFDNGNWNkpVSzNTX0J5Vi1UMnlKQ0ZLYkM1ZjJ2ZjdRb1EyUHMxR192dEF1amNPYTFfS2hDWUlJbEtsWHNEbGpqdDNKSklONVJXUk5tVGQ2ZG9MZEhJZ1hDanFDZDFBcmt2N0FQSGdlQzZtQWhsV21qeG54Um9nRFdFMUNySmxnc2Y3X19uRTk0YmVidXNWYjdrd3owMjRyQ3pXemVfYlRPZndOWl9wZkVUd0E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T02:34:00.000Z",
+          "score": 3,
+          "positive": [
+            "debut"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "6d929df51a5a800b",
+          "title": "Anthropic Set for December Nasdaq-100 Debut Under Accelerated Rules",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUTNvdU5sQkNOWjJBRnA5Nk9UU0g0Zm5ZYktER0prRzVMR1ppZ3JvUDROdWVuWk1OZ21jYVpidzNWTlZpN0FRdW52bFFDekxteG5UNUlmLWpzaGNxZVZ0ZUpwOERzNXFFeFltck5OLXJ4VGhDc1AwWHZZR0xkYTl5S2NtMGxaU0c3NlRaRzN1Qlk5S28?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T02:18:10.000Z",
+          "score": 3,
+          "positive": [
+            "debut"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5e157cd8e96b783d",
+          "title": "Anthropic to join Nasdaq-100under Fast Entry rule, a month after record IPO",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPakZrNXREa29mU2tBOWJaaE1hcW1nWkliamVzYTBWN3VjOHY1cFAyZk05d0RJbks3eC1BWEVBclhDX1JSQmlQVlRZYVdsTkx2ZXRVOWRHMmstNWVBTVFaYUx4aVl5R09xdkUxRm9sdU96Z0FNNUVGMEdqS2IxZkFpYVUydEUxNEVNY0tVVjJqS3JocTlQSHQ4QzB0dFRub0IwUW9XclA5WFhDSmtiOHFwdE1VMl9sQVpBWVQwQk5oeUJaWTRvRjlyejRB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T01:53:44.000Z",
+          "score": 3,
+          "positive": [
+            "record"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "0c1e237df90a4c3e",
           "title": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
@@ -377,42 +418,6 @@
           "published_at": "2026-12-04T01:00:00.000Z",
           "score": 0,
           "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "3baa4d4b420d87a6",
-          "title": "Anthropic IPO Generates $1 Billion in California Tax Revenue",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWThhc2s1THRmMnR2SDQzekZPU29lSTlLSHBYdzVzS3RwZmY4SldFNU1saXEwM1l2RTFaWjF3eTlXQVJLSEJNV1hma0J3bXdRRzdhLVlvcWRHTFFlZF9nQ0ZLLU5zUXNJMDRYMnQ1cC1VLXdDV2ZYQXBCcHNVd3JrdC1ndGNXQk1TY29JVUZIMF9qanBwYTdpcjFMVHFhRTJRNFdTYzI0ZlIyU0F6dXgxUWNn?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T00:58:16.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b18e8c5cef275770",
-          "title": "Google just exposed OpenAI and Anthropic [video]",
-          "url": "https://youtube.com/watch?v=_Bk0_Dt6TPg",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-04T00:49:28.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a22b47e567b2399d",
-          "title": "Anthropic Shares Surge 8.3%, Reaching Post-Debut High : Global : JKN",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hbl9iS2x5VUlHUi14WHFYUG9pSktwMFNYYTJDTGZuRmVKc3I5LVUzNTBmOWhJb3ZhMEZod0ZKR0lJNlhCODA1aXJwcDZYM0syZHFrdl9hZFZ3NElTWk1aRURR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T00:45:04.000Z",
-          "score": 6,
-          "positive": [
-            "debut",
-            "surge"
-          ],
           "negative": [],
           "clickbait": []
         }
@@ -474,7 +479,7 @@
           "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
           "url": "https://nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
           "source": "nyt-tech",
-          "published_at": "2026-12-03T19:11:33.000Z",
+          "published_at": "2026-12-03T19:11:34.000Z",
           "score": -4,
           "positive": [],
           "negative": [
@@ -540,27 +545,27 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 15,
-      "index": 0.5,
+      "headlines": 14,
+      "index": 0.6,
       "mean_headline": 0.1,
       "sample": [
         {
-          "id": "b18e8c5cef275770",
-          "title": "Google just exposed OpenAI and Anthropic [video]",
-          "url": "https://youtube.com/watch?v=_Bk0_Dt6TPg",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-04T00:49:28.000Z",
+          "id": "157d218ff518c649",
+          "title": "Google AI Mode Gets Gemini 4 Neon For Subscribers",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4V2lta3NDZ0FzMjBkd0FzSEVmSG94dXdQYThfMVoyM0tadjZIZjVUOVJCc1lOTG5LaThGeFBwM2J3RFZkMmpNajhyT2FVN0pKMTNraU1RWWN0Q2NzTFA5STVHQ2ozMVA4elVTcFRaeXk1UlB0UDlZ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T02:02:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "c886d0913ddce951",
-          "title": "Tether’s 850M Vision AI Model Outscored Larger Google and Liquid AI Models in Tests",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04SjRvaFZ1TS1nZnJqM3NLQklicmZBUGdKOHNvUGJ6X3RLaGxBN2hMdWxhNUlOakR3MnVieDFKaTA2QXlUVlA1Vlpteko2UEQ1Si1fQUZR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T23:23:34.000Z",
+          "id": "b18e8c5cef275770",
+          "title": "Google just exposed OpenAI and Anthropic [video]",
+          "url": "https://youtube.com/watch?v=_Bk0_Dt6TPg",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-04T00:49:28.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -727,10 +732,34 @@
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 21,
-      "index": 4.6,
-      "mean_headline": 0.6,
+      "headlines": 22,
+      "index": 5.5,
+      "mean_headline": 0.7,
       "sample": [
+        {
+          "id": "475168ea3d6327fc",
+          "title": "Amazon taps AI startup Lila Sciences to find new materials in up to $100 million deal By Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLXYxTm50YVQwTUJIOS0yUmluTm03aVlsWTVNUFdSTkJsbHRiNlZLcUZoRVZ4dUlZQy1rTjExQWVPOWotX3pHMTdLRVB3VWpTQXVUZjBkWjAxcW03TGpQMGFUSE1PREx5S005UTBMeWhkYjVlckx4VTRuUnpJZUVCbHhHc1hpSVBoWkdpc2pWT1lYclpnYjdYTzdZVFZDOXhYZWZZb245LXdjdmdva0FEUDVXNVFZVmhVV0VwNmV0Qml1bGlaZ1JSUkZnUGxrd2hoS2ZmdGdMWHc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T02:33:50.000Z",
+          "score": 3,
+          "positive": [
+            "deal"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "de2e196efbff68e3",
+          "title": "AWS Adds Direct Streaming Ingestion to Amazon S3 Tables",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQakg5OUxLSEZPZm1temVhc3paR3ZtOTBYS0E2WmJxTXZYWmdJYXpoQmhPbXA1X2JVWDNlaWZ0dDUyZ2hPa0Q2ZkdwZUVVVGVqX2FZeWZwcmRqVHZXN2RkUGstVlhFNEZ0MXctRFMwSHROT29vYkY2Z3U3eHpSV3VaXzFnWmNTaEVlVFJ6X05EZXFydkEydzhqZHJfdzJnZnc0UDBSWmVTeDY?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T02:13:40.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "84cddebb265486a6",
           "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
@@ -804,40 +833,27 @@
           ],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "34060ccfc4fad983",
-          "title": "AWS unveils Ergo model, Trainium3SR and security tools at re:Invent 2026",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSS1JZE8xS2lBWE5DYklfRXE5WThJV3dFNklSVDRLYU1ELWctLUhiLWJEbUZrd2FUQUc2RlhiRWtBcnRab2g0OTZfRkdFeC1XbzIzRW9DUXB4eDZ2RERXRDBROHdtank4YVFYaHpwaEpRLUMwcVFvd01HaE5qVU1zMHA2anV6MTF2OTJ2NThtZTNHUDBCSks0aFdVeVR1dW4xckliNzZKak91ekJN0gGyAUFVX3lxTE5OUUhLLWFSZjNMZFo0dFloUjNPX3BQaU55VGNWZzRqbVEtS3FDdkI3MjJ1MWtCZ1g3VVVtd0ViSnQ0SER1anhmeV85d2Ewa3dQN0NKZUlnZ2d3QzVCeF82VEFuUWplNnYzeEZZWV9NZDdDZ0dZNzYwQ194SnJ5b1NmOFBlTlRfY0FJdlhaNHZyQlVaSmxpLWhyNXFxRTctSGluUWJHekEtMGhDOGk5bm94VEE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T00:05:50.000Z",
-          "score": 3,
-          "positive": [
-            "unveils"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "97653596d43806cd",
-          "title": "Amazon Enters the Open Model Race With Ergo",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTNnYU9fb2hzOUQwV2xPcHlDTWwyNlNEQmlXQ1g0RExKZnVGeWZVMHNDX2xlQmwyZzhCNmdCM0JQSjNCTmVrS29adzhUWFJKNnpLdy1qTGxsemd3THdhTjREVm9uN3AyQW5sOWZVWWxmNG9tYmFyMHEwLXNxaVBRN0M5M2VGekV4X3VRTGctaU9LY1Z0X1JOVUZiX3dpTU4tOS1J?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T00:02:36.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "headlines": 5,
-      "index": -6.4,
-      "mean_headline": -0.8,
+      "headlines": 6,
+      "index": -5.3,
+      "mean_headline": -0.7,
       "sample": [
+        {
+          "id": "336a31ac31350c41",
+          "title": "DeepSeek inference on Ascend: reported 138 tokens/s",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEk4RFp5LXplbWN3anA4MzR3WDFVbDlnY1hxSjZ6YVBRTHZCb1RiWUhMZUFlWU84cFVPbmxMTzUydDJ0SkZuSGExM2dMTnRFdFdzMUwzS2xKNXgzRmxTc0psU3BILTFsQ3o5ZmZTODcwcnVPbGxHRVlFR08wQjRJbg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T02:28:14.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "f7978e00309f06a6",
           "title": "DeepSeek sets conditions for withholding its most advanced AI models",
@@ -902,10 +918,34 @@
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 21,
-      "index": 4.6,
-      "mean_headline": 0.6,
+      "headlines": 22,
+      "index": 5.5,
+      "mean_headline": 0.7,
       "sample": [
+        {
+          "id": "475168ea3d6327fc",
+          "title": "Amazon taps AI startup Lila Sciences to find new materials in up to $100 million deal By Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLXYxTm50YVQwTUJIOS0yUmluTm03aVlsWTVNUFdSTkJsbHRiNlZLcUZoRVZ4dUlZQy1rTjExQWVPOWotX3pHMTdLRVB3VWpTQXVUZjBkWjAxcW03TGpQMGFUSE1PREx5S005UTBMeWhkYjVlckx4VTRuUnpJZUVCbHhHc1hpSVBoWkdpc2pWT1lYclpnYjdYTzdZVFZDOXhYZWZZb245LXdjdmdva0FEUDVXNVFZVmhVV0VwNmV0Qml1bGlaZ1JSUkZnUGxrd2hoS2ZmdGdMWHc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T02:33:50.000Z",
+          "score": 3,
+          "positive": [
+            "deal"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "de2e196efbff68e3",
+          "title": "AWS Adds Direct Streaming Ingestion to Amazon S3 Tables",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQakg5OUxLSEZPZm1temVhc3paR3ZtOTBYS0E2WmJxTXZYWmdJYXpoQmhPbXA1X2JVWDNlaWZ0dDUyZ2hPa0Q2ZkdwZUVVVGVqX2FZeWZwcmRqVHZXN2RkUGstVlhFNEZ0MXctRFMwSHROT29vYkY2Z3U3eHpSV3VaXzFnWmNTaEVlVFJ6X05EZXFydkEydzhqZHJfdzJnZnc0UDBSWmVTeDY?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T02:13:40.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "84cddebb265486a6",
           "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
@@ -979,26 +1019,105 @@
           ],
           "negative": [],
           "clickbait": []
-        },
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "headlines": 41,
+      "index": 0.8,
+      "mean_headline": 0.1,
+      "sample": [
         {
-          "id": "34060ccfc4fad983",
-          "title": "AWS unveils Ergo model, Trainium3SR and security tools at re:Invent 2026",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSS1JZE8xS2lBWE5DYklfRXE5WThJV3dFNklSVDRLYU1ELWctLUhiLWJEbUZrd2FUQUc2RlhiRWtBcnRab2g0OTZfRkdFeC1XbzIzRW9DUXB4eDZ2RERXRDBROHdtank4YVFYaHpwaEpRLUMwcVFvd01HaE5qVU1zMHA2anV6MTF2OTJ2NThtZTNHUDBCSks0aFdVeVR1dW4xckliNzZKak91ekJN0gGyAUFVX3lxTE5OUUhLLWFSZjNMZFo0dFloUjNPX3BQaU55VGNWZzRqbVEtS3FDdkI3MjJ1MWtCZ1g3VVVtd0ViSnQ0SER1anhmeV85d2Ewa3dQN0NKZUlnZ2d3QzVCeF82VEFuUWplNnYzeEZZWV9NZDdDZ0dZNzYwQ194SnJ5b1NmOFBlTlRfY0FJdlhaNHZyQlVaSmxpLWhyNXFxRTctSGluUWJHekEtMGhDOGk5bm94VEE?oc=5",
+          "id": "6926404a25f99885",
+          "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObHBjQkx6RnBfalNtZklILVd6cVVIajh5U05aODljTThrMGs1MXlrYzlVQmFDNGNWNkpVSzNTX0J5Vi1UMnlKQ0ZLYkM1ZjJ2ZjdRb1EyUHMxR192dEF1amNPYTFfS2hDWUlJbEtsWHNEbGpqdDNKSklONVJXUk5tVGQ2ZG9MZEhJZ1hDanFDZDFBcmt2N0FQSGdlQzZtQWhsV21qeG54Um9nRFdFMUNySmxnc2Y3X19uRTk0YmVidXNWYjdrd3owMjRyQ3pXemVfYlRPZndOWl9wZkVUd0E?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-04T00:05:50.000Z",
+          "published_at": "2026-12-04T02:34:00.000Z",
           "score": 3,
           "positive": [
-            "unveils"
+            "debut"
           ],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "97653596d43806cd",
-          "title": "Amazon Enters the Open Model Race With Ergo",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTNnYU9fb2hzOUQwV2xPcHlDTWwyNlNEQmlXQ1g0RExKZnVGeWZVMHNDX2xlQmwyZzhCNmdCM0JQSjNCTmVrS29adzhUWFJKNnpLdy1qTGxsemd3THdhTjREVm9uN3AyQW5sOWZVWWxmNG9tYmFyMHEwLXNxaVBRN0M5M2VGekV4X3VRTGctaU9LY1Z0X1JOVUZiX3dpTU4tOS1J?oc=5",
+          "id": "6d929df51a5a800b",
+          "title": "Anthropic Set for December Nasdaq-100 Debut Under Accelerated Rules",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUTNvdU5sQkNOWjJBRnA5Nk9UU0g0Zm5ZYktER0prRzVMR1ppZ3JvUDROdWVuWk1OZ21jYVpidzNWTlZpN0FRdW52bFFDekxteG5UNUlmLWpzaGNxZVZ0ZUpwOERzNXFFeFltck5OLXJ4VGhDc1AwWHZZR0xkYTl5S2NtMGxaU0c3NlRaRzN1Qlk5S28?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-04T00:02:36.000Z",
+          "published_at": "2026-12-04T02:18:10.000Z",
+          "score": 3,
+          "positive": [
+            "debut"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5e157cd8e96b783d",
+          "title": "Anthropic to join Nasdaq-100under Fast Entry rule, a month after record IPO",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPakZrNXREa29mU2tBOWJaaE1hcW1nWkliamVzYTBWN3VjOHY1cFAyZk05d0RJbks3eC1BWEVBclhDX1JSQmlQVlRZYVdsTkx2ZXRVOWRHMmstNWVBTVFaYUx4aVl5R09xdkUxRm9sdU96Z0FNNUVGMEdqS2IxZkFpYVUydEUxNEVNY0tVVjJqS3JocTlQSHQ4QzB0dFRub0IwUW9XclA5WFhDSmtiOHFwdE1VMl9sQVpBWVQwQk5oeUJaWTRvRjlyejRB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T01:53:44.000Z",
+          "score": 3,
+          "positive": [
+            "record"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0c1e237df90a4c3e",
+          "title": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmI3T3k2QmFTdU0zRXl0dXRZUjhuYjNPdWRvYUw3RWRZZ2VEbEFsSDJCaDNWODNnYTlMeF9ia1FBdXlxUmd0eUUwS1ZwMFpBdGVpTEVTUXhfZjRvTzNoSGh6X3dzLW9wYnAzNDNyU0I4OWlpQmxVVktHMUJNbld3cS1mWWdGNmNfdkZTc0ZiSzFSbFBQUnJoc2FxMFNKQjhVRVBXNWJFRzNrRWc?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-04T01:49:29.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8467ef57383d4a67",
+          "title": "AI-quantum concerns lift Anthropic, CrowdStrike, Palo Alto Networks",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR3hQZWJkZXdfVDlBUFV3MV9ETU5WaE9EMVpTMERFYnNtMnVzSHVFNjg4RVRZNndwdFRIQnYxOUlwalFPT1gyOUU4X3pVSkVxWU9MTnphekVTZzFhR0U4eUdsbnBqVjY2UU1RenZrb2c4aE5QRGJXQVAtSll2cEVmNlVVZVhSeEhzeG1DeWhB?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-04T01:37:43.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "d330aad7a188842b",
+          "title": "Anthropic Claude Now Available in Enterprise Data Centers",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pMGJSUXYySlM5cDhMdC1Xc2lKWV9wUWw5ZGVWNXd2QV9ud0g1ZFBxMzZZWENxaHhlTzA1LTc5MTVXc19BRmpRQjhDenA0ZkdMSkozZTh4NXFmT1d5VWk5elBFdmdscXM?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T01:20:13.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "2738e8cbeaceafd2",
+          "title": "Anthropic to Set Up India AI Lab in 2027: Focus on Citizen Services, Healthcare and Scientific Research",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGNjU1VHWkdSVVVfakhqZFlpenktTXhuZHBjbVd5dkxBOTVZa1Vxa1B0WDA5OWRpZ3NQbmVnMnROTW1hMjFvMEc0MGNmMGl1MGcwWXBFZGk4NUotSk1fT3laOG92VmtVTmlnQUNwcklUQ1AtU0NoQkJZZVRuV0FYTzlYcmw0a0tFTktYekcyOWJhWHNEU1E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T01:18:48.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "c60ef34005cadba3",
+          "title": "Anthropic, PBC to Join the Nasdaq-100 Index®; Inclusion to Coincide with Annual December Reconstitution",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONkN5RXBLMDJnRHAwMVdfNE55MnBiV29vbEFUbWt1WFVOdzZZMUJ4ZFFwMGFGREZJTjRGNXhuLWtGVFM0U3BwYWkzWnVRN3cwbmxFS1kwSmVzdno1dG5fYVY3NlNkRy15SG5CYnAyVFdhdHFjN0NqVHViUGstYXZramhZamJ5SmVWSU5NMTBhLXloeUhCZmdOR2lB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T01:00:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1009,27 +1128,27 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 15,
-      "index": 0.5,
+      "headlines": 14,
+      "index": 0.6,
       "mean_headline": 0.1,
       "sample": [
         {
-          "id": "b18e8c5cef275770",
-          "title": "Google just exposed OpenAI and Anthropic [video]",
-          "url": "https://youtube.com/watch?v=_Bk0_Dt6TPg",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-04T00:49:28.000Z",
+          "id": "157d218ff518c649",
+          "title": "Google AI Mode Gets Gemini 4 Neon For Subscribers",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4V2lta3NDZ0FzMjBkd0FzSEVmSG94dXdQYThfMVoyM0tadjZIZjVUOVJCc1lOTG5LaThGeFBwM2J3RFZkMmpNajhyT2FVN0pKMTNraU1RWWN0Q2NzTFA5STVHQ2ozMVA4elVTcFRaeXk1UlB0UDlZ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T02:02:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "c886d0913ddce951",
-          "title": "Tether’s 850M Vision AI Model Outscored Larger Google and Liquid AI Models in Tests",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04SjRvaFZ1TS1nZnJqM3NLQklicmZBUGdKOHNvUGJ6X3RLaGxBN2hMdWxhNUlOakR3MnVieDFKaTA2QXlUVlA1Vlpteko2UEQ1Si1fQUZR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T23:23:34.000Z",
+          "id": "b18e8c5cef275770",
+          "title": "Google just exposed OpenAI and Anthropic [video]",
+          "url": "https://youtube.com/watch?v=_Bk0_Dt6TPg",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-04T00:49:28.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1126,16 +1245,27 @@
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 117,
+      "headlines": 115,
       "index": -0.1,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "9e5459afd925a0ca",
+          "title": "Nvidia AI chips, Iran and China: What it means for U.S. national security",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nS2hCajI1WXpGTE9yaWdJZWJqYW10VXRTbWdIaFdXcHJTSUZSUG52MHdtbW1kUXBxcGtYSkRMNHlHOW95MnFVMm10N1NlTGZjQkwzVDRObnFpSzd0a1dhUlkzaFlUT19zUnJmZExfR1lCRkxycmNJ0gF8QVVfeXFMTWRjaThfb1kyWS1uRHhMdnNnOVVha1hla01rcGhialBnWWlvSUhTaEp2aUpDVjk1T0Z0aFZncWVrY08yUmF3TDBSam5oX21FNnhMNUFsUXBaQ3ZlRDdnVGdFZEtFWUZSaGNHQ203WXc4SHFQUG9rNkE2c1NiNQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T02:24:31.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "96f12473bdf6cefb",
           "title": "Congress embraces oversight of Nvidia after years of deference to Trump",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWRwc3RUaXpta1F4TE1zN3lwNWZxUVdHTTZVTnNXWWYxcElFakJLYnQxeWhUSXItdlJkUTRrZzhhbDliY0h4b0M5X2NYcFJQNDFOc1UzeDJWOUlwZGltWVc1QnI4ZkphOWg1bEtQUTJ5SUZZZng0VzNTVXNSN0RqTkNiaFdlVnBKQkZpVFBnR1dhbk10X1pvWmRmc2VaaDN0bzVJRmxsU19mRE9jQ2l3a0dnTGFPUQ?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-04T01:53:43.000Z",
+          "published_at": "2026-12-04T01:58:51.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1197,125 +1327,16 @@
           "clickbait": []
         },
         {
-          "id": "40ec0851fe0d85c3",
-          "title": "The Legal Exposure for Jensen Huang and Nvidia",
-          "url": "https://bloomberg.com/news/videos/2026-12-04/the-legal-exposure-for-jensen-huang-and-nvidia-video",
-          "source": "bloomberg-tech",
-          "published_at": "2026-12-04T00:56:31.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "4e858a59a0a17bff",
-          "title": "HPE adds AI governance & billing tools with NVIDIA",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZEwwOThFQTVqY25vYUZZRkRDdVU5ZURSTDlZNFNSVnVtd3RNWHBzeC1FS240cjk2VkZPMXJ1Z3dFaXhtSVl6dlIzUXR0cXRpcWFDVEZYdkdVaUNxOVRHUTQwNnNuYURBLWxzUzJHbjQzNm9jcHdnVElhLVhvVE5VdHFvY0pFWTNQWnc4?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T00:55:22.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "anthropic",
-      "name": "Anthropic",
-      "headlines": 40,
-      "index": -0.4,
-      "mean_headline": 0,
-      "sample": [
-        {
-          "id": "0c1e237df90a4c3e",
-          "title": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmI3T3k2QmFTdU0zRXl0dXRZUjhuYjNPdWRvYUw3RWRZZ2VEbEFsSDJCaDNWODNnYTlMeF9ia1FBdXlxUmd0eUUwS1ZwMFpBdGVpTEVTUXhfZjRvTzNoSGh6X3dzLW9wYnAzNDNyU0I4OWlpQmxVVktHMUJNbld3cS1mWWdGNmNfdkZTc0ZiSzFSbFBQUnJoc2FxMFNKQjhVRVBXNWJFRzNrRWc?oc=5",
+          "id": "6bf8cd4a214fffbc",
+          "title": "Nvidia's Huang looks set to survive, but risks mount",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTG9uQ2FJdTJDaGQzV0x4LVBXVWd4WTdtMDNiLURsZDg5TW5lS19KNWlnSU10XzBGSG51clVvbE9nWFBzWGItdEhnM05BNW9talR2MmZ3Qmh2MXdhWmZVTW1udmduWnRCeEVXd05LMm15WEVlOGlBVVNxQWJ3ZE54eGhTQXVMaHJ0S0cyeU9RWTdFTURDNEM4WnBDR2Q1Q2c?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-04T01:49:29.000Z",
-          "score": 0,
+          "published_at": "2026-12-04T01:25:20.000Z",
+          "score": -4,
           "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "8467ef57383d4a67",
-          "title": "AI-quantum concerns lift Anthropic, CrowdStrike, Palo Alto Networks",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR3hQZWJkZXdfVDlBUFV3MV9ETU5WaE9EMVpTMERFYnNtMnVzSHVFNjg4RVRZNndwdFRIQnYxOUlwalFPT1gyOUU4X3pVSkVxWU9MTnphekVTZzFhR0U4eUdsbnBqVjY2UU1RenZrb2c4aE5QRGJXQVAtSll2cEVmNlVVZVhSeEhzeG1DeWhB?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-04T01:37:43.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "d330aad7a188842b",
-          "title": "Anthropic Claude Now Available in Enterprise Data Centers",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pMGJSUXYySlM5cDhMdC1Xc2lKWV9wUWw5ZGVWNXd2QV9ud0g1ZFBxMzZZWENxaHhlTzA1LTc5MTVXc19BRmpRQjhDenA0ZkdMSkozZTh4NXFmT1d5VWk5elBFdmdscXM?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T01:20:13.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2738e8cbeaceafd2",
-          "title": "Anthropic to Set Up India AI Lab in 2027: Focus on Citizen Services, Healthcare and Scientific Research",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGNjU1VHWkdSVVVfakhqZFlpenktTXhuZHBjbVd5dkxBOTVZa1Vxa1B0WDA5OWRpZ3NQbmVnMnROTW1hMjFvMEc0MGNmMGl1MGcwWXBFZGk4NUotSk1fT3laOG92VmtVTmlnQUNwcklUQ1AtU0NoQkJZZVRuV0FYTzlYcmw0a0tFTktYekcyOWJhWHNEU1E?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T01:18:48.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "c60ef34005cadba3",
-          "title": "Anthropic, PBC to Join the Nasdaq-100 Index®; Inclusion to Coincide with Annual December Reconstitution",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONkN5RXBLMDJnRHAwMVdfNE55MnBiV29vbEFUbWt1WFVOdzZZMUJ4ZFFwMGFGREZJTjRGNXhuLWtGVFM0U3BwYWkzWnVRN3cwbmxFS1kwSmVzdno1dG5fYVY3NlNkRy15SG5CYnAyVFdhdHFjN0NqVHViUGstYXZramhZamJ5SmVWSU5NMTBhLXloeUhCZmdOR2lB?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T01:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "3baa4d4b420d87a6",
-          "title": "Anthropic IPO Generates $1 Billion in California Tax Revenue",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWThhc2s1THRmMnR2SDQzekZPU29lSTlLSHBYdzVzS3RwZmY4SldFNU1saXEwM1l2RTFaWjF3eTlXQVJLSEJNV1hma0J3bXdRRzdhLVlvcWRHTFFlZF9nQ0ZLLU5zUXNJMDRYMnQ1cC1VLXdDV2ZYQXBCcHNVd3JrdC1ndGNXQk1TY29JVUZIMF9qanBwYTdpcjFMVHFhRTJRNFdTYzI0ZlIyU0F6dXgxUWNn?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T00:58:16.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b18e8c5cef275770",
-          "title": "Google just exposed OpenAI and Anthropic [video]",
-          "url": "https://youtube.com/watch?v=_Bk0_Dt6TPg",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-04T00:49:28.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a22b47e567b2399d",
-          "title": "Anthropic Shares Surge 8.3%, Reaching Post-Debut High : Global : JKN",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hbl9iS2x5VUlHUi14WHFYUG9pSktwMFNYYTJDTGZuRmVKc3I5LVUzNTBmOWhJb3ZhMEZod0ZKR0lJNlhCODA1aXJwcDZYM0syZHFrdl9hZFZ3NElTWk1aRURR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T00:45:04.000Z",
-          "score": 6,
-          "positive": [
-            "debut",
-            "surge"
+          "negative": [
+            "risks"
           ],
-          "negative": [],
           "clickbait": []
         }
       ]
@@ -1413,10 +1434,34 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 30,
-      "index": -4,
-      "mean_headline": -0.5,
+      "headlines": 32,
+      "index": -4.7,
+      "mean_headline": -0.6,
       "sample": [
+        {
+          "id": "1d4d76dcb1ef0aaf",
+          "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+          "url": "https://nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+          "source": "nyt-tech",
+          "published_at": "2026-12-04T02:14:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f0715579b5654d5a",
+          "title": "OpenAI revenue misses target, IPO delayed to 2027: WSJ",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc3JRQkdnc2tQZElFVHJMb09JMmUyWmtkX21wY09td2xCSUNSUURhQVVaeDZ1Z3NOdWVrM0dqZjhPNV9VOWtTb1VRSndwMmE0NHJBS0lHdC1WUjJHT2lsa2pXUENYdEVCaVlFYmJGWmhNMnRWRHBfT3pBQVBHaG0tdHU1RGYxckk?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T02:09:34.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "delayed"
+          ],
+          "clickbait": []
+        },
         {
           "id": "1bb9cd7698660960",
           "title": "OpenAI trails fourth-quarter targets with $50B annualized revenue",
@@ -1432,7 +1477,7 @@
           "id": "cfced532d20caf3e",
           "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
-          "source": "gnews-ai",
+          "source": "wires-ai",
           "published_at": "2026-12-04T01:58:00.000Z",
           "score": 0,
           "positive": [],
@@ -1484,40 +1529,27 @@
           ],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "e519a37ec37a722b",
-          "title": "OpenAI Foundation launches $100 million AI program with grants and paid fellowships",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2VFZTMwcWozaGtGZUFjaW1ZU2pWa192aE9sNENEY2RHNGVuZzk3S2dWS3FuNzYtN0hDQ2pwWkhLUjlNZ2p4Q2VHcXNmR19WV3BoVDY3OUFQdkl6blgxZlh3Vi13bTNjOTlfY0NsQVdob2hlS01LYUxudHY3M0tuWmtEUGVWcHJnZWEzaDJmYjZSUlI4UXFlS0xqX2N3MUdOS0toSHRWUUdNM3VlNE9mS29YQlByOFltMFBPdGg0ZnA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T00:03:19.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "183d2c50094f0950",
-          "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNEtNeWVNN1pGZ09oZmJGbDJmemFNREpPZkQwUnZDaEtIQ0FCdkxHTUY2ZXVvTDRLVk9KN1JUUmEzT2EwLVFmRlFhVmd1dUxkazhMajJkTWZxMGVWZ1MxZFNDN2gtellyNEE5aWFRVHN5Q01ITFBMUmZZd1d2VjRDN3pITGhsZVByZ20ycEdKcWNBbnotX3c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-03T20:52:29.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "headlines": 5,
-      "index": -6.4,
-      "mean_headline": -0.8,
+      "headlines": 6,
+      "index": -5.3,
+      "mean_headline": -0.7,
       "sample": [
+        {
+          "id": "336a31ac31350c41",
+          "title": "DeepSeek inference on Ascend: reported 138 tokens/s",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEk4RFp5LXplbWN3anA4MzR3WDFVbDlnY1hxSjZ6YVBRTHZCb1RiWUhMZUFlWU84cFVPbmxMTzUydDJ0SkZuSGExM2dMTnRFdFdzMUwzS2xKNXgzRmxTc0psU3BILTFsQ3o5ZmZTODcwcnVPbGxHRVlFR08wQjRJbg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T02:28:14.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "f7978e00309f06a6",
           "title": "DeepSeek sets conditions for withholding its most advanced AI models",
@@ -1633,7 +1665,7 @@
           "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
           "url": "https://nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
           "source": "nyt-tech",
-          "published_at": "2026-12-03T19:11:33.000Z",
+          "published_at": "2026-12-03T19:11:34.000Z",
           "score": -4,
           "positive": [],
           "negative": [
