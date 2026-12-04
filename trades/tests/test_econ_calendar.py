@@ -24,14 +24,22 @@ BY_ET_DAY = {   # the ET day each release really happens on, with the actual it 
 }
 CLOCK = [None]          # wall clock of the fake world (the scan's check time)
 
-def fake_get(lag=1, down=(), empty=(), foreign=(), times=None):
+def fake_get(lag=1, down=(), empty=(), foreign=(), times=None, flaky=None):
     """Nasdaq stand-in: ?date=D returns ET day D-lag (live: lag 1). down = query dates that fail; empty = ET days with no rows;
-    foreign = ET days with only non-US rows (a light day such as a half day); times = rewrite every US time (format change)."""
+    foreign = ET days with only non-US rows (a light day such as a half day); times = rewrite every US time (format change);
+    flaky = {ET day: k}: the plain URL is stuck on a cached empty answer and the first k fresh URLs (an extra _= parameter)
+    are empty too (live 12/04 07:20Z: one cached "No record found" per URL for minutes, about half of fresh reads empty)."""
+    flaky, fresh = dict(flaky or {}), {}
     def get(url, raw=False, tries=1, headers=None, timeout=12):
-        if "economicevents?date=" not in url: raise OSError("offline")      # every other source fails; macro() tolerates it
-        q = D.fromisoformat(url.rsplit("=", 1)[1])
+        if "economicevents?" not in url: raise OSError("offline")         # every other source fails; macro() tolerates it
+        qs = scan.urllib.parse.parse_qs(url.split("?", 1)[1])
+        q = D.fromisoformat(qs["date"][0])
         if q in down: raise OSError("down")
         day, out = q - lag * DAY, []
+        if day in flaky:
+            if "_" not in qs: return {"data": {"rows": None}}                 # the same URL keeps the same cached body
+            fresh[day] = fresh.get(day, 0) + 1
+            if fresh[day] <= flaky[day]: return {"data": {"rows": None}}
         if day in empty: return {"data": {"rows": None}}
         if day in foreign: return {"data": {"rows": [row("09:00", "Retail Sales", ctry="Japan")]}}
         if times: return {"data": {"rows": [dict(r, gmt=times(r["gmt"])) for r in BY_ET_DAY.get(day, [])]}}
@@ -47,6 +55,7 @@ def fake_get(lag=1, down=(), empty=(), foreign=(), times=None):
 def run_at(now, clock=None, **kw):
     """macro() with the scan started at `now` and the calendar checked at `clock` (default: the same instant)."""
     CLOCK[0] = clock or now
+    scan.CAL_RETRY_PAUSE = 0
     scan.get, scan.NOW, scan.utcnow, scan.ERRS[:] = fake_get(**kw), now, (lambda: CLOCK[0]), []
     return scan.macro()
 
@@ -133,6 +142,23 @@ def test_check_b_empty_weekday():
     tripped(run_at(utc(12, 4, 1, 15), empty={D(2026, 12, 4)}), "0 rows Fri 12/04")   # e.g. a business-day lag dropping Friday
     m = run_at(utc(12, 25, 1, 0), empty={D(2026, 12, 25)})                          # Thu 12/24 20:00 ET; Christmas is closed
     assert m["cal_bad"] == [], m["cal_bad"]
+
+def test_check_b_rereads_an_empty_day_with_fresh_urls():
+    m = run_at(utc(12, 4, 7, 5), flaky={D(2026, 12, 7): 0})                       # Fri 02:05 ET: Monday's cached read is empty
+    assert m["cal_bad"] == [] and m["cal_retried"] == [["2026-12-08", 1, True]], (m["cal_bad"], m["cal_retried"])
+    m = run_at(utc(12, 4, 7, 5), flaky={D(2026, 12, 7): 2})                       # two fresh reads empty too, the third has rows
+    assert m["cal_bad"] == [] and m["cal_retried"] == [["2026-12-08", 3, True]], (m["cal_bad"], m["cal_retried"])
+    m = run_at(utc(12, 4, 7, 5), flaky={D(2026, 12, 4): 0})                       # today (Fri, queried as Sat 12/05) is re-read too
+    assert m["cal_bad"] == [] and m["cal_retried"] == [["2026-12-05", 1, True]], (m["cal_bad"], m["cal_retried"])
+    assert ("Fri 12/04 08:30 ET", "Nonfarm Payrolls") in [(e["when"], e["name"]) for e in m["events"]], m["events"]
+
+def test_check_b_still_fails_closed_after_rereads():
+    m = run_at(utc(12, 4, 7, 5), flaky={D(2026, 12, 7): 9})                       # every re-read empty: unknown, never "none"
+    assert m["cal_bad"] == ["0 rows Mon 12/07"] and m["cal_retried"] == [["2026-12-08", 4, False]], (m["cal_bad"], m["cal_retried"])
+    m = run_at(utc(12, 4, 7, 5), empty={D(2026, 12, 7)})                           # a day dropped for good stays empty on fresh URLs
+    assert m["cal_bad"] == ["0 rows Mon 12/07"] and m["cal_retried"] == [["2026-12-08", 4, False]], (m["cal_bad"], m["cal_retried"])
+    m = run_at(utc(12, 25, 1, 0), empty={D(2026, 12, 25)})                          # a closed day is not re-read
+    assert m["cal_retried"] == [], m["cal_retried"]
 
 def test_check_b_light_day_is_not_empty():
     m = run_at(utc(12, 4, 1, 15), foreign={D(2026, 12, 4)})                         # Fri: only non-US rows (e.g. a half day)

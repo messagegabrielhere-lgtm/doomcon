@@ -281,11 +281,13 @@ def opt_screen(syms, trends, earn=(), budget=150, workers=6):
     except Exception: bench = None
     def one(s):
         """Returns (status, rows, rejects) for one symbol; runs in a worker thread."""
-        if not B.ok(): return "skip", [], {}, []
+        if not B.ok(): return "skip", [], {}, [], ""
         try:
             d = get(f"https://cdn.cboe.com/api/global/delayed_quotes/options/{s}.json", headers=CBOE_UA, timeout=15)["data"]
-        except Exception:
-            return "err", [], {}, []
+        except Exception as e:
+            code, why = getattr(e, "code", None), getattr(e, "reason", None)
+            kind = f"HTTP {code}" if isinstance(code, int) else type(e).__name__ + (f" {type(why).__name__}" if isinstance(why, BaseException) else "")
+            return "err:" + kind, [], {}, [], f"{s}: {str(e)[:80]}"
         uoa = unusual(s, d, today)
         tr, ml, why = trends.get(s), {}, {}
         if B.ok():
@@ -301,25 +303,27 @@ def opt_screen(syms, trends, earn=(), budget=150, workers=6):
             r.update({k: (round(v, 2) if v is not None else None) for k, v in ml.items()})
             r["idx"] = bool(ml.get("corr") is not None and ml["corr"] >= 0.6) or s in INDEX_BETA
             out.append(r)
-        return "ok", out, why, uoa
-    rows, scanned, errs, why, flow = [], 0, 0, {}, []
+        return "ok", out, why, uoa, ""
+    rows, scanned, errs, why, flow, kinds, sample = [], 0, 0, {}, [], {}, ""
     with ThreadPoolExecutor(max_workers=workers) as ex:
-        for st, rs, w, u in ex.map(one, syms):
+        for st, rs, w, u, msg in ex.map(one, syms):
             flow += u
             if st == "ok": scanned += 1
-            elif st == "err": errs += 1
+            elif st.startswith("err:"): errs += 1; kinds[st[4:]] = kinds.get(st[4:], 0) + 1; sample = sample or msg
             rows += rs
             for k, v in w.items(): why[k] = why.get(k, 0) + v
     rows.sort(key=lambda r: (r["earn"], r["trend_ok"] is False, r["fit"] if r["fit"] is not None else 9, -r["oi"]))
     flow.sort(key=lambda r: -r["prem"])
-    return {"rows": rows[:12], "scanned": scanned, "errs": errs, "n": len(syms), "rejects": why, "flow": flow[:6]}
+    return {"rows": rows[:12], "scanned": scanned, "errs": errs, "err_kinds": kinds, "err_sample": sample, "n": len(syms), "rejects": why, "flow": flow[:6]}
 
 def opt_health(op):
     """ERRORS text when the options screen read fewer than half its chains, so an empty OPTIONS line is not 'no fit'."""
     n, sc, er = op.get("n"), op.get("scanned") or 0, op.get("errs") or 0
     if not n or sc >= max(1, n // 2): return None
     sk = n - sc - er          # budget/time skips count as neither scanned nor errors
-    why = f"{er} errors" + (f", skipped {sk}" if sk else "") + (f": {op['skipped']}" if op.get("skipped") else "")
+    kinds = sorted((op.get("err_kinds") or {}).items(), key=lambda kv: -kv[1])[:3]   # why the chains failed (evidence)
+    why = f"{er} errors" + (" [" + ", ".join(f"{k} x{v}" for k, v in kinds) + "]" if kinds else "")
+    why += (f", skipped {sk}" if sk else "") + (f": {op['skipped']}" if op.get("skipped") else "")
     return f"options screen {sc}/{n} chains ({why}): OPTIONS AGGR-FIT and UNUSUAL FLOW unknown, take no AGGR-FIT entry"
 
 def regime_label(spy, vix):
@@ -594,14 +598,25 @@ def clean(x):
     return re.sub(r"&nbsp;|\s+", " ", str(x or "")).strip()
 
 CAL_DEBUG = {"rows": 0, "countries": [], "sample": None}
+CAL_RETRY_PAUSE, CAL_REREADS = 2, 4   # an empty trading day is re-read up to 4 times, 2 s apart
 def econ_calendar(days, chk):
     """US high-impact rows for the wanted ET days. chk gets what cal_check needs: failed days, US rows per day,
-    released US rows (ET time), and the raw US rows per query date (evidence, 40 max)."""
+    released US rows (ET time), the raw US rows per query date (evidence, 40 max) and the re-reads of trading days
+    that came back with no rows, as [query date, re-reads, rows found]. Live 12/04 07:20Z: Nasdaq served "No record
+    found" for Mon 12/07 and Fri 12/04 from a per-URL cache for minutes, and about half its servers answered the
+    same on fresh reads, so each re-read uses a new URL (a dummy _= parameter) to skip the cached empty answer."""
     h = dict(UA); h["Origin"] = "https://www.nasdaq.com"; h["Referer"] = "https://www.nasdaq.com/"
     ev = []
     for d in days:
         q = d + datetime.timedelta(days=1)   # Nasdaq's ?date=D returns ET day D-1's rows (live 12/03 20:15 ET: date=12/04 held Thu's claims/ISM with actuals)
-        try: j = get(f"https://api.nasdaq.com/api/calendar/economicevents?date={q.isoformat()}", headers=h, timeout=10, tries=2)
+        url = f"https://api.nasdaq.com/api/calendar/economicevents?date={q.isoformat()}"
+        try:
+            j, n = get(url, headers=h, timeout=10, tries=2), 0
+            while not (j.get("data") or {}).get("rows") and cal.session(d)[0] != "closed" and n < CAL_REREADS:
+                n += 1; time.sleep(CAL_RETRY_PAUSE)
+                try: j = get(f"{url}&_={time.time_ns()}", headers=h, timeout=10)
+                except Exception: pass                 # keep the empty read; cal_check fails closed if none brings rows
+            if n: chk["retried"].append([q.isoformat(), n, bool((j.get("data") or {}).get("rows"))])
         except Exception as e: ERRS.append(f"econcal {d} {type(e).__name__}"); chk["fail"].append(d); continue
         raw = chk["raw"].setdefault(q.isoformat(), []); chk["us"][d] = chk["timed"][d] = 0
         rows = (j.get("data") or {}).get("rows") or []; chk["rows"][d] = len(rows)
@@ -740,7 +755,7 @@ def macro():
     today = NOW.astimezone(NY).date()
     days = [today + datetime.timedelta(days=i) for i in range(10)]
     days = [d for d in days if d.weekday() < 5][:6]      # 6 sessions covers a 7-DTE option; the line still shows 3
-    chk = {"fail": [], "us": {}, "rows": {}, "timed": {}, "released": [], "raw": {}}
+    chk = {"fail": [], "us": {}, "rows": {}, "timed": {}, "released": [], "raw": {}, "retried": []}
     try: res["events"] = econ_calendar(days[:2], chk)
     except Exception as e: ERRS.append(f"econcal {type(e).__name__}"); res["events"] = []; chk["fail"] = list(days[:2])
     held = held_syms()
@@ -755,7 +770,7 @@ def macro():
         mins = (datetime.datetime.fromisoformat(e["et"]) - NOW).total_seconds() / 60
         if -30 <= mins <= 120: soon.append(f"{e['name']} in {round(mins)}m")
     res["event_risk"] = soon
-    res["cal_raw"] = chk["raw"]
+    res["cal_raw"], res["cal_retried"] = chk["raw"], chk["retried"]
     try: res["cal_bad"] = cal_check(days[:2], chk, res["events"], utcnow())
     except Exception as e: res["cal_bad"] = [f"check error {type(e).__name__}"]
     if res["cal_bad"]: ERRS.append(f"econcal check failed ({', '.join(res['cal_bad'])}): CALENDAR and EVENT RISK unknown")
@@ -886,7 +901,8 @@ def main():
         log(f"start opts ({len(cand)} chains, {left:.0f}s left)")
         res["opts"] = opt_screen(cand, trends, earn, budget=max(15, min(150, left - 30))) if left > 45 else {"rows": [], "scanned": 0, "errs": 0, "n": len(cand), "skipped": "time"}
         log("end opts")
-    except Exception as e: ERRS.append(f"opts {type(e).__name__}: {str(e)[:60]}"); res["opts"] = {}
+    except Exception as e:                      # a crashed screen is unknown, not "no fit": opt_health must still flag it
+        ERRS.append(f"opts {type(e).__name__}: {str(e)[:60]}"); res["opts"] = {"rows": [], "scanned": 0, "errs": 1, "n": 1, "err_kinds": {f"crash {type(e).__name__}": 1}}
     try: md = (ROOT / "research" / "rebound.md").read_text()
     except Exception: md = ""
     res["dip"] = dip_state(((st.get("regime") or {}).get("spy")) or {}, dip_evidence(md))

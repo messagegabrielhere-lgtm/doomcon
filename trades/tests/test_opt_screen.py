@@ -80,13 +80,17 @@ def test_opt_screen_parallel():
     def fake_get(url, **k):
         time.sleep(0.05)
         if "XERR" in url: raise RuntimeError("x")
+        if "X403" in url: raise scan.urllib.error.HTTPError(url, 403, "Forbidden", {}, None)
+        if "XDNS" in url: raise scan.urllib.error.URLError(OSError("Tunnel connection failed: 403 Forbidden"))
         return {"data": chain}
     scan.get = fake_get
     scan.hist = lambda s: ([10 + i * 0.01 for i in range(80)], [1] * 80)
     scan.NOW = scan.datetime.datetime(2026, 10, 23, 14, tzinfo=scan.datetime.timezone.utc)
     t0 = time.time()
-    o = scan.opt_screen(["MARA", "MARB", "XERR", "MARC"], {"MARA": False}, earn={"MARB"})
-    assert o["scanned"] == 3 and o["errs"] == 1 and time.time() - t0 < 1.0
+    o = scan.opt_screen(["MARA", "MARB", "XERR", "MARC", "X403", "X403B", "XDNS"], {"MARA": False}, earn={"MARB"})
+    assert o["scanned"] == 3 and o["errs"] == 4 and time.time() - t0 < 1.0
+    assert o["err_kinds"] == {"HTTP 403": 2, "RuntimeError": 1, "URLError OSError": 1}, o["err_kinds"]   # why chains fail
+    assert o["err_sample"] == "XERR: x", o["err_sample"]                          # first failure in symbol order, with its text
     assert o["rows"] and o["rows"][-1]["sym"] == "MARB"          # earnings names sort last
     assert o["rejects"].get("oi") == 3
 
@@ -130,6 +134,12 @@ def test_opt_health():
     assert scan.opt_health({"n": 1, "scanned": 1, "errs": 0}) is None
     assert scan.opt_health({"n": 1, "scanned": 0, "errs": 1}) is not None
     assert scan.opt_health({}) is None
+    assert "options screen 0/40 chains (40 errors [HTTP 403 x38, URLError x2]): OPTIONS" in scan.opt_health(
+        {"n": 40, "scanned": 0, "errs": 40, "err_kinds": {"URLError": 2, "HTTP 403": 38}})
+    line = scan.opt_health({"n": 40, "scanned": 0, "errs": 40, "err_kinds": {"TimeoutError": 3, "HTTP 403": 30, "URLError gaierror": 5, "KeyError": 2}})
+    assert "(40 errors [HTTP 403 x30, URLError gaierror x5, TimeoutError x3]):" in line and "KeyError" not in line, line   # top 3
+    crash = {"rows": [], "scanned": 0, "errs": 1, "n": 1, "err_kinds": {"crash AttributeError": 1}}   # main()'s fallback
+    assert scan.opt_health(crash).startswith("options screen 0/1 chains (1 errors [crash AttributeError x1]):"), scan.opt_health(crash)
 
 if __name__ == "__main__":
     test_opt_health(); print("ok test_opt_health")
