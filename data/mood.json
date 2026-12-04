@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-04T06:13:58.590Z",
-  "news_generated_at": "2026-12-04T06:13:58.590Z",
+  "generated_at": "2026-12-04T06:43:09.941Z",
+  "news_generated_at": "2026-12-04T06:43:09.941Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -21,23 +21,23 @@
     "headlines_naming_a_company": 217,
     "companies_on_roster": 10,
     "companies_with_headlines": 10,
-    "negative_pair_share": 0.116
+    "negative_pair_share": 0.118
   },
   "glance": {
     "leading": {
       "id": "amazon",
       "name": "Amazon",
-      "index": 0.9
+      "index": 2.5
     },
     "trailing": {
       "id": "meta",
       "name": "Meta",
-      "index": -14.4
+      "index": -13.5
     },
     "most_discussed": {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 98
+      "headlines": 95
     }
   },
   "companies": [
@@ -134,10 +134,89 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 36,
-      "index": -2.4,
-      "mean_headline": -0.3,
+      "headlines": 40,
+      "index": -3.6,
+      "mean_headline": -0.4,
       "sample": [
+        {
+          "id": "7254e8b2fd86c270",
+          "title": "Huang Faces Bipartisan Fury, OpenAI Revenue Miss: WSJ, More",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYTJ3MkNOUmRzWXRiZGZTQUlySzRKX3FkRFdqMXdtY3duZjVEMlZScktFN2ozaTVxSjk4c1hROTB6ZFVZR20zQXdxTVhYaUVqRlhWa0VBQVVueFZMTVNCRTUwSjhkMzJpS0lsWFJhUGNaNkpITnRvVjRTWFI4alJjakIxWEtpQ1RGM1FJMzczRFhjOXdvNk9IOTVRV3NiWWV1MURvWTVZbw?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-04T06:37:48.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "a1996d2225c2334a",
+          "title": "Bill Gates Warns Of Anthropic, OpenAI And Elon Musk's 'Unprecedented' Power",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZEt1czlNS092VkJlNXZsa3YwTEtmYVVlellqRmg3c2pEcEtNVE81OHo3T0tRYm16YVNsM0pWNzNBbHFzaUZRZElpUlhjV2lJWU1QTHlkaXZJaGVQNjA3NFlXSDRBanRNU2c0cVFCZnBtd2NfNGdNN0xaVDJpRVhGankzcU51LXZLRUZFV21GZzB6akdRSXU1OVdfRmFwZ3ZVdDRxMzNmWXV3UEpxcXJlb0VkU0x4M2pSeDVvcVRzQkxzLVB4bHZaNmxQdnk?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:36:10.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warns"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "93a97a5eae3b6200",
+          "title": "OpenAI's revenue stalls at a $50B run rate, about 20% below its internal Q4 target, sending AI stocks lower",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ2lLSFpFQkVTVm9XaThrT2ZUMXFkVlVHbFJWOElPYlJEemlhQUIyQTdSc1ZLcWZ4VS1GSDZ2OFVFQU93VkdtYzlVaGs2aV9KZl93c3V1cGcxbEtrVEJibTN5ZFVPZ3NMNWI1R0tTRjJwc3lHN2xYc1hpeFp2TG5MYnVUQnRkTXIxam5STWNWYW1nSzZxd3Nfd3FQaVFobUhkclI0V1BuaV9FNERXX2llcE5fdG5lZnNPVVNsWjV0NWk5ZWJQcVlleXhiZVE3YmNBcGVn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:25:58.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "75f0589a59dbbd6f",
+          "title": "Google, OpenAI, Anthropic Back NSA Call for Stronger Encryption Amid AI Advances",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaWcwRlRaakFYSl8xb25oOTRBZnFHT0o4NnlUclVPcmdoMmhfTmtIb1MyeVB0dWFGXzZlalVuWG5VczlLNm1XYXFqTndFRWtzZWxiam9QV1lzM0phMWhzX3ZDXzdhck50YVhMYUkwcmN3cEVFTWE5RENLTlI3VU9vYVBTdGZWLU9RVUw5anEzYWdwQ1RvaXpGNVd2SUx1TlJUMkhoSE9kdjRHaUJ5TGFSQmlNQk5mRm5TSTlwU2VmbXZoV2RjY0lSOQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:20:42.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "37a97f465bd27036",
+          "title": "OpenAI falls short of internal revenue targets as year-end push intensifies, WSJ reports",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUTZOanFYWmw2TXc1SmM4VURaM2VLa0JfNHp2b3hBMndCWW5tM05hdWF4dWVYS0RkRmJ4bFZ3OEJqYXQyanhqTGN1OERPcTFYZm5lX2I0ZmUxc0ZxMU02dGRQUGVWUFJocGwwTDg1WG14QldDRTZWZTI3d1lPQVZlS3hWN1otc1dkb1R1MFRPOGRUOW1aV09aNnRXN3paSTZzRzRZM3dzUnhBYmRZbFFYd3BVQS1Ec1ZXUVl2X2twRW1HTTlYdTE2VE5JUmdla3k1N0VoMDA2MFQzTTJydWZGeU1xQkk?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:16:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f3e2d3a7454a9f7a",
+          "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUi1rdVBHdUdxU1hYT21NNlloX0dQeFZqZkIyUlpVU0ZneGR0LW1lNmRmQS1QX24tdFRRd1NLX2NlU05VUDlRTGd2NFVYUXZ0TTNsZ2JPcGRidURBaDhNVFNDVDJ2Tk91aWVDTUlNbkVBUGNIbFhMUGV2aWxsdC1pb2xaY3ZsRk14SzFTZmRWRTFBcGdmWi1Xa0VqMF81Uy1pVVE4bXE1NWdCeDlKZ0tJYm02b3NNdTNzOFlyUm9SRVYtdlp6TWI1QlE4QUwxT2dYSXlqSFM2X3lTMHdPb2V1MWpETW05VWM?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:10:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f37ad7d0793f6629",
+          "title": "White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zMDBZZzZVVHJ1SDJNT0prX1FyMjVqMWZnWlhXZUNCNDduYVdIeWhpejg5UjViLU5xWm5QNmc1RVhTTDZEWDVQd1hNOG5LT3k5akRTYk9PTVhvSTRIMFFyUVRXRHNPUjlWSE9qeUVJRVpRNzA2aXc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:05:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "fe73b59f43b31bec",
           "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
@@ -148,95 +227,27 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "c577f13a7d9bff9e",
-          "title": "OpenAI and Jensen Huang shock: KOSPI plunges from 5,600 to 5,200… KOSDAQ triggers sell-side sidecar (futures market circuit breaker)",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwNEtuY0xhRG56YzZialZkcW9NLW5wLW9fVGZCX0hIU1BmVFVfVFhCNzRFZVhlRnlLb3B4MlYyYm05MHZZZVlCNFRPMkdGSkZzVzNvV05mT2pSUWd3ZGpuOFdZamVQanpqWi1EXw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:28:22.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "4fd803c85e03f587",
-          "title": "Trump administration sets deadlines for AI safety checks, external audits of OpenAI, Google and others",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ1JKNEx5Uk85SnZyWnVjUFBtMnVDUUxza2F5LTdMUWdOZkZEU1RtT3M3bXBVTUd6am5WSnZUSUx3bGR4V3p6STFGZHJuOW9ONTNFQjVSVjd2eFNrYU8zWW03cFFOd0NJMFJtNzFpMTBTMEN0TlRXeFEydXpueXhCbVB1ODBKZXlvY1pobVJobktaVUJSdlg3Tl9OS2lnY3Yxenh1cVExNVhyNVltUlFhcUhzeFJVd0hXT0dwSkM3MFQ4elY4YndXdGRRM3J3R3lKc2g3blFDOGFqcGRicGfSAeMBQVVfeXFMTVNDVmJwVnE3ZkI1c3pJRzAwU2l4Y21DT2dhWnN3NENvT25EODFDblFwN01JTERWcG9vU190akV3eHBiYW1HWEpVYzFjY1dMdHgySDRyVnNlMWFTb2k3RWdYclhuaWtJUVhBb1MzeUhDUmVma2pGSlZJcG1OUVlSNGl5Wlpsd21YZ0UtdndXZEd6akRDNk5SLUtLaDNvVVpGRG82UW9CMUhCZnN3aFkwRDltQlFMNkZCbENKS2N5S1ZFOGw3SzJXN2dIc2s0UlZGRjVRbW5wc2cxcC1XOEd3dzF3WTQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:26:29.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "52a71028adc7152d",
-          "title": "Asia stocks slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ24tSmF6R0tkZXRHMWtBSkhUTFFpbjhBSUtVWTN0aDd6ZEhlemMtSm1SUUxtU2hHUXdBQ1FTUUFJdUx4VEI0QUVxdENiT2M0R0tlOENfbjNkZFFDZGFGY2ZDNURMTktRN1pRTUwxU3REOFQ5NG93UlgyZV9sZU5mNDRiYmhhWWt5clhRMDB1TmtBV3lnV3hKOTN5MklIVnlPczFxY3FsX1BpekpueXpjN2lRdEtpOFpxT25veE9remY5Wmx0MUM4Sg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:20:55.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "04b2ab861c8bc1ca",
-          "title": "OpenAI CFO Dismisses Concerns Post Anthropic IPO, Backs Investors Amid $45 Billion Cash Burn",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTW5PZHZPOFctbEFjTWpPcnRYZEhoV2U1ZUxENkxOTEZkbzU2MHZUaERKM2M5YnBsSnprTHdCVERhcURreWRlWm9MdWdhMVFQN0V5andQZ0NXSVV6bEpULTlCc0Qwb1R5VWVrMmVieS03Z3ptRTRtY0xES0FfZXlaT083ejZ5enZUN2t4OWpodVUzQkdOSEZWTk04TUszTlhTeHFMcWRlYWlVemYyOXJ6NTF3cmZaRXZhRnExLVVaSV9STXB6d2ZYNlFNeGJKSk1fLVZRX01LNHpSRnM?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:04:50.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "c6100ad69222d5f9",
-          "title": "OpenAI Revenue Growth Stalls Abruptly; Taiwan Stocks Plunge Over 800 Points Intraday as AI Supply Chain Selloff Spreads",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYzZEeHdsYU1qdHF2d3VPZHBCWHJ1SlJHckJXTWw4ZVg4Q29Fd2czLUE2SGJ2bjNrdFd0eWxwMDVXckRuck4zVDQ2N1hoNWs3S3JTcnJfc0tUT0lhWkxpR1VkNDdsbW1IZEtQTXpSX2JIc25iS2c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T04:55:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "d6cd92a39806070a",
-          "title": "\"Concerns over OpenAI's slowing revenue growth and funding instability drag KOSPI lower\"",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5czVEOS1yY25haFBmTUFYb29ZUzgxWUhMWFZXUmctdlhZeWlIZnQwbVZsbTYxNXVoMjN4VEhmZktOeVZhM0pNRlYwRnE4ZmlWMm5iMnV1WEdIT0lMS0V2MTJCSmtGSzAxOFdDNw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T04:52:31.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b083e2462ee9ae03",
-          "title": "OpenAI takes ChatGPT advertising closer to performance marketing with Salesforce partnership",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQ1NVeC1NR0JNV2JUSXBTTkpUQS01ak5MNGdSdS1Ba05teElHUEtPaXJSQXpwOEV0SklXRlQwZ2pwYThZakJsaWtybnVmQl9sUE1hX0N5Yjh0Q1BxdTVWNExPQjZIb29MdkViU0ZXQWxvMGFqaVhxenB4bUJNVW9YVnYxNjc4bnhrRkxDTkVZeFRDdWF0SFNncG82cmFsaWpvbGtEeXVYU1NFXzVqNTlSVU9UTXI3N01rd3JnaUdhcG1RYXFSQXQ5Um9sa0VYWTBxNElhMWZzX1NNVnNCNTVMUnZnOV9HNmN3OTZaekF30gHuAUFVX3lxTE9DU1V4LU1HQk1XYlRJcFNOSlRBLTVqTkw0Z1J1LUFrTm14SUdQS09pclJBenA4RXRKSVdGVDBnanBhOFlqQmxpa3JudWZCX2xQTWFfQ3liOHRDUHF1NVY0TE9CNkhvb0x2RWJTRldBbG8wYWppWHF6cHhtQk1Vb1hWdjE2NzhueGtGTENORVl4VEN1YXRIU2dwbzZyYWxpam9sa0R5dVhTU0VfNWo1OVJVT1RNcjc3TWt3cmdpR2FwbVFhcVJBdDlSb2xrRVhZMHE0SWExZnNfU01Wc0I1NUxSdmc5X0c2Y3c5Nlp6QXc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T04:46:02.000Z",
-          "score": 3,
-          "positive": [
-            "partnership"
-          ],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 98,
+      "headlines": 95,
       "index": -0.2,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "f37ad7d0793f6629",
+          "title": "White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zMDBZZzZVVHJ1SDJNT0prX1FyMjVqMWZnWlhXZUNCNDduYVdIeWhpejg5UjViLU5xWm5QNmc1RVhTTDZEWDVQd1hNOG5LT3k5akRTYk9PTVhvSTRIMFFyUVRXRHNPUjlWSE9qeUVJRVpRNzA2aXc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:05:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "81912840e6f9fdf2",
           "title": "Jensen Huang Acknowledges Nvidia AI Chip Diversions To China",
@@ -313,27 +324,86 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "0f15b91937b9eec0",
-          "title": "Nvidia faces challenges despite Huang's return, from congressional scrutiny to lack of successor",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEM0SWJNa0xzVHVaR05kRUFHWmtsMFhfam9RSXJhQ1lvR2FzcnpCUWF2dG9MQUFhcUtpRUpfMWxiUmg3RkVOTG9qLUtjOVpLOGxsQk8wVEZaMkU1Vm5FaTBQRnAxN0Z4VXI1RURoc3pZSEJUUlhtQzVray1pbXMwU2ltY204RENYVkhwNkN3X2dWWEE?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-04T05:01:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 43,
-      "index": -0.4,
-      "mean_headline": 0,
+      "headlines": 46,
+      "index": -1,
+      "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "a1996d2225c2334a",
+          "title": "Bill Gates Warns Of Anthropic, OpenAI And Elon Musk's 'Unprecedented' Power",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZEt1czlNS092VkJlNXZsa3YwTEtmYVVlellqRmg3c2pEcEtNVE81OHo3T0tRYm16YVNsM0pWNzNBbHFzaUZRZElpUlhjV2lJWU1QTHlkaXZJaGVQNjA3NFlXSDRBanRNU2c0cVFCZnBtd2NfNGdNN0xaVDJpRVhGankzcU51LXZLRUZFV21GZzB6akdRSXU1OVdfRmFwZ3ZVdDRxMzNmWXV3UEpxcXJlb0VkU0x4M2pSeDVvcVRzQkxzLVB4bHZaNmxQdnk?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:36:10.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warns"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "c5d826738d9fa66a",
+          "title": "Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years (Ryan McMorrow/Financial Times)",
+          "url": "https://techmeme.com/261204/p4",
+          "source": "techmeme",
+          "published_at": "2026-12-04T06:30:03.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "75f0589a59dbbd6f",
+          "title": "Google, OpenAI, Anthropic Back NSA Call for Stronger Encryption Amid AI Advances",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaWcwRlRaakFYSl8xb25oOTRBZnFHT0o4NnlUclVPcmdoMmhfTmtIb1MyeVB0dWFGXzZlalVuWG5VczlLNm1XYXFqTndFRWtzZWxiam9QV1lzM0phMWhzX3ZDXzdhck50YVhMYUkwcmN3cEVFTWE5RENLTlI3VU9vYVBTdGZWLU9RVUw5anEzYWdwQ1RvaXpGNVd2SUx1TlJUMkhoSE9kdjRHaUJ5TGFSQmlNQk5mRm5TSTlwU2VmbXZoV2RjY0lSOQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:20:42.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0c1e237df90a4c3e",
+          "title": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmI3T3k2QmFTdU0zRXl0dXRZUjhuYjNPdWRvYUw3RWRZZ2VEbEFsSDJCaDNWODNnYTlMeF9ia1FBdXlxUmd0eUUwS1ZwMFpBdGVpTEVTUXhfZjRvTzNoSGh6X3dzLW9wYnAzNDNyU0I4OWlpQmxVVktHMUJNbld3cS1mWWdGNmNfdkZTc0ZiSzFSbFBQUnJoc2FxMFNKQjhVRVBXNWJFRzNrRWc?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-04T06:16:54.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f37ad7d0793f6629",
+          "title": "White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zMDBZZzZVVHJ1SDJNT0prX1FyMjVqMWZnWlhXZUNCNDduYVdIeWhpejg5UjViLU5xWm5QNmc1RVhTTDZEWDVQd1hNOG5LT3k5akRTYk9PTVhvSTRIMFFyUVRXRHNPUjlWSE9qeUVJRVpRNzA2aXc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:05:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "49528972e326fb13",
+          "title": "Anthropic Wins Nasdaq-100 Spot: So Why Is ANT Stock Falling on Overnight Markets?",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWhvTzMtbk5pZVcwZGl6dFpWLUZ6dzVZSFZHZFU5Wno3THVBNGhhM3NWa2ZjSjVTazk2dTE2Q05RRmZ4c1hwWTRYTG9tRGM1YS14WFM2S08tZ3hodTEwajJROHg0b2padHRpNmRaZDBWVXpfZ3VUVm91UFJ1VUhUQkwySG1YdldSZzlIcDdibWhUS3p2THBGNUI3cw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:04:00.000Z",
+          "score": 3,
+          "positive": [
+            "wins"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "642aa7f58740742c",
           "title": "Anthropic vs. SpaceX: Which Stock Will Rise 100% First?",
@@ -346,81 +416,11 @@
           "clickbait": []
         },
         {
-          "id": "0843ffb6364396e3",
-          "title": "Anthropic's post-IPO comeback: 7 things to know about the stock rally",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdEQxNjI1QTZyNnN3Z0VaTFBRWWdaRjZodFhkTVFsZS01UjhaSkIyMk1zNXFwUmU2bFRGWWFrUHF6czRiMTFVdm9CZ3lEU0FqekY3a2VCemNEa1FDY1pWWm9NTXpESmpwandTWWFmSVo1WEZXVlV6MjJEMEhvcG9mUk96VUxiNkc1YkIzLWZxYkxJdUhack5xYVpXSlVuN1RZVlJocTRJVjRlcFFyclU0NkYxS2hzdUVOUXpxOUZYVU0taW5EWEt3WXhxWTBVd0xyeHoyVG9hbFRjRTh0b1l2Vzd1WGJMZw?oc=5",
+          "id": "cd57afa8ceb177f0",
+          "title": "Anthropic CEO says AI is not magic, cools AGI hype",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd3NMb0dYUE5xTmxOOHlEYVowd1kwd1BNV1JnNjdudU92bUxaN3JOVWloaXhndEhHdGtwd2NSNjFyWTdXT3BQVE84cHljYVRCWWV0NzVuM3ZWRm9JWmxQcG15M2RpSldoMmREX2F3bHRpUFRaemtVN2FOS1ljaUtFLVJXR0FRMEloMTdDWVJ3MW9HOGF2?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-04T05:36:54.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "312f2dcc11b0237c",
-          "title": "Coinbase Declares Quantum Code Red: Hash Signatures Dodge Anthropic Math, Complicate Key-Splitting",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTWdYd0RueGZTajJRWFk4NWRCaktEZjlpU1lseVRSTHp3SklCRmhoOUViMFpmOEVZMk9OMjVZTnNPZTNTZXpoNV9rbVFkWnpQY1JDczNOdV9XNDA5SkdXcjVsYldscUFHUUQ2MFVVb2RKLXhvZXA4MzhqZU8yLTJuaFJpbENaZFkxb0w5N21SOVFsMnpVOFNvdG11Q1NoY0ZNVlpwWjlLVjI5ckdvbXZzOXFtSFRJUHZieHNYVGJuVnZOUnpPMFlMeDNiSTN6TnlmVmE5UV82TWNCR2FMY2diNjNnRkt4UQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:35:41.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "44c13c039c718846",
-          "title": "Bitcoin Dodged the Anthropic Scare, but the NSA Warning Hits Closer to Home",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON3ZGM0cwdWVORklRQXFRZXlxYlBHanJveUU5ck1nUUllb1FDTlZhbGl0ZWc1VTBLdGFjOThpRmFJd19YS19nNjFjeUJCcEVWVzVGa2IzZXk2Sll6TGFNamgwNkItQjlYaUFCUGs4blBZLTY5MXowQm5TUkRjUmN0VHV2ZmNTNUNRc05pWTE1RGF2d3k2S2RGYi1LUDRmTW8?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:33:45.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "warning"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "d34460e38b69f02a",
-          "title": "Nscale pushes its IPO into 2027, adding pressure to fund its Anthropic data centre",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONXd5SjA4Q04xeXlyc09JaFdtVzJnYjYzR2JsMEtNVXdhUkx2T3ZKdjJVR3dPNDY1Tm9SZE8xcnB6emwwQnlIMWFybjZuanBPVWwwc2xxcFoySm44RnV3Qzg5c2k3Ylk5V3NFTW9oOGJiTzdFa2JRZ3pIakpUN01tMVljWmMwNExXT0s3djR5UEdnY0x4OW1ZR3pkcFB3VTlJcU9NRW1adm5IRHRjdXhDRFpWMmZ2Zw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:31:47.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "86ae8e9679284127",
-          "title": "Anthropic Stock Hits Record High As Market Cap Nears $1.6T",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZXhnMVZZczhoLXJKdFBzd0Ribm1QZFR0aFpCZ3pkWm1PWm9hUnpKNGFFVlpDcTUydTNuaF8zOG1iRkVBd1FJYVRjRFduR0xBSGtoOENYZGRNVFVEN2F0b2ZkM185MTlmcFcxT29LQ0wwdk1PVDdyTTBRVjRiV1I2ZlFodno3UHNq?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:22:16.000Z",
-          "score": 3,
-          "positive": [
-            "record"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "c0df2911bfe4acca",
-          "title": "Anthropic added to Nasdaq 100, joining tech leaders like Apple and Nvidia",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXF5Y1B2Y2oyUF9BVXh3NGdXcENXR0R2R0F4X2ZZcjJtSHR1Wm1SemNDSFFsaUc4THZ2SHZRcEMwSTJWY1AwMVNCbnpaVzc2Wl9Ic09WYlBCeElHVXg0SUlWMlNtVTE5ZkR2V19xczFzUWZSNUtZekVBX0NSQzRtUklPQXE5dDU0OVlPUFhiQ2EtUThGVzJWdm9kdTFTU19I?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:09:44.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "04b2ab861c8bc1ca",
-          "title": "OpenAI CFO Dismisses Concerns Post Anthropic IPO, Backs Investors Amid $45 Billion Cash Burn",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTW5PZHZPOFctbEFjTWpPcnRYZEhoV2U1ZUxENkxOTEZkbzU2MHZUaERKM2M5YnBsSnprTHdCVERhcURreWRlWm9MdWdhMVFQN0V5andQZ0NXSVV6bEpULTlCc0Qwb1R5VWVrMmVieS03Z3ptRTRtY0xES0FfZXlaT083ejZ5enZUN2t4OWpodVUzQkdOSEZWTk04TUszTlhTeHFMcWRlYWlVemYyOXJ6NTF3cmZaRXZhRnExLVVaSV9STXB6d2ZYNlFNeGJKSk1fLVZRX01LNHpSRnM?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:04:50.000Z",
+          "published_at": "2026-12-04T05:53:02.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -431,10 +431,21 @@
     {
       "id": "meta",
       "name": "Meta",
-      "headlines": 15,
-      "index": -14.4,
-      "mean_headline": -1.8,
+      "headlines": 16,
+      "index": -13.5,
+      "mean_headline": -1.7,
       "sample": [
+        {
+          "id": "f37ad7d0793f6629",
+          "title": "White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zMDBZZzZVVHJ1SDJNT0prX1FyMjVqMWZnWlhXZUNCNDduYVdIeWhpejg5UjViLU5xWm5QNmc1RVhTTDZEWDVQd1hNOG5LT3k5akRTYk9PTVhvSTRIMFFyUVRXRHNPUjlWSE9qeUVJRVpRNzA2aXc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:05:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "f011dc48e150e83e",
           "title": "Contemporary art explores and questions AI at Art Basel fair",
@@ -513,17 +524,6 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "6a96d6d38d5dd77c",
-          "title": "Meta-IMSC: Implicit Masking-enhanced Fast-adaptation OFDM Semantic Communication System with Meta-learning",
-          "url": "https://arxiv.org/abs/2612.05952",
-          "source": "arxiv-newest",
-          "published_at": "2026-12-03T15:45:46.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
@@ -550,27 +550,71 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 12,
-      "index": -0.7,
+      "headlines": 16,
+      "index": -0.5,
       "mean_headline": -0.1,
       "sample": [
         {
-          "id": "4fd803c85e03f587",
-          "title": "Trump administration sets deadlines for AI safety checks, external audits of OpenAI, Google and others",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ1JKNEx5Uk85SnZyWnVjUFBtMnVDUUxza2F5LTdMUWdOZkZEU1RtT3M3bXBVTUd6am5WSnZUSUx3bGR4V3p6STFGZHJuOW9ONTNFQjVSVjd2eFNrYU8zWW03cFFOd0NJMFJtNzFpMTBTMEN0TlRXeFEydXpueXhCbVB1ODBKZXlvY1pobVJobktaVUJSdlg3Tl9OS2lnY3Yxenh1cVExNVhyNVltUlFhcUhzeFJVd0hXT0dwSkM3MFQ4elY4YndXdGRRM3J3R3lKc2g3blFDOGFqcGRicGfSAeMBQVVfeXFMTVNDVmJwVnE3ZkI1c3pJRzAwU2l4Y21DT2dhWnN3NENvT25EODFDblFwN01JTERWcG9vU190akV3eHBiYW1HWEpVYzFjY1dMdHgySDRyVnNlMWFTb2k3RWdYclhuaWtJUVhBb1MzeUhDUmVma2pGSlZJcG1OUVlSNGl5Wlpsd21YZ0UtdndXZEd6akRDNk5SLUtLaDNvVVpGRG82UW9CMUhCZnN3aFkwRDltQlFMNkZCbENKS2N5S1ZFOGw3SzJXN2dIc2s0UlZGRjVRbW5wc2cxcC1XOEd3dzF3WTQ?oc=5",
+          "id": "75f0589a59dbbd6f",
+          "title": "Google, OpenAI, Anthropic Back NSA Call for Stronger Encryption Amid AI Advances",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaWcwRlRaakFYSl8xb25oOTRBZnFHT0o4NnlUclVPcmdoMmhfTmtIb1MyeVB0dWFGXzZlalVuWG5VczlLNm1XYXFqTndFRWtzZWxiam9QV1lzM0phMWhzX3ZDXzdhck50YVhMYUkwcmN3cEVFTWE5RENLTlI3VU9vYVBTdGZWLU9RVUw5anEzYWdwQ1RvaXpGNVd2SUx1TlJUMkhoSE9kdjRHaUJ5TGFSQmlNQk5mRm5TSTlwU2VmbXZoV2RjY0lSOQ?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-04T05:26:29.000Z",
+          "published_at": "2026-12-04T06:20:42.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "2934ddbae7954694",
-          "title": "Google's new AI model can run medical tasks without internet",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1pwMHZQcHdFdnVnUWV2TlNHNmVaYVh2RjFGWlBTdThnZkZmdTBlVlVuYWtabmJCQ2djOThDTkQ2RTJPWTM4bVF6bnk0VG1aQXVpa25lZk9KQktDRDBFZWE3SVFjRndFdS1YeUt0N0FrNmtQcW1UbFdFUHRRTDBxYXlFTzhyeWVUb3dtZ1RoRWljMUVGaFJRZThjY3dDV3hhZndHaHhySjA?oc=5",
+          "id": "1d8883c006e857f3",
+          "title": "Google Blitzes Ground-Breaking Gemini Models",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXl3cWgtM09qTGYxS1ljc1NPMXRVNXh0SGpOd2xsNFQwMk52dy1tSFdReWZpM3J1SzFuajhwUkhmQ2tiUEtuNl9kOGx1TEhuazBkbnZNU3ZxOVVDelcwNXRoME5Sdjc4R2RPMU96eE93anlCNHN0NWhFMkNyMFlDbWZqcGRtVjZjc3VpV1M0YmZDaDFoS2pQNm9RdVA?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-04T04:26:07.000Z",
+          "published_at": "2026-12-04T06:15:16.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8003dd097f635a80",
+          "title": "Google Releases MedGemma 2 AI Model With Medical Tool Calling for Healthcare Developers",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUktZdGJ1YVIzWE1rZ0MzSkkzZTlNVjh4RTNHbjlXMHE1WTN0VVFRTW5Vdy1nRFdiNmZnOTRHREltT256T0NQdUhyM1lSVWFmekUwcm9KWWlCMjFVNGNwVlhVcXpOVC14bTJVdDlWbXcyU3RFOE9ENUNPRHVURktUWmlnNExzaG1jM05HNmNSbFBIU2tmUldXUzdpRWlHRUZKTEVyWEZZbm1YSnh2Mm85RThRYUxuTk1oU1VKOVBSWU95Z0ZaTGtjemVodmNhMTExbjk0RWRPTdIB3AFBVV95cUxQZDVpWUZrQm1fZmhyYjV3eUpRY3dDTHotejFxb2ZScnFQQVpMblRSU2VrMkF4UGxTV2dMRUVDakc5MXFoMmkyU2hhdzlYTTRjdGxBam9aNnJhX2lGZGs5WEZCb2N2a1kxSlNMeEwxVjVXNzJVcl9Sa0Rodk02dFBHUnNTRnl3c1FTcDc4SGVZY3NmSnJLNUJhNDlzTjdPTExhTWRJdFlmWng4RE5IZHl2TmRkU3Frb0IzRFpMbWtoVjRVQjhXRmxvUkpCMzdkUzBmVUpRakI0U1Q2VklW?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:14:13.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f1dcf469b112d994",
+          "title": "Google announces MedGemma 2 AI model to assist doctors in clinical treatments: Here is what it can do",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOHRBbXkxZzJhd1dsc0tfcjJwVkhsS0JDVE9VcGFWRGliRW1WdUJMT2otQUxQVDNrTkozbXV1aE5JWVZXWlpzZVJzNWtNRGVmaWhQUWN5SWpWbEh3NHUzUlN2dm1RdS03V1RmaUhhS2dUczVXVTM1bXRmdnBZTnEzeE4ycjByR3duQzctZ2FtZHVrVVpwUXRSUTJQVWZTVVdfcmk1dEd4OVgwZ3M4eGVQWmZOcUo0bF9BMzNXZ3VaQUZUTEp2cWZITmxNby1nMmRydmdHNlp30gHcAUFVX3lxTE16cnJSWGNES3d6MGRyWnZNRXpydUFxdm5RR0pOaFNKamxoNUhHVjZYRjFheTY1YmhoeWFIdTFFTFdMQXJ6UE1qWTB5LXF2cGpEM2haLTdTNmVpUVBYeU1YNk4yWGFmb0h6bG8zcWJUYTk2TndGMVpxbzB0U1V4ZDdpdVF1OXJiOXZ0UEUtUDFrSkdXX0EzNWZzaUtpQ0VhNk13MW5CSUlfczVhcVNwZGkwOW8zVVRYQ1JTQy1ZajJ2RVZrdjdOZm92MTZqdVEySDVIaTZlMDQ5OU44N2E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:08:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f37ad7d0793f6629",
+          "title": "White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zMDBZZzZVVHJ1SDJNT0prX1FyMjVqMWZnWlhXZUNCNDduYVdIeWhpejg5UjViLU5xWm5QNmc1RVhTTDZEWDVQd1hNOG5LT3k5akRTYk9PTVhvSTRIMFFyUVRXRHNPUjlWSE9qeUVJRVpRNzA2aXc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:05:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "4fd803c85e03f587",
+          "title": "Trump administration sets deadlines for AI safety checks, external audits of OpenAI, Google and others",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ1JKNEx5Uk85SnZyWnVjUFBtMnVDUUxza2F5LTdMUWdOZkZEU1RtT3M3bXBVTUd6am5WSnZUSUx3bGR4V3p6STFGZHJuOW9ONTNFQjVSVjd2eFNrYU8zWW03cFFOd0NJMFJtNzFpMTBTMEN0TlRXeFEydXpueXhCbVB1ODBKZXlvY1pobVJobktaVUJSdlg3Tl9OS2lnY3Yxenh1cVExNVhyNVltUlFhcUhzeFJVd0hXT0dwSkM3MFQ4elY4YndXdGRRM3J3R3lKc2g3blFDOGFqcGRicGfSAeMBQVVfeXFMTVNDVmJwVnE3ZkI1c3pJRzAwU2l4Y21DT2dhWnN3NENvT25EODFDblFwN01JTERWcG9vU190akV3eHBiYW1HWEpVYzFjY1dMdHgySDRyVnNlMWFTb2k3RWdYclhuaWtJUVhBb1MzeUhDUmVma2pGSlZJcG1OUVlSNGl5Wlpsd21YZ0UtdndXZEd6akRDNk5SLUtLaDNvVVpGRG82UW9CMUhCZnN3aFkwRDltQlFMNkZCbENKS2N5S1ZFOGw3SzJXN2dIc2s0UlZGRjVRbW5wc2cxcC1XOEd3dzF3WTQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T05:26:29.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -599,60 +643,27 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "37871b3a20c29daa",
-          "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-          "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers",
-          "source": "the-decoder",
-          "published_at": "2026-12-03T19:21:05.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "00cf943c2305e897",
-          "title": "U.S. cybersecurity authorities and major tech companies such as OpenAI, Anthropic and Google on Wednesday urged organizations to quickly upgrade their foundational security systems in response to the",
-          "url": "https://bsky.app/profile/nytimes.com/post/3n3rubefard2r",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-03T18:02:05.129Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5671c367d856b08c",
-          "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-          "url": "https://theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-          "source": "verge-ai",
-          "published_at": "2026-12-03T18:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2158c5c61631c085",
-          "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
-          "url": "https://nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
-          "source": "nyt-tech",
-          "published_at": "2026-12-03T14:47:08.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 9,
-      "index": -0.9,
+      "headlines": 10,
+      "index": -0.8,
       "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "031419881e362cf7",
+          "title": "Is Microsoft (MSFT) Priced For Perfection On AI Cash Flow?",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUi1YVTU4c3ZMLS1wNHIxSkNzUTdWTWpyVHVWVHVsOXE2YllSZnFCMVJ1SEE4MzNtWUN2QkxrZmFNbi1WYjB6cl84cjNYZE1QbzJIRTNmOFFkLTFhZkdxaXV2ZWJEVkJSVG14czNFc19QdUJiZlR1TUJ1eDlBSHFPM2tzdjJLdDc4RGI0NFdXZ29CVUhOUEdfa1QyMlRjVGh4NVMzX19KX3hSZURmUjJRSkE0Q2J4eldsWWJ0MzBoY2TSAcYBQVVfeXFMTUF1TXdnN0kydHNSMjFLLUtJd0JOQUJHbDVLWFJ2a2psOFhsckNLekJzUTFXbDVDUjE3VVNhbGZVYV9mODhDMEJqdC1ySjRJMjZWSGQyRmIwMXpSenVDclh5ZGlaZkJ6V0ViZEtSMGRSNDVuYXN1M1Zzb283OVZZYTlRVnR5WmdWRTRsZEFCYzM4cnppM3FvVFpiLTVVNXdGenJXTkdQeUJ5X1NKUE9zei1SSmIxWkQ1RXo0VFh3OXhJM3FJRU5B?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:13:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "a3a1fe4199d3504d",
           "title": "GW RhythmX, Microsoft Partner On AI Clinical Support",
@@ -733,27 +744,29 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "b196fb2a3c022670",
-          "title": "Norway Fund Backs Microsoft Shareholder Vote on AI and Climate",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDFfeWUxVHBRWHlnSzkxc0lFY3VDVXdSUjQ1VzBMaElseTQ3XzE3NlVOdklGYS13YjhWd1RqakFESEVtN3J1TS1Ja2pKRjYyby1Jd2ZBV1NJS2pvZHZXMV9QTThBTU8wY25hNlN4a1JwQUNabHUweXRJQVQxbEhWZjlaM3dHXzVlTGRmYW1RczNWUExNbjc4dVo4OTQyVFFmc0RyTTh2VHpGeWkwQ2c1U2Zoa2lyUTI5U2NlMkdLZ3VBelU?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-03T08:23:35.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 17,
-      "index": 0.9,
-      "mean_headline": 0.1,
+      "headlines": 16,
+      "index": 2.5,
+      "mean_headline": 0.3,
       "sample": [
+        {
+          "id": "cdf447bc76bf5752",
+          "title": "Will AWS AI Partnership Change 3M (MMM) Stock Narrative",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaTJ6NEdIZU53S1RIRTFFT0xUR0kyVlBDSUtyNEJyaFNjaWVzbWFJcDZTNm12Y3I4ZE5wcjRKSGw3WVhTVjhlbWVtMGpYQjE0T0hwYVoxQlNOclp0bVpwdWNscFJ6bXVRWXlNN3lob0ZzSWFsWkVOM0NyOGpSdVRadjI2VFo4Z1lMNi05VG1BZGVjQjROOHFwVl9NWmpzOG9BcmdMcGtUbmtTdXBfeHgwQWtGOXF6em_SAbwBQVVfeXFMTm53T21FZktBNHZJV2c5bjdfR2trTHFGaHNueUt1MjAzWWRCWWZfbzlyakVYMy0tUzZoeE9zWjFPejV3Y3RPUm5YQTZnV3J0dkxYUEJrQlRickFVaEFfOUJscVUyZzAwd1FGZmlnN0p6YXhPTUxBWVRDSElpV2RrN1J3X0ZvNGVaelhPcnN3N0lScTNhLUF5SUlheHpHNTlRakwxTi1tUXpNU2tvYXIyRVcwaXBydDdDYnUzeFM?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:13:31.000Z",
+          "score": 3,
+          "positive": [
+            "partnership"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "a8ac6965630d84c0",
           "title": "AWS AI cyberattacks: what MadPot recorded in 2026",
@@ -817,28 +830,6 @@
           "clickbait": []
         },
         {
-          "id": "5f2b5b76580bbbd5",
-          "title": "VentureBeat Finds Amazon Ergo Matches Qwen at Lower Cost",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42U0dmUld4SVI3VkcyS0xZVDh3cGtZeS1vN3lVV09vSWFEZkl5Sk1COEVMcWVmRC1kUVFWLUtvdi1DZE5FSzV5UEJJT0NReWlfM19ucXc4TzNFUGZ4b1JKUHkwNW1BY0UyNHc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T04:19:38.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5dd11a3974a78288",
-          "title": "Amazon Ergo Challenges Qwen Models in Enterprise AI Tests",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KT21RQV9wRlBncnJkS3VIeUI2X1FnNTJBQ21Ob2xMUXprbDBjSFotS3pMUGJJbTc2UG42RFNhalZ4Y2NFb1FNMi1QeHFGU05IbjgxSXgxZUtDTzNzNHpiLXNqZXVCZ3VmTkNlcEI3ZzJhQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T04:17:48.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "cd3cca152b314f77",
           "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
           "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
@@ -848,15 +839,28 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        },
+        {
+          "id": "848ef05b27643b12",
+          "title": "Amazon's UK boss John Boumphrey to step down in January",
+          "url": "https://bsky.app/profile/reuters.com/post/3n3rr3m2miw26",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-03T17:05:10.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "down"
+          ],
+          "clickbait": []
         }
       ]
     },
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "headlines": 11,
-      "index": -5.8,
-      "mean_headline": -0.7,
+      "headlines": 8,
+      "index": -4,
+      "mean_headline": -0.5,
       "sample": [
         {
           "id": "22eb35863633a315",
@@ -903,22 +907,22 @@
           "clickbait": []
         },
         {
-          "id": "08ffbffc59856ffd",
-          "title": "DeepSeek may stop giving away its smartest AI models for free over cyberattack fears",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTUJnUEFKMGJ0ZW9UTDlRdkNKa21ydFJQLU5YbHh0UkIzSDNhU2tvcVRTSzI3T19EOHJZbVR6cGFORjNHenl4cVFrV3BKYzZOalRVUHJGWllwdVlMVi14Ymw4bWlpMk1ZVmhvN1JiRktTNUFReTZxQnpzVV81ZDNhR0NBbmtsU3dHazZXcEJxamtMN1pDY1l4ZlV4alU5M1J5cWUtUTlDUHZJdm9vS1lEQUdUcG5ydlJFcFZNb0Z2T0VJSll5b1IxRFduMWjSAdIBQVVfeXFMT2VLdDByQ3EwdlVEaHNoWklqR09vSk1LYzZFNHNONG04cjhpSDdzZGM3S092TmNSREhkRGVlSU5hNG5fZTREemExRGYwazJfbXB2aE5Cb2ZKWDRwUmg5Y0hEYzU2VlAxakZjVE9SWXl3V2p6cUdWeWVjY0tOd1ctSXBFQ050TDRkd2xORkRJOTZLdE02S1R3aWo1WDQzZERxUkU1NW1zczdLRUhDWjZ4XzV5dHF6VnZKdzE4UFE2U1JqRXU1WF9peHY0d09OVTlEdi13?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T04:48:28.000Z",
+          "id": "23975f90e8151bd7",
+          "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-03T20:30:54.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "31d5207430dd8325",
-          "title": "DeepSeek may stop public release of advanced AI models amid rise of safety risks",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2lwMUdJbVkxUTFaYnhLVWZob01uSEU0aXcxcTVJaHVEWWU1SmoxSjU0bDRLNl9zSl9XQVFOSWlidE1pYUc4Y0UzYjctS1pPWm1Gc1Z2bm10blg1ZU9TeWRxbGZzTjRpM0dSdGZGYzUtazJTMzY4WkhYamVNUUI0Y1hIVFdidGtsSjVRLXQwWGdsYnV6LVVPSm05WUFwbnkxZE8zQV9iNXBONjItVWItRXdIMkpRbFgxNXFBSE1OTFhReFXSAcgBQVVfeXFMTnItNzFQc1JKZ0h3aDhtaVZwek9OLVBhTThxM3NOclpfSlpkX1g3Y1dxNGZYZnBvX1pwVjRUdzQ4cGlmQjNpMXN1dGhkM2pBUDZJVlZRcjZ6Y0N5U0hpNFpqZzd1S2JHS0U2RFNkUU1PdjhlVkpERnRVb2xXeVhKakllc2VJWW55elBVZW5oYjlSQUxDUG5MQWlNSFV5czJ0U0tIbjd4QVRQdXZPVHFUWmU3aVZINldGanQxRTdrWVFkY2U2XzNqU3M?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T04:43:35.000Z",
+          "id": "e4c0dcea4acba65a",
+          "title": "DeepSeek says it may no longer make its top models open source, citing safety concerns including cyberattacks, chemical or biological risks, and manipulation (Eduardo Baptista/Reuters)",
+          "url": "https://techmeme.com/261203/p44",
+          "source": "techmeme",
+          "published_at": "2026-12-03T17:05:01.000Z",
           "score": -4,
           "positive": [],
           "negative": [
@@ -927,22 +931,22 @@
           "clickbait": []
         },
         {
-          "id": "e36b38236bb7f3fa",
-          "title": "DeepSeek sets safety limits on public release of AI models",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbFdCNTJtSnlVcGFBRGEtUV9NYVBJX0o2YTZQUHpSd3ZDNWw5S2FFNWtDTmhLUk1GX0lXeW9JNDJEajhGaGVmaHBHQ19wMTA5RTMySUpnamwxLTVZMkpiNzhJeTZrMkFSa1o4YXhZYUR5VGpvQ1hSSjdfS2xLbXZaVi12WXZKZHJvVW1vQnRZYnJ2UHJhSnJsQ1dEeUpNWmp1N01ySXpBU2pmckY4WnFEdF9rUWE1WVU?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T04:08:13.000Z",
+          "id": "8d404ddcdf510675",
+          "title": "DeepSeek May Limit Open-Source Releases Citing Safety Issues",
+          "url": "https://bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-03T15:29:15.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "23975f90e8151bd7",
-          "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-03T20:30:54.000Z",
+          "id": "67311dab42a1079c",
+          "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-03T15:24:11.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -955,10 +959,23 @@
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 17,
-      "index": 0.9,
-      "mean_headline": 0.1,
+      "headlines": 16,
+      "index": 2.5,
+      "mean_headline": 0.3,
       "sample": [
+        {
+          "id": "cdf447bc76bf5752",
+          "title": "Will AWS AI Partnership Change 3M (MMM) Stock Narrative",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaTJ6NEdIZU53S1RIRTFFT0xUR0kyVlBDSUtyNEJyaFNjaWVzbWFJcDZTNm12Y3I4ZE5wcjRKSGw3WVhTVjhlbWVtMGpYQjE0T0hwYVoxQlNOclp0bVpwdWNscFJ6bXVRWXlNN3lob0ZzSWFsWkVOM0NyOGpSdVRadjI2VFo4Z1lMNi05VG1BZGVjQjROOHFwVl9NWmpzOG9BcmdMcGtUbmtTdXBfeHgwQWtGOXF6em_SAbwBQVVfeXFMTm53T21FZktBNHZJV2c5bjdfR2trTHFGaHNueUt1MjAzWWRCWWZfbzlyakVYMy0tUzZoeE9zWjFPejV3Y3RPUm5YQTZnV3J0dkxYUEJrQlRickFVaEFfOUJscVUyZzAwd1FGZmlnN0p6YXhPTUxBWVRDSElpV2RrN1J3X0ZvNGVaelhPcnN3N0lScTNhLUF5SUlheHpHNTlRakwxTi1tUXpNU2tvYXIyRVcwaXBydDdDYnUzeFM?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:13:31.000Z",
+          "score": 3,
+          "positive": [
+            "partnership"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "a8ac6965630d84c0",
           "title": "AWS AI cyberattacks: what MadPot recorded in 2026",
@@ -1022,28 +1039,6 @@
           "clickbait": []
         },
         {
-          "id": "5f2b5b76580bbbd5",
-          "title": "VentureBeat Finds Amazon Ergo Matches Qwen at Lower Cost",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42U0dmUld4SVI3VkcyS0xZVDh3cGtZeS1vN3lVV09vSWFEZkl5Sk1COEVMcWVmRC1kUVFWLUtvdi1DZE5FSzV5UEJJT0NReWlfM19ucXc4TzNFUGZ4b1JKUHkwNW1BY0UyNHc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T04:19:38.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5dd11a3974a78288",
-          "title": "Amazon Ergo Challenges Qwen Models in Enterprise AI Tests",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KT21RQV9wRlBncnJkS3VIeUI2X1FnNTJBQ21Ob2xMUXprbDBjSFotS3pMUGJJbTc2UG42RFNhalZ4Y2NFb1FNMi1QeHFGU05IbjgxSXgxZUtDTzNzNHpiLXNqZXVCZ3VmTkNlcEI3ZzJhQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T04:17:48.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "cd3cca152b314f77",
           "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
           "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
@@ -1052,6 +1047,19 @@
           "score": 0,
           "positive": [],
           "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "848ef05b27643b12",
+          "title": "Amazon's UK boss John Boumphrey to step down in January",
+          "url": "https://bsky.app/profile/reuters.com/post/3n3rr3m2miw26",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-03T17:05:10.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "down"
+          ],
           "clickbait": []
         }
       ]
@@ -1079,10 +1087,21 @@
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 98,
+      "headlines": 95,
       "index": -0.2,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "f37ad7d0793f6629",
+          "title": "White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zMDBZZzZVVHJ1SDJNT0prX1FyMjVqMWZnWlhXZUNCNDduYVdIeWhpejg5UjViLU5xWm5QNmc1RVhTTDZEWDVQd1hNOG5LT3k5akRTYk9PTVhvSTRIMFFyUVRXRHNPUjlWSE9qeUVJRVpRNzA2aXc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:05:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "81912840e6f9fdf2",
           "title": "Jensen Huang Acknowledges Nvidia AI Chip Diversions To China",
@@ -1159,145 +1178,77 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "0f15b91937b9eec0",
-          "title": "Nvidia faces challenges despite Huang's return, from congressional scrutiny to lack of successor",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEM0SWJNa0xzVHVaR05kRUFHWmtsMFhfam9RSXJhQ1lvR2FzcnpCUWF2dG9MQUFhcUtpRUpfMWxiUmg3RkVOTG9qLUtjOVpLOGxsQk8wVEZaMkU1Vm5FaTBQRnAxN0Z4VXI1RURoc3pZSEJUUlhtQzVray1pbXMwU2ltY204RENYVkhwNkN3X2dWWEE?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-04T05:01:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "anthropic",
-      "name": "Anthropic",
-      "headlines": 43,
-      "index": -0.4,
-      "mean_headline": 0,
-      "sample": [
-        {
-          "id": "642aa7f58740742c",
-          "title": "Anthropic vs. SpaceX: Which Stock Will Rise 100% First?",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMHhkNkNRcnBpMWlDVEtuSGRUa3BLSEJBbkMtaGplU1pYbm50QWR3T2dyV3d3VzJBVndMbjI0VGJxNUJ5bmtjdm4ydTlhQkxlLURWTkhENlQ5THc0SE9HU1RMX2h3aVowUUhWN0hWRVhsMFVocGtpVlktNFo2SXZZRl9rU0k3c1J3Z3BvS0F3LWhRUjlOZDhVWXdR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T06:00:02.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "0843ffb6364396e3",
-          "title": "Anthropic's post-IPO comeback: 7 things to know about the stock rally",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdEQxNjI1QTZyNnN3Z0VaTFBRWWdaRjZodFhkTVFsZS01UjhaSkIyMk1zNXFwUmU2bFRGWWFrUHF6czRiMTFVdm9CZ3lEU0FqekY3a2VCemNEa1FDY1pWWm9NTXpESmpwandTWWFmSVo1WEZXVlV6MjJEMEhvcG9mUk96VUxiNkc1YkIzLWZxYkxJdUhack5xYVpXSlVuN1RZVlJocTRJVjRlcFFyclU0NkYxS2hzdUVOUXpxOUZYVU0taW5EWEt3WXhxWTBVd0xyeHoyVG9hbFRjRTh0b1l2Vzd1WGJMZw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:36:54.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "312f2dcc11b0237c",
-          "title": "Coinbase Declares Quantum Code Red: Hash Signatures Dodge Anthropic Math, Complicate Key-Splitting",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTWdYd0RueGZTajJRWFk4NWRCaktEZjlpU1lseVRSTHp3SklCRmhoOUViMFpmOEVZMk9OMjVZTnNPZTNTZXpoNV9rbVFkWnpQY1JDczNOdV9XNDA5SkdXcjVsYldscUFHUUQ2MFVVb2RKLXhvZXA4MzhqZU8yLTJuaFJpbENaZFkxb0w5N21SOVFsMnpVOFNvdG11Q1NoY0ZNVlpwWjlLVjI5ckdvbXZzOXFtSFRJUHZieHNYVGJuVnZOUnpPMFlMeDNiSTN6TnlmVmE5UV82TWNCR2FMY2diNjNnRkt4UQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:35:41.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "44c13c039c718846",
-          "title": "Bitcoin Dodged the Anthropic Scare, but the NSA Warning Hits Closer to Home",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON3ZGM0cwdWVORklRQXFRZXlxYlBHanJveUU5ck1nUUllb1FDTlZhbGl0ZWc1VTBLdGFjOThpRmFJd19YS19nNjFjeUJCcEVWVzVGa2IzZXk2Sll6TGFNamgwNkItQjlYaUFCUGs4blBZLTY5MXowQm5TUkRjUmN0VHV2ZmNTNUNRc05pWTE1RGF2d3k2S2RGYi1LUDRmTW8?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:33:45.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "warning"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "d34460e38b69f02a",
-          "title": "Nscale pushes its IPO into 2027, adding pressure to fund its Anthropic data centre",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONXd5SjA4Q04xeXlyc09JaFdtVzJnYjYzR2JsMEtNVXdhUkx2T3ZKdjJVR3dPNDY1Tm9SZE8xcnB6emwwQnlIMWFybjZuanBPVWwwc2xxcFoySm44RnV3Qzg5c2k3Ylk5V3NFTW9oOGJiTzdFa2JRZ3pIakpUN01tMVljWmMwNExXT0s3djR5UEdnY0x4OW1ZR3pkcFB3VTlJcU9NRW1adm5IRHRjdXhDRFpWMmZ2Zw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:31:47.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "86ae8e9679284127",
-          "title": "Anthropic Stock Hits Record High As Market Cap Nears $1.6T",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZXhnMVZZczhoLXJKdFBzd0Ribm1QZFR0aFpCZ3pkWm1PWm9hUnpKNGFFVlpDcTUydTNuaF8zOG1iRkVBd1FJYVRjRFduR0xBSGtoOENYZGRNVFVEN2F0b2ZkM185MTlmcFcxT29LQ0wwdk1PVDdyTTBRVjRiV1I2ZlFodno3UHNq?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:22:16.000Z",
-          "score": 3,
-          "positive": [
-            "record"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "c0df2911bfe4acca",
-          "title": "Anthropic added to Nasdaq 100, joining tech leaders like Apple and Nvidia",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXF5Y1B2Y2oyUF9BVXh3NGdXcENXR0R2R0F4X2ZZcjJtSHR1Wm1SemNDSFFsaUc4THZ2SHZRcEMwSTJWY1AwMVNCbnpaVzc2Wl9Ic09WYlBCeElHVXg0SUlWMlNtVTE5ZkR2V19xczFzUWZSNUtZekVBX0NSQzRtUklPQXE5dDU0OVlPUFhiQ2EtUThGVzJWdm9kdTFTU19I?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:09:44.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "04b2ab861c8bc1ca",
-          "title": "OpenAI CFO Dismisses Concerns Post Anthropic IPO, Backs Investors Amid $45 Billion Cash Burn",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTW5PZHZPOFctbEFjTWpPcnRYZEhoV2U1ZUxENkxOTEZkbzU2MHZUaERKM2M5YnBsSnprTHdCVERhcURreWRlWm9MdWdhMVFQN0V5andQZ0NXSVV6bEpULTlCc0Qwb1R5VWVrMmVieS03Z3ptRTRtY0xES0FfZXlaT083ejZ5enZUN2t4OWpodVUzQkdOSEZWTk04TUszTlhTeHFMcWRlYWlVemYyOXJ6NTF3cmZaRXZhRnExLVVaSV9STXB6d2ZYNlFNeGJKSk1fLVZRX01LNHpSRnM?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:04:50.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "google",
       "name": "Google",
-      "headlines": 12,
-      "index": -0.7,
+      "headlines": 16,
+      "index": -0.5,
       "mean_headline": -0.1,
       "sample": [
         {
-          "id": "4fd803c85e03f587",
-          "title": "Trump administration sets deadlines for AI safety checks, external audits of OpenAI, Google and others",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ1JKNEx5Uk85SnZyWnVjUFBtMnVDUUxza2F5LTdMUWdOZkZEU1RtT3M3bXBVTUd6am5WSnZUSUx3bGR4V3p6STFGZHJuOW9ONTNFQjVSVjd2eFNrYU8zWW03cFFOd0NJMFJtNzFpMTBTMEN0TlRXeFEydXpueXhCbVB1ODBKZXlvY1pobVJobktaVUJSdlg3Tl9OS2lnY3Yxenh1cVExNVhyNVltUlFhcUhzeFJVd0hXT0dwSkM3MFQ4elY4YndXdGRRM3J3R3lKc2g3blFDOGFqcGRicGfSAeMBQVVfeXFMTVNDVmJwVnE3ZkI1c3pJRzAwU2l4Y21DT2dhWnN3NENvT25EODFDblFwN01JTERWcG9vU190akV3eHBiYW1HWEpVYzFjY1dMdHgySDRyVnNlMWFTb2k3RWdYclhuaWtJUVhBb1MzeUhDUmVma2pGSlZJcG1OUVlSNGl5Wlpsd21YZ0UtdndXZEd6akRDNk5SLUtLaDNvVVpGRG82UW9CMUhCZnN3aFkwRDltQlFMNkZCbENKS2N5S1ZFOGw3SzJXN2dIc2s0UlZGRjVRbW5wc2cxcC1XOEd3dzF3WTQ?oc=5",
+          "id": "75f0589a59dbbd6f",
+          "title": "Google, OpenAI, Anthropic Back NSA Call for Stronger Encryption Amid AI Advances",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaWcwRlRaakFYSl8xb25oOTRBZnFHT0o4NnlUclVPcmdoMmhfTmtIb1MyeVB0dWFGXzZlalVuWG5VczlLNm1XYXFqTndFRWtzZWxiam9QV1lzM0phMWhzX3ZDXzdhck50YVhMYUkwcmN3cEVFTWE5RENLTlI3VU9vYVBTdGZWLU9RVUw5anEzYWdwQ1RvaXpGNVd2SUx1TlJUMkhoSE9kdjRHaUJ5TGFSQmlNQk5mRm5TSTlwU2VmbXZoV2RjY0lSOQ?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-04T05:26:29.000Z",
+          "published_at": "2026-12-04T06:20:42.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "2934ddbae7954694",
-          "title": "Google's new AI model can run medical tasks without internet",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1pwMHZQcHdFdnVnUWV2TlNHNmVaYVh2RjFGWlBTdThnZkZmdTBlVlVuYWtabmJCQ2djOThDTkQ2RTJPWTM4bVF6bnk0VG1aQXVpa25lZk9KQktDRDBFZWE3SVFjRndFdS1YeUt0N0FrNmtQcW1UbFdFUHRRTDBxYXlFTzhyeWVUb3dtZ1RoRWljMUVGaFJRZThjY3dDV3hhZndHaHhySjA?oc=5",
+          "id": "1d8883c006e857f3",
+          "title": "Google Blitzes Ground-Breaking Gemini Models",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXl3cWgtM09qTGYxS1ljc1NPMXRVNXh0SGpOd2xsNFQwMk52dy1tSFdReWZpM3J1SzFuajhwUkhmQ2tiUEtuNl9kOGx1TEhuazBkbnZNU3ZxOVVDelcwNXRoME5Sdjc4R2RPMU96eE93anlCNHN0NWhFMkNyMFlDbWZqcGRtVjZjc3VpV1M0YmZDaDFoS2pQNm9RdVA?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-04T04:26:07.000Z",
+          "published_at": "2026-12-04T06:15:16.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8003dd097f635a80",
+          "title": "Google Releases MedGemma 2 AI Model With Medical Tool Calling for Healthcare Developers",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUktZdGJ1YVIzWE1rZ0MzSkkzZTlNVjh4RTNHbjlXMHE1WTN0VVFRTW5Vdy1nRFdiNmZnOTRHREltT256T0NQdUhyM1lSVWFmekUwcm9KWWlCMjFVNGNwVlhVcXpOVC14bTJVdDlWbXcyU3RFOE9ENUNPRHVURktUWmlnNExzaG1jM05HNmNSbFBIU2tmUldXUzdpRWlHRUZKTEVyWEZZbm1YSnh2Mm85RThRYUxuTk1oU1VKOVBSWU95Z0ZaTGtjemVodmNhMTExbjk0RWRPTdIB3AFBVV95cUxQZDVpWUZrQm1fZmhyYjV3eUpRY3dDTHotejFxb2ZScnFQQVpMblRSU2VrMkF4UGxTV2dMRUVDakc5MXFoMmkyU2hhdzlYTTRjdGxBam9aNnJhX2lGZGs5WEZCb2N2a1kxSlNMeEwxVjVXNzJVcl9Sa0Rodk02dFBHUnNTRnl3c1FTcDc4SGVZY3NmSnJLNUJhNDlzTjdPTExhTWRJdFlmWng4RE5IZHl2TmRkU3Frb0IzRFpMbWtoVjRVQjhXRmxvUkpCMzdkUzBmVUpRakI0U1Q2VklW?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:14:13.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f1dcf469b112d994",
+          "title": "Google announces MedGemma 2 AI model to assist doctors in clinical treatments: Here is what it can do",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOHRBbXkxZzJhd1dsc0tfcjJwVkhsS0JDVE9VcGFWRGliRW1WdUJMT2otQUxQVDNrTkozbXV1aE5JWVZXWlpzZVJzNWtNRGVmaWhQUWN5SWpWbEh3NHUzUlN2dm1RdS03V1RmaUhhS2dUczVXVTM1bXRmdnBZTnEzeE4ycjByR3duQzctZ2FtZHVrVVpwUXRSUTJQVWZTVVdfcmk1dEd4OVgwZ3M4eGVQWmZOcUo0bF9BMzNXZ3VaQUZUTEp2cWZITmxNby1nMmRydmdHNlp30gHcAUFVX3lxTE16cnJSWGNES3d6MGRyWnZNRXpydUFxdm5RR0pOaFNKamxoNUhHVjZYRjFheTY1YmhoeWFIdTFFTFdMQXJ6UE1qWTB5LXF2cGpEM2haLTdTNmVpUVBYeU1YNk4yWGFmb0h6bG8zcWJUYTk2TndGMVpxbzB0U1V4ZDdpdVF1OXJiOXZ0UEUtUDFrSkdXX0EzNWZzaUtpQ0VhNk13MW5CSUlfczVhcVNwZGkwOW8zVVRYQ1JTQy1ZajJ2RVZrdjdOZm92MTZqdVEySDVIaTZlMDQ5OU44N2E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:08:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f37ad7d0793f6629",
+          "title": "White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zMDBZZzZVVHJ1SDJNT0prX1FyMjVqMWZnWlhXZUNCNDduYVdIeWhpejg5UjViLU5xWm5QNmc1RVhTTDZEWDVQd1hNOG5LT3k5akRTYk9PTVhvSTRIMFFyUVRXRHNPUjlWSE9qeUVJRVpRNzA2aXc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:05:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "4fd803c85e03f587",
+          "title": "Trump administration sets deadlines for AI safety checks, external audits of OpenAI, Google and others",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ1JKNEx5Uk85SnZyWnVjUFBtMnVDUUxza2F5LTdMUWdOZkZEU1RtT3M3bXBVTUd6am5WSnZUSUx3bGR4V3p6STFGZHJuOW9ONTNFQjVSVjd2eFNrYU8zWW03cFFOd0NJMFJtNzFpMTBTMEN0TlRXeFEydXpueXhCbVB1ODBKZXlvY1pobVJobktaVUJSdlg3Tl9OS2lnY3Yxenh1cVExNVhyNVltUlFhcUhzeFJVd0hXT0dwSkM3MFQ4elY4YndXdGRRM3J3R3lKc2g3blFDOGFqcGRicGfSAeMBQVVfeXFMTVNDVmJwVnE3ZkI1c3pJRzAwU2l4Y21DT2dhWnN3NENvT25EODFDblFwN01JTERWcG9vU190akV3eHBiYW1HWEpVYzFjY1dMdHgySDRyVnNlMWFTb2k3RWdYclhuaWtJUVhBb1MzeUhDUmVma2pGSlZJcG1OUVlSNGl5Wlpsd21YZ0UtdndXZEd6akRDNk5SLUtLaDNvVVpGRG82UW9CMUhCZnN3aFkwRDltQlFMNkZCbENKS2N5S1ZFOGw3SzJXN2dIc2s0UlZGRjVRbW5wc2cxcC1XOEd3dzF3WTQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T05:26:29.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1326,60 +1277,27 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "37871b3a20c29daa",
-          "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-          "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers",
-          "source": "the-decoder",
-          "published_at": "2026-12-03T19:21:05.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "00cf943c2305e897",
-          "title": "U.S. cybersecurity authorities and major tech companies such as OpenAI, Anthropic and Google on Wednesday urged organizations to quickly upgrade their foundational security systems in response to the",
-          "url": "https://bsky.app/profile/nytimes.com/post/3n3rubefard2r",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-03T18:02:05.129Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5671c367d856b08c",
-          "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-          "url": "https://theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-          "source": "verge-ai",
-          "published_at": "2026-12-03T18:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2158c5c61631c085",
-          "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
-          "url": "https://nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
-          "source": "nyt-tech",
-          "published_at": "2026-12-03T14:47:08.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 9,
-      "index": -0.9,
+      "headlines": 10,
+      "index": -0.8,
       "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "031419881e362cf7",
+          "title": "Is Microsoft (MSFT) Priced For Perfection On AI Cash Flow?",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUi1YVTU4c3ZMLS1wNHIxSkNzUTdWTWpyVHVWVHVsOXE2YllSZnFCMVJ1SEE4MzNtWUN2QkxrZmFNbi1WYjB6cl84cjNYZE1QbzJIRTNmOFFkLTFhZkdxaXV2ZWJEVkJSVG14czNFc19QdUJiZlR1TUJ1eDlBSHFPM2tzdjJLdDc4RGI0NFdXZ29CVUhOUEdfa1QyMlRjVGh4NVMzX19KX3hSZURmUjJRSkE0Q2J4eldsWWJ0MzBoY2TSAcYBQVVfeXFMTUF1TXdnN0kydHNSMjFLLUtJd0JOQUJHbDVLWFJ2a2psOFhsckNLekJzUTFXbDVDUjE3VVNhbGZVYV9mODhDMEJqdC1ySjRJMjZWSGQyRmIwMXpSenVDclh5ZGlaZkJ6V0ViZEtSMGRSNDVuYXN1M1Zzb283OVZZYTlRVnR5WmdWRTRsZEFCYzM4cnppM3FvVFpiLTVVNXdGenJXTkdQeUJ5X1NKUE9zei1SSmIxWkQ1RXo0VFh3OXhJM3FJRU5B?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:13:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "a3a1fe4199d3504d",
           "title": "GW RhythmX, Microsoft Partner On AI Clinical Support",
@@ -1460,13 +1378,103 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "headlines": 46,
+      "index": -1,
+      "mean_headline": -0.1,
+      "sample": [
+        {
+          "id": "a1996d2225c2334a",
+          "title": "Bill Gates Warns Of Anthropic, OpenAI And Elon Musk's 'Unprecedented' Power",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZEt1czlNS092VkJlNXZsa3YwTEtmYVVlellqRmg3c2pEcEtNVE81OHo3T0tRYm16YVNsM0pWNzNBbHFzaUZRZElpUlhjV2lJWU1QTHlkaXZJaGVQNjA3NFlXSDRBanRNU2c0cVFCZnBtd2NfNGdNN0xaVDJpRVhGankzcU51LXZLRUZFV21GZzB6akdRSXU1OVdfRmFwZ3ZVdDRxMzNmWXV3UEpxcXJlb0VkU0x4M2pSeDVvcVRzQkxzLVB4bHZaNmxQdnk?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:36:10.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warns"
+          ],
+          "clickbait": []
         },
         {
-          "id": "b196fb2a3c022670",
-          "title": "Norway Fund Backs Microsoft Shareholder Vote on AI and Climate",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDFfeWUxVHBRWHlnSzkxc0lFY3VDVXdSUjQ1VzBMaElseTQ3XzE3NlVOdklGYS13YjhWd1RqakFESEVtN3J1TS1Ja2pKRjYyby1Jd2ZBV1NJS2pvZHZXMV9QTThBTU8wY25hNlN4a1JwQUNabHUweXRJQVQxbEhWZjlaM3dHXzVlTGRmYW1RczNWUExNbjc4dVo4OTQyVFFmc0RyTTh2VHpGeWkwQ2c1U2Zoa2lyUTI5U2NlMkdLZ3VBelU?oc=5",
+          "id": "c5d826738d9fa66a",
+          "title": "Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years (Ryan McMorrow/Financial Times)",
+          "url": "https://techmeme.com/261204/p4",
+          "source": "techmeme",
+          "published_at": "2026-12-04T06:30:03.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "75f0589a59dbbd6f",
+          "title": "Google, OpenAI, Anthropic Back NSA Call for Stronger Encryption Amid AI Advances",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaWcwRlRaakFYSl8xb25oOTRBZnFHT0o4NnlUclVPcmdoMmhfTmtIb1MyeVB0dWFGXzZlalVuWG5VczlLNm1XYXFqTndFRWtzZWxiam9QV1lzM0phMWhzX3ZDXzdhck50YVhMYUkwcmN3cEVFTWE5RENLTlI3VU9vYVBTdGZWLU9RVUw5anEzYWdwQ1RvaXpGNVd2SUx1TlJUMkhoSE9kdjRHaUJ5TGFSQmlNQk5mRm5TSTlwU2VmbXZoV2RjY0lSOQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:20:42.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0c1e237df90a4c3e",
+          "title": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmI3T3k2QmFTdU0zRXl0dXRZUjhuYjNPdWRvYUw3RWRZZ2VEbEFsSDJCaDNWODNnYTlMeF9ia1FBdXlxUmd0eUUwS1ZwMFpBdGVpTEVTUXhfZjRvTzNoSGh6X3dzLW9wYnAzNDNyU0I4OWlpQmxVVktHMUJNbld3cS1mWWdGNmNfdkZTc0ZiSzFSbFBQUnJoc2FxMFNKQjhVRVBXNWJFRzNrRWc?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-03T08:23:35.000Z",
+          "published_at": "2026-12-04T06:16:54.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f37ad7d0793f6629",
+          "title": "White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zMDBZZzZVVHJ1SDJNT0prX1FyMjVqMWZnWlhXZUNCNDduYVdIeWhpejg5UjViLU5xWm5QNmc1RVhTTDZEWDVQd1hNOG5LT3k5akRTYk9PTVhvSTRIMFFyUVRXRHNPUjlWSE9qeUVJRVpRNzA2aXc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:05:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "49528972e326fb13",
+          "title": "Anthropic Wins Nasdaq-100 Spot: So Why Is ANT Stock Falling on Overnight Markets?",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWhvTzMtbk5pZVcwZGl6dFpWLUZ6dzVZSFZHZFU5Wno3THVBNGhhM3NWa2ZjSjVTazk2dTE2Q05RRmZ4c1hwWTRYTG9tRGM1YS14WFM2S08tZ3hodTEwajJROHg0b2padHRpNmRaZDBWVXpfZ3VUVm91UFJ1VUhUQkwySG1YdldSZzlIcDdibWhUS3p2THBGNUI3cw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:04:00.000Z",
+          "score": 3,
+          "positive": [
+            "wins"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "642aa7f58740742c",
+          "title": "Anthropic vs. SpaceX: Which Stock Will Rise 100% First?",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMHhkNkNRcnBpMWlDVEtuSGRUa3BLSEJBbkMtaGplU1pYbm50QWR3T2dyV3d3VzJBVndMbjI0VGJxNUJ5bmtjdm4ydTlhQkxlLURWTkhENlQ5THc0SE9HU1RMX2h3aVowUUhWN0hWRVhsMFVocGtpVlktNFo2SXZZRl9rU0k3c1J3Z3BvS0F3LWhRUjlOZDhVWXdR?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:00:02.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "cd57afa8ceb177f0",
+          "title": "Anthropic CEO says AI is not magic, cools AGI hype",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd3NMb0dYUE5xTmxOOHlEYVowd1kwd1BNV1JnNjdudU92bUxaN3JOVWloaXhndEhHdGtwd2NSNjFyWTdXT3BQVE84cHljYVRCWWV0NzVuM3ZWRm9JWmxQcG15M2RpSldoMmREX2F3bHRpUFRaemtVN2FOS1ljaUtFLVJXR0FRMEloMTdDWVJ3MW9HOGF2?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T05:53:02.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1477,10 +1485,89 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 36,
-      "index": -2.4,
-      "mean_headline": -0.3,
+      "headlines": 40,
+      "index": -3.6,
+      "mean_headline": -0.4,
       "sample": [
+        {
+          "id": "7254e8b2fd86c270",
+          "title": "Huang Faces Bipartisan Fury, OpenAI Revenue Miss: WSJ, More",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYTJ3MkNOUmRzWXRiZGZTQUlySzRKX3FkRFdqMXdtY3duZjVEMlZScktFN2ozaTVxSjk4c1hROTB6ZFVZR20zQXdxTVhYaUVqRlhWa0VBQVVueFZMTVNCRTUwSjhkMzJpS0lsWFJhUGNaNkpITnRvVjRTWFI4alJjakIxWEtpQ1RGM1FJMzczRFhjOXdvNk9IOTVRV3NiWWV1MURvWTVZbw?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-04T06:37:48.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "a1996d2225c2334a",
+          "title": "Bill Gates Warns Of Anthropic, OpenAI And Elon Musk's 'Unprecedented' Power",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZEt1czlNS092VkJlNXZsa3YwTEtmYVVlellqRmg3c2pEcEtNVE81OHo3T0tRYm16YVNsM0pWNzNBbHFzaUZRZElpUlhjV2lJWU1QTHlkaXZJaGVQNjA3NFlXSDRBanRNU2c0cVFCZnBtd2NfNGdNN0xaVDJpRVhGankzcU51LXZLRUZFV21GZzB6akdRSXU1OVdfRmFwZ3ZVdDRxMzNmWXV3UEpxcXJlb0VkU0x4M2pSeDVvcVRzQkxzLVB4bHZaNmxQdnk?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:36:10.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warns"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "93a97a5eae3b6200",
+          "title": "OpenAI's revenue stalls at a $50B run rate, about 20% below its internal Q4 target, sending AI stocks lower",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ2lLSFpFQkVTVm9XaThrT2ZUMXFkVlVHbFJWOElPYlJEemlhQUIyQTdSc1ZLcWZ4VS1GSDZ2OFVFQU93VkdtYzlVaGs2aV9KZl93c3V1cGcxbEtrVEJibTN5ZFVPZ3NMNWI1R0tTRjJwc3lHN2xYc1hpeFp2TG5MYnVUQnRkTXIxam5STWNWYW1nSzZxd3Nfd3FQaVFobUhkclI0V1BuaV9FNERXX2llcE5fdG5lZnNPVVNsWjV0NWk5ZWJQcVlleXhiZVE3YmNBcGVn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:25:58.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "75f0589a59dbbd6f",
+          "title": "Google, OpenAI, Anthropic Back NSA Call for Stronger Encryption Amid AI Advances",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaWcwRlRaakFYSl8xb25oOTRBZnFHT0o4NnlUclVPcmdoMmhfTmtIb1MyeVB0dWFGXzZlalVuWG5VczlLNm1XYXFqTndFRWtzZWxiam9QV1lzM0phMWhzX3ZDXzdhck50YVhMYUkwcmN3cEVFTWE5RENLTlI3VU9vYVBTdGZWLU9RVUw5anEzYWdwQ1RvaXpGNVd2SUx1TlJUMkhoSE9kdjRHaUJ5TGFSQmlNQk5mRm5TSTlwU2VmbXZoV2RjY0lSOQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:20:42.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "37a97f465bd27036",
+          "title": "OpenAI falls short of internal revenue targets as year-end push intensifies, WSJ reports",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUTZOanFYWmw2TXc1SmM4VURaM2VLa0JfNHp2b3hBMndCWW5tM05hdWF4dWVYS0RkRmJ4bFZ3OEJqYXQyanhqTGN1OERPcTFYZm5lX2I0ZmUxc0ZxMU02dGRQUGVWUFJocGwwTDg1WG14QldDRTZWZTI3d1lPQVZlS3hWN1otc1dkb1R1MFRPOGRUOW1aV09aNnRXN3paSTZzRzRZM3dzUnhBYmRZbFFYd3BVQS1Ec1ZXUVl2X2twRW1HTTlYdTE2VE5JUmdla3k1N0VoMDA2MFQzTTJydWZGeU1xQkk?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:16:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f3e2d3a7454a9f7a",
+          "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUi1rdVBHdUdxU1hYT21NNlloX0dQeFZqZkIyUlpVU0ZneGR0LW1lNmRmQS1QX24tdFRRd1NLX2NlU05VUDlRTGd2NFVYUXZ0TTNsZ2JPcGRidURBaDhNVFNDVDJ2Tk91aWVDTUlNbkVBUGNIbFhMUGV2aWxsdC1pb2xaY3ZsRk14SzFTZmRWRTFBcGdmWi1Xa0VqMF81Uy1pVVE4bXE1NWdCeDlKZ0tJYm02b3NNdTNzOFlyUm9SRVYtdlp6TWI1QlE4QUwxT2dYSXlqSFM2X3lTMHdPb2V1MWpETW05VWM?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:10:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f37ad7d0793f6629",
+          "title": "White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zMDBZZzZVVHJ1SDJNT0prX1FyMjVqMWZnWlhXZUNCNDduYVdIeWhpejg5UjViLU5xWm5QNmc1RVhTTDZEWDVQd1hNOG5LT3k5akRTYk9PTVhvSTRIMFFyUVRXRHNPUjlWSE9qeUVJRVpRNzA2aXc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:05:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "fe73b59f43b31bec",
           "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
@@ -1491,94 +1578,15 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "c577f13a7d9bff9e",
-          "title": "OpenAI and Jensen Huang shock: KOSPI plunges from 5,600 to 5,200… KOSDAQ triggers sell-side sidecar (futures market circuit breaker)",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwNEtuY0xhRG56YzZialZkcW9NLW5wLW9fVGZCX0hIU1BmVFVfVFhCNzRFZVhlRnlLb3B4MlYyYm05MHZZZVlCNFRPMkdGSkZzVzNvV05mT2pSUWd3ZGpuOFdZamVQanpqWi1EXw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:28:22.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "4fd803c85e03f587",
-          "title": "Trump administration sets deadlines for AI safety checks, external audits of OpenAI, Google and others",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ1JKNEx5Uk85SnZyWnVjUFBtMnVDUUxza2F5LTdMUWdOZkZEU1RtT3M3bXBVTUd6am5WSnZUSUx3bGR4V3p6STFGZHJuOW9ONTNFQjVSVjd2eFNrYU8zWW03cFFOd0NJMFJtNzFpMTBTMEN0TlRXeFEydXpueXhCbVB1ODBKZXlvY1pobVJobktaVUJSdlg3Tl9OS2lnY3Yxenh1cVExNVhyNVltUlFhcUhzeFJVd0hXT0dwSkM3MFQ4elY4YndXdGRRM3J3R3lKc2g3blFDOGFqcGRicGfSAeMBQVVfeXFMTVNDVmJwVnE3ZkI1c3pJRzAwU2l4Y21DT2dhWnN3NENvT25EODFDblFwN01JTERWcG9vU190akV3eHBiYW1HWEpVYzFjY1dMdHgySDRyVnNlMWFTb2k3RWdYclhuaWtJUVhBb1MzeUhDUmVma2pGSlZJcG1OUVlSNGl5Wlpsd21YZ0UtdndXZEd6akRDNk5SLUtLaDNvVVpGRG82UW9CMUhCZnN3aFkwRDltQlFMNkZCbENKS2N5S1ZFOGw3SzJXN2dIc2s0UlZGRjVRbW5wc2cxcC1XOEd3dzF3WTQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:26:29.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "52a71028adc7152d",
-          "title": "Asia stocks slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ24tSmF6R0tkZXRHMWtBSkhUTFFpbjhBSUtVWTN0aDd6ZEhlemMtSm1SUUxtU2hHUXdBQ1FTUUFJdUx4VEI0QUVxdENiT2M0R0tlOENfbjNkZFFDZGFGY2ZDNURMTktRN1pRTUwxU3REOFQ5NG93UlgyZV9sZU5mNDRiYmhhWWt5clhRMDB1TmtBV3lnV3hKOTN5MklIVnlPczFxY3FsX1BpekpueXpjN2lRdEtpOFpxT25veE9remY5Wmx0MUM4Sg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:20:55.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "04b2ab861c8bc1ca",
-          "title": "OpenAI CFO Dismisses Concerns Post Anthropic IPO, Backs Investors Amid $45 Billion Cash Burn",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTW5PZHZPOFctbEFjTWpPcnRYZEhoV2U1ZUxENkxOTEZkbzU2MHZUaERKM2M5YnBsSnprTHdCVERhcURreWRlWm9MdWdhMVFQN0V5andQZ0NXSVV6bEpULTlCc0Qwb1R5VWVrMmVieS03Z3ptRTRtY0xES0FfZXlaT083ejZ5enZUN2t4OWpodVUzQkdOSEZWTk04TUszTlhTeHFMcWRlYWlVemYyOXJ6NTF3cmZaRXZhRnExLVVaSV9STXB6d2ZYNlFNeGJKSk1fLVZRX01LNHpSRnM?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T05:04:50.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "c6100ad69222d5f9",
-          "title": "OpenAI Revenue Growth Stalls Abruptly; Taiwan Stocks Plunge Over 800 Points Intraday as AI Supply Chain Selloff Spreads",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYzZEeHdsYU1qdHF2d3VPZHBCWHJ1SlJHckJXTWw4ZVg4Q29Fd2czLUE2SGJ2bjNrdFd0eWxwMDVXckRuck4zVDQ2N1hoNWs3S3JTcnJfc0tUT0lhWkxpR1VkNDdsbW1IZEtQTXpSX2JIc25iS2c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T04:55:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "d6cd92a39806070a",
-          "title": "\"Concerns over OpenAI's slowing revenue growth and funding instability drag KOSPI lower\"",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5czVEOS1yY25haFBmTUFYb29ZUzgxWUhMWFZXUmctdlhZeWlIZnQwbVZsbTYxNXVoMjN4VEhmZktOeVZhM0pNRlYwRnE4ZmlWMm5iMnV1WEdIT0lMS0V2MTJCSmtGSzAxOFdDNw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T04:52:31.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b083e2462ee9ae03",
-          "title": "OpenAI takes ChatGPT advertising closer to performance marketing with Salesforce partnership",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQ1NVeC1NR0JNV2JUSXBTTkpUQS01ak5MNGdSdS1Ba05teElHUEtPaXJSQXpwOEV0SklXRlQwZ2pwYThZakJsaWtybnVmQl9sUE1hX0N5Yjh0Q1BxdTVWNExPQjZIb29MdkViU0ZXQWxvMGFqaVhxenB4bUJNVW9YVnYxNjc4bnhrRkxDTkVZeFRDdWF0SFNncG82cmFsaWpvbGtEeXVYU1NFXzVqNTlSVU9UTXI3N01rd3JnaUdhcG1RYXFSQXQ5Um9sa0VYWTBxNElhMWZzX1NNVnNCNTVMUnZnOV9HNmN3OTZaekF30gHuAUFVX3lxTE9DU1V4LU1HQk1XYlRJcFNOSlRBLTVqTkw0Z1J1LUFrTm14SUdQS09pclJBenA4RXRKSVdGVDBnanBhOFlqQmxpa3JudWZCX2xQTWFfQ3liOHRDUHF1NVY0TE9CNkhvb0x2RWJTRldBbG8wYWppWHF6cHhtQk1Vb1hWdjE2NzhueGtGTENORVl4VEN1YXRIU2dwbzZyYWxpam9sa0R5dVhTU0VfNWo1OVJVT1RNcjc3TWt3cmdpR2FwbVFhcVJBdDlSb2xrRVhZMHE0SWExZnNfU01Wc0I1NUxSdmc5X0c2Y3c5Nlp6QXc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T04:46:02.000Z",
-          "score": 3,
-          "positive": [
-            "partnership"
-          ],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "headlines": 11,
-      "index": -5.8,
-      "mean_headline": -0.7,
+      "headlines": 8,
+      "index": -4,
+      "mean_headline": -0.5,
       "sample": [
         {
           "id": "22eb35863633a315",
@@ -1625,22 +1633,22 @@
           "clickbait": []
         },
         {
-          "id": "08ffbffc59856ffd",
-          "title": "DeepSeek may stop giving away its smartest AI models for free over cyberattack fears",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTUJnUEFKMGJ0ZW9UTDlRdkNKa21ydFJQLU5YbHh0UkIzSDNhU2tvcVRTSzI3T19EOHJZbVR6cGFORjNHenl4cVFrV3BKYzZOalRVUHJGWllwdVlMVi14Ymw4bWlpMk1ZVmhvN1JiRktTNUFReTZxQnpzVV81ZDNhR0NBbmtsU3dHazZXcEJxamtMN1pDY1l4ZlV4alU5M1J5cWUtUTlDUHZJdm9vS1lEQUdUcG5ydlJFcFZNb0Z2T0VJSll5b1IxRFduMWjSAdIBQVVfeXFMT2VLdDByQ3EwdlVEaHNoWklqR09vSk1LYzZFNHNONG04cjhpSDdzZGM3S092TmNSREhkRGVlSU5hNG5fZTREemExRGYwazJfbXB2aE5Cb2ZKWDRwUmg5Y0hEYzU2VlAxakZjVE9SWXl3V2p6cUdWeWVjY0tOd1ctSXBFQ050TDRkd2xORkRJOTZLdE02S1R3aWo1WDQzZERxUkU1NW1zczdLRUhDWjZ4XzV5dHF6VnZKdzE4UFE2U1JqRXU1WF9peHY0d09OVTlEdi13?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T04:48:28.000Z",
+          "id": "23975f90e8151bd7",
+          "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-03T20:30:54.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "31d5207430dd8325",
-          "title": "DeepSeek may stop public release of advanced AI models amid rise of safety risks",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2lwMUdJbVkxUTFaYnhLVWZob01uSEU0aXcxcTVJaHVEWWU1SmoxSjU0bDRLNl9zSl9XQVFOSWlidE1pYUc4Y0UzYjctS1pPWm1Gc1Z2bm10blg1ZU9TeWRxbGZzTjRpM0dSdGZGYzUtazJTMzY4WkhYamVNUUI0Y1hIVFdidGtsSjVRLXQwWGdsYnV6LVVPSm05WUFwbnkxZE8zQV9iNXBONjItVWItRXdIMkpRbFgxNXFBSE1OTFhReFXSAcgBQVVfeXFMTnItNzFQc1JKZ0h3aDhtaVZwek9OLVBhTThxM3NOclpfSlpkX1g3Y1dxNGZYZnBvX1pwVjRUdzQ4cGlmQjNpMXN1dGhkM2pBUDZJVlZRcjZ6Y0N5U0hpNFpqZzd1S2JHS0U2RFNkUU1PdjhlVkpERnRVb2xXeVhKakllc2VJWW55elBVZW5oYjlSQUxDUG5MQWlNSFV5czJ0U0tIbjd4QVRQdXZPVHFUWmU3aVZINldGanQxRTdrWVFkY2U2XzNqU3M?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T04:43:35.000Z",
+          "id": "e4c0dcea4acba65a",
+          "title": "DeepSeek says it may no longer make its top models open source, citing safety concerns including cyberattacks, chemical or biological risks, and manipulation (Eduardo Baptista/Reuters)",
+          "url": "https://techmeme.com/261203/p44",
+          "source": "techmeme",
+          "published_at": "2026-12-03T17:05:01.000Z",
           "score": -4,
           "positive": [],
           "negative": [
@@ -1649,22 +1657,22 @@
           "clickbait": []
         },
         {
-          "id": "e36b38236bb7f3fa",
-          "title": "DeepSeek sets safety limits on public release of AI models",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbFdCNTJtSnlVcGFBRGEtUV9NYVBJX0o2YTZQUHpSd3ZDNWw5S2FFNWtDTmhLUk1GX0lXeW9JNDJEajhGaGVmaHBHQ19wMTA5RTMySUpnamwxLTVZMkpiNzhJeTZrMkFSa1o4YXhZYUR5VGpvQ1hSSjdfS2xLbXZaVi12WXZKZHJvVW1vQnRZYnJ2UHJhSnJsQ1dEeUpNWmp1N01ySXpBU2pmckY4WnFEdF9rUWE1WVU?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T04:08:13.000Z",
+          "id": "8d404ddcdf510675",
+          "title": "DeepSeek May Limit Open-Source Releases Citing Safety Issues",
+          "url": "https://bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-03T15:29:15.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "23975f90e8151bd7",
-          "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-03T20:30:54.000Z",
+          "id": "67311dab42a1079c",
+          "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-03T15:24:11.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1765,10 +1773,21 @@
     {
       "id": "meta",
       "name": "Meta",
-      "headlines": 15,
-      "index": -14.4,
-      "mean_headline": -1.8,
+      "headlines": 16,
+      "index": -13.5,
+      "mean_headline": -1.7,
       "sample": [
+        {
+          "id": "f37ad7d0793f6629",
+          "title": "White House Puts Deadlines on AI Safety Pledges, Setting Dec. 31, 2026 Audit Target for Nvidia, Alphabet, Meta, SpaceX, OpenAI and Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zMDBZZzZVVHJ1SDJNT0prX1FyMjVqMWZnWlhXZUNCNDduYVdIeWhpejg5UjViLU5xWm5QNmc1RVhTTDZEWDVQd1hNOG5LT3k5akRTYk9PTVhvSTRIMFFyUVRXRHNPUjlWSE9qeUVJRVpRNzA2aXc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T06:05:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "f011dc48e150e83e",
           "title": "Contemporary art explores and questions AI at Art Basel fair",
@@ -1843,17 +1862,6 @@
           "url": "https://bloomberg.com/news/articles/2026-12-03/meta-apple-relationship-thawing-interview-with-meta-cto-bosworth-and-alan-dye",
           "source": "bloomberg-tech",
           "published_at": "2026-12-03T16:25:46.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "6a96d6d38d5dd77c",
-          "title": "Meta-IMSC: Implicit Masking-enhanced Fast-adaptation OFDM Semantic Communication System with Meta-learning",
-          "url": "https://arxiv.org/abs/2612.05952",
-          "source": "arxiv-newest",
-          "published_at": "2026-12-03T15:45:46.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
