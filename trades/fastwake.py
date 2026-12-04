@@ -12,7 +12,8 @@ it only prints what it would have sent. It never fails its caller.
 Limits, so a stuck signal can't spam Atlas (each wake costs a session):
 - watch: first send at once, then at most every 15 min while the same BREACH/ALERT stays up, 3 sends max.
 - scan: at most one wake per 30 min. Stocks and options only wake Atlas in regular market hours
-  (9:30-16:00 ET weekdays); crypto candidates and a QUIET -> CHECK gate wake it around the clock.
+  (9:30-16:00 ET weekdays); crypto candidates (not while scan.json says crypto_pause) and a QUIET -> CHECK
+  gate wake it around the clock. The opening bell's "CHECK market-hours" is not a gate change.
 The first scan of each keeper run only sets the baseline, so a restart never wakes anyone.
 """
 import datetime, json, os, pathlib, sys, urllib.error, urllib.request
@@ -91,10 +92,14 @@ def scan(s, ts, now):
         return
     gate, syms = "", set()
     is_open = market_open(now)
+    try: pause = json.loads((ROOT / "out" / "scan.json").read_text()).get("crypto_pause")   # RULES sec 14, held coins or not
+    except Exception: pause = None                                                         # unknown: old behaviour
     for l in p.read_text().splitlines():
         if l.startswith("GATE:"):
-            gate = (l.split() + ["", ""])[1]
+            g = l[5:].strip()
+            gate = "OPEN" if g == "CHECK market-hours" else (g.split() + [""])[0]   # the opening bell is not QUIET -> CHECK
         for prefix, tag, always in LISTS:
+            if tag == "CRYPTO" and pause is True: continue
             if l.startswith(prefix) and "):" in l and (always or is_open):
                 tail = l.rsplit("):", 1)[1].strip()
                 if tail and tail != "none":

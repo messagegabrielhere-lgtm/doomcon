@@ -13,7 +13,15 @@ def test_crypto_live():
     assert scan.crypto_live({"closed": [ROW] * 30}, {})                           # n >= 30, avg > 0
     assert not scan.crypto_live({"closed": [dict(ROW, r24=-1.0)] * 30}, {})       # negative average
     assert scan.crypto_live({}, {"positions": [{"type": "crypto", "symbol": "JTO"}]})   # a held coin always counts
-    assert scan.crypto_live(None, {})                                             # ledger unreadable: fail open
+    assert not scan.crypto_live(None, {})                                         # ledger unreadable: fail closed
+    assert scan.crypto_live(None, {"positions": [{"type": "crypto", "symbol": "JTO"}]})   # a held coin still counts
+
+def test_crypto_pause():
+    """The sec 14 pause itself: held coins never lift it (fastwake reads it from scan.json)."""
+    assert scan.crypto_pause(None)                                                # ledger unreadable: pause stays on
+    assert scan.crypto_pause({"closed": [ROW] * 29})
+    assert not scan.crypto_pause({"closed": [ROW] * 30})                          # n >= 30, avg > 0: lifted
+    assert scan.crypto_pause({"closed": [dict(ROW, r24=-1.0)] * 30})
 
 def test_gate_quiet_while_paused():
     scan.NOW = SAT
@@ -22,4 +30,4 @@ def test_gate_quiet_while_paused():
     assert "event risk" in scan.gate(C, {"event_risk": True}, live=False)
 
 if __name__ == "__main__":
-    test_crypto_live(); test_gate_quiet_while_paused(); print("ok")
+    test_crypto_live(); test_crypto_pause(); test_gate_quiet_while_paused(); print("ok")

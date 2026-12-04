@@ -10,7 +10,8 @@ flagged EDGE+/EDGE- is evidence for the owner, not an instruction.
 
 Usage: python3 trades/shadow.py   (after scan.py; reads out/scan.json + out/prices.json)
 """
-import datetime, json, pathlib, time, urllib.error, urllib.request
+import datetime, json, math, pathlib, statistics, time, urllib.error, urllib.request
+import session
 
 ROOT = pathlib.Path(__file__).resolve().parent
 OUT = ROOT / "out"
@@ -21,6 +22,8 @@ MIN_N = 30               # no EDGE flag below this many closed entries
 H4, H24, STALE = 4, 24, 72
 COST = {"stock": 0.1, "crypto": 2.0}   # est. round-trip cost in %, taken off every result (Robinhood crypto
                                        # bid/ask runs ~1-2% wide: BTC was 1.9% on 11/19), so EDGE flags are net
+T90 = (3.078, 1.886, 1.638, 1.533, 1.476, 1.440, 1.415, 1.397, 1.383, 1.372, 1.363, 1.356, 1.350, 1.345, 1.341,
+       1.337, 1.333, 1.330, 1.328, 1.325, 1.323, 1.321, 1.319, 1.318, 1.316, 1.315, 1.314, 1.313, 1.311, 1.310)   # one-sided 90% t, df 1..30
 
 def ts(s): return datetime.datetime.strptime(s, "%Y-%m-%dT%H:%MZ").replace(tzinfo=datetime.timezone.utc)
 
@@ -73,6 +76,9 @@ def step(led, scan, prices, now):
     have = {(e["sym"], e["setup"]) for e in still}
     for kind, sym, side, setup, px, feat in candidates(scan):
         if (sym, setup) in have: continue
+        if kind == "stock":
+            if not session.is_open(now): continue                 # shares/options trade in regular hours only
+            px = (prices.get("stock") or {}).get(sym) or px        # entry and later marks from one source
         have.add((sym, setup))
         still.append({"t": now.strftime("%Y-%m-%dT%H:%MZ"), "kind": kind, "sym": sym, "side": side, "setup": setup,
                       "px0": px, "cost": COST[kind], "feat": feat, "hi": 0.0, "lo": 0.0, "last": 0.0, "r4": None, "r24": None})
@@ -134,7 +140,28 @@ def digest(led):
             for v, g in sorted(grp.items()):
                 a = agg(g)
                 if flag(a).strip().startswith("EDGE"): L.append(f"  {s} {k}={v}: " + short("", a).strip())
-    return L
+    return L + [evidence(led)]
+
+def evidence(led):
+    """EVIDENCE line: per setup one cleaned sample (stale 0.0 stock marks and |net| > 50% price errors dropped, not
+    capped) gives n, win, avg, med and one-sided 90% t bounds on the mean of ET-day means (rows entered the same ET day
+    share one market move, so days, not rows, are the sample). Fewer than 5 days: UNPROVEN, no bounds.
+    Data for the owner; no rule reads it and nothing is promoted from it."""
+    cl, out = led.get("closed", []), []
+    for s in sorted({e["setup"] for e in cl}):
+        rows = [(ts(e["t"]).astimezone(session.NY).date(), e["r24"] - e.get("cost", 0)) for e in cl if e["setup"] == s and e.get("t")
+                and not (e.get("kind") == "stock" and e["r24"] == 0.0) and abs(e["r24"] - e.get("cost", 0)) <= 50]
+        if not rows: out.append(f"{s} n=0 days=0 UNPROVEN"); continue
+        by = {}
+        for d, x in rows: by.setdefault(d, []).append(x)
+        m = [sum(v) / len(v) for v in by.values()]
+        k, mu, net = len(m), sum(m) / len(m), [x for _, x in rows]
+        t = f"{s} n={len(net)} days={k} win {sum(x > 0 for x in net) / len(net):.0%} avg {mu:+.1f}% med {statistics.median(net):+.1f}%"
+        if k < 5: out.append(t + " UNPROVEN"); continue
+        h = (T90[k - 2] if k <= 31 else 1.2816) * statistics.stdev(m) / math.sqrt(k)
+        out.append(t + f" lb90 {mu - h:+.1f}% ub90 {mu + h:+.1f}% " + ("BELOW0" if mu + h < 0 else "ABOVE0" if mu - h > 0 else "UNPROVEN"))
+    return ("EVIDENCE (shadow 24h, one cleaned sample per setup: stale 0.0 stock marks and |net|>50% price errors dropped; "
+            "90% bounds on ET-day means; data only, the owner changes rules): " + "; ".join(out))
 
 def load_prior():
     """out/shadow.json (the workflows fetch it from trade-data first), else the published copy.

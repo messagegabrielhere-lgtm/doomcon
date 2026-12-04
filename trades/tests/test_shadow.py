@@ -5,7 +5,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 import shadow
 
 UTC = datetime.timezone.utc
-T0 = datetime.datetime(2026, 11, 20, 14, 0, tzinfo=UTC)
+T0 = datetime.datetime(2026, 11, 20, 15, 0, tzinfo=UTC)   # Fri 10:00 ET, regular session open
 SCAN = {"stocks": {"regime": {"label": "RISK-OFF"},
                    "longs": [{"sym": "DIS", "px": 100.0, "d": 4.6, "rsi": 69, "volx": 1.9, "above20": True, "above50": True}],
                    "puts": [{"sym": "SOXL", "px": 40.0, "d": -4.1, "rsi": 32, "volx": 1.0}]},
@@ -51,6 +51,39 @@ def test_cost_and_digest():
     d = shadow.digest({"closed": [mk(2.0)] * 30})
     assert d[0].startswith("SHADOW (paper 24h") and "stock_long n=30 win 100% avg +1.9% EDGE+" in d[0]
     assert d[1] == "  stock_long rsi=70+: n=30 win 100% avg +1.9% EDGE+"
+
+def test_stock_rows_market_hours_only():
+    sat = datetime.datetime(2026, 11, 21, 15, 0, tzinfo=UTC)
+    assert {e["setup"] for e in shadow.step({}, SCAN, {}, sat)["open"]} == {"coin_long_pass", "coin_down"}
+    pre = datetime.datetime(2026, 11, 20, 14, 0, tzinfo=UTC)                  # Fri 09:00 ET, before the open
+    assert {e["setup"] for e in shadow.step({}, SCAN, {}, pre)["open"]} == {"coin_long_pass", "coin_down"}
+    assert {e["setup"] for e in shadow.step({}, SCAN, {}, T0)["open"]} == {"stock_long", "stock_put", "coin_long_pass", "coin_down"}
+
+def test_stock_px0_uses_mark_source():
+    r = {e["sym"]: e for e in shadow.step({}, SCAN, {"stock": {"DIS": 105.0}, "crypto": {"SNX": 9.0}}, T0)["open"]}
+    assert r["DIS"]["px0"] == 105.0 and r["SOXL"]["px0"] == 40.0 and r["SNX"]["px0"] == 2.0   # stock marks' own source; coins unchanged
+
+def test_evidence():
+    """One cleaned sample per setup (stale 0.0 stock marks and |net| > 50% rows dropped), bounds on ET-day means."""
+    row = lambda setup, day, net, kind="stock", cost=0.1: {"setup": setup, "kind": kind, "t": f"2026-11-{day:02d}T15:00Z",
+                                                          "r24": net + cost, "cost": cost, "feat": {}, "hi": 0.0, "lo": 0.0}
+    led = {"closed": [row("stock_put", d, x) for d, x in ((16, 9.0), (16, 11.0), (17, -18.0), (18, -4.0), (19, 10.0), (20, -18.0))]
+                     + [dict(row("stock_put", 19, 0.0), r24=0.0), dict(row("stock_put", 20, 0.0), r24=-853.0), row("stock_put", 18, 60.0)]
+                     + [row("coin_down", d, 1.0, "crypto", 2.0) for d in (16, 17, 18)]
+                     + [row("coin_long_pass", d, -3.0 - (d % 2), "crypto", 2.0) for d in range(16, 22)]
+                     + [dict(row("dip_long", 19, 0.0), r24=0.0)]
+                     + [row("stock_long", d, x) for d, x in ((16, 2.0), (17, 3.0), (18, 2.0), (19, 3.0), (20, 2.0))]}
+    assert shadow.evidence(led) == (
+        "EVIDENCE (shadow 24h, one cleaned sample per setup: stale 0.0 stock marks and |net|>50% price errors dropped; "
+        "90% bounds on ET-day means; data only, the owner changes rules): "
+        "coin_down n=3 days=3 win 100% avg +1.0% med +1.0% UNPROVEN; "
+        "coin_long_pass n=6 days=6 win 0% avg -3.5% med -3.5% lb90 -3.8% ub90 -3.2% BELOW0; "
+        "dip_long n=0 days=0 UNPROVEN; "
+        "stock_long n=5 days=5 win 100% avg +2.4% med +2.0% lb90 +2.0% ub90 +2.8% ABOVE0; "
+        "stock_put n=6 days=5 win 50% avg -4.0% med +2.5% lb90 -13.6% ub90 +5.6% UNPROVEN"), shadow.evidence(led)
+    # stock_put: day means 10,-18,-4,10,-18 (sd 14); exact t(0.90, df=4) = 1.533 gives -13.6/+5.6 (normal 1.2816: -12.0/+4.0)
+    d = shadow.digest(led)
+    assert d[0].startswith("SHADOW (paper 24h, net of est. cost; evidence only): ") and d[-1] == shadow.evidence(led)
 
 if __name__ == "__main__":
     for n, f in list(globals().items()):

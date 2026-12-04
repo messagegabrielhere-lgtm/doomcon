@@ -68,6 +68,7 @@ jobs:
           [ "$mode" = "max" ] && stop_utc=$(( start + 20700 ))
           echo "mode=$mode stop_utc=$stop_utc"
           while [ "$(date +%s)" -lt "$stop_utc" ] && [ $(( $(date +%s) - start )) -lt 20700 ]; do
+            git fetch -q origin main && for f in trades/watch.json trades/status.txt trades/research/rebound.md trades/sb/trades.json; do git checkout -q FETCH_HEAD -- "$f" 2>/dev/null || true; done || true
             t0=$(date +%s)
             if timeout 600 python3 -u trades/scan.py; then
               git fetch -q origin trade-data && git show FETCH_HEAD:shadow.json > /tmp/sp.json 2>/dev/null && mv /tmp/sp.json trades/out/shadow.json || true

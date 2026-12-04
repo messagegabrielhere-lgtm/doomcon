@@ -119,3 +119,17 @@ def test_unusual_flow():
 
 if __name__ == "__main__":
     test_unusual_flow(); print("ok test_unusual_flow")
+
+def test_opt_health():
+    """Fewer than half the chains read: ERRORS says the screen is unknown, so an empty OPTIONS line is not 'no fit'."""
+    assert scan.opt_health({"n": 40, "scanned": 0, "errs": 40}) == ("options screen 0/40 chains (40 errors): OPTIONS AGGR-FIT "
+                                                                    "and UNUSUAL FLOW unknown, take no AGGR-FIT entry")
+    assert "options screen 5/40 chains (2 errors, skipped 33)" in scan.opt_health({"n": 40, "scanned": 5, "errs": 2})   # budget ran out
+    assert "0/40 chains (0 errors, skipped 40: time)" in scan.opt_health({"rows": [], "scanned": 0, "errs": 0, "n": 40, "skipped": "time"})
+    assert scan.opt_health({"n": 40, "scanned": 20, "errs": 20}) is None             # half read: the screen stands
+    assert scan.opt_health({"n": 1, "scanned": 1, "errs": 0}) is None
+    assert scan.opt_health({"n": 1, "scanned": 0, "errs": 1}) is not None
+    assert scan.opt_health({}) is None
+
+if __name__ == "__main__":
+    test_opt_health(); print("ok test_opt_health")
