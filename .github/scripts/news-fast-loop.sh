@@ -1370,6 +1370,12 @@ while [ "$(date +%s)" -lt "$END" ]; do
         node collector/tools/merge-news-keyword-tip.mjs \
           "$PRESERVE_MAPS/news-sitemap.xml" .pages/news-sitemap.xml
       fi
+      # The hourly full pass owns sitemap.xml (FINDABILITY #106); the news-only
+      # build never writes one, so public/ holds the copy seeded when this loop
+      # started and the overlay above rolls back any full pass that published
+      # mid-loop (2026-12-04 04:19: 1,136 URLs back to 1,133). PRESERVE_MAPS
+      # holds this tick's tip copy, same rule as the orphan path below.
+      if [ -f "$PRESERVE_MAPS/sitemap.xml" ]; then cp -a "$PRESERVE_MAPS/sitemap.xml" .pages/sitemap.xml; echo "tick $TICK: kept tip sitemap.xml (full pass owns it)"; fi
       rm -rf "$PRESERVE_MAPS"
       git -C .pages config user.name  'github-actions[bot]'
       git -C .pages config user.email '41898282+github-actions[bot]@users.noreply.github.com'
