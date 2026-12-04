@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "index": "BLISS",
-  "generated_at": "2026-12-04T05:42:03.698Z",
+  "generated_at": "2026-12-04T06:14:45.212Z",
   "score": null,
   "level": null,
   "level_name": null,
@@ -9,15 +9,16 @@
   "level_since": "2026-09-24T03:08:24.487Z",
   "delta_from_previous": null,
   "posture": "awaiting-baseline",
-  "degraded": false,
+  "degraded": true,
   "awaiting_baseline": true,
   "reference_present": false,
-  "dark_pillars": [],
+  "dark_pillars": [
+    "adoption"
+  ],
   "uncalibrated_pillars": [
     "science",
     "medicine",
     "access",
-    "adoption",
     "openness"
   ],
   "uncalibrated_sources": [
@@ -29,12 +30,13 @@
     "hf-permissive-share",
     "openrouter-cost-floor",
     "hf-model-downloads",
-    "npm-ai-installs",
     "epoch-open-weights",
     "github-permissive-ai"
   ],
-  "failed_sources": [],
-  "sources_reporting": 11,
+  "failed_sources": [
+    "npm-ai-installs"
+  ],
+  "sources_reporting": 10,
   "sources_total": 11,
   "rule_fired": "no_live_pillars",
   "decision": null,
@@ -139,8 +141,8 @@
       "percentile": null,
       "sources_ok": 0,
       "sources_total": 2,
-      "dark": false,
-      "uncalibrated": true,
+      "dark": true,
+      "uncalibrated": false,
       "blurb": "People building, not labs announcing.",
       "description": "Installs of the AI stack and downloads of widely deployed open models. Every other pillar counts what laboratories produce; this one counts what everybody else does with it."
     },
@@ -165,18 +167,18 @@
       "ok": false,
       "uncalibrated": true,
       "error": "awaiting_baseline: \"arxiv-science-ai\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 82,
+      "value": 81,
       "unit": "papers/7d",
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-04T05:42:03.712Z",
+      "observed_at": "2026-12-04T06:14:45.225Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-04T05:42:03.712Z",
+      "last_ok": "2026-12-04T06:14:45.225Z",
       "meta": {
         "window_days": 7,
-        "window_from": "202611270542",
-        "window_to": "202612040542",
+        "window_from": "202611270614",
+        "window_to": "202612040614",
         "categories": [
           "q-bio.BM",
           "q-bio.QM",
@@ -208,9 +210,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-04T05:42:03.716Z",
+      "observed_at": "2026-12-04T06:14:45.229Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-04T05:42:03.716Z",
+      "last_ok": "2026-12-04T06:14:45.229Z",
       "meta": {
         "window_days": 30,
         "window_from": "2026-11-04",
@@ -231,9 +233,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-04T05:42:03.717Z",
+      "observed_at": "2026-12-04T06:14:45.230Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-04T05:42:03.717Z",
+      "last_ok": "2026-12-04T06:14:45.230Z",
       "meta": {
         "window_days": 180,
         "start_date_from": "2026-06-07",
@@ -257,9 +259,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-04T05:42:03.717Z",
+      "observed_at": "2026-12-04T06:14:45.230Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-04T05:42:03.717Z",
+      "last_ok": "2026-12-04T06:14:45.230Z",
       "meta": {
         "window_days": 30,
         "edat_from": "2026/11/04",
@@ -285,14 +287,14 @@
       "ok": false,
       "uncalibrated": true,
       "error": "awaiting_baseline: \"hf-permissive-models\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 1649,
+      "value": 1657,
       "unit": "models/24h",
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-04T05:42:03.717Z",
+      "observed_at": "2026-12-04T06:14:45.230Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-04T05:42:03.717Z",
+      "last_ok": "2026-12-04T06:14:45.230Z",
       "meta": {
         "window_hours": 24,
         "licences": [
@@ -300,7 +302,7 @@
           "mit"
         ],
         "per_licence": {
-          "apache-2.0": 1281,
+          "apache-2.0": 1289,
           "mit": 368
         },
         "pages_fetched": 3,
@@ -314,24 +316,24 @@
       "ok": false,
       "uncalibrated": true,
       "error": "awaiting_baseline: \"hf-permissive-share\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 0.417046,
+      "value": 0.416751,
       "unit": "share/24h",
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-04T05:42:03.717Z",
+      "observed_at": "2026-12-04T06:14:45.230Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-04T05:42:03.717Z",
+      "last_ok": "2026-12-04T06:14:45.230Z",
       "meta": {
         "window_hours": 24,
         "licences": [
           "apache-2.0",
           "mit"
         ],
-        "permissive_models": 1649,
-        "total_models": 3954,
+        "permissive_models": 1657,
+        "total_models": 3976,
         "per_licence": {
-          "apache-2.0": 1281,
+          "apache-2.0": 1289,
           "mit": 368
         },
         "pages_licence": 3,
@@ -352,9 +354,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-04T05:42:03.718Z",
+      "observed_at": "2026-12-04T06:14:45.230Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-04T05:42:03.718Z",
+      "last_ok": "2026-12-04T06:14:45.230Z",
       "meta": {
         "percentile": 0.1,
         "usd_per_million_tokens": 0.11375,
@@ -383,9 +385,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-04T05:42:03.718Z",
+      "observed_at": "2026-12-04T06:14:45.230Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-04T05:42:03.718Z",
+      "last_ok": "2026-12-04T06:14:45.230Z",
       "meta": {
         "basket": [
           "sentence-transformers/all-MiniLM-L6-v2",
@@ -416,42 +418,17 @@
       "pillar": "adoption",
       "label": "npm installs of the AI application stack",
       "ok": false,
-      "uncalibrated": true,
-      "error": "awaiting_baseline: \"npm-ai-installs\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 190351176,
-      "unit": "installs/7d",
+      "uncalibrated": false,
+      "error": "HTTP 429 Too Many Requests from https://api.npmjs.org/downloads/point/last-week/openai,ai,langchain,tiktoken,ollama — {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1015/\",\"title\":\"Error 1015: You are being rate limited\",\"status\":429,\"detail\":\"You are being rate-limited by the website owner's configuration.\",\"instance\":\"a648ac352ad2c654\",\"error_code…",
+      "value": null,
+      "unit": null,
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-04T05:42:03.718Z",
-      "age_seconds": 0,
+      "observed_at": null,
+      "age_seconds": null,
       "last_ok": "2026-12-04T05:42:03.718Z",
-      "meta": {
-        "basket": [
-          "openai",
-          "ai",
-          "langchain",
-          "tiktoken",
-          "ollama",
-          "@anthropic-ai/sdk",
-          "@google/generative-ai",
-          "@huggingface/inference"
-        ],
-        "basket_size": 8,
-        "per_package": {
-          "openai": 61292332,
-          "ai": 44183181,
-          "langchain": 3866538,
-          "tiktoken": 2072874,
-          "ollama": 1175392,
-          "@anthropic-ai/sdk": 72981436,
-          "@google/generative-ai": 4301893,
-          "@huggingface/inference": 477530
-        },
-        "window_start": "2026-11-26",
-        "window_end": "2026-12-02",
-        "requests": 4
-      }
+      "meta": {}
     },
     {
       "id": "epoch-open-weights",
@@ -465,9 +442,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-04T05:42:03.718Z",
+      "observed_at": "2026-12-04T06:14:45.231Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-04T05:42:03.718Z",
+      "last_ok": "2026-12-04T06:14:45.231Z",
       "meta": {
         "window_days": 365,
         "open_weight_models": 44,
@@ -501,9 +478,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-04T05:42:03.718Z",
+      "observed_at": "2026-12-04T06:14:45.231Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-04T05:42:03.718Z",
+      "last_ok": "2026-12-04T06:14:45.231Z",
       "meta": {
         "window_days": 30,
         "created_from": "2026-11-04",
@@ -522,10 +499,10 @@
       "level_name": null
     },
     "doomcon": {
-      "score": 56.7483,
+      "score": 57.078,
       "level": 4,
       "level_name": "ROUTINE",
-      "generated_at": "2026-12-04T05:30:50.100Z"
+      "generated_at": "2026-12-04T06:03:45.892Z"
     },
     "divergence": null,
     "divergence_band": 3,
