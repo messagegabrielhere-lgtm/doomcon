@@ -75,12 +75,12 @@ def test_evidence():
                      + [row("stock_long", d, x) for d, x in ((16, 2.0), (17, 3.0), (18, 2.0), (19, 3.0), (20, 2.0))]}
     assert shadow.evidence(led) == (
         "EVIDENCE (shadow 24h, one cleaned sample per setup: stale 0.0 stock marks and |net|>50% price errors dropped; "
-        "90% bounds on ET-day means; data only, the owner changes rules): "
-        "coin_down n=3 days=3 win 100% avg +1.0% med +1.0% UNPROVEN; "
-        "coin_long_pass n=6 days=6 win 0% avg -3.5% med -3.5% lb90 -3.8% ub90 -3.2% BELOW0; "
+        "dayavg and 90% bounds on ET-day means; data only, the owner changes rules): "
+        "coin_down n=3 days=3 win 100% dayavg +1.0% med +1.0% UNPROVEN; "
+        "coin_long_pass n=6 days=6 win 0% dayavg -3.5% med -3.5% lb90 -3.8% ub90 -3.2% BELOW0; "
         "dip_long n=0 days=0 UNPROVEN; "
-        "stock_long n=5 days=5 win 100% avg +2.4% med +2.0% lb90 +2.0% ub90 +2.8% ABOVE0; "
-        "stock_put n=6 days=5 win 50% avg -4.0% med +2.5% lb90 -13.6% ub90 +5.6% UNPROVEN"), shadow.evidence(led)
+        "stock_long n=5 days=5 win 100% dayavg +2.4% med +2.0% lb90 +2.0% ub90 +2.8% ABOVE0; "
+        "stock_put n=6 days=5 win 50% dayavg -4.0% med +2.5% lb90 -13.6% ub90 +5.6% UNPROVEN"), shadow.evidence(led)
     # stock_put: day means 10,-18,-4,10,-18 (sd 14); exact t(0.90, df=4) = 1.533 gives -13.6/+5.6 (normal 1.2816: -12.0/+4.0)
     d = shadow.digest(led)
     assert d[0].startswith("SHADOW (paper 24h, net of est. cost; evidence only): ") and d[-1] == shadow.evidence(led)

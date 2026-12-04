@@ -144,7 +144,7 @@ def digest(led):
 
 def evidence(led):
     """EVIDENCE line: per setup one cleaned sample (stale 0.0 stock marks and |net| > 50% price errors dropped, not
-    capped) gives n, win, avg, med and one-sided 90% t bounds on the mean of ET-day means (rows entered the same ET day
+    capped) gives n, win, med (rows) and dayavg plus one-sided 90% t bounds on the mean of ET-day means (rows entered the same ET day
     share one market move, so days, not rows, are the sample). Fewer than 5 days: UNPROVEN, no bounds.
     Data for the owner; no rule reads it and nothing is promoted from it."""
     cl, out = led.get("closed", []), []
@@ -156,12 +156,13 @@ def evidence(led):
         for d, x in rows: by.setdefault(d, []).append(x)
         m = [sum(v) / len(v) for v in by.values()]
         k, mu, net = len(m), sum(m) / len(m), [x for _, x in rows]
-        t = f"{s} n={len(net)} days={k} win {sum(x > 0 for x in net) / len(net):.0%} avg {mu:+.1f}% med {statistics.median(net):+.1f}%"
+        t = f"{s} n={len(net)} days={k} win {sum(x > 0 for x in net) / len(net):.0%} dayavg {mu:+.1f}% med {statistics.median(net):+.1f}%"
         if k < 5: out.append(t + " UNPROVEN"); continue
         h = (T90[k - 2] if k <= 31 else 1.2816) * statistics.stdev(m) / math.sqrt(k)
-        out.append(t + f" lb90 {mu - h:+.1f}% ub90 {mu + h:+.1f}% " + ("BELOW0" if mu + h < 0 else "ABOVE0" if mu - h > 0 else "UNPROVEN"))
+        lb, ub = round(mu - h, 1), round(mu + h, 1)                   # tag from the printed values: never "ub90 -0.0% BELOW0"
+        out.append(t + f" lb90 {lb:+.1f}% ub90 {ub:+.1f}% " + ("BELOW0" if ub < 0 else "ABOVE0" if lb > 0 else "UNPROVEN"))
     return ("EVIDENCE (shadow 24h, one cleaned sample per setup: stale 0.0 stock marks and |net|>50% price errors dropped; "
-            "90% bounds on ET-day means; data only, the owner changes rules): " + "; ".join(out))
+            "dayavg and 90% bounds on ET-day means; data only, the owner changes rules): " + "; ".join(out))
 
 def load_prior():
     """out/shadow.json (the workflows fetch it from trade-data first), else the published copy.

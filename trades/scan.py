@@ -601,10 +601,11 @@ def econ_calendar(days, chk):
     ev = []
     for d in days:
         q = d + datetime.timedelta(days=1)   # Nasdaq's ?date=D returns ET day D-1's rows (live 12/03 20:15 ET: date=12/04 held Thu's claims/ISM with actuals)
-        try: j = get(f"https://api.nasdaq.com/api/calendar/economicevents?date={q.isoformat()}", headers=h, timeout=10)
+        try: j = get(f"https://api.nasdaq.com/api/calendar/economicevents?date={q.isoformat()}", headers=h, timeout=10, tries=2)
         except Exception as e: ERRS.append(f"econcal {d} {type(e).__name__}"); chk["fail"].append(d); continue
-        raw = chk["raw"].setdefault(q.isoformat(), []); chk["us"][d] = 0
-        for r in ((j.get("data") or {}).get("rows") or []):
+        raw = chk["raw"].setdefault(q.isoformat(), []); chk["us"][d] = chk["timed"][d] = 0
+        rows = (j.get("data") or {}).get("rows") or []; chk["rows"][d] = len(rows)
+        for r in rows:
             name = (r.get("eventName") or "").strip()
             CAL_DEBUG["rows"] += 1
             ctry = (r.get("country") or "").strip()
@@ -612,7 +613,7 @@ def econ_calendar(days, chk):
             if CAL_DEBUG.get("sample") is None: CAL_DEBUG["sample"] = r
             if ctry.lower() not in ("united states", "us", "usa", "u.s.") and "united states" not in ctry.lower(): continue
             et, act = et_from_gmt(d, r.get("gmt") or ""), clean(r.get("actual"))
-            chk["us"][d] += 1
+            chk["us"][d] += 1; chk["timed"][d] += bool(et)
             if len(raw) < 40: raw.append([r.get("gmt") or "", name[:40], bool(act)])
             if act and et: chk["released"].append(et)
             if not any(k.lower() in name.lower() for k in HIGH_EVENTS): continue
@@ -624,11 +625,13 @@ def econ_calendar(days, chk):
 
 def cal_check(days, chk, events, now):
     """Why the calendar cannot be trusted this pass (empty = OK), judged at wall-clock now. Fails closed on: a failed
-    query; a trading day with no US rows (a business-day lag would drop Fridays); a released row dated > 10 min ahead
-    (day lag too big); a [T1] row with a consensus still unprinted 6h after its time (day lag too small)."""
+    query; a trading day with no rows from any country (a business-day lag would drop Fridays); US rows with no
+    parseable time (format change); a released row dated > 10 min ahead (day lag too big); a [T1] row with a consensus
+    still unprinted 6h after its time (day lag too small)."""
     when = lambda t: t.strftime("%a %m/%d %H:%M ET")
     bad = [f"fetch error {d:%a %m/%d}" for d in chk["fail"]]
-    bad += [f"0 US rows {d:%a %m/%d}" for d in days if d not in chk["fail"] and cal.session(d)[0] != "closed" and not chk["us"].get(d)]
+    bad += [f"0 rows {d:%a %m/%d}" for d in days if d not in chk["fail"] and cal.session(d)[0] != "closed" and not chk["rows"].get(d)]
+    bad += [f"no parseable US times {d:%a %m/%d}" for d in days if chk["us"].get(d) and not chk["timed"].get(d)]
     ahead = sorted(t for t in chk["released"] if t > now + datetime.timedelta(minutes=10))
     if ahead: bad.append(f"released row dated ahead {when(ahead[0])}")
     late = sorted(t for t in (datetime.datetime.fromisoformat(e["et"]) for e in events if e["tier1"] and e["cons"] and not e["actual"] and e["et"])
@@ -637,18 +640,21 @@ def cal_check(days, chk, events, now):
     return bad
 
 def cal_rows(events, cap=8):
-    """CALENDAR line rows: every [T1] row plus unreleased others while room is left, in time order, so released or
-    minor rows (Thu claims + 5 ISM sub-indices) never push a [T1] print (Fri NFP) off the line."""
-    keep = [e for e in events if e["tier1"]][:cap]
-    keep += [e for e in events if not e["tier1"] and not e["actual"]][:cap - len(keep)]
+    """CALENDAR line rows, in time order: unprinted [T1] rows first, then printed [T1], then unprinted others while room
+    is left, so printed or minor rows (Thu claims + 5 ISM sub-indices, CPI sub-rows) never push an unprinted [T1] off."""
+    keep = [e for e in events if e["tier1"] and not e["actual"]] + [e for e in events if e["tier1"] and e["actual"]]
+    keep = (keep + [e for e in events if not e["tier1"] and not e["actual"]])[:cap]
     return sorted(keep, key=lambda e: e["et"] or "")
 
 def cal_lines(m):
-    """EVENT RISK and CALENDAR lines. A failed calendar check reads UNKNOWN, never "none": the RULES gate on that word."""
-    bad, er = m.get("cal_bad") or [], m.get("event_risk") or []
+    """EVENT RISK and CALENDAR lines. A failed or missing calendar check reads UNKNOWN, never "none": the RULES gate on that word."""
+    bad, er = m.get("cal_bad", ["calendar not checked"]) or [], m.get("event_risk") or []
     risk = f"UNKNOWN (calendar check failed: {', '.join(bad)})" if bad else ("; ".join(er) if er else "none")
+    ev = m.get("events", []); shown = cal_rows(ev)
+    more = sum(1 for e in ev if e["tier1"] or not e["actual"]) - len(shown)
     rows = "; ".join(f"{e['when']} {e['name']}{' [T1]' if e['tier1'] else ''}" + (f" cons {e['cons']}" if e['cons'] else "") + (f" act {e['actual']}" if e['actual'] else "")
-                     for e in cal_rows(m.get("events", []))) or "none"
+                     for e in shown) + (f" (+{more} more)" if more > 0 else "")
+    rows = rows or ("no rows read" if bad else "none")
     return ["EVENT RISK (tier-1 US release within 2h): " + risk,
             "CALENDAR US high-impact (today+next session, ET): " + ("UNVERIFIED: " if bad else "") + rows]
 
@@ -734,7 +740,7 @@ def macro():
     today = NOW.astimezone(NY).date()
     days = [today + datetime.timedelta(days=i) for i in range(10)]
     days = [d for d in days if d.weekday() < 5][:6]      # 6 sessions covers a 7-DTE option; the line still shows 3
-    chk = {"fail": [], "us": {}, "released": [], "raw": {}}
+    chk = {"fail": [], "us": {}, "rows": {}, "timed": {}, "released": [], "raw": {}}
     try: res["events"] = econ_calendar(days[:2], chk)
     except Exception as e: ERRS.append(f"econcal {type(e).__name__}"); res["events"] = []; chk["fail"] = list(days[:2])
     held = held_syms()
@@ -750,7 +756,8 @@ def macro():
         if -30 <= mins <= 120: soon.append(f"{e['name']} in {round(mins)}m")
     res["event_risk"] = soon
     res["cal_raw"] = chk["raw"]
-    res["cal_bad"] = cal_check(days[:2], chk, res["events"], utcnow())
+    try: res["cal_bad"] = cal_check(days[:2], chk, res["events"], utcnow())
+    except Exception as e: res["cal_bad"] = [f"check error {type(e).__name__}"]
     if res["cal_bad"]: ERRS.append(f"econcal check failed ({', '.join(res['cal_bad'])}): CALENDAR and EVENT RISK unknown")
     res["tone"] = sum(i["tone"] for i in res["news"][:12])
     res["held"] = sorted(held)

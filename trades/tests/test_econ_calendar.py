@@ -24,14 +24,17 @@ BY_ET_DAY = {   # the ET day each release really happens on, with the actual it 
 }
 CLOCK = [None]          # wall clock of the fake world (the scan's check time)
 
-def fake_get(lag=1, down=(), empty=()):
-    """Nasdaq stand-in: ?date=D returns ET day D-lag (live: lag 1). down = query dates that fail; empty = ET days with no rows."""
+def fake_get(lag=1, down=(), empty=(), foreign=(), times=None):
+    """Nasdaq stand-in: ?date=D returns ET day D-lag (live: lag 1). down = query dates that fail; empty = ET days with no rows;
+    foreign = ET days with only non-US rows (a light day such as a half day); times = rewrite every US time (format change)."""
     def get(url, raw=False, tries=1, headers=None, timeout=12):
         if "economicevents?date=" not in url: raise OSError("offline")      # every other source fails; macro() tolerates it
         q = D.fromisoformat(url.rsplit("=", 1)[1])
         if q in down: raise OSError("down")
         day, out = q - lag * DAY, []
         if day in empty: return {"data": {"rows": None}}
+        if day in foreign: return {"data": {"rows": [row("09:00", "Retail Sales", ctry="Japan")]}}
+        if times: return {"data": {"rows": [dict(r, gmt=times(r["gmt"])) for r in BY_ET_DAY.get(day, [])]}}
         for r in BY_ET_DAY.get(day, []) + ([row("08:55", "Redbook")] if day.weekday() < 5 else []):
             r = dict(r)
             if r["actual"]:
@@ -127,9 +130,31 @@ def test_check_a_fetch_error():
     tripped(run_at(utc(12, 4, 1, 15), down={D(2026, 12, 5)}), "fetch error Fri 12/04")   # Friday's query failed: not a clean "none"
 
 def test_check_b_empty_weekday():
-    tripped(run_at(utc(12, 4, 1, 15), empty={D(2026, 12, 4)}), "0 US rows Fri 12/04")   # e.g. a business-day lag dropping Friday
+    tripped(run_at(utc(12, 4, 1, 15), empty={D(2026, 12, 4)}), "0 rows Fri 12/04")   # e.g. a business-day lag dropping Friday
     m = run_at(utc(12, 25, 1, 0), empty={D(2026, 12, 25)})                          # Thu 12/24 20:00 ET; Christmas is closed
     assert m["cal_bad"] == [], m["cal_bad"]
+
+def test_check_b_light_day_is_not_empty():
+    m = run_at(utc(12, 4, 1, 15), foreign={D(2026, 12, 4)})                         # Fri: only non-US rows (e.g. a half day)
+    assert m["cal_bad"] == [], m["cal_bad"]
+
+def test_check_unparsed_times():
+    tripped(run_at(utc(12, 4, 1, 15), times=lambda t: t.replace(":", "h")), "no parseable US times")   # feed changes its time format
+
+def test_missing_check_is_unknown():
+    er, cl = scan.cal_lines({})                                                     # macro() failed before the check ran
+    assert "UNKNOWN" in er and no_none(er) and no_none(cl), (er, cl)
+    er, cl = scan.cal_lines({"cal_bad": ["fetch error Fri 12/04"], "events": []})
+    assert cl.endswith("UNVERIFIED: no rows read") and no_none(cl), cl
+
+def test_calendar_rows_prefer_unprinted_t1():
+    """A CPI day lists many [T1] sub-rows; once printed they must not push tomorrow's unprinted [T1] (NFP) off the line."""
+    done = [{"tier1": True, "actual": "0.3%", "name": f"CPI part {i}", "et": f"2026-12-03T08:{30 + i}:00-05:00"} for i in range(9)]
+    nfp = {"tier1": True, "actual": "", "name": "Nonfarm Payrolls", "et": "2026-12-04T08:30:00-05:00"}
+    got = [e["name"] for e in scan.cal_rows(done + [nfp])]
+    assert len(got) == 8 and got[-1] == "Nonfarm Payrolls", got                    # kept, and still in time order
+    m = {"cal_bad": [], "events": [dict(e, when=e["et"][5:16], cons="") for e in done + [nfp]]}
+    assert scan.cal_lines(m)[1].endswith("(+2 more)"), scan.cal_lines(m)[1]
 
 def test_check_c_lag_too_big():
     tripped(run_at(utc(12, 4, 1, 15), lag=2), "released row dated ahead")          # Thu's prints labelled Friday
