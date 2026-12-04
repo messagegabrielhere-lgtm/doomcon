@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T10:16:42.081Z",
+ "generated_at": "2026-12-04T23:02:05.818Z",
  "services": [
   {
    "id": "openai",
@@ -9,12 +9,36 @@
    "page": "https://status.openai.com",
    "api": "https://status.openai.com/api/v2/summary.json",
    "browser": true,
-   "indicator": "none",
-   "description": "All Systems Operational",
-   "updated_at": "2026-10-16T20:01:40Z",
-   "degraded": [],
+   "indicator": "minor",
+   "description": "Partial System Degradation",
+   "updated_at": "2026-12-04T22:46:18Z",
+   "degraded": [
+    {
+     "name": "Agents",
+     "status": "degraded_performance"
+    }
+   ],
    "components": 25,
-   "incidents": [],
+   "incidents": [
+    {
+     "name": "Elevated error rates in the Agents API",
+     "impact": "minor",
+     "status": "investigating",
+     "started_at": "2026-12-04T22:46:18Z",
+     "updated_at": "2026-12-04T22:46:18Z",
+     "url": null,
+     "latest": "We’re investigating elevated error rates affecting requests to the Agents API."
+    },
+    {
+     "name": "Intermittent errors starting and resuming Codex Cloud tasks",
+     "impact": "none",
+     "status": "monitoring",
+     "started_at": "2026-12-04T19:10:39Z",
+     "updated_at": "2026-12-04T19:40:22Z",
+     "url": null,
+     "latest": "Codex Cloud is currently operating normally. We’re monitoring for a recurrence of the intermittent errors that affected starting and resuming cloud tasks. We’re also working on changes to reduce the likelihood and impact of a recurrence."
+    }
+   ],
    "maintenance": 0,
    "error": null
   },
@@ -27,7 +51,7 @@
    "browser": true,
    "indicator": "none",
    "description": "All Systems Operational",
-   "updated_at": "2026-12-03T08:54:48.020Z",
+   "updated_at": "2026-12-04T22:34:58.133Z",
    "degraded": [],
    "components": 9,
    "incidents": [],
@@ -43,7 +67,7 @@
    "browser": true,
    "indicator": "none",
    "description": "All Systems Operational",
-   "updated_at": "2026-12-03T08:54:24.543Z",
+   "updated_at": "2026-12-04T21:25:15.975Z",
    "degraded": [],
    "components": 12,
    "incidents": [],
@@ -57,12 +81,27 @@
    "page": "https://status.cursor.com",
    "api": "https://status.cursor.com/api/v2/summary.json",
    "browser": true,
-   "indicator": "none",
-   "description": "All Systems Operational",
-   "updated_at": "2026-12-03T10:16:39.634Z",
-   "degraded": [],
+   "indicator": "major",
+   "description": "Partial System Outage",
+   "updated_at": "2026-12-04T23:01:55.794Z",
+   "degraded": [
+    {
+     "name": "Grok Bot",
+     "status": "major_outage"
+    }
+   ],
    "components": 11,
-   "incidents": [],
+   "incidents": [
+    {
+     "name": "API model outage",
+     "impact": "critical",
+     "status": "monitoring",
+     "started_at": "2026-12-04T21:52:22.000Z",
+     "updated_at": "2026-12-04T22:57:58.000Z",
+     "url": "https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c",
+     "latest": "A fix has been implemented and we are monitoring for service restoration."
+    }
+   ],
    "maintenance": 0,
    "error": null
   },
@@ -75,10 +114,29 @@
    "browser": true,
    "indicator": "none",
    "description": "All Systems Operational",
-   "updated_at": "2026-09-18T09:37:22Z",
+   "updated_at": "2026-12-04T21:30:51Z",
    "degraded": [],
    "components": 4,
-   "incidents": [],
+   "incidents": [
+    {
+     "name": "Slack integrations unavailable",
+     "impact": "none",
+     "status": "investigating",
+     "started_at": "2026-12-04T17:10:25Z",
+     "updated_at": "2026-12-04T21:30:51Z",
+     "url": null,
+     "latest": "We are continuing to investigate the issue."
+    },
+    {
+     "name": "Third-party Computer connectors unavailable",
+     "impact": "none",
+     "status": "investigating",
+     "started_at": "2026-12-04T18:40:00Z",
+     "updated_at": "2026-12-04T18:40:00Z",
+     "url": null,
+     "latest": "Following a cybersecurity incident at Pipedream, a third-party provider used for certain connectors in Perplexity Computer, we have disabled Pipedream-powered connectors as a precaution while the incident is investigated. Pipedream has also temporarily disabled its service.\n\nUser"
+    }
+   ],
    "maintenance": 0,
    "error": null
   },
@@ -139,7 +197,7 @@
    "browser": true,
    "indicator": "none",
    "description": "All Systems Operational",
-   "updated_at": "2026-12-03T08:54:32.662Z",
+   "updated_at": "2026-12-04T22:34:33.923Z",
    "degraded": [],
    "components": 59,
    "incidents": [],
