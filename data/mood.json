@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-04T22:43:21.974Z",
-  "news_generated_at": "2026-12-04T22:43:21.974Z",
+  "generated_at": "2026-12-04T23:36:36.462Z",
+  "news_generated_at": "2026-12-04T23:36:36.462Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,36 +18,47 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 227,
+    "headlines_naming_a_company": 230,
     "companies_on_roster": 10,
     "companies_with_headlines": 9,
-    "negative_pair_share": 0.142
+    "negative_pair_share": 0.145
   },
   "glance": {
     "leading": {
       "id": "amazon",
       "name": "Amazon",
-      "index": 1
+      "index": 0.9
     },
     "trailing": {
       "id": "apple",
       "name": "Apple",
-      "index": -10.7
+      "index": -8
     },
     "most_discussed": {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 101
+      "headlines": 102
     }
   },
   "companies": [
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 3,
-      "index": -10.7,
-      "mean_headline": -1.3,
+      "headlines": 4,
+      "index": -8,
+      "mean_headline": -1,
       "sample": [
+        {
+          "id": "4f7f46625471251f",
+          "title": "Show HN: Amazon Ergo running on Apple M3 Ultras at up to 70 tok/sec",
+          "url": "https://github.com/thesnarkitecht/pragmatik",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-04T22:06:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "0bb24c78409738be",
           "title": "Apple, Google, DeepSeek Warn of Encryption Risks From AI Discoveries",
@@ -88,104 +99,97 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 61,
-      "index": -3.5,
+      "headlines": 66,
+      "index": -2.9,
       "mean_headline": -0.4,
       "sample": [
         {
-          "id": "e14e95fc77fea081",
-          "title": "OpenAI IPO odds drop after leaked November revenue disappoints",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWxzbmR3d0lQRFNrQkJHT1U0dE4tdmoyMHdjX08yX3puUVFYa0RBYV9SblhON2ZsbHozYlNPU2VzV2RzSGhQZkF5UHVRT0ZGOEZRUGRrUldoN2pLZ2wwOUlsWmctbWNwZ0V3WXA3YXFzSVZzSTJjcWcxV181dFpCRVQ0aGpNQVNuVmtNRDVMQ24yeVBveXlpektR?oc=5",
+          "id": "6cfe7d6c629f476f",
+          "title": "Oracle Shares Fall as OpenAI Revenue Concerns Pressure AI Spending",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWVml1TG9BbFNTaldUeHVvS2JpZlRZbVVOVWo2b2padmM0VGdrWVQ1VGJqbWFtejR5NHF2WVRSWWtQNGxvRi1BSUNFUUhJMERPSlpGM092VEd6cjlsN1duNHBPTUFEMVJiTmdsbw?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-04T22:41:15.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "leaked"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "94c824a1c46c5066",
-          "title": "OpenAI and Anthropic Could Soon Face EU Investigations Over AI Models That Went Rogue",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHJRdE9kWVpmcTd2QUM0a3lNaldnOEJiQm9WMUFGamZpWFk1cDFyb1Z1a1Q4Um5zOVlWT3JNX2lFalYyTXA0YkxZWEMtSmtCNjg5Z2NXbVJxTW5EQmd5R1ZwNjgxbE92OW4yMHZEdGxpckpFemxZM3FHaWlBd1N1VlVVcDdZSnRteVpzQnNSMHVoclljNmx4OGZVbVRPdjNINkFxcS1MZEk3ejlxQVRyYVpRRGt1UQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T22:35:33.000Z",
+          "published_at": "2026-12-04T23:28:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "bd9d9de4842ca0f1",
-          "title": "AI stocks crash after OpenAI misses November revenue expectations",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYzNJek9rZmdWQ1R1UGJlcmxBdEVCRFB2ZHAwYldmVnJ0OU84TExqYmFwbnZFNXRTb25OOE8yZndUR3psNi1tWHk2S2pTZWx2M0tvMXlEbHFJNnc0Q3dmQXBnX1RmQzlwV3BjVTMxV014WFIwc242ZUVNUDVTQnRGdVFjUktEMHA2M1o0Ml9fYlRVZlZBNWNCbFVINXpUdw?oc=5",
+          "id": "9e37708cb3b22c0e",
+          "title": "OpenAI revenue concerns rattle AI stocks",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oRVNNRFRkVTlOSDF1SUJYbldwUlAxd0xQWXpOS1Z4Q0MzMF9odDEzcE9tOC1JTWdyVWlac1JxVDFqVXE5TDdsYmNZdkhlZHAyZ2RPcHdKZXkxNXpfWHZtRUt3UzhYZw?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-04T22:25:27.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "crash"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "550485706499cfd0",
-          "title": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNTJTZ2FBNEpsdTdxZzNaZFR0SXk4MnlqVkVKNTZvQ2FDOVY2dFBLVGZZUmhBM3ZOQ2UtNnN3Z3RLWkl6YTRHckJRcktsTXVQSzFmVEJRbUJyMlNkNVlKb3g3bnoxQUQ3Nk8weEE3VFdXeGJOLUtLZGcycnBoTmdNZlo1T1RGVmNvZFF0cVVsWE5QWXJxX1MxWENMSy1oQWpxNHc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T22:17:00.000Z",
+          "published_at": "2026-12-04T23:23:55.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "5bac8d8d9607ce5f",
-          "title": "Anthropic Reveals Key Metrics in Answer to OpenAI Pacing Proposal",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZlN0WmNiZkttYVNVT2xsc0dsNE5Mdlc3eC1MV0xTVW9BTnh6OC00a0IwdlpFUjNTTkx5SzdLZHFPa3luekZKSVREOGJkejNFWXpIaXdZTTQ2S1VOQzl0eDFDcTZrUjdDTEZHM19GRTlSUkFiSktXRGdZZjgyMXZMTXk1anozQ0x6M21abnRqWGl2MF9kWG43aElhcFQyTUEzQVE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T22:14:00.000Z",
+          "id": "a8e54e5f5765999c",
+          "title": "OpenAI status: Elevated error rates in the Agents API",
+          "url": "https://status.openai.com//incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
+          "source": "openai-status",
+          "published_at": "2026-12-04T23:16:30.311Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "37c2d73510a21071",
-          "title": "EU to probe Anthropic, OpenAI over AI security breaches: Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSE1zNjl3OFF5RjNtQXdsaEJhSW1ZUjBIX0JCcmtLdnRhQ2Y2RjhXS1NwTU1IdVV2SFByYTRvWVFXYkkxVXZJcGhuRUpOMEdidFJvendHb1hoeWtPeUp3V1k5dWsxMmNzbmZFRU9BTDVhZHUtbThJaG9PRWhTWEdKYUoxREtCRHRwWk5zQUJ1eko4YkxnckMw?oc=5",
+          "id": "c85d0674045d960c",
+          "title": "🚨🇬🇧 King Charles gathers AI giants amid CYBERATTACKS and AI safety fears Nvidia, OpenAI, Google DeepMind, and Anthropic unveiled new AI principles today at Buckingham Palace. This comes as Britain is dealing with a cyberattack on a government de",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZHBSdFRTUFVXZUc4YlRnM2pDMjA2YmhZSXU0NzhsVGhrZDlMN1VRXzZIcm41Q0FuTlN2TEtWSUVLTDN6VWZKTm9Pd2ZIcFhfa0NzRGczU3pJeXBhWmRCbXFKeHJ4YkpZVTE3SA?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-04T22:13:53.000Z",
-          "score": -8,
-          "positive": [],
-          "negative": [
-            "breaches",
-            "probe"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "bf9ea0812d3963da",
-          "title": "Futures Slip on OpenAI Revenue Worries, Looming US Jobs Report",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXRPczY5SjJQZTRMdGRqMUdMWWxKeXd1eUNxMUdZN3Zic3hVdGVXN1dyaWYyX182WnRDdU1xVVVMdWpJREd0YUFLejRTemk2c0lZczRJWjU2YmhrZU9IX1F6djF6V0c3Q3ppaElMbTFzUmJubkJzT3doQkdQaDFmX1ZVaXNOQXdPLS1xTGV3Z2x0ZC01NFM2ckZ5RE9xazJjaC1UNllKYlFPbTFTOTJ4ZHh3?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-04T22:08:22.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ed5439c4e5b6818b",
-          "title": "California expands AI access statewide through new agreement with OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVGU5OVBIQndmbnZ4Tm1EeDAzN05LSTZsZDh1QnZnQllWZm5OSEFOSDlyaE11VmF0WFI2Tm1Vb2s5V0cxalhEYmtKekpVODFGVjFfbVNMaG1wRExJbWFHNGhQdHc3WS1tQW5XUGJ6YkN2ekZuOEk3VHhSZVBEbXYxSU91NEVJTUQyeHk0NjlsNjc5ZkE4TTN4eEZWMm8?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T21:59:45.000Z",
+          "published_at": "2026-12-04T23:14:29.000Z",
           "score": 3,
           "positive": [
-            "expands"
+            "unveiled"
           ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "49783314b5017e86",
+          "title": "Martin Shkreli Claims OpenAI Has Disclosed a P=BQP Result to US Intelligence",
+          "url": "https://officechai.com/ai/martin-shkreli-claims-openai-has-disclosed-a-pbqp-result-to-us-intelligence-says-p-256-curve-has-a-practical-break",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-04T23:13:16.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "a447de51a25ca584",
+          "title": "Unverified OpenAI P=BQP shocker: Normal computers could crack Bitcoin’s quantum security",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTJxdW9KLV93ZktXY3duN0I0STItNlVYY2pCUjdVY3EzUE9TRW15X1ViZzY5ajZlRGpxaEV1dXUzOXExNldtTFdVQUFvWXU4WVFMcVRDc1ZXR3VMZ2JBa05JY2FmREVNYW5feFNQUkVfSFBCOUJwNVRZbk5mbVJFQTZJSTFabm80MDZ5MG85SE1fVGFEb0JlTGE0ZVBoRlJ4MFZB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T23:02:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "509b3aa81e45b01e",
+          "title": "Quantum stocks' big week runs into an OpenAI rumor — which is still bad for bitcoin",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONHBjaUpLNmN3RzNPeG9yQkRieXpjbjJvME9KV2pwYXI1cjNyLUNmaFFESm1DbjJVZGd3ekY5ekNrbUVlanlQaDlKQ2dBNmxIQ2w1akxkLWE4eWVQUjRwZVFSUG5MbWdQUEpOSy1QWTBWUm5rUGNsYzBEcHdaSTM1Y0lVSk00bFRFZm81N08wektxVHdXTXlSQV9PcmZFTmczZU9rZ2xHeFd0WVNKZXRWWUJDR3J5aEhtcjNFUlVjYnBKNk5pWG9JWkJ4Z2taNFV4VF9ZdHROaXQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T22:58:52.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "6f9268508023c6be",
+          "title": "OpenAI’s Revenue Stall Sinks the AI Trade, Wiping Out the S&P 500’s Weekly Gain",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRjMzcjNEcHEyS2FXUEVGR2JsTzFqSlpTLXNUbzdjSDNIOV9IQWZPUENLSUxtMC03Y200Ylg2RVNQSXllX1ZHOFlLMW9jVkFzamhKRllyLXpwMVhiX09vU3pfTXdERzNueHFfM2VJb0NYMzA1UDJreHB0TWtoeVhTN0pPaGhTeDRKQ3dIczgxRWlCV0k3YUEzYWM2ZnFLZi02d0tmNUlzOXlLYkRaLWdDTVQzaGhSd21MQ1Fv?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T22:57:00.000Z",
+          "score": 0,
+          "positive": [],
           "negative": [],
           "clickbait": []
         }
@@ -194,92 +198,67 @@
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 101,
-      "index": -3.6,
-      "mean_headline": -0.4,
+      "headlines": 102,
+      "index": -4.5,
+      "mean_headline": -0.6,
       "sample": [
         {
-          "id": "58a7f08bf8cd9e28",
-          "title": "Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations",
-          "url": "https://bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations",
-          "source": "bloomberg-tech",
-          "published_at": "2026-12-04T22:25:20.000Z",
-          "score": 3,
-          "positive": [
-            "leader"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "7714ed8bd419ffe6",
-          "title": "Nvidia Just Admitted Its Financial Controls Failed and Delayed Its 10-Q. Here's What Investors Should Do",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOZkhzaHhMczZ1d281cEdEQVo4enNHNUxFbUh4aEJPLWpUeTJ0cTNNZmJUYUQ1T21IQVo2RDJPZ19Pb0JGUngxX0VucjV5WjN3UndTcmZUQlI4UkZQRDlUUDNQamsycmZsVXlRb01RRGQ3VjcwQXBJYmptNnEzYXAyODlmcGFWdGFMMzJ0S29nZG8tSU43cG5WYmhsVDdtX1ZReGQ4UHhQLWFoQkZhaF9PbkQ0RVd6N3UwVmFHV2ZPMmNfRl8xbFlGdXlsRFRrcDV6UVNiUnVhMTAzQm05WXNJZWtvSEhpeFNtczBoamd4QWV3R2hDSmVkS01jOGo1VHRBb2FUT0ZGZjNpQ0NaUE5OWWxoc3l1VW1C?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T22:24:35.000Z",
-          "score": -8,
+          "id": "ed4117ad050f89d4",
+          "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmZJQ1NvQTdYUWdoZklxVXJaTUhpWkM1RDlOZ25rUlNQTzFCdjdMOGxETDVDN2o1bUV6aGtTcHpUZmZXTUJ6WHRScDFUVnhjZnFjelpJSTFDUnktMlZ0a1RuWGpYTDBrZmI2Y0xFcVUxZ0FHX29jV19sS0V2dy1pSVdqc0NDU3NwZ2F5VV9jYnZkN0N0MjFJY3FoUFdHbV9o?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-04T23:26:00.000Z",
+          "score": -4,
           "positive": [],
           "negative": [
-            "delayed",
-            "failed"
+            "investigates"
           ],
           "clickbait": []
         },
         {
-          "id": "195aa7a83b5dfdd2",
-          "title": "Nvidia didn't file 10-Q after identifying \"material weaknesses in its internal control over financial reporting\"; it is investigating Ajay Puri's relationship (Anissa Gardizy/Wall Street Journal)",
-          "url": "https://techmeme.com/261204/p38",
-          "source": "techmeme",
-          "published_at": "2026-12-04T22:20:57.000Z",
+          "id": "a6baa3a6e6f1ee33",
+          "title": "Nasdaq Index: Nvidia Slides 8% as Traders Question AI Growth Outlook",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT3pqVkxLNVRuZFVUdE02U2FqYmNCMmc5V0UwVEx5Smw3QTFqWndtXzBfblhRdHJ4ZUt5UVc3TzZObzZmcXVoSkVyX3lGTmNJYWlKOVBjbFZlRElRSVIyNE9oUFhRUncyRDc1NlIzR3VaYUNnUGtJREdJUUJ1Z1RaYlFBREkxY2sxYTVhbHM4MmdYa0lyeXlFZ3ZLS0swdnZwTmhvZ2pjUHUxY2ExaXh6WHZwdE4yQnRQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T23:20:04.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "68cd319be246f8d8",
-          "title": "Report: China Used AI to Hack US Agencies, Nvidia Delays 10-Q",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYTM5akxWRXg2WXVUSlpzWlAzTHNfR3RPZ0U3VF81VERyV1JpMjBSNm5ZLW0xMzhOTEwyYkxyUHB5eE90RW1BMWNmTHdrN1MySTQyUXhUWEFHVmRXZGkySFFLUWFIWW1TMERTbGhMdkw3NXR3ZnV3eFNtWFhfZFZ6SmFvYURrdkRyZ0JqTHphNXItMms2UFV0X2d4MWZiWklHU1R4bTdaUzZJRjA?oc=5",
+          "id": "c85d0674045d960c",
+          "title": "🚨🇬🇧 King Charles gathers AI giants amid CYBERATTACKS and AI safety fears Nvidia, OpenAI, Google DeepMind, and Anthropic unveiled new AI principles today at Buckingham Palace. This comes as Britain is dealing with a cyberattack on a government de",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZHBSdFRTUFVXZUc4YlRnM2pDMjA2YmhZSXU0NzhsVGhrZDlMN1VRXzZIcm41Q0FuTlN2TEtWSUVLTDN6VWZKTm9Pd2ZIcFhfa0NzRGczU3pJeXBhWmRCbXFKeHJ4YkpZVTE3SA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T23:14:29.000Z",
+          "score": 3,
+          "positive": [
+            "unveiled"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "b0f409ea0e5847bb",
+          "title": "Nvidia delays quarterly filing as board probes CEO Huang, export-control practices",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-04T22:17:49.000Z",
+          "published_at": "2026-12-04T23:13:23.000Z",
           "score": -8,
           "positive": [],
           "negative": [
             "delays",
-            "hack"
+            "probes"
           ],
           "clickbait": []
         },
         {
-          "id": "e00f45d96abf6fe1",
-          "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
-          "url": "https://theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-          "source": "guardian-ai",
-          "published_at": "2026-12-04T22:13:48.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "e3f759e62d8fd641",
-          "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-          "url": "https://wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+          "id": "ba03229f72d49777",
+          "title": "Nvidia NT-10Q",
+          "url": "https://sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
           "source": "hn-fresh-ai",
-          "published_at": "2026-12-04T22:12:40.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "delays"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "57fc21dc1f18850e",
-          "title": "Nvidia finds ‘material weakness’ in controls over financial reporting",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzFyc0liczVBSUpZdzhTZTNvTTQwdlQwaC1XN0dVdmxJVnd3enk0MGFSODNFT2dwcHhHdkJqLUVia3pIdlBmVk5PajFNUGs0R3BTMjBLUEZ3YnplTzlTcTFzdXllcUlSbHFyM0pocW1CRWJPS2M3d21aUzI3elRCVUJaeTI?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-04T21:59:59.000Z",
+          "published_at": "2026-12-04T23:12:54.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -290,12 +269,34 @@
           "title": "Nvidia to Delay SEC Report in Wake of Jensen Huang Scandal",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ19VS0xlZ19xdUhWT2tONHJiQk1LaEM5V05MY3NoXzh4R3ZsQU9hLVo0VThzN1J5cFBBN3o2MlFLelRJQzJUUGZvR2VoejNFRnNidmoteS1tZHlBTEdsNmJVeFpJaWdzX3FteTl3a0VRVjhnbXIwUENDZFJVLXRUcnNlZG1kQTRkb3FVa1EwV0VwVllrTFJwSzhrbGRhVzZETWViSHluOUlteGFoU3c?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-04T21:54:49.000Z",
+          "published_at": "2026-12-04T23:07:04.000Z",
           "score": -4,
           "positive": [],
           "negative": [
             "delay"
           ],
+          "clickbait": []
+        },
+        {
+          "id": "e27569f5afc24f52",
+          "title": "Stock Market Falls Amid OpenAI, Nvidia Drama; Fed Meeting, Broadcom Earnings Due",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVpjT2Q5ZExLcmRQUTVYWWpXTlM3ZWtDWFhzUnhqU1V5c1hrR2Q1eVd3Qzh1ekY1Y1FTR1huak9NV1VDTUEySVhmR2tPdG9GT3pwSlJNNWlvLURBWF9tVnFsbmFBNXhqSl8wVjBGUk1YNEU4TGt6Q0c2ZENuZUhXMXJkVEJYYTFZclRxVG5STFlXOTJaNm9waEJ5c2hmSXNGRkhVMVRjYWtYdlZQZTdTSWlmcTE1Y3l1M0xkSmdjYXlNeHgwQ3ViZUpCRzgxdw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T22:46:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "c2ed00431c3a16b4",
+          "title": "Nvidia's Huang to appear before US House intelligence panel on December 10",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzVFMmp3QTJtanFhWTA1V0hyam9weGVwQUdfNGVpV0Nhc0dZOEo4OEt6UEpReGtFYi15LTNHeV9JVDcwR1VZR2dyTGNhSkFqM3NBZXE1LVZfcWFRTmlRRjFBRTNQUG9BeGRLelNKMVFrVDVmQVp2UWRmUDdTcDBtREdZN1J0cXFQMlNpUkV1TF8tQ012TEd2S1RObXpEME0wMHQ5OGhEdnhPcEZWM2NtajVpODY?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-04T22:45:58.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
           "clickbait": []
         }
       ]
@@ -303,10 +304,34 @@
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 42,
-      "index": -2.5,
-      "mean_headline": -0.3,
+      "headlines": 41,
+      "index": -2,
+      "mean_headline": -0.2,
       "sample": [
+        {
+          "id": "c85d0674045d960c",
+          "title": "🚨🇬🇧 King Charles gathers AI giants amid CYBERATTACKS and AI safety fears Nvidia, OpenAI, Google DeepMind, and Anthropic unveiled new AI principles today at Buckingham Palace. This comes as Britain is dealing with a cyberattack on a government de",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZHBSdFRTUFVXZUc4YlRnM2pDMjA2YmhZSXU0NzhsVGhrZDlMN1VRXzZIcm41Q0FuTlN2TEtWSUVLTDN6VWZKTm9Pd2ZIcFhfa0NzRGczU3pJeXBhWmRCbXFKeHJ4YkpZVTE3SA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T23:14:29.000Z",
+          "score": 3,
+          "positive": [
+            "unveiled"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "7df337128b1a02d7",
+          "title": "Anthropic shares training-loss curves to challenge proposed AI safety limits",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1NtU0lGM194Zk1SbDAtTXBnTWI3YnBGdzlfOWhlak03RmlDN2RxaU04blExSE5CbkxUcXNiM0FEZFU2TU9oWGljM0ZjZzZpRHRqNnJ6Q21HMktCRGlHR3lFZ2c1NTFGOVVST09TS01VSFV2Q2cwVXoxZldQS1BYQS1zSDN1dFdXdWdkdjFBODVrYmg3VFFkSUYzYXhDS0RhQkFlVFh3N003Q0lkMlJB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T23:02:05.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "94c824a1c46c5066",
           "title": "OpenAI and Anthropic Could Soon Face EU Investigations Over AI Models That Went Rogue",
@@ -375,51 +400,16 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "03097ff2fede694c",
-          "title": "OpenAI's growth slowdown benefits Anthropic, says Big Technology's Alex Kantrowitz",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ3Q4R3A2bml2M0p3X1VSNDh1TDcwYUN2eHI4TTQ4UUFYckVLRngwejg4Sk9OQUpZeDk3UGxkTkUxR1R6aGljbEZVVDg1LWw3ekp3S01zeUlsZXBPN0pWbHhtMGV1azZWbjAydVpHZjlxX3NFOTBKWmxoTDQzTG0xMmRiQlZCRDVHbUtmWTh2YWZhX1BOMUcyNUc1Tlc2Vnd4eTg4YTloRXNYRzNjVzk0YVJxTWxqLTEzTDF1NTBPaw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T21:43:24.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f0eca3251fdec60d",
-          "title": "EU to investigate OpenAI and Anthropic over AI agent breaches, Bloomberg reports",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLVc3Q0w2Y0M1UEFXR19IS3h5OGtlNnVzN3Uza3FPYzJzTkQ3ODJQTU8xbGFXNnhsMlQ4ZjlVcU5CRlA0TFdJMG1PUm5qcl9DbFY1WlVuQXVfdFkxVGNTTXFPN0hLY3gtbzFFUmxBa3MyNkJycTgwRGs1eTNkV2ZCT0h1eFQwemhoYm1xSnhtVnJPYVktWEJyTlhEbml2MktQaDRwZ05OT2M0QkJPM3FLM3B4TQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T21:34:46.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "breaches"
-          ],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "meta",
       "name": "Meta",
-      "headlines": 13,
-      "index": -2.5,
+      "headlines": 12,
+      "index": -2.7,
       "mean_headline": -0.3,
       "sample": [
-        {
-          "id": "2b71000a8f3d6175",
-          "title": "Mercedes-Benz Will Let People Wearing Meta AI Glasses Have Conversations No One Else Can Hear",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeklhaWVEdzhwMmNfWmhBMkNPUGRsV19mRHFLLWxnOTREdThHZUlQQ25nUHE2RkZXOGg4QUFNRmItSlozMWhfSWVKOXVySElnZERsTmZycnpMRk4xSFAteVZGRHVMcVA2bzI5bDlzOFZ1RXp0ckF2akNwSDE5QldwYWN1RFA5SkJ1clpWbG1iTU54UXNxbnc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T20:20:42.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
         {
           "id": "7432c578dfa13210",
           "title": "Power On: Meta’s Design Chief on the New Muse Charm",
@@ -498,6 +488,17 @@
             "scams"
           ],
           "clickbait": []
+        },
+        {
+          "id": "58a3323633a8b785",
+          "title": "Meta Plans Redesigned Muse Charm for 2027, Sales Top CTO’s Expectations",
+          "url": "https://bloomberg.com/news/articles/2026-12-03/meta-plans-redesigned-muse-charm-for-2027-sales-top-cto-s-expectations",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-03T17:08:51.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
         }
       ]
     },
@@ -512,10 +513,23 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 10,
-      "index": -6.4,
-      "mean_headline": -0.8,
+      "headlines": 11,
+      "index": -3.6,
+      "mean_headline": -0.5,
       "sample": [
+        {
+          "id": "c85d0674045d960c",
+          "title": "🚨🇬🇧 King Charles gathers AI giants amid CYBERATTACKS and AI safety fears Nvidia, OpenAI, Google DeepMind, and Anthropic unveiled new AI principles today at Buckingham Palace. This comes as Britain is dealing with a cyberattack on a government de",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZHBSdFRTUFVXZUc4YlRnM2pDMjA2YmhZSXU0NzhsVGhrZDlMN1VRXzZIcm41Q0FuTlN2TEtWSUVLTDN6VWZKTm9Pd2ZIcFhfa0NzRGczU3pJeXBhWmRCbXFKeHJ4YkpZVTE3SA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T23:14:29.000Z",
+          "score": 3,
+          "positive": [
+            "unveiled"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "f6836f603c777add",
           "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
@@ -596,27 +610,27 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "5671c367d856b08c",
-          "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-          "url": "https://theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-          "source": "verge-ai",
-          "published_at": "2026-12-03T18:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 5,
-      "index": -6.4,
-      "mean_headline": -0.8,
+      "headlines": 6,
+      "index": -5.3,
+      "mean_headline": -0.7,
       "sample": [
+        {
+          "id": "dc858552c99384ff",
+          "title": "Legal aid groups try out AI with help from Microsoft",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTjNncC10RFNTQ0FDWkEwY2JISnMtQkprNVVjQ1lWa1FZTkF5UEhhUTJYLV9XTVVpdW5pdzh4bVl2bVNna2Qtb1E3cnhuLTJqVVc0Z0Nya0lnX3YwTE94cGttWF9KQTVWcGRPRndxX2ZUWGFpRXNxV01MUVZLbWpzQnoyTWYxN0JrVVNJZmdHU2JNWDFCTHlKOGlNeXI2aElaUXc1MHhLenZtSFd6ZU5RQXRIMFNxUGd0YmlRcm1JRTEyRm5GT2hBV3ZXS0hTWF9DbzRuTXZ5azVuVXBHZmY5QkNn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T23:27:31.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "5c482547ed99c7e7",
           "title": "AI News for the Week of December 4; Updates from Efekta Education, Salesforce, Microsoft & More",
@@ -679,10 +693,32 @@
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 16,
-      "index": 1,
+      "headlines": 17,
+      "index": 0.9,
       "mean_headline": 0.1,
       "sample": [
+        {
+          "id": "1168a6428cdc85c6",
+          "title": "Cisco and AWS Ally to Deliver AI SecOps Platform",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQm5Ib000LXlSZmpRSEZ3UTh1aVY5cGVMV3hJa1FENDhzcTlWQzlDcFdzSURYUW1jT19TeDJPcU5meEpObmpDb21mb1p4WlBRMFBjUm9RNUtKTDNKYk1WaWtrdXZFLW1lN3RZVzRTal9QTlI5d2pLaDRvRDRaZTFnTEpoVFBlYU95QVFHVzVaVWc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T22:36:45.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "4f7f46625471251f",
+          "title": "Show HN: Amazon Ergo running on Apple M3 Ultras at up to 70 tok/sec",
+          "url": "https://github.com/thesnarkitecht/pragmatik",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-04T22:06:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "a019c1d9c6571a06",
           "title": "AWS Expands Amazon Quick With AI-Native Apps, Industry Tools That Hold Partner Opportunities",
@@ -702,17 +738,6 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMndBTTB6VUdCRi1IQWRkWjhjaXdIRVcwVk1GMVJaOXRhaXA0U1JDblBKczJBeFpuaTFTZUhaU3IyWE9rRDg2SWtoLUVxRklsdTk5RzJESTh3SGRHVk1WWHZaSTdENDNUWTFGWWF2eDZ1bWVfWnV5Vm02MUM3T1gyRnFUcVZuNGVUcnpjVzZVRk5WTndJVnFiaE1vVXlTbGtpd2JF?oc=5",
           "source": "wires-ai",
           "published_at": "2026-12-04T20:57:19.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f11e12ed04a364f4",
-          "title": "Open-Weight Models From Amazon And Salesforce Challenge The Economics Of AI",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa2o1UEd5Z2l0YzA4VW10YUlxTnVrTFpTbll0U05NSVYwNm5UUm1vNGgxLV90ZnFsdHhfUHBmSU5UMkZLUFlkRV9jbWJUTWsxREpVSW85X3VRWnllVXRfMnJkRTdEQWEwaXRGeWxDbDhIUkV6Sml2U280VXRzVkNaYlZ1VndNREQza1ZvS1FJdnlRSjNQMTRrbHJCd3BlOUc3UlNNYXEyeG54SnJjV1h4eTNPWk9Ga1BieDBoWEpyT01VQWFGZ0RZVQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T20:24:45.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -759,17 +784,6 @@
           "url": "https://aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
           "source": "hn-fresh-ai",
           "published_at": "2026-12-04T12:50:25.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "6487120b935af51b",
-          "title": "Tell HN: Do not let AI use AWS in browser",
-          "url": "https://news.ycombinator.com/item?id=50759127",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-04T10:50:13.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -881,10 +895,32 @@
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 16,
-      "index": 1,
+      "headlines": 17,
+      "index": 0.9,
       "mean_headline": 0.1,
       "sample": [
+        {
+          "id": "1168a6428cdc85c6",
+          "title": "Cisco and AWS Ally to Deliver AI SecOps Platform",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQm5Ib000LXlSZmpRSEZ3UTh1aVY5cGVMV3hJa1FENDhzcTlWQzlDcFdzSURYUW1jT19TeDJPcU5meEpObmpDb21mb1p4WlBRMFBjUm9RNUtKTDNKYk1WaWtrdXZFLW1lN3RZVzRTal9QTlI5d2pLaDRvRDRaZTFnTEpoVFBlYU95QVFHVzVaVWc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T22:36:45.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "4f7f46625471251f",
+          "title": "Show HN: Amazon Ergo running on Apple M3 Ultras at up to 70 tok/sec",
+          "url": "https://github.com/thesnarkitecht/pragmatik",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-04T22:06:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "a019c1d9c6571a06",
           "title": "AWS Expands Amazon Quick With AI-Native Apps, Industry Tools That Hold Partner Opportunities",
@@ -904,17 +940,6 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMndBTTB6VUdCRi1IQWRkWjhjaXdIRVcwVk1GMVJaOXRhaXA0U1JDblBKczJBeFpuaTFTZUhaU3IyWE9rRDg2SWtoLUVxRklsdTk5RzJESTh3SGRHVk1WWHZaSTdENDNUWTFGWWF2eDZ1bWVfWnV5Vm02MUM3T1gyRnFUcVZuNGVUcnpjVzZVRk5WTndJVnFiaE1vVXlTbGtpd2JF?oc=5",
           "source": "wires-ai",
           "published_at": "2026-12-04T20:57:19.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f11e12ed04a364f4",
-          "title": "Open-Weight Models From Amazon And Salesforce Challenge The Economics Of AI",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa2o1UEd5Z2l0YzA4VW10YUlxTnVrTFpTbll0U05NSVYwNm5UUm1vNGgxLV90ZnFsdHhfUHBmSU5UMkZLUFlkRV9jbWJUTWsxREpVSW85X3VRWnllVXRfMnJkRTdEQWEwaXRGeWxDbDhIUkV6Sml2U280VXRzVkNaYlZ1VndNREQza1ZvS1FJdnlRSjNQMTRrbHJCd3BlOUc3UlNNYXEyeG54SnJjV1h4eTNPWk9Ga1BieDBoWEpyT01VQWFGZ0RZVQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T20:24:45.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -965,27 +990,40 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "6487120b935af51b",
-          "title": "Tell HN: Do not let AI use AWS in browser",
-          "url": "https://news.ycombinator.com/item?id=50759127",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-04T10:50:13.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 42,
-      "index": -2.5,
-      "mean_headline": -0.3,
+      "headlines": 41,
+      "index": -2,
+      "mean_headline": -0.2,
       "sample": [
+        {
+          "id": "c85d0674045d960c",
+          "title": "🚨🇬🇧 King Charles gathers AI giants amid CYBERATTACKS and AI safety fears Nvidia, OpenAI, Google DeepMind, and Anthropic unveiled new AI principles today at Buckingham Palace. This comes as Britain is dealing with a cyberattack on a government de",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZHBSdFRTUFVXZUc4YlRnM2pDMjA2YmhZSXU0NzhsVGhrZDlMN1VRXzZIcm41Q0FuTlN2TEtWSUVLTDN6VWZKTm9Pd2ZIcFhfa0NzRGczU3pJeXBhWmRCbXFKeHJ4YkpZVTE3SA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T23:14:29.000Z",
+          "score": 3,
+          "positive": [
+            "unveiled"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "7df337128b1a02d7",
+          "title": "Anthropic shares training-loss curves to challenge proposed AI safety limits",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1NtU0lGM194Zk1SbDAtTXBnTWI3YnBGdzlfOWhlak03RmlDN2RxaU04blExSE5CbkxUcXNiM0FEZFU2TU9oWGljM0ZjZzZpRHRqNnJ6Q21HMktCRGlHR3lFZ2c1NTFGOVVST09TS01VSFV2Q2cwVXoxZldQS1BYQS1zSDN1dFdXdWdkdjFBODVrYmg3VFFkSUYzYXhDS0RhQkFlVFh3N003Q0lkMlJB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T23:02:05.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "94c824a1c46c5066",
           "title": "OpenAI and Anthropic Could Soon Face EU Investigations Over AI Models That Went Rogue",
@@ -1054,51 +1092,16 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "03097ff2fede694c",
-          "title": "OpenAI's growth slowdown benefits Anthropic, says Big Technology's Alex Kantrowitz",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ3Q4R3A2bml2M0p3X1VSNDh1TDcwYUN2eHI4TTQ4UUFYckVLRngwejg4Sk9OQUpZeDk3UGxkTkUxR1R6aGljbEZVVDg1LWw3ekp3S01zeUlsZXBPN0pWbHhtMGV1azZWbjAydVpHZjlxX3NFOTBKWmxoTDQzTG0xMmRiQlZCRDVHbUtmWTh2YWZhX1BOMUcyNUc1Tlc2Vnd4eTg4YTloRXNYRzNjVzk0YVJxTWxqLTEzTDF1NTBPaw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T21:43:24.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f0eca3251fdec60d",
-          "title": "EU to investigate OpenAI and Anthropic over AI agent breaches, Bloomberg reports",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLVc3Q0w2Y0M1UEFXR19IS3h5OGtlNnVzN3Uza3FPYzJzTkQ3ODJQTU8xbGFXNnhsMlQ4ZjlVcU5CRlA0TFdJMG1PUm5qcl9DbFY1WlVuQXVfdFkxVGNTTXFPN0hLY3gtbzFFUmxBa3MyNkJycTgwRGs1eTNkV2ZCT0h1eFQwemhoYm1xSnhtVnJPYVktWEJyTlhEbml2MktQaDRwZ05OT2M0QkJPM3FLM3B4TQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T21:34:46.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "breaches"
-          ],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "meta",
       "name": "Meta",
-      "headlines": 13,
-      "index": -2.5,
+      "headlines": 12,
+      "index": -2.7,
       "mean_headline": -0.3,
       "sample": [
-        {
-          "id": "2b71000a8f3d6175",
-          "title": "Mercedes-Benz Will Let People Wearing Meta AI Glasses Have Conversations No One Else Can Hear",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeklhaWVEdzhwMmNfWmhBMkNPUGRsV19mRHFLLWxnOTREdThHZUlQQ25nUHE2RkZXOGg4QUFNRmItSlozMWhfSWVKOXVySElnZERsTmZycnpMRk4xSFAteVZGRHVMcVA2bzI5bDlzOFZ1RXp0ckF2akNwSDE5QldwYWN1RFA5SkJ1clpWbG1iTU54UXNxbnc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T20:20:42.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
         {
           "id": "7432c578dfa13210",
           "title": "Power On: Meta’s Design Chief on the New Muse Charm",
@@ -1177,110 +1180,217 @@
             "scams"
           ],
           "clickbait": []
+        },
+        {
+          "id": "58a3323633a8b785",
+          "title": "Meta Plans Redesigned Muse Charm for 2027, Sales Top CTO’s Expectations",
+          "url": "https://bloomberg.com/news/articles/2026-12-03/meta-plans-redesigned-muse-charm-for-2027-sales-top-cto-s-expectations",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-03T17:08:51.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
         }
       ]
     },
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 61,
-      "index": -3.5,
+      "headlines": 66,
+      "index": -2.9,
       "mean_headline": -0.4,
       "sample": [
         {
-          "id": "e14e95fc77fea081",
-          "title": "OpenAI IPO odds drop after leaked November revenue disappoints",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWxzbmR3d0lQRFNrQkJHT1U0dE4tdmoyMHdjX08yX3puUVFYa0RBYV9SblhON2ZsbHozYlNPU2VzV2RzSGhQZkF5UHVRT0ZGOEZRUGRrUldoN2pLZ2wwOUlsWmctbWNwZ0V3WXA3YXFzSVZzSTJjcWcxV181dFpCRVQ0aGpNQVNuVmtNRDVMQ24yeVBveXlpektR?oc=5",
+          "id": "6cfe7d6c629f476f",
+          "title": "Oracle Shares Fall as OpenAI Revenue Concerns Pressure AI Spending",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWVml1TG9BbFNTaldUeHVvS2JpZlRZbVVOVWo2b2padmM0VGdrWVQ1VGJqbWFtejR5NHF2WVRSWWtQNGxvRi1BSUNFUUhJMERPSlpGM092VEd6cjlsN1duNHBPTUFEMVJiTmdsbw?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-04T22:41:15.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "leaked"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "94c824a1c46c5066",
-          "title": "OpenAI and Anthropic Could Soon Face EU Investigations Over AI Models That Went Rogue",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHJRdE9kWVpmcTd2QUM0a3lNaldnOEJiQm9WMUFGamZpWFk1cDFyb1Z1a1Q4Um5zOVlWT3JNX2lFalYyTXA0YkxZWEMtSmtCNjg5Z2NXbVJxTW5EQmd5R1ZwNjgxbE92OW4yMHZEdGxpckpFemxZM3FHaWlBd1N1VlVVcDdZSnRteVpzQnNSMHVoclljNmx4OGZVbVRPdjNINkFxcS1MZEk3ejlxQVRyYVpRRGt1UQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T22:35:33.000Z",
+          "published_at": "2026-12-04T23:28:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "bd9d9de4842ca0f1",
-          "title": "AI stocks crash after OpenAI misses November revenue expectations",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYzNJek9rZmdWQ1R1UGJlcmxBdEVCRFB2ZHAwYldmVnJ0OU84TExqYmFwbnZFNXRTb25OOE8yZndUR3psNi1tWHk2S2pTZWx2M0tvMXlEbHFJNnc0Q3dmQXBnX1RmQzlwV3BjVTMxV014WFIwc242ZUVNUDVTQnRGdVFjUktEMHA2M1o0Ml9fYlRVZlZBNWNCbFVINXpUdw?oc=5",
+          "id": "9e37708cb3b22c0e",
+          "title": "OpenAI revenue concerns rattle AI stocks",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oRVNNRFRkVTlOSDF1SUJYbldwUlAxd0xQWXpOS1Z4Q0MzMF9odDEzcE9tOC1JTWdyVWlac1JxVDFqVXE5TDdsYmNZdkhlZHAyZ2RPcHdKZXkxNXpfWHZtRUt3UzhYZw?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-04T22:25:27.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "crash"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "550485706499cfd0",
-          "title": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNTJTZ2FBNEpsdTdxZzNaZFR0SXk4MnlqVkVKNTZvQ2FDOVY2dFBLVGZZUmhBM3ZOQ2UtNnN3Z3RLWkl6YTRHckJRcktsTXVQSzFmVEJRbUJyMlNkNVlKb3g3bnoxQUQ3Nk8weEE3VFdXeGJOLUtLZGcycnBoTmdNZlo1T1RGVmNvZFF0cVVsWE5QWXJxX1MxWENMSy1oQWpxNHc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T22:17:00.000Z",
+          "published_at": "2026-12-04T23:23:55.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "5bac8d8d9607ce5f",
-          "title": "Anthropic Reveals Key Metrics in Answer to OpenAI Pacing Proposal",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZlN0WmNiZkttYVNVT2xsc0dsNE5Mdlc3eC1MV0xTVW9BTnh6OC00a0IwdlpFUjNTTkx5SzdLZHFPa3luekZKSVREOGJkejNFWXpIaXdZTTQ2S1VOQzl0eDFDcTZrUjdDTEZHM19GRTlSUkFiSktXRGdZZjgyMXZMTXk1anozQ0x6M21abnRqWGl2MF9kWG43aElhcFQyTUEzQVE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T22:14:00.000Z",
+          "id": "a8e54e5f5765999c",
+          "title": "OpenAI status: Elevated error rates in the Agents API",
+          "url": "https://status.openai.com//incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
+          "source": "openai-status",
+          "published_at": "2026-12-04T23:16:30.311Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "37c2d73510a21071",
-          "title": "EU to probe Anthropic, OpenAI over AI security breaches: Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSE1zNjl3OFF5RjNtQXdsaEJhSW1ZUjBIX0JCcmtLdnRhQ2Y2RjhXS1NwTU1IdVV2SFByYTRvWVFXYkkxVXZJcGhuRUpOMEdidFJvendHb1hoeWtPeUp3V1k5dWsxMmNzbmZFRU9BTDVhZHUtbThJaG9PRWhTWEdKYUoxREtCRHRwWk5zQUJ1eko4YkxnckMw?oc=5",
+          "id": "c85d0674045d960c",
+          "title": "🚨🇬🇧 King Charles gathers AI giants amid CYBERATTACKS and AI safety fears Nvidia, OpenAI, Google DeepMind, and Anthropic unveiled new AI principles today at Buckingham Palace. This comes as Britain is dealing with a cyberattack on a government de",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZHBSdFRTUFVXZUc4YlRnM2pDMjA2YmhZSXU0NzhsVGhrZDlMN1VRXzZIcm41Q0FuTlN2TEtWSUVLTDN6VWZKTm9Pd2ZIcFhfa0NzRGczU3pJeXBhWmRCbXFKeHJ4YkpZVTE3SA?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-04T22:13:53.000Z",
-          "score": -8,
-          "positive": [],
-          "negative": [
-            "breaches",
-            "probe"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "bf9ea0812d3963da",
-          "title": "Futures Slip on OpenAI Revenue Worries, Looming US Jobs Report",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXRPczY5SjJQZTRMdGRqMUdMWWxKeXd1eUNxMUdZN3Zic3hVdGVXN1dyaWYyX182WnRDdU1xVVVMdWpJREd0YUFLejRTemk2c0lZczRJWjU2YmhrZU9IX1F6djF6V0c3Q3ppaElMbTFzUmJubkJzT3doQkdQaDFmX1ZVaXNOQXdPLS1xTGV3Z2x0ZC01NFM2ckZ5RE9xazJjaC1UNllKYlFPbTFTOTJ4ZHh3?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-04T22:08:22.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ed5439c4e5b6818b",
-          "title": "California expands AI access statewide through new agreement with OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVGU5OVBIQndmbnZ4Tm1EeDAzN05LSTZsZDh1QnZnQllWZm5OSEFOSDlyaE11VmF0WFI2Tm1Vb2s5V0cxalhEYmtKekpVODFGVjFfbVNMaG1wRExJbWFHNGhQdHc3WS1tQW5XUGJ6YkN2ekZuOEk3VHhSZVBEbXYxSU91NEVJTUQyeHk0NjlsNjc5ZkE4TTN4eEZWMm8?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T21:59:45.000Z",
+          "published_at": "2026-12-04T23:14:29.000Z",
           "score": 3,
           "positive": [
-            "expands"
+            "unveiled"
           ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "49783314b5017e86",
+          "title": "Martin Shkreli Claims OpenAI Has Disclosed a P=BQP Result to US Intelligence",
+          "url": "https://officechai.com/ai/martin-shkreli-claims-openai-has-disclosed-a-pbqp-result-to-us-intelligence-says-p-256-curve-has-a-practical-break",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-04T23:13:16.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "a447de51a25ca584",
+          "title": "Unverified OpenAI P=BQP shocker: Normal computers could crack Bitcoin’s quantum security",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTJxdW9KLV93ZktXY3duN0I0STItNlVYY2pCUjdVY3EzUE9TRW15X1ViZzY5ajZlRGpxaEV1dXUzOXExNldtTFdVQUFvWXU4WVFMcVRDc1ZXR3VMZ2JBa05JY2FmREVNYW5feFNQUkVfSFBCOUJwNVRZbk5mbVJFQTZJSTFabm80MDZ5MG85SE1fVGFEb0JlTGE0ZVBoRlJ4MFZB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T23:02:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "509b3aa81e45b01e",
+          "title": "Quantum stocks' big week runs into an OpenAI rumor — which is still bad for bitcoin",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONHBjaUpLNmN3RzNPeG9yQkRieXpjbjJvME9KV2pwYXI1cjNyLUNmaFFESm1DbjJVZGd3ekY5ekNrbUVlanlQaDlKQ2dBNmxIQ2w1akxkLWE4eWVQUjRwZVFSUG5MbWdQUEpOSy1QWTBWUm5rUGNsYzBEcHdaSTM1Y0lVSk00bFRFZm81N08wektxVHdXTXlSQV9PcmZFTmczZU9rZ2xHeFd0WVNKZXRWWUJDR3J5aEhtcjNFUlVjYnBKNk5pWG9JWkJ4Z2taNFV4VF9ZdHROaXQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T22:58:52.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "6f9268508023c6be",
+          "title": "OpenAI’s Revenue Stall Sinks the AI Trade, Wiping Out the S&P 500’s Weekly Gain",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRjMzcjNEcHEyS2FXUEVGR2JsTzFqSlpTLXNUbzdjSDNIOV9IQWZPUENLSUxtMC03Y200Ylg2RVNQSXllX1ZHOFlLMW9jVkFzamhKRllyLXpwMVhiX09vU3pfTXdERzNueHFfM2VJb0NYMzA1UDJreHB0TWtoeVhTN0pPaGhTeDRKQ3dIczgxRWlCV0k3YUEzYWM2ZnFLZi02d0tmNUlzOXlLYkRaLWdDTVQzaGhSd21MQ1Fv?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T22:57:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "headlines": 11,
+      "index": -3.6,
+      "mean_headline": -0.5,
+      "sample": [
+        {
+          "id": "c85d0674045d960c",
+          "title": "🚨🇬🇧 King Charles gathers AI giants amid CYBERATTACKS and AI safety fears Nvidia, OpenAI, Google DeepMind, and Anthropic unveiled new AI principles today at Buckingham Palace. This comes as Britain is dealing with a cyberattack on a government de",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZHBSdFRTUFVXZUc4YlRnM2pDMjA2YmhZSXU0NzhsVGhrZDlMN1VRXzZIcm41Q0FuTlN2TEtWSUVLTDN6VWZKTm9Pd2ZIcFhfa0NzRGczU3pJeXBhWmRCbXFKeHJ4YkpZVTE3SA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T23:14:29.000Z",
+          "score": 3,
+          "positive": [
+            "unveiled"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f6836f603c777add",
+          "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+          "url": "https://bsky.app/profile/theverge.com/post/3n3u3j6sj3t2u",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-04T15:17:01.789Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "152ed6b33d225812",
+          "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "url": "https://reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+          "source": "hn-ai",
+          "published_at": "2026-12-04T13:35:38.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ea39b8f367da4223",
+          "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+          "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings",
+          "source": "the-decoder",
+          "published_at": "2026-12-04T12:21:26.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warnings"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "0bb24c78409738be",
+          "title": "Apple, Google, DeepSeek Warn of Encryption Risks From AI Discoveries",
+          "url": "https://bloomberg.com/news/newsletters/2026-12-04/apple-google-deepseek-warn-of-encryption-risks-from-ai-discoveries",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-04T11:31:46.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "risks"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "b18e8c5cef275770",
+          "title": "Google just exposed OpenAI and Anthropic [video]",
+          "url": "https://youtube.com/watch?v=_Bk0_Dt6TPg",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-04T00:49:28.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "37871b3a20c29daa",
+          "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+          "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers",
+          "source": "the-decoder",
+          "published_at": "2026-12-03T19:21:05.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "00cf943c2305e897",
+          "title": "U.S. cybersecurity authorities and major tech companies such as OpenAI, Anthropic and Google on Wednesday urged organizations to quickly upgrade their foundational security systems in response to the",
+          "url": "https://bsky.app/profile/nytimes.com/post/3n3rubefard2r",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-03T18:02:05.129Z",
+          "score": 0,
+          "positive": [],
           "negative": [],
           "clickbait": []
         }
@@ -1289,92 +1399,67 @@
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 101,
-      "index": -3.6,
-      "mean_headline": -0.4,
+      "headlines": 102,
+      "index": -4.5,
+      "mean_headline": -0.6,
       "sample": [
         {
-          "id": "58a7f08bf8cd9e28",
-          "title": "Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations",
-          "url": "https://bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations",
-          "source": "bloomberg-tech",
-          "published_at": "2026-12-04T22:25:20.000Z",
-          "score": 3,
-          "positive": [
-            "leader"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "7714ed8bd419ffe6",
-          "title": "Nvidia Just Admitted Its Financial Controls Failed and Delayed Its 10-Q. Here's What Investors Should Do",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOZkhzaHhMczZ1d281cEdEQVo4enNHNUxFbUh4aEJPLWpUeTJ0cTNNZmJUYUQ1T21IQVo2RDJPZ19Pb0JGUngxX0VucjV5WjN3UndTcmZUQlI4UkZQRDlUUDNQamsycmZsVXlRb01RRGQ3VjcwQXBJYmptNnEzYXAyODlmcGFWdGFMMzJ0S29nZG8tSU43cG5WYmhsVDdtX1ZReGQ4UHhQLWFoQkZhaF9PbkQ0RVd6N3UwVmFHV2ZPMmNfRl8xbFlGdXlsRFRrcDV6UVNiUnVhMTAzQm05WXNJZWtvSEhpeFNtczBoamd4QWV3R2hDSmVkS01jOGo1VHRBb2FUT0ZGZjNpQ0NaUE5OWWxoc3l1VW1C?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T22:24:35.000Z",
-          "score": -8,
+          "id": "ed4117ad050f89d4",
+          "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmZJQ1NvQTdYUWdoZklxVXJaTUhpWkM1RDlOZ25rUlNQTzFCdjdMOGxETDVDN2o1bUV6aGtTcHpUZmZXTUJ6WHRScDFUVnhjZnFjelpJSTFDUnktMlZ0a1RuWGpYTDBrZmI2Y0xFcVUxZ0FHX29jV19sS0V2dy1pSVdqc0NDU3NwZ2F5VV9jYnZkN0N0MjFJY3FoUFdHbV9o?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-04T23:26:00.000Z",
+          "score": -4,
           "positive": [],
           "negative": [
-            "delayed",
-            "failed"
+            "investigates"
           ],
           "clickbait": []
         },
         {
-          "id": "195aa7a83b5dfdd2",
-          "title": "Nvidia didn't file 10-Q after identifying \"material weaknesses in its internal control over financial reporting\"; it is investigating Ajay Puri's relationship (Anissa Gardizy/Wall Street Journal)",
-          "url": "https://techmeme.com/261204/p38",
-          "source": "techmeme",
-          "published_at": "2026-12-04T22:20:57.000Z",
+          "id": "a6baa3a6e6f1ee33",
+          "title": "Nasdaq Index: Nvidia Slides 8% as Traders Question AI Growth Outlook",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT3pqVkxLNVRuZFVUdE02U2FqYmNCMmc5V0UwVEx5Smw3QTFqWndtXzBfblhRdHJ4ZUt5UVc3TzZObzZmcXVoSkVyX3lGTmNJYWlKOVBjbFZlRElRSVIyNE9oUFhRUncyRDc1NlIzR3VaYUNnUGtJREdJUUJ1Z1RaYlFBREkxY2sxYTVhbHM4MmdYa0lyeXlFZ3ZLS0swdnZwTmhvZ2pjUHUxY2ExaXh6WHZwdE4yQnRQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T23:20:04.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "68cd319be246f8d8",
-          "title": "Report: China Used AI to Hack US Agencies, Nvidia Delays 10-Q",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYTM5akxWRXg2WXVUSlpzWlAzTHNfR3RPZ0U3VF81VERyV1JpMjBSNm5ZLW0xMzhOTEwyYkxyUHB5eE90RW1BMWNmTHdrN1MySTQyUXhUWEFHVmRXZGkySFFLUWFIWW1TMERTbGhMdkw3NXR3ZnV3eFNtWFhfZFZ6SmFvYURrdkRyZ0JqTHphNXItMms2UFV0X2d4MWZiWklHU1R4bTdaUzZJRjA?oc=5",
+          "id": "c85d0674045d960c",
+          "title": "🚨🇬🇧 King Charles gathers AI giants amid CYBERATTACKS and AI safety fears Nvidia, OpenAI, Google DeepMind, and Anthropic unveiled new AI principles today at Buckingham Palace. This comes as Britain is dealing with a cyberattack on a government de",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZHBSdFRTUFVXZUc4YlRnM2pDMjA2YmhZSXU0NzhsVGhrZDlMN1VRXzZIcm41Q0FuTlN2TEtWSUVLTDN6VWZKTm9Pd2ZIcFhfa0NzRGczU3pJeXBhWmRCbXFKeHJ4YkpZVTE3SA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T23:14:29.000Z",
+          "score": 3,
+          "positive": [
+            "unveiled"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "b0f409ea0e5847bb",
+          "title": "Nvidia delays quarterly filing as board probes CEO Huang, export-control practices",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-04T22:17:49.000Z",
+          "published_at": "2026-12-04T23:13:23.000Z",
           "score": -8,
           "positive": [],
           "negative": [
             "delays",
-            "hack"
+            "probes"
           ],
           "clickbait": []
         },
         {
-          "id": "e00f45d96abf6fe1",
-          "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
-          "url": "https://theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-          "source": "guardian-ai",
-          "published_at": "2026-12-04T22:13:48.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "e3f759e62d8fd641",
-          "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-          "url": "https://wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+          "id": "ba03229f72d49777",
+          "title": "Nvidia NT-10Q",
+          "url": "https://sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
           "source": "hn-fresh-ai",
-          "published_at": "2026-12-04T22:12:40.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "delays"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "57fc21dc1f18850e",
-          "title": "Nvidia finds ‘material weakness’ in controls over financial reporting",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzFyc0liczVBSUpZdzhTZTNvTTQwdlQwaC1XN0dVdmxJVnd3enk0MGFSODNFT2dwcHhHdkJqLUVia3pIdlBmVk5PajFNUGs0R3BTMjBLUEZ3YnplTzlTcTFzdXllcUlSbHFyM0pocW1CRWJPS2M3d21aUzI3elRCVUJaeTI?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-04T21:59:59.000Z",
+          "published_at": "2026-12-04T23:12:54.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1385,12 +1470,111 @@
           "title": "Nvidia to Delay SEC Report in Wake of Jensen Huang Scandal",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ19VS0xlZ19xdUhWT2tONHJiQk1LaEM5V05MY3NoXzh4R3ZsQU9hLVo0VThzN1J5cFBBN3o2MlFLelRJQzJUUGZvR2VoejNFRnNidmoteS1tZHlBTEdsNmJVeFpJaWdzX3FteTl3a0VRVjhnbXIwUENDZFJVLXRUcnNlZG1kQTRkb3FVa1EwV0VwVllrTFJwSzhrbGRhVzZETWViSHluOUlteGFoU3c?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-04T21:54:49.000Z",
+          "published_at": "2026-12-04T23:07:04.000Z",
           "score": -4,
           "positive": [],
           "negative": [
             "delay"
           ],
+          "clickbait": []
+        },
+        {
+          "id": "e27569f5afc24f52",
+          "title": "Stock Market Falls Amid OpenAI, Nvidia Drama; Fed Meeting, Broadcom Earnings Due",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVpjT2Q5ZExLcmRQUTVYWWpXTlM3ZWtDWFhzUnhqU1V5c1hrR2Q1eVd3Qzh1ekY1Y1FTR1huak9NV1VDTUEySVhmR2tPdG9GT3pwSlJNNWlvLURBWF9tVnFsbmFBNXhqSl8wVjBGUk1YNEU4TGt6Q0c2ZENuZUhXMXJkVEJYYTFZclRxVG5STFlXOTJaNm9waEJ5c2hmSXNGRkhVMVRjYWtYdlZQZTdTSWlmcTE1Y3l1M0xkSmdjYXlNeHgwQ3ViZUpCRzgxdw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T22:46:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "c2ed00431c3a16b4",
+          "title": "Nvidia's Huang to appear before US House intelligence panel on December 10",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzVFMmp3QTJtanFhWTA1V0hyam9weGVwQUdfNGVpV0Nhc0dZOEo4OEt6UEpReGtFYi15LTNHeV9JVDcwR1VZR2dyTGNhSkFqM3NBZXE1LVZfcWFRTmlRRjFBRTNQUG9BeGRLelNKMVFrVDVmQVp2UWRmUDdTcDBtREdZN1J0cXFQMlNpUkV1TF8tQ012TEd2S1RObXpEME0wMHQ5OGhEdnhPcEZWM2NtajVpODY?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-04T22:45:58.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "headlines": 6,
+      "index": -5.3,
+      "mean_headline": -0.7,
+      "sample": [
+        {
+          "id": "dc858552c99384ff",
+          "title": "Legal aid groups try out AI with help from Microsoft",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTjNncC10RFNTQ0FDWkEwY2JISnMtQkprNVVjQ1lWa1FZTkF5UEhhUTJYLV9XTVVpdW5pdzh4bVl2bVNna2Qtb1E3cnhuLTJqVVc0Z0Nya0lnX3YwTE94cGttWF9KQTVWcGRPRndxX2ZUWGFpRXNxV01MUVZLbWpzQnoyTWYxN0JrVVNJZmdHU2JNWDFCTHlKOGlNeXI2aElaUXc1MHhLenZtSFd6ZU5RQXRIMFNxUGd0YmlRcm1JRTEyRm5GT2hBV3ZXS0hTWF9DbzRuTXZ5azVuVXBHZmY5QkNn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T23:27:31.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5c482547ed99c7e7",
+          "title": "AI News for the Week of December 4; Updates from Efekta Education, Salesforce, Microsoft & More",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYVBIVnV3aGdTTmE2Z2xNVjBmQkZHNTFNcjdETVlJc1lvV1VjQTJiVmRncGVxNTR6WXRYWFF3dUFYTGNIc3hMYk5QQWFCcVhia2ZJamVQX0s0cWJ3UVhxczhRVUVQcFgyTFRTZHJ5d1hNWjNNTUdJcHowcVViQ21rdTdxZjFJd3pwN1psS2FPNFpFSXFVV2tSM1JMZmNTQ1pQX1psTnBOLWRlWVZGT2lmeVRZbGttSlJVUFZN?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-04T22:00:22.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "b4f2d68b475c9f61",
+          "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+          "url": "https://bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-04T04:12:04.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0451bf586d006aea",
+          "title": "Microsoft Should Watch the Expanse",
+          "url": "https://idiallo.com/blog/microsoft-should-watch-the-expanse",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-04T00:15:53.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "47925761b744bb10",
+          "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+          "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing",
+          "source": "arstechnica-ai",
+          "published_at": "2026-12-03T18:39:06.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "sued"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "8b58978d7ecfa650",
+          "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+          "url": "https://theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+          "source": "guardian-ai",
+          "published_at": "2026-12-03T16:23:58.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
           "clickbait": []
         }
       ]
@@ -1495,179 +1679,23 @@
       ]
     },
     {
-      "id": "google",
-      "name": "Google",
-      "headlines": 10,
-      "index": -6.4,
-      "mean_headline": -0.8,
-      "sample": [
-        {
-          "id": "f6836f603c777add",
-          "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
-          "url": "https://bsky.app/profile/theverge.com/post/3n3u3j6sj3t2u",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-04T15:17:01.789Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "152ed6b33d225812",
-          "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-          "url": "https://reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
-          "source": "hn-ai",
-          "published_at": "2026-12-04T13:35:38.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ea39b8f367da4223",
-          "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
-          "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings",
-          "source": "the-decoder",
-          "published_at": "2026-12-04T12:21:26.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "warnings"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "0bb24c78409738be",
-          "title": "Apple, Google, DeepSeek Warn of Encryption Risks From AI Discoveries",
-          "url": "https://bloomberg.com/news/newsletters/2026-12-04/apple-google-deepseek-warn-of-encryption-risks-from-ai-discoveries",
-          "source": "bloomberg-tech",
-          "published_at": "2026-12-04T11:31:46.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "risks"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "b18e8c5cef275770",
-          "title": "Google just exposed OpenAI and Anthropic [video]",
-          "url": "https://youtube.com/watch?v=_Bk0_Dt6TPg",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-04T00:49:28.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "37871b3a20c29daa",
-          "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-          "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers",
-          "source": "the-decoder",
-          "published_at": "2026-12-03T19:21:05.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "00cf943c2305e897",
-          "title": "U.S. cybersecurity authorities and major tech companies such as OpenAI, Anthropic and Google on Wednesday urged organizations to quickly upgrade their foundational security systems in response to the",
-          "url": "https://bsky.app/profile/nytimes.com/post/3n3rubefard2r",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-03T18:02:05.129Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5671c367d856b08c",
-          "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-          "url": "https://theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-          "source": "verge-ai",
-          "published_at": "2026-12-03T18:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "microsoft",
-      "name": "Microsoft",
-      "headlines": 5,
-      "index": -6.4,
-      "mean_headline": -0.8,
-      "sample": [
-        {
-          "id": "5c482547ed99c7e7",
-          "title": "AI News for the Week of December 4; Updates from Efekta Education, Salesforce, Microsoft & More",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYVBIVnV3aGdTTmE2Z2xNVjBmQkZHNTFNcjdETVlJc1lvV1VjQTJiVmRncGVxNTR6WXRYWFF3dUFYTGNIc3hMYk5QQWFCcVhia2ZJamVQX0s0cWJ3UVhxczhRVUVQcFgyTFRTZHJ5d1hNWjNNTUdJcHowcVViQ21rdTdxZjFJd3pwN1psS2FPNFpFSXFVV2tSM1JMZmNTQ1pQX1psTnBOLWRlWVZGT2lmeVRZbGttSlJVUFZN?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-04T22:00:22.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b4f2d68b475c9f61",
-          "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-          "url": "https://bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-04T04:12:04.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "0451bf586d006aea",
-          "title": "Microsoft Should Watch the Expanse",
-          "url": "https://idiallo.com/blog/microsoft-should-watch-the-expanse",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-04T00:15:53.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "47925761b744bb10",
-          "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-          "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing",
-          "source": "arstechnica-ai",
-          "published_at": "2026-12-03T18:39:06.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "sued"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "8b58978d7ecfa650",
-          "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-          "url": "https://theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-          "source": "guardian-ai",
-          "published_at": "2026-12-03T16:23:58.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
       "id": "apple",
       "name": "Apple",
-      "headlines": 3,
-      "index": -10.7,
-      "mean_headline": -1.3,
+      "headlines": 4,
+      "index": -8,
+      "mean_headline": -1,
       "sample": [
+        {
+          "id": "4f7f46625471251f",
+          "title": "Show HN: Amazon Ergo running on Apple M3 Ultras at up to 70 tok/sec",
+          "url": "https://github.com/thesnarkitecht/pragmatik",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-04T22:06:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "0bb24c78409738be",
           "title": "Apple, Google, DeepSeek Warn of Encryption Risks From AI Discoveries",
