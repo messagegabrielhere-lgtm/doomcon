@@ -36,7 +36,7 @@ import { mascot } from './_mascot.mjs';
 import { esc, num, utc, utcClock, jsonScript, serpTitle, serpDescription } from './_html.mjs';
 import { degradedBanner, deltaChip } from './_parts.mjs';
 import { motionBlock } from './_motion.mjs';
-import { organization } from './_seo.mjs';
+import { organization, organizationRef } from './_seo.mjs';
 import { css, FONT_HREF } from '../styles.mjs';
 import { securityHeadMeta } from '../security.mjs';
 import { pixelText, icon, roomArt } from './_pixel.mjs';
@@ -1160,11 +1160,16 @@ function freshnessMeta(o, ctx) {
 
 export function page(o) {
   const { ctx } = o;
-  const canonical = ctx.url(o.path);
+  // canonicalPath: a duplicate that defers to another URL (tag synonyms).
+  const canonical = ctx.url(o.canonicalPath || o.path);
   // Organization on every indexable page so Google can join the publisher to
   // the X account and the GitHub repo (FINDABILITY.md §1.6 E-E-A-T). Callers
   // that already pass a richer Organization keep theirs; this is the baseline.
-  const jsonld = [organization(ctx), ...(o.jsonld || [])]
+  // The full one (863-entry knowsAbout, ~36 KB) only on home and about; every
+  // other page names the same @id with sameAs. Never two on one page.
+  const own = (o.jsonld || []).some((b) => b && b['@type'] === 'Organization');
+  const publisher = o.path === '/' || o.path === '/about.html' ? organization(ctx) : organizationRef(ctx);
+  const jsonld = [...(own ? [] : [publisher]), ...(o.jsonld || [])]
     .map((block) => jsonScript(block)).join('\n');
 
   // Absent -> the empty string, and every interpolation site below is written

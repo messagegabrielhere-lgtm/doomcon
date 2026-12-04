@@ -1371,6 +1371,7 @@ ${bands.map((l) => `      <tr><td><b>${esc(l.level)}</b></td><td>${esc(l.name)}<
     <a href="${esc(ctx.href('/compare.html'))}">Which AI doom indexes can you compare?</a> ·
     <a href="${esc(ctx.href('/vs.html'))}">Which AI indexes does ${esc(brand.NAME)} contrast?</a> ·
     <a href="${esc(ctx.href('/vs/pizzint.html'))}">${esc(brand.NAME)} vs PizzINT: which should you use?</a> ·
+    <a href="${esc(ctx.href('/vs/takeofftracker.html'))}">${esc(brand.NAME)} vs Takeoff Tracker: which should you use?</a> ·
     <a href="${esc(ctx.href('/alternatives.html'))}">What are AI doom index alternatives?</a> ·
     <a href="${esc(ctx.href('/history.html'))}">What is the history of AI risk?</a> · <a href="${esc(ctx.href('/desk.html'))}">What unserious counts does ${esc(brand.NAME)} keep on Tally’s desk?</a></p>
 </section>`;

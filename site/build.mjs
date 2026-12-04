@@ -893,9 +893,14 @@ function peopleAliases(ctx) {
 }
 
 async function writeDirectoryAliases(outDir, names, write, written) {
+  // A route that wrote its own /name/index.html this run keeps it: the alias
+  // copy had been overwriting /tags/, /people/ and the /flock/ state hub with
+  // a duplicate of name.html (same title, canonical pointing back).
+  const fresh = new Set(written.map((f) => path.resolve(f)));
   for (const name of names) {
     const src = path.join(outDir, `${name}.html`);
     if (!existsSync(src)) continue;
+    if (fresh.has(path.resolve(outDir, name, 'index.html'))) continue;
     written.push(await write(outDir, `${name}/index.html`, rootRelative(await readFile(src, 'utf8'))));
   }
 }

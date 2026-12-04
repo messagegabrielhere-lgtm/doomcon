@@ -913,6 +913,15 @@ export function organization(ctx) {
   };
 }
 
+/**
+ * The same publisher by @id, without knowsAbout: ~36 KB lighter. Google wants
+ * the full Organization on the home or about page, not repeated on every URL.
+ */
+export function organizationRef(ctx) {
+  const { knowsAbout, ...ref } = organization(ctx);
+  return ref;
+}
+
 /** Visible + schema label for the site root (matches the live home title). */
 export function homeCrumbName() {
   // FINDABILITY #475 — dual middot head terms (homeCrumbName lagged the dual

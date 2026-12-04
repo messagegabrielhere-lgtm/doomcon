@@ -64,7 +64,8 @@ export const TOPIC_DEFS = Object.freeze([
   },
   {
     id: 'regulation',
-    name: 'AI regulation',
+    // Broader than /tags/ai-regulation (the head term): agencies, Congress, FTC.
+    name: 'AI policy',
     description: 'Statutes, agencies, and executive actions that name AI rules.',
     match: /\b(regulat\w*|eu ai act|executive order|congress|legislation|ftc|ofcom|nist ai)\b/i,
   },
@@ -88,7 +89,8 @@ export const TOPIC_DEFS = Object.freeze([
   },
   {
     id: 'security',
-    name: 'AI security',
+    // Breaches and ransomware; /tags/ai-security is the literal "AI security".
+    name: 'Cybersecurity',
     description: 'Breaches, prompt injection, and cyber incidents the newsroom scored — not a threat forecast.',
     match: /\b(cyber|breach|prompt injection|data leak|vulnerability|ransomware)\b/i,
   },
@@ -136,7 +138,8 @@ export const TOPIC_DEFS = Object.freeze([
   },
   {
     id: 'chips',
-    name: 'AI chips',
+    // Foundries and chipmakers; /tags/ai-chips is the "AI chips" head term.
+    name: 'Semiconductors',
     description: 'Semiconductors, foundries, and AI accelerators named in scored headlines.',
     match: /\b(chip(?:s|makers?)?|semiconductor|tsmc|foundry|ai accelerator|h100|b200|gpu shortage)\b/i,
   },
@@ -1126,12 +1129,6 @@ export const TOPIC_DEFS = Object.freeze([
     match: /\bAI security\b/i,
   },
   {
-    id: 'ai-factories',
-    name: 'AI factories',
-    description: 'AI-factory datacentre and optics buildout stories scored in the newsroom or archive — coverage counts, not a capacity forecast.',
-    match: /\bAI factor(?:y|ies)\b/i,
-  },
-  {
     id: 'amazon-bedrock',
     name: 'Amazon Bedrock',
     description: 'Amazon Bedrock / AWS Bedrock product stories scored in the newsroom or archive — coverage counts, not a vendor ranking.',
@@ -1944,7 +1941,26 @@ export function indexableTags(ctx) {
 
 /** Tags that clear the gate for one story — used on item pages. */
 export function tagsForItem(ctx, item) {
-  return TOPIC_DEFS.filter((t) => itemMatchesTag(item, t) && tagIndexable(ctx, t.id));
+  return TOPIC_DEFS.filter((t) => itemMatchesTag(item, t) && tagIndexable(ctx, t.id) && !canonicalTwin(ctx, t.id));
+}
+
+// Two defs with one display name (reasoning / reasoning-models) render two
+// pages with one title. The later def is the synonym: while the first clears
+// the gate, the synonym's page points canonical at it and leaves the sitemap
+// and the item-page chips, so search sees one page per name.
+const SYNONYM_OF = new Map();
+{
+  const first = new Map();
+  for (const t of TOPIC_DEFS) {
+    const k = t.name.toLowerCase();
+    if (!first.has(k)) first.set(k, t.id);
+    else if (first.get(k) !== t.id) SYNONYM_OF.set(t.id, first.get(k));
+  }
+}
+
+function canonicalTwin(ctx, id) {
+  const twin = SYNONYM_OF.get(id);
+  return twin && tagIndexable(ctx, twin) ? twin : null;
 }
 
 function storyRows(ctx, items) {
@@ -2073,9 +2089,11 @@ export function renderTag(ctx, id) {
   ${others.length ? `<h2 id="other-tags">${esc(othersQ)}</h2>
   <nav class="tg__nav" aria-label="Other tags">${others.map((t) => `<a href="${esc(ctx.href(tagPath(t.id)))}">What has ${esc(brand.NAME)} scored about ${esc(t.name)}?</a>`).join('')}</nav>` : ''}
 </article>`;
+  const twin = canonicalTwin(ctx, topic.id);
   return page({
     ctx,
     path,
+    ...(twin ? { canonicalPath: tagPath(twin) } : {}),
     title,
     description,
     noindex: total < TAG_INDEX_MIN,
@@ -2272,7 +2290,7 @@ export function sitemapEntries(ctx) {
   return [
     { loc: '/tags/', changefreq: 'hourly', priority: '0.7', lastmod: last },
     { loc: '/tags.html', changefreq: 'hourly', priority: '0.75', lastmod: last },
-    ...tags.map((t) => ({
+    ...tags.filter((t) => !canonicalTwin(ctx, t.id)).map((t) => ({
       loc: tagPath(t.id),
       changefreq: 'hourly',
       priority: '0.65',
