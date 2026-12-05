@@ -205,8 +205,24 @@ export function ahrefsHead() {
   return `\n<script src="https://analytics.ahrefs.com/analytics.js" data-key="${esc(key)}" async></script>`;
 }
 
+// Pages that automated browsers load in bulk (form-hunting bots). A visit
+// there is counted only after a real pointer, touch, wheel or key event, so
+// the bots stay out of GoatCounter, GA4 and the audience numbers built on them.
+// One pointermove is not enough: Chrome, headless included, sends itself one
+// at the resting cursor position after layout. The pointer has to travel.
+export const HOLD_PAGES = new Set(['feedback.html']);
+
+/** Runs before the analytics tags on a HOLD_PAGES page. */
+export const HOLD_JS = `<script>window.SIREN_HOLD_PV=1;window.goatcounter={no_onload:true};(function(){var done=0,ev=['pointermove','pointerdown','touchstart','wheel','keydown'];
+var px=null,py=0;function go(e){if(done||!e.isTrusted)return;
+if(e.type==='pointermove'){if(px===null){px=e.clientX;py=e.clientY;return}if(Math.abs(e.clientX-px)+Math.abs(e.clientY-py)<8)return}
+done=1;ev.forEach(function(e){removeEventListener(e,go,true)});
+try{if(window.gtag)gtag('event','page_view')}catch(_){}
+try{if(window.goatcounter&&goatcounter.count)goatcounter.count();else window.goatcounter.no_onload=false}catch(_){}}
+ev.forEach(function(e){addEventListener(e,go,{capture:true,passive:true})})})();</script>`;
+
 /** Google Analytics gtag snippet for <head>, or '' when analytics.gtag is off. */
-export function gtagHead() {
+export function gtagHead({ hold = false } = {}) {
   const id = MONETIZE.analytics && MONETIZE.analytics.gtag;
   if (!id || !/^G-[A-Z0-9]+$/i.test(String(id))) return '';
   const safe = esc(id);
@@ -228,7 +244,7 @@ export function gtagHead() {
   if(c==='denied'||gpc)gtag('consent','update',{analytics_storage:'denied'});})();
   gtag('set','ads_data_redaction',true);
   gtag('js', new Date());
-  gtag('config', '${safe}', { allow_google_signals: false, allow_ad_personalization_signals: false });
+  gtag('config', '${safe}', { allow_google_signals: false, allow_ad_personalization_signals: false${hold ? ', send_page_view: false' : ''} });
 </script>`;
 }
 

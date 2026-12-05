@@ -16,7 +16,7 @@ import path from 'node:path';
 import { CANONICAL_URL } from './brand.mjs';
 import { XCOMPOSE_JS } from './xcompose.mjs';
 import { strip as nlStrip, STRIP_MARK as NL_STRIP_MARK } from './templates/subscribePage.mjs';
-import { on as mzOn, sponsorLine, adSlot, AD_PAGES, MZ_CSS, MONETIZE, gtagHead, ahrefsHead, CONSENT_JS } from './monetize.mjs';
+import { on as mzOn, sponsorLine, adSlot, AD_PAGES, MZ_CSS, MONETIZE, gtagHead, ahrefsHead, CONSENT_JS, HOLD_PAGES, HOLD_JS } from './monetize.mjs';
 import { HEADER_MARK, NAV_JS_PATH, headerHtml, relatedHtml, navJs } from './siteheader.mjs';
 import { securityHeadMeta, hasSecurityMeta } from './security.mjs';
 const BASE = new URL(CANONICAL_URL).pathname.replace(/\/$/, '');
@@ -341,7 +341,8 @@ export function stamp(html, asOf, rel = '') {
   const css = ad || sp ? MZ_CSS : '';
   const gc = MONETIZE.analytics && MONETIZE.analytics.goatcounter;
   const analytics = gc ? `\n<script data-goatcounter="https://${gc}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>` : '';
-  const ga = gtagHead();
+  const hold = HOLD_PAGES.has(rel);
+  const ga = gtagHead({ hold });
   const consent = ga ? `\n<script>${CONSENT_JS}</script>` : '';
   const radio = `\n<script src="${BASE}/media/radio.js" defer></script>\n<script type="module" src="${BASE}/media/guide.mjs"></script>`;
   let out = withHeader(html, rel);
@@ -352,11 +353,14 @@ export function stamp(html, asOf, rel = '') {
     out = out.replace(/<\/head>/i, `${securityHeadMeta()}\n</head>`);
   }
   // Google's gtag docs put the loader in <head>; stamp every built page once.
+  if (hold && /<\/head>/i.test(out) && !out.includes('SIREN_HOLD_PV')) {
+    out = out.replace(/<\/head>/i, `${HOLD_JS}\n</head>`);
+  }
   if (ga && /<\/head>/i.test(out) && !out.includes('googletagmanager.com/gtag/js')) {
     out = out.replace(/<\/head>/i, `${ga}\n</head>`);
   }
   // Ahrefs Web Analytics (cookieless), once per page, in <head> as Ahrefs asks.
-  const ah = ahrefsHead();
+  const ah = hold ? '' : ahrefsHead();
   if (ah && /<\/head>/i.test(out) && !out.includes('analytics.ahrefs.com/analytics.js')) {
     out = out.replace(/<\/head>/i, `${ah}\n</head>`);
   }
