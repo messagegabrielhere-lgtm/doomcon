@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-06T04:08:51.660Z",
-  "news_generated_at": "2026-12-06T04:08:51.660Z",
+  "generated_at": "2026-12-06T04:48:37.585Z",
+  "news_generated_at": "2026-12-06T04:48:37.585Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,16 +18,16 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 247,
+    "headlines_naming_a_company": 249,
     "companies_on_roster": 10,
     "companies_with_headlines": 9,
-    "negative_pair_share": 0.191
+    "negative_pair_share": 0.199
   },
   "glance": {
     "leading": {
-      "id": "meta",
-      "name": "Meta",
-      "index": -3.2
+      "id": "openai",
+      "name": "OpenAI",
+      "index": -2.9
     },
     "trailing": {
       "id": "microsoft",
@@ -37,17 +37,30 @@
     "most_discussed": {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 99
+      "headlines": 98
     }
   },
   "companies": [
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 3,
-      "index": -10.7,
-      "mean_headline": -1.3,
+      "headlines": 4,
+      "index": -16,
+      "mean_headline": -2,
       "sample": [
+        {
+          "id": "a2cfa5edfc858ea7",
+          "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:23:51.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "4f7f46625471251f",
           "title": "Show HN: Amazon Ergo running on Apple M3 Ultras at up to 70 tok/sec",
@@ -89,15 +102,59 @@
       "id": "openai",
       "name": "OpenAI",
       "headlines": 86,
-      "index": -3.3,
+      "index": -2.9,
       "mean_headline": -0.4,
       "sample": [
+        {
+          "id": "6c05864e3c7d05d4",
+          "title": "OpenAI, Anthropic Reportedly Alert US Government Over AI-Discovered Encryption Weaknesses",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93STZOc0daMjFldkZYeVJIWHRISWJfemNVR2ZCRDJJdGR2Q3pXU2NTNkFUdzZZdXRwR3JzMWlWR2l5M2FFOUpJVjFfcFNtWEpGaGQ2cW03RkZxMF9ZVnVPQW5jeVJqSXNWVXphSg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:43:21.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0e61e12d0aa70d53",
+          "title": "Naver, Kakao to Roll Out AI Agents This Year in Showdown With OpenAI, Meta Over 'Assistant Supremacy'",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YWHZ5Ul9kZXhHTE9zdEFqUm5aNEwxWUJ2ZE5IbFg4VEdINHZWVm5JMmNQOXEyb1ZoMGNQTTRWYzl2N2wxa051TTlQbll2aDJTWlFxUi16Y083TXI4T1FnTFhETXlobDV0RlF1Tm9rYVVKd0o0ckE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:35:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "516888fd291935e8",
+          "title": "OpenAI Prioritizes Revenue Over User Count Ahead of IPO",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWXFsUkNYaW5wb2pXQjFQU0Y2UURlRzZ5XzBORVJkU2tXTnNWOE9VYkFDLTlPMFFVN19UX1lMbHAycmIwa1J4MlJlR2hyaVhSNlhINDJIaXRiSUwtR0NBckJoSXZweXVpZ1IxM1g0RG16ZExxYUM3Ti12SVZMY3pXUGYwNFl3MVhM?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:20:25.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "48536f0af40547c7",
           "title": "OpenAI, Anthropic find cryptography weaknesses, tighten access, involve US government",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNUNpeF9ybFNzZXN1czREMlJ4MlZhUHViZFRKR1gyY2pweWhueWxsdE5wLWg0SHp0WUtBR3FWS3ByUDRPTWdzaUFZaGFiMHRraF9KZWRHMkZwbi00MVJKZEJpeW1rZEVCQlNsVk1kWmctQ2JmNmtkcVFSYzg1UmlPdGZmck1PSHFsV2VFR2NLWnlyc09vdXlBX0Rza09EdURVbE1Ib0c1Q05iRkdDNnpNYkxIcmNmdTRzQmZVWDlLSUJiNGtPS0lzNQ?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-06T04:03:58.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "02d38448a0c4248d",
+          "title": "Encryption weaknesses found but no immediate threat seen, OpenAI and Anthropic say",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS3lNU01oc0Y2dWhvZE8xYTVSS055SE5KLVhMSlFxRjVCY3k2dkdOcE5rdXlCczRzTWVzczdhSENreTN6OEgtWjlPbFRPVnhnNDhldGlEUzBBbmRwSWRmNGU0VTNMTTNSWktZWnl1emttTlJVMlo4UUhFNWRqSnNRUFdmQ2Z0Zw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:01:16.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -137,60 +194,27 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "2b3a001b49343b3a",
-          "title": "OpenAI and Anthropic Discover Encryption Weaknesses Using U…",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSVBYdXhWREdFWks1S3dleVdqOTBGX2VWX0RyZ0l1SVdGQ2JJT0xPT2Zjd1VYaFlfYVBVcmE0SXM0ZDBWRUxnUXdIS001NXF3enFzRGNndGx1Sm1KTUhLV2ppQjdNbHZXa0M5QkxtVUZWUzNObzkwQmw5OEJjdDEzTHk3V2s5dmdma2xlMmxCZw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:46:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5d8cdce6cc1606a1",
-          "title": "ET AI Explainer: What OpenAI and Anthropic found and why it matters for internet security",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMEdVWGh3SXdFS2N3X2ZlLXBKaWJqZHNLbm1xVF9PSlM3NFYwRkhSOGIwZUJNRWhsQktoYWxZQ21WVTZudVNNUGtYd25MRk9ZSkM1dXVBUkhyeEwwRGdqWEhtTnItLXd6RTlhZG1manNvRmJsN2tBNEVKOUFhM0FheW1BcERXSkxlcHRGMkFWRVRDMk9OTG51emgycDQtRlJwVXJ5azI1Rkk1T0tMcHdlNkl2N2w4d1VIZWR6cnVweGNJVjEtclpjWUZlOXNpdGcxaTdFS3o1N3FhbU54T2lMZUZJWlRZYVZyZHZqV2x30gHzAUFVX3lxTE9rdmt2TUdrY0phWDlTdDNzczlYV3BMLUQta1J5d09SU05nSzJzalZ2UHBJdXdOY1E3MUpUaGRWbHpvUFlhRWxLelBrUW9ZdWluU0U3SmdSM3RlODk4S3p0dmVlTWhlelBTTDZCSmlIbHNZa3RQTXNqMzV4VmcxckQ3ZjlhUFFfSjdLRmlOSWtnV0lvWHVnNjQtVTh5bmVYX3RBOXBnc1doVEx0bkxoQ3RncHAzNEVRSTFWMzhRU1Q4MzdqVW44TVZ5em5tZzd0UzdVeXdjUElqOHJ5U2Z6ak1ma3pGelQtUTVnTUZ3TmozS0xLQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:45:39.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "658bad174bcda601",
-          "title": "OpenAI, Anthropic Cryptography Fix Moves to H1 2027",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ1QzaVZldGdaRG9lc1lsUkRRWkZuaTdraF9SQXN3eHlvN2o0SzlVaUZEbDY2M0syczJtVzV3VGI3SThPUDd6WW9UVnp3QlEzaExYVnlRRjQtemJ2bUFvNFlQa2h6YVdSRGttZHR6M2h2aG5DYl9vS2VXRzJJNHF2T05OX3N2MEZndThXRGctRi1RR3poRUIyRWNOeS1RMVpx?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:39:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f36cb8774f189f88",
-          "title": "OpenAI Revenue Miss Sparks AI Stock Sell-Off",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbEw3VGt3bHhTeU5oam9aWlRWUW9BVFZYWjI0aW1HVUZ0RjVLam90RVNMd2Zvb0tMSHJydUtfVDM5RVJxYXNZeHFpZ2tDNFNLdG8yVXljbnY5NjlhYUZ5TDFnckxITXZFUHc4dXBER0tqM3NJclVuRDUzQTRkZHFuYkc2cFBHTlk2eTNBREU4Wl9NQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:39:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 99,
+      "headlines": 98,
       "index": -6.5,
       "mean_headline": -0.8,
       "sample": [
+        {
+          "id": "ace79720a8c6e052",
+          "title": "Nvidia CEO Jensen Huang Faces Capitol Hearings",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMnlaQnFPa3d0NEdUSDdkWDk4Ylg3MzNSSU1MSXY1aVJGa0ZPSnd2Z3cxUERpSmVPNGt0NWtIV253UWpNNGc4dzkwZlhkUkszaVcxRHRPcXJ3ZlVob2FlU3JsM1JsZllBUy0xVC0xcTR6S3ZEWVAyUVpHTHhZZzhoTy1FVWhJSU0zeHpXZ0hVWEw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:16:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "d1f58c78c3cbbe55",
           "title": "Nvidia Plunge Sparks AI Stock Selloff",
@@ -266,22 +290,11 @@
           "clickbait": []
         },
         {
-          "id": "0bbe67e7e3cd505b",
-          "title": "Nvidia Reviews Taiwan Shipments: 0 Products Named",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemtWTzJRVlFiMS1BSWpVaVJ6b2RXZTlPS0tmWHFmc2w3YkZKUENYaGgzYTBxQ2dVTkZVbkR5V2lxUXYxVWpNVUljdkdpcGVUcnd2YU82YzRLQS12c01QRUlfaTJMd2N1MmVxWDdDQW1pWG1UYmRBdXUycS16VE1hWlQ1Tlpvc0ZFZ09rUG9TYTBNRVU?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T01:58:11.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "1f9d7b497a7a1b90",
-          "title": "Nvidia core partner VSTECS linked to Chinese military and blacklisted entities",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOGlJbG54OVotOGtXLWdoYWhtMTZkSHZRYjkxX09JblBSaHk4V0tLY0FOYWFYMnZLVnVEcUNfcDZmVDJobHBjWThZNXhzeXpOTWV4cC1uTjYyLVctUFNoYlVPVFRScnR3WEFkV0J0ME5LRWdGRVRHTGJGNF9Fd1g3N2tPSzVOcHotUFptWkNNY0xqX3VxdzlCYnZET2lKZXRTU0F6ZU8zZWNvbnc5ZXRvNXp0WTBVbXhfdDFvVUtFLUM2U0NOTEVsVVhTOGF4ZGJMcDl4MWx5WU5pZGVmODJBbk1CdzV3QWRIaGstZXJLZkgxNHhnMWxsbVppc9IBxAFBVV95cUxQQkxTbHRuS05tR0RJcWVraE8wbFh5UGdnWXRSeENrMTZNOEllWEhrdngyeTE2Qkp4TWpEbGQwWVY5ZGlleWFXT0ZpLWdVc2ZEcllJakJTdDBVbVZQLUphQndKT2VKZnZpWE12TFNLSWpOLXJyaHRNYzFUQXJLREVKMHdsVnMwZk5pam5FeDZpWEdzUTI1T0VCX214OTZuVUx5U0dab1VucFktdmFNeVRQTDFsSmdXRXJ6ZkFxaURyQTFhcHhE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T01:30:12.000Z",
+          "id": "aac4bbbf3a413336",
+          "title": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVBSVJLaENaSDgtaGowSGYyU1NBRTg1Q19KTlFzWjRrNndSNFhZNngtQXNwaU5MemRGMl9YWlRVblF5eEpzSjVERXJId2xrQXE1WUFVSzJGc3pFQmhKU3lyTHp6U1dENldKV2tVRUlsblVHZjFuV0oyRV82VjlBbnNHZw?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-06T00:19:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -292,16 +305,38 @@
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 63,
-      "index": -5.3,
-      "mean_headline": -0.7,
+      "headlines": 61,
+      "index": -5,
+      "mean_headline": -0.6,
       "sample": [
+        {
+          "id": "6c05864e3c7d05d4",
+          "title": "OpenAI, Anthropic Reportedly Alert US Government Over AI-Discovered Encryption Weaknesses",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93STZOc0daMjFldkZYeVJIWHRISWJfemNVR2ZCRDJJdGR2Q3pXU2NTNkFUdzZZdXRwR3JzMWlWR2l5M2FFOUpJVjFfcFNtWEpGaGQ2cW03RkZxMF9ZVnVPQW5jeVJqSXNWVXphSg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:43:21.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "48536f0af40547c7",
           "title": "OpenAI, Anthropic find cryptography weaknesses, tighten access, involve US government",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNUNpeF9ybFNzZXN1czREMlJ4MlZhUHViZFRKR1gyY2pweWhueWxsdE5wLWg0SHp0WUtBR3FWS3ByUDRPTWdzaUFZaGFiMHRraF9KZWRHMkZwbi00MVJKZEJpeW1rZEVCQlNsVk1kWmctQ2JmNmtkcVFSYzg1UmlPdGZmck1PSHFsV2VFR2NLWnlyc09vdXlBX0Rza09EdURVbE1Ib0c1Q05iRkdDNnpNYkxIcmNmdTRzQmZVWDlLSUJiNGtPS0lzNQ?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-06T04:03:58.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "02d38448a0c4248d",
+          "title": "Encryption weaknesses found but no immediate threat seen, OpenAI and Anthropic say",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS3lNU01oc0Y2dWhvZE8xYTVSS055SE5KLVhMSlFxRjVCY3k2dkdOcE5rdXlCczRzTWVzczdhSENreTN6OEgtWjlPbFRPVnhnNDhldGlEUzBBbmRwSWRmNGU0VTNMTTNSWktZWnl1emttTlJVMlo4UUhFNWRqSnNRUFdmQ2Z0Zw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:01:16.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -363,40 +398,40 @@
             "risks"
           ],
           "clickbait": []
-        },
-        {
-          "id": "bc807579521b656a",
-          "title": "Anthropic, OpenAI AI Models Find Crypto Flaws",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0pFZE8xNlp5TldpTnA5aHgtY1h5WUREek9yd2F6cURhNlM2c0xfMGhzT2ZBRnF5NmtxNkhMZXo3aXlYSGJCMVZCMTNnR0xqZUNfeHZ4TmtiVnVvNE4zUlBDaFFmWERNWHZDS28xbll2a2dJX3VPdmZYZ3duWUZVZENNN1JQemExVGFHaDlxX3hlcW9Ya01rQ2dCWQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:07:04.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "27c1fef639143973",
-          "title": "EU plans AI Act probes into OpenAI and Anthropic, posts citing Bloomberg say",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBfOXJUcXBNVmUyMEdvVUFONWxzSk95QVkyaURYcG8tUlhZcUFXS3hKWWxQemhlMUpnSEY1N1ZRd2pTdw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:02:37.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "probes"
-          ],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "meta",
       "name": "Meta",
-      "headlines": 10,
-      "index": -3.2,
-      "mean_headline": -0.4,
+      "headlines": 12,
+      "index": -5.3,
+      "mean_headline": -0.7,
       "sample": [
+        {
+          "id": "0e61e12d0aa70d53",
+          "title": "Naver, Kakao to Roll Out AI Agents This Year in Showdown With OpenAI, Meta Over 'Assistant Supremacy'",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YWHZ5Ul9kZXhHTE9zdEFqUm5aNEwxWUJ2ZE5IbFg4VEdINHZWVm5JMmNQOXEyb1ZoMGNQTTRWYzl2N2wxa051TTlQbll2aDJTWlFxUi16Y083TXI4T1FnTFhETXlobDV0RlF1Tm9rYVVKd0o0ckE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:35:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "a2cfa5edfc858ea7",
+          "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:23:51.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "470676b8a6760e53",
           "title": "Meta AI Smartphone: $299 Charm Is Real, Phone Is Not",
@@ -462,28 +497,6 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "379f7f5376685f26",
-          "title": "Power On Podcast: Meta’s Andrew Bosworth and Alan Dye",
-          "url": "https://bloomberg.com/news/videos/2026-12-03/power-on-podcast-meta-s-andrew-bosworth-and-alan-dye-video",
-          "source": "bloomberg-tech",
-          "published_at": "2026-12-03T21:12:33.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "89db886808c525a9",
-          "title": "Sources: CoreWeave is lowering the borrowing cost on a $4.3B, six-year investment-grade loan backed by AI chips deployed for Meta, after drawing $10B+ in orders (Bloomberg)",
-          "url": "https://techmeme.com/261203/p60",
-          "source": "techmeme",
-          "published_at": "2026-12-03T21:05:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
@@ -507,7 +520,7 @@
           "title": "Gemini 4 Neon: Google Says AI Model Crossed 100 Trillion Tokens in Two Weeks",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQalNhS3o2TkVOVld4R1VFR3hkZ1VHVXhCdkJubUROLXJUNEw5XzYwV1hlam96SGJ0VWlON3VMY1N1OVR2a0pJRElIQWJrbjhTR1RfckFWWWVvQXhESS1OUkc4cVZJc0RURFhZZTU2UUlGWDZfWjVGQUtZbEs2dGNLN2VnWXBzcW9GTmc?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-06T03:05:33.000Z",
+          "published_at": "2026-12-06T04:43:13.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -601,10 +614,34 @@
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 6,
+      "headlines": 8,
       "index": -16,
       "mean_headline": -2,
       "sample": [
+        {
+          "id": "a2cfa5edfc858ea7",
+          "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:23:51.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "4a70764f02f3f036",
+          "title": "Microsoft’s Freehand outperforms traditional agent harnesses at lower cost",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12ZnVEd0RZUGRLeFhPMnJZbjF0TG4yNG1vZm5WdW5mUlZpN1B2NkdvV1kxOTdtWjdsc0UzUHFVT3kzQ1NqN0VhM0ZQN3JQd0tuSEpNd2UwMXBUZmpkTnY0YklnS3pKNndrV2tsbElIRk5XaHlMNGxUQjZWaw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:20:40.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "3b51c3ffd8495fdd",
           "title": "Microsoft Quantum Development Kit",
@@ -682,10 +719,36 @@
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 12,
-      "index": -3.3,
-      "mean_headline": -0.4,
+      "headlines": 14,
+      "index": -7.4,
+      "mean_headline": -0.9,
       "sample": [
+        {
+          "id": "a2cfa5edfc858ea7",
+          "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:23:51.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "bd383d3539920e8a",
+          "title": "Amazon Pulls 8 AI Toy Brands After New York’s 5-Year Ban",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdnBqQzNOMGp3eDhkRV9IY1daOWRBOHFYYXhUSV82YzFGaXJHOGpER0JIamZJbjBQNVFXa3BrRjZaOG9CcDkzekdURm1LV182ODVTMWVrLVpjZXY4TENzN09LcjkwdFBJbHh4N1VDQ1pBSFRiX281RkVhTnM4aHRRdGFBd0RXRkZFYk9JNGVTRkFuQWxf?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:06:25.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "ban"
+          ],
+          "clickbait": []
+        },
         {
           "id": "6c739fa1b6988d81",
           "title": "Days after New York banned Al chatbot toys, Amazon starts removing them for saying ‘inappropriate, or dan",
@@ -751,30 +814,6 @@
           "url": "https://github.com/thesnarkitecht/pragmatik",
           "source": "hn-fresh-ai",
           "published_at": "2026-12-04T22:06:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "91a280f85ea6bf5a",
-          "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-          "url": "https://bsky.app/profile/arstechnica.com/post/3n3u6wucpuq2h",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-04T16:18:22.812Z",
-          "score": 3,
-          "positive": [
-            "launch"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "3f26aeedf307d65b",
-          "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-          "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
-          "source": "aws-ml",
-          "published_at": "2026-12-04T15:47:36.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -864,12 +903,234 @@
   ],
   "ranked": [
     {
-      "id": "meta",
-      "name": "Meta",
-      "headlines": 10,
-      "index": -3.2,
+      "id": "openai",
+      "name": "OpenAI",
+      "headlines": 86,
+      "index": -2.9,
       "mean_headline": -0.4,
       "sample": [
+        {
+          "id": "6c05864e3c7d05d4",
+          "title": "OpenAI, Anthropic Reportedly Alert US Government Over AI-Discovered Encryption Weaknesses",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93STZOc0daMjFldkZYeVJIWHRISWJfemNVR2ZCRDJJdGR2Q3pXU2NTNkFUdzZZdXRwR3JzMWlWR2l5M2FFOUpJVjFfcFNtWEpGaGQ2cW03RkZxMF9ZVnVPQW5jeVJqSXNWVXphSg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:43:21.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0e61e12d0aa70d53",
+          "title": "Naver, Kakao to Roll Out AI Agents This Year in Showdown With OpenAI, Meta Over 'Assistant Supremacy'",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YWHZ5Ul9kZXhHTE9zdEFqUm5aNEwxWUJ2ZE5IbFg4VEdINHZWVm5JMmNQOXEyb1ZoMGNQTTRWYzl2N2wxa051TTlQbll2aDJTWlFxUi16Y083TXI4T1FnTFhETXlobDV0RlF1Tm9rYVVKd0o0ckE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:35:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "516888fd291935e8",
+          "title": "OpenAI Prioritizes Revenue Over User Count Ahead of IPO",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWXFsUkNYaW5wb2pXQjFQU0Y2UURlRzZ5XzBORVJkU2tXTnNWOE9VYkFDLTlPMFFVN19UX1lMbHAycmIwa1J4MlJlR2hyaVhSNlhINDJIaXRiSUwtR0NBckJoSXZweXVpZ1IxM1g0RG16ZExxYUM3Ti12SVZMY3pXUGYwNFl3MVhM?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:20:25.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "48536f0af40547c7",
+          "title": "OpenAI, Anthropic find cryptography weaknesses, tighten access, involve US government",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNUNpeF9ybFNzZXN1czREMlJ4MlZhUHViZFRKR1gyY2pweWhueWxsdE5wLWg0SHp0WUtBR3FWS3ByUDRPTWdzaUFZaGFiMHRraF9KZWRHMkZwbi00MVJKZEJpeW1rZEVCQlNsVk1kWmctQ2JmNmtkcVFSYzg1UmlPdGZmck1PSHFsV2VFR2NLWnlyc09vdXlBX0Rza09EdURVbE1Ib0c1Q05iRkdDNnpNYkxIcmNmdTRzQmZVWDlLSUJiNGtPS0lzNQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:03:58.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "02d38448a0c4248d",
+          "title": "Encryption weaknesses found but no immediate threat seen, OpenAI and Anthropic say",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS3lNU01oc0Y2dWhvZE8xYTVSS055SE5KLVhMSlFxRjVCY3k2dkdOcE5rdXlCczRzTWVzczdhSENreTN6OEgtWjlPbFRPVnhnNDhldGlEUzBBbmRwSWRmNGU0VTNMTTNSWktZWnl1emttTlJVMlo4UUhFNWRqSnNRUFdmQ2Z0Zw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:01:16.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "e5991a8ef03d0bce",
+          "title": "OpenAI and Anthropic Accelerate Next-Generation Encryption Transition to First Half of 2027",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbkg2X2ZUX01lb3hMd09ISDBpMENsRXViYU96RDBmNE5vTzdsUzRuN0xxQUZ1dm5lM21SZ2szTFRTazkydTBlVlNQMm1jODJkeEJsMWluMVlsZTdKekh2V0tha3pYNlFzbFlDX0FyTEhRa19zbEhxNURFSGw5UVpGNTFla1RpdkRG?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:00:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "7f3b3ea4b3ed4a60",
+          "title": "OpenAI status: Delayed sign-in verification in ChatGPT",
+          "url": "https://status.openai.com//incidents/01M94FTRJS73YW2AP7XEB4WSES",
+          "source": "openai-status",
+          "published_at": "2026-12-06T03:50:40.511Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "delayed"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "c7836a68368a052a",
+          "title": "OpenAI's Reported Revenue Miss Tests the Borrowed Money Behind the AI Buildout",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS3l1N2NqQ3NaYmNwQ3J1T3lPNHNrRjNuNGJGRjNiZkkyUGVHRkVacE1fSVhyMHdfaFpJNlBnUFhaRlNjMzVuUURzRG0zTHU3azFNelBKWHI1UmNQM1lSZHozSW81STRpRkRDNzBRMDVKMnVrOTRBXzJiWDRfV2FiSzVvaGJLVmF4aFEzc2dhLW1LanVqeWJ3Ukt4Y1pfZlRscU9oa1JhUWlsMWVVcjF3T1FISWlIX21fZ1d2MTBYT20?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T03:46:09.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "headlines": 61,
+      "index": -5,
+      "mean_headline": -0.6,
+      "sample": [
+        {
+          "id": "6c05864e3c7d05d4",
+          "title": "OpenAI, Anthropic Reportedly Alert US Government Over AI-Discovered Encryption Weaknesses",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93STZOc0daMjFldkZYeVJIWHRISWJfemNVR2ZCRDJJdGR2Q3pXU2NTNkFUdzZZdXRwR3JzMWlWR2l5M2FFOUpJVjFfcFNtWEpGaGQ2cW03RkZxMF9ZVnVPQW5jeVJqSXNWVXphSg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:43:21.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "48536f0af40547c7",
+          "title": "OpenAI, Anthropic find cryptography weaknesses, tighten access, involve US government",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNUNpeF9ybFNzZXN1czREMlJ4MlZhUHViZFRKR1gyY2pweWhueWxsdE5wLWg0SHp0WUtBR3FWS3ByUDRPTWdzaUFZaGFiMHRraF9KZWRHMkZwbi00MVJKZEJpeW1rZEVCQlNsVk1kWmctQ2JmNmtkcVFSYzg1UmlPdGZmck1PSHFsV2VFR2NLWnlyc09vdXlBX0Rza09EdURVbE1Ib0c1Q05iRkdDNnpNYkxIcmNmdTRzQmZVWDlLSUJiNGtPS0lzNQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:03:58.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "02d38448a0c4248d",
+          "title": "Encryption weaknesses found but no immediate threat seen, OpenAI and Anthropic say",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS3lNU01oc0Y2dWhvZE8xYTVSS055SE5KLVhMSlFxRjVCY3k2dkdOcE5rdXlCczRzTWVzczdhSENreTN6OEgtWjlPbFRPVnhnNDhldGlEUzBBbmRwSWRmNGU0VTNMTTNSWktZWnl1emttTlJVMlo4UUhFNWRqSnNRUFdmQ2Z0Zw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:01:16.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "e5991a8ef03d0bce",
+          "title": "OpenAI and Anthropic Accelerate Next-Generation Encryption Transition to First Half of 2027",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbkg2X2ZUX01lb3hMd09ISDBpMENsRXViYU96RDBmNE5vTzdsUzRuN0xxQUZ1dm5lM21SZ2szTFRTazkydTBlVlNQMm1jODJkeEJsMWluMVlsZTdKekh2V0tha3pYNlFzbFlDX0FyTEhRa19zbEhxNURFSGw5UVpGNTFla1RpdkRG?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:00:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "2b3a001b49343b3a",
+          "title": "OpenAI and Anthropic Discover Encryption Weaknesses Using U…",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSVBYdXhWREdFWks1S3dleVdqOTBGX2VWX0RyZ0l1SVdGQ2JJT0xPT2Zjd1VYaFlfYVBVcmE0SXM0ZDBWRUxnUXdIS001NXF3enFzRGNndGx1Sm1KTUhLV2ppQjdNbHZXa0M5QkxtVUZWUzNObzkwQmw5OEJjdDEzTHk3V2s5dmdma2xlMmxCZw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T03:46:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5d8cdce6cc1606a1",
+          "title": "ET AI Explainer: What OpenAI and Anthropic found and why it matters for internet security",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMEdVWGh3SXdFS2N3X2ZlLXBKaWJqZHNLbm1xVF9PSlM3NFYwRkhSOGIwZUJNRWhsQktoYWxZQ21WVTZudVNNUGtYd25MRk9ZSkM1dXVBUkhyeEwwRGdqWEhtTnItLXd6RTlhZG1manNvRmJsN2tBNEVKOUFhM0FheW1BcERXSkxlcHRGMkFWRVRDMk9OTG51emgycDQtRlJwVXJ5azI1Rkk1T0tMcHdlNkl2N2w4d1VIZWR6cnVweGNJVjEtclpjWUZlOXNpdGcxaTdFS3o1N3FhbU54T2lMZUZJWlRZYVZyZHZqV2x30gHzAUFVX3lxTE9rdmt2TUdrY0phWDlTdDNzczlYV3BMLUQta1J5d09SU05nSzJzalZ2UHBJdXdOY1E3MUpUaGRWbHpvUFlhRWxLelBrUW9ZdWluU0U3SmdSM3RlODk4S3p0dmVlTWhlelBTTDZCSmlIbHNZa3RQTXNqMzV4VmcxckQ3ZjlhUFFfSjdLRmlOSWtnV0lvWHVnNjQtVTh5bmVYX3RBOXBnc1doVEx0bkxoQ3RncHAzNEVRSTFWMzhRU1Q4MzdqVW44TVZ5em5tZzd0UzdVeXdjUElqOHJ5U2Z6ak1ma3pGelQtUTVnTUZ3TmozS0xLQQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T03:45:39.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "658bad174bcda601",
+          "title": "OpenAI, Anthropic Cryptography Fix Moves to H1 2027",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ1QzaVZldGdaRG9lc1lsUkRRWkZuaTdraF9SQXN3eHlvN2o0SzlVaUZEbDY2M0syczJtVzV3VGI3SThPUDd6WW9UVnp3QlEzaExYVnlRRjQtemJ2bUFvNFlQa2h6YVdSRGttZHR6M2h2aG5DYl9vS2VXRzJJNHF2T05OX3N2MEZndThXRGctRi1RR3poRUIyRWNOeS1RMVpx?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T03:39:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "7e45596a413f2eb4",
+          "title": "OpenAI, Anthropic speed up encryption overhaul amid cyber risks",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMG5zSTNzMzBZQzJudEdjbkdfalEzYk1JakRDQnRPZXBYRVhLOGdkTng2NlVZNlFwVzViWTB3MXlvdDZsS0oyZUJRTTNoMnlkT3ZjRV8xWjkzOTdHeWtNbjRCLU5GclNGTUN0clhoc0diTDhCSDdFR0RTdGxpdHdzMW5pS3RvVWhpQjQ4VllpSzgtSVduQmdsY0ZpNklZZ0NUU0RIMXZWUFhSYVhKdUkw0gG0AUFVX3lxTE12Rlg2VVpzS2pqNzZOMm1VX3RhWG5paTRSV0FQVUZTbGxTZHRxXzlDWTRZbEh2MzhpWXh4Wjk0RUxDMXFCeVpYcHZfQ202dVhmaEFLTkFsRlM4cGt2Q3ozblZVeGVpSi1LSEUxVG91N0ZlUFA4S0VVR25ERHp2SVhLNXNvcGpaVVl2ZWRzbGZXTVRPdFZLZFZiemM3TkxJMUxtbVdVQjBGNDVBWFQ0d0h6MWpqWQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T03:16:02.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "risks"
+          ],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "meta",
+      "name": "Meta",
+      "headlines": 12,
+      "index": -5.3,
+      "mean_headline": -0.7,
+      "sample": [
+        {
+          "id": "0e61e12d0aa70d53",
+          "title": "Naver, Kakao to Roll Out AI Agents This Year in Showdown With OpenAI, Meta Over 'Assistant Supremacy'",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YWHZ5Ul9kZXhHTE9zdEFqUm5aNEwxWUJ2ZE5IbFg4VEdINHZWVm5JMmNQOXEyb1ZoMGNQTTRWYzl2N2wxa051TTlQbll2aDJTWlFxUi16Y083TXI4T1FnTFhETXlobDV0RlF1Tm9rYVVKd0o0ckE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:35:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "a2cfa5edfc858ea7",
+          "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:23:51.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "470676b8a6760e53",
           "title": "Meta AI Smartphone: $299 Charm Is Real, Phone Is Not",
@@ -935,341 +1196,27 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "379f7f5376685f26",
-          "title": "Power On Podcast: Meta’s Andrew Bosworth and Alan Dye",
-          "url": "https://bloomberg.com/news/videos/2026-12-03/power-on-podcast-meta-s-andrew-bosworth-and-alan-dye-video",
-          "source": "bloomberg-tech",
-          "published_at": "2026-12-03T21:12:33.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "89db886808c525a9",
-          "title": "Sources: CoreWeave is lowering the borrowing cost on a $4.3B, six-year investment-grade loan backed by AI chips deployed for Meta, after drawing $10B+ in orders (Bloomberg)",
-          "url": "https://techmeme.com/261203/p60",
-          "source": "techmeme",
-          "published_at": "2026-12-03T21:05:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "amazon",
-      "name": "Amazon",
-      "headlines": 12,
-      "index": -3.3,
-      "mean_headline": -0.4,
-      "sample": [
-        {
-          "id": "6c739fa1b6988d81",
-          "title": "Days after New York banned Al chatbot toys, Amazon starts removing them for saying ‘inappropriate, or dan",
-          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOVlBmY1RxMGxyTE5kQXlSRkJNQ3hpOHBocVhuNU9FSnNrV012d0FjWGxrTl9ZcnRjYnY5WmRoY3dJOHdLUngxSjBhZmxLM0l0OXQtMTNYWERrYkJmLVBxOGkyemdfSXRURlRmSjM0eV9aUW5NSDRUWjg1SkFoV0NJbWlZWm94N3ZaSnVyV2oyNE9LeWJuTTJYNk4zNG9GQ2tQRHNYQXdablpzS21qN0RkdFBxakhhd3lIdTdKUmxnbFN0WGNXMW8xc3dSQUF3LV8tOTNCOC1qN0hTSE5hRVFuSk1Gd2JWbFdNcW4zREYxX1lXdTR4VnpsMjZRdmNVSThQdm5LRHYwWXY3bzVEV2d6SGNjZzNBenVjRmhTYmUyeFl2RTc2OWJkeWYwNlY5TTdiY2FzVndmMktUTWlwalR1aHBn0gHHAkFVX3lxTE5tb0VzNTQ5WVVKOXJyUm81Y2JSMUJMa2ZwNTI2Umxtel93bl9Mc2xWQ0oxU09uM2N4amtqem1qQzRTWV9pUUxWT1JSSzU5cTFVbFJvVG4xdG85eXBUMUFKeG53ck9VUGpnM2pMdnRfRzZ6N3VQUWI2VEw2cHppcGowV0lmVjJZdFZZby14eG9VVldnMkdoaEFoM1VuVDZEVnowQ3ZPenJKazl6M2pwX2lPYXJJNEpsN2pHM1BNWmF4T0N0NjlDenl5QTdKdjRseTNMUkVwbFpKcVdSMVBDTmVRdjAwRnV4ZEdmZXh3OExUT3BibUFzaC1UUnYzaURwbnZnN1pfQVcxVXVaaU5GZ0VRcW5CT1Ric3JVa0VkTGJ3MmNpMnZYMkhrbHVTNlVIdXJSX1JPa01LXzd3cjRRT1ZUWm80MXdUVQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:42:00.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "banned"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "6f0cd1992006fbf7",
-          "title": "AWS cuts data center lease-to-service time to twelve months",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMk1GbFo1Z3lMMGJZd2tjSURiRGhrME13ZXVWUjgtRWlzVXY0bjRoRmdYdXJnRzdHU3Z3NWNJRG8tZFFJZ3BOR2F0dTEzQlpJeGYtTVRSMDByZHIzdDNCSmpUOWotVWFHMjhkemljcVFpRHdkaTZnTm14eElHLTIwTEVYbUlPRjhaU0NzYWRsY1l5MVU1cVlZX0Fja1lvY29kbEkxZEpCbUJpeWoycWlTUkEyOXdaalVVdGwwcmVGcm96NFFvc3EwQ05ETFlGbGV2Z0x2akxpbU92LTZIaUkweTlYOWRBa0lWU3p5OUFYeGc1Y2VweUVDYlVucHczbVg5WkZOdnpIMVJlVUU1RVdFcDQ3XzlfZDhu0gHoAUFVX3lxTE50OUdYRmpIT0Nuei11ZEx4YTMxMF8tbHg5UHQ4UUdXbFU1dlh1UDUtVm5JcFREbHJFNWM1R1c5NUdVdDFVX1d1NmdSVmEtM1N2cHo0bVVvQURFZjY4eUQycjV4c3FQdFU0MURUN1VQcU9KTjh1V1lhMjlBY1FhalBma2xBbEFLVm56UGcyTF9QcGxTRnp1bzJzenBYbU0xVzB2SFQyWWhsOXEwY1VTcXQxRUhhTzNBNFBPTm40QnVRWUswN1dIZE5PUGtKeWtZc2lfMW5UWHNfbUpJZ1J4aTdJQXR5Z3ZiSTA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T02:32:38.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "cuts"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "45abdb6bb73b8590",
-          "title": "AWS rebuilds Athena around DuckDB",
-          "url": "https://geekwire.com/2026/amazons-duckdb-bet-takes-shape-as-aws-rebuilds-athena-data-service-around-the-popular-database",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-05T19:38:33.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "c9c2ff6cd4b54642",
-          "title": "Amazon's $5 Deception",
-          "url": "https://popular.info/p/amazons-5-deception",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-05T18:21:45.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f5d9c5807da7ea08",
-          "title": "A deep dive into Amazon's Re:Invent 2026 hardware announcements, including Trainium4, Trn3SR, and Graviton5, as Amazon gets ready to sell its chips externally (SemiAnalysis)",
-          "url": "https://techmeme.com/261205/p6",
-          "source": "techmeme",
-          "published_at": "2026-12-05T07:35:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "4f7f46625471251f",
-          "title": "Show HN: Amazon Ergo running on Apple M3 Ultras at up to 70 tok/sec",
-          "url": "https://github.com/thesnarkitecht/pragmatik",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-04T22:06:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "91a280f85ea6bf5a",
-          "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-          "url": "https://bsky.app/profile/arstechnica.com/post/3n3u6wucpuq2h",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-04T16:18:22.812Z",
-          "score": 3,
-          "positive": [
-            "launch"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "3f26aeedf307d65b",
-          "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-          "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
-          "source": "aws-ml",
-          "published_at": "2026-12-04T15:47:36.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "openai",
-      "name": "OpenAI",
-      "headlines": 86,
-      "index": -3.3,
-      "mean_headline": -0.4,
-      "sample": [
-        {
-          "id": "48536f0af40547c7",
-          "title": "OpenAI, Anthropic find cryptography weaknesses, tighten access, involve US government",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNUNpeF9ybFNzZXN1czREMlJ4MlZhUHViZFRKR1gyY2pweWhueWxsdE5wLWg0SHp0WUtBR3FWS3ByUDRPTWdzaUFZaGFiMHRraF9KZWRHMkZwbi00MVJKZEJpeW1rZEVCQlNsVk1kWmctQ2JmNmtkcVFSYzg1UmlPdGZmck1PSHFsV2VFR2NLWnlyc09vdXlBX0Rza09EdURVbE1Ib0c1Q05iRkdDNnpNYkxIcmNmdTRzQmZVWDlLSUJiNGtPS0lzNQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T04:03:58.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "e5991a8ef03d0bce",
-          "title": "OpenAI and Anthropic Accelerate Next-Generation Encryption Transition to First Half of 2027",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbkg2X2ZUX01lb3hMd09ISDBpMENsRXViYU96RDBmNE5vTzdsUzRuN0xxQUZ1dm5lM21SZ2szTFRTazkydTBlVlNQMm1jODJkeEJsMWluMVlsZTdKekh2V0tha3pYNlFzbFlDX0FyTEhRa19zbEhxNURFSGw5UVpGNTFla1RpdkRG?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T04:00:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "7f3b3ea4b3ed4a60",
-          "title": "OpenAI status: Delayed sign-in verification in ChatGPT",
-          "url": "https://status.openai.com//incidents/01M94FTRJS73YW2AP7XEB4WSES",
-          "source": "openai-status",
-          "published_at": "2026-12-06T03:50:40.511Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "delayed"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "c7836a68368a052a",
-          "title": "OpenAI's Reported Revenue Miss Tests the Borrowed Money Behind the AI Buildout",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS3l1N2NqQ3NaYmNwQ3J1T3lPNHNrRjNuNGJGRjNiZkkyUGVHRkVacE1fSVhyMHdfaFpJNlBnUFhaRlNjMzVuUURzRG0zTHU3azFNelBKWHI1UmNQM1lSZHozSW81STRpRkRDNzBRMDVKMnVrOTRBXzJiWDRfV2FiSzVvaGJLVmF4aFEzc2dhLW1LanVqeWJ3Ukt4Y1pfZlRscU9oa1JhUWlsMWVVcjF3T1FISWlIX21fZ1d2MTBYT20?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:46:09.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2b3a001b49343b3a",
-          "title": "OpenAI and Anthropic Discover Encryption Weaknesses Using U…",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSVBYdXhWREdFWks1S3dleVdqOTBGX2VWX0RyZ0l1SVdGQ2JJT0xPT2Zjd1VYaFlfYVBVcmE0SXM0ZDBWRUxnUXdIS001NXF3enFzRGNndGx1Sm1KTUhLV2ppQjdNbHZXa0M5QkxtVUZWUzNObzkwQmw5OEJjdDEzTHk3V2s5dmdma2xlMmxCZw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:46:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5d8cdce6cc1606a1",
-          "title": "ET AI Explainer: What OpenAI and Anthropic found and why it matters for internet security",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMEdVWGh3SXdFS2N3X2ZlLXBKaWJqZHNLbm1xVF9PSlM3NFYwRkhSOGIwZUJNRWhsQktoYWxZQ21WVTZudVNNUGtYd25MRk9ZSkM1dXVBUkhyeEwwRGdqWEhtTnItLXd6RTlhZG1manNvRmJsN2tBNEVKOUFhM0FheW1BcERXSkxlcHRGMkFWRVRDMk9OTG51emgycDQtRlJwVXJ5azI1Rkk1T0tMcHdlNkl2N2w4d1VIZWR6cnVweGNJVjEtclpjWUZlOXNpdGcxaTdFS3o1N3FhbU54T2lMZUZJWlRZYVZyZHZqV2x30gHzAUFVX3lxTE9rdmt2TUdrY0phWDlTdDNzczlYV3BMLUQta1J5d09SU05nSzJzalZ2UHBJdXdOY1E3MUpUaGRWbHpvUFlhRWxLelBrUW9ZdWluU0U3SmdSM3RlODk4S3p0dmVlTWhlelBTTDZCSmlIbHNZa3RQTXNqMzV4VmcxckQ3ZjlhUFFfSjdLRmlOSWtnV0lvWHVnNjQtVTh5bmVYX3RBOXBnc1doVEx0bkxoQ3RncHAzNEVRSTFWMzhRU1Q4MzdqVW44TVZ5em5tZzd0UzdVeXdjUElqOHJ5U2Z6ak1ma3pGelQtUTVnTUZ3TmozS0xLQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:45:39.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "658bad174bcda601",
-          "title": "OpenAI, Anthropic Cryptography Fix Moves to H1 2027",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ1QzaVZldGdaRG9lc1lsUkRRWkZuaTdraF9SQXN3eHlvN2o0SzlVaUZEbDY2M0syczJtVzV3VGI3SThPUDd6WW9UVnp3QlEzaExYVnlRRjQtemJ2bUFvNFlQa2h6YVdSRGttZHR6M2h2aG5DYl9vS2VXRzJJNHF2T05OX3N2MEZndThXRGctRi1RR3poRUIyRWNOeS1RMVpx?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:39:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f36cb8774f189f88",
-          "title": "OpenAI Revenue Miss Sparks AI Stock Sell-Off",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbEw3VGt3bHhTeU5oam9aWlRWUW9BVFZYWjI0aW1HVUZ0RjVLam90RVNMd2Zvb0tMSHJydUtfVDM5RVJxYXNZeHFpZ2tDNFNLdG8yVXljbnY5NjlhYUZ5TDFnckxITXZFUHc4dXBER0tqM3NJclVuRDUzQTRkZHFuYkc2cFBHTlk2eTNBREU4Wl9NQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:39:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "anthropic",
-      "name": "Anthropic",
-      "headlines": 63,
-      "index": -5.3,
-      "mean_headline": -0.7,
-      "sample": [
-        {
-          "id": "48536f0af40547c7",
-          "title": "OpenAI, Anthropic find cryptography weaknesses, tighten access, involve US government",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNUNpeF9ybFNzZXN1czREMlJ4MlZhUHViZFRKR1gyY2pweWhueWxsdE5wLWg0SHp0WUtBR3FWS3ByUDRPTWdzaUFZaGFiMHRraF9KZWRHMkZwbi00MVJKZEJpeW1rZEVCQlNsVk1kWmctQ2JmNmtkcVFSYzg1UmlPdGZmck1PSHFsV2VFR2NLWnlyc09vdXlBX0Rza09EdURVbE1Ib0c1Q05iRkdDNnpNYkxIcmNmdTRzQmZVWDlLSUJiNGtPS0lzNQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T04:03:58.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "e5991a8ef03d0bce",
-          "title": "OpenAI and Anthropic Accelerate Next-Generation Encryption Transition to First Half of 2027",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbkg2X2ZUX01lb3hMd09ISDBpMENsRXViYU96RDBmNE5vTzdsUzRuN0xxQUZ1dm5lM21SZ2szTFRTazkydTBlVlNQMm1jODJkeEJsMWluMVlsZTdKekh2V0tha3pYNlFzbFlDX0FyTEhRa19zbEhxNURFSGw5UVpGNTFla1RpdkRG?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T04:00:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2b3a001b49343b3a",
-          "title": "OpenAI and Anthropic Discover Encryption Weaknesses Using U…",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSVBYdXhWREdFWks1S3dleVdqOTBGX2VWX0RyZ0l1SVdGQ2JJT0xPT2Zjd1VYaFlfYVBVcmE0SXM0ZDBWRUxnUXdIS001NXF3enFzRGNndGx1Sm1KTUhLV2ppQjdNbHZXa0M5QkxtVUZWUzNObzkwQmw5OEJjdDEzTHk3V2s5dmdma2xlMmxCZw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:46:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5d8cdce6cc1606a1",
-          "title": "ET AI Explainer: What OpenAI and Anthropic found and why it matters for internet security",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMEdVWGh3SXdFS2N3X2ZlLXBKaWJqZHNLbm1xVF9PSlM3NFYwRkhSOGIwZUJNRWhsQktoYWxZQ21WVTZudVNNUGtYd25MRk9ZSkM1dXVBUkhyeEwwRGdqWEhtTnItLXd6RTlhZG1manNvRmJsN2tBNEVKOUFhM0FheW1BcERXSkxlcHRGMkFWRVRDMk9OTG51emgycDQtRlJwVXJ5azI1Rkk1T0tMcHdlNkl2N2w4d1VIZWR6cnVweGNJVjEtclpjWUZlOXNpdGcxaTdFS3o1N3FhbU54T2lMZUZJWlRZYVZyZHZqV2x30gHzAUFVX3lxTE9rdmt2TUdrY0phWDlTdDNzczlYV3BMLUQta1J5d09SU05nSzJzalZ2UHBJdXdOY1E3MUpUaGRWbHpvUFlhRWxLelBrUW9ZdWluU0U3SmdSM3RlODk4S3p0dmVlTWhlelBTTDZCSmlIbHNZa3RQTXNqMzV4VmcxckQ3ZjlhUFFfSjdLRmlOSWtnV0lvWHVnNjQtVTh5bmVYX3RBOXBnc1doVEx0bkxoQ3RncHAzNEVRSTFWMzhRU1Q4MzdqVW44TVZ5em5tZzd0UzdVeXdjUElqOHJ5U2Z6ak1ma3pGelQtUTVnTUZ3TmozS0xLQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:45:39.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "658bad174bcda601",
-          "title": "OpenAI, Anthropic Cryptography Fix Moves to H1 2027",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ1QzaVZldGdaRG9lc1lsUkRRWkZuaTdraF9SQXN3eHlvN2o0SzlVaUZEbDY2M0syczJtVzV3VGI3SThPUDd6WW9UVnp3QlEzaExYVnlRRjQtemJ2bUFvNFlQa2h6YVdSRGttZHR6M2h2aG5DYl9vS2VXRzJJNHF2T05OX3N2MEZndThXRGctRi1RR3poRUIyRWNOeS1RMVpx?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:39:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "7e45596a413f2eb4",
-          "title": "OpenAI, Anthropic speed up encryption overhaul amid cyber risks",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMG5zSTNzMzBZQzJudEdjbkdfalEzYk1JakRDQnRPZXBYRVhLOGdkTng2NlVZNlFwVzViWTB3MXlvdDZsS0oyZUJRTTNoMnlkT3ZjRV8xWjkzOTdHeWtNbjRCLU5GclNGTUN0clhoc0diTDhCSDdFR0RTdGxpdHdzMW5pS3RvVWhpQjQ4VllpSzgtSVduQmdsY0ZpNklZZ0NUU0RIMXZWUFhSYVhKdUkw0gG0AUFVX3lxTE12Rlg2VVpzS2pqNzZOMm1VX3RhWG5paTRSV0FQVUZTbGxTZHRxXzlDWTRZbEh2MzhpWXh4Wjk0RUxDMXFCeVpYcHZfQ202dVhmaEFLTkFsRlM4cGt2Q3ozblZVeGVpSi1LSEUxVG91N0ZlUFA4S0VVR25ERHp2SVhLNXNvcGpaVVl2ZWRzbGZXTVRPdFZLZFZiemM3TkxJMUxtbVdVQjBGNDVBWFQ0d0h6MWpqWQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:16:02.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "risks"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "bc807579521b656a",
-          "title": "Anthropic, OpenAI AI Models Find Crypto Flaws",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0pFZE8xNlp5TldpTnA5aHgtY1h5WUREek9yd2F6cURhNlM2c0xfMGhzT2ZBRnF5NmtxNkhMZXo3aXlYSGJCMVZCMTNnR0xqZUNfeHZ4TmtiVnVvNE4zUlBDaFFmWERNWHZDS28xbll2a2dJX3VPdmZYZ3duWUZVZENNN1JQemExVGFHaDlxX3hlcW9Ya01rQ2dCWQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:07:04.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "27c1fef639143973",
-          "title": "EU plans AI Act probes into OpenAI and Anthropic, posts citing Bloomberg say",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBfOXJUcXBNVmUyMEdvVUFONWxzSk95QVkyaURYcG8tUlhZcUFXS3hKWWxQemhlMUpnSEY1N1ZRd2pTdw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T03:02:37.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "probes"
-          ],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 99,
+      "headlines": 98,
       "index": -6.5,
       "mean_headline": -0.8,
       "sample": [
+        {
+          "id": "ace79720a8c6e052",
+          "title": "Nvidia CEO Jensen Huang Faces Capitol Hearings",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMnlaQnFPa3d0NEdUSDdkWDk4Ylg3MzNSSU1MSXY1aVJGa0ZPSnd2Z3cxUERpSmVPNGt0NWtIV253UWpNNGc4dzkwZlhkUkszaVcxRHRPcXJ3ZlVob2FlU3JsM1JsZllBUy0xVC0xcTR6S3ZEWVAyUVpHTHhZZzhoTy1FVWhJSU0zeHpXZ0hVWEw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:16:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "d1f58c78c3cbbe55",
           "title": "Nvidia Plunge Sparks AI Stock Selloff",
@@ -1345,22 +1292,116 @@
           "clickbait": []
         },
         {
-          "id": "0bbe67e7e3cd505b",
-          "title": "Nvidia Reviews Taiwan Shipments: 0 Products Named",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemtWTzJRVlFiMS1BSWpVaVJ6b2RXZTlPS0tmWHFmc2w3YkZKUENYaGgzYTBxQ2dVTkZVbkR5V2lxUXYxVWpNVUljdkdpcGVUcnd2YU82YzRLQS12c01QRUlfaTJMd2N1MmVxWDdDQW1pWG1UYmRBdXUycS16VE1hWlQ1Tlpvc0ZFZ09rUG9TYTBNRVU?oc=5",
+          "id": "aac4bbbf3a413336",
+          "title": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVBSVJLaENaSDgtaGowSGYyU1NBRTg1Q19KTlFzWjRrNndSNFhZNngtQXNwaU5MemRGMl9YWlRVblF5eEpzSjVERXJId2xrQXE1WUFVSzJGc3pFQmhKU3lyTHp6U1dENldKV2tVRUlsblVHZjFuV0oyRV82VjlBbnNHZw?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-06T00:19:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "headlines": 14,
+      "index": -7.4,
+      "mean_headline": -0.9,
+      "sample": [
+        {
+          "id": "a2cfa5edfc858ea7",
+          "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-06T01:58:11.000Z",
+          "published_at": "2026-12-06T04:23:51.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "bd383d3539920e8a",
+          "title": "Amazon Pulls 8 AI Toy Brands After New York’s 5-Year Ban",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdnBqQzNOMGp3eDhkRV9IY1daOWRBOHFYYXhUSV82YzFGaXJHOGpER0JIamZJbjBQNVFXa3BrRjZaOG9CcDkzekdURm1LV182ODVTMWVrLVpjZXY4TENzN09LcjkwdFBJbHh4N1VDQ1pBSFRiX281RkVhTnM4aHRRdGFBd0RXRkZFYk9JNGVTRkFuQWxf?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:06:25.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "ban"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "6c739fa1b6988d81",
+          "title": "Days after New York banned Al chatbot toys, Amazon starts removing them for saying ‘inappropriate, or dan",
+          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOVlBmY1RxMGxyTE5kQXlSRkJNQ3hpOHBocVhuNU9FSnNrV012d0FjWGxrTl9ZcnRjYnY5WmRoY3dJOHdLUngxSjBhZmxLM0l0OXQtMTNYWERrYkJmLVBxOGkyemdfSXRURlRmSjM0eV9aUW5NSDRUWjg1SkFoV0NJbWlZWm94N3ZaSnVyV2oyNE9LeWJuTTJYNk4zNG9GQ2tQRHNYQXdablpzS21qN0RkdFBxakhhd3lIdTdKUmxnbFN0WGNXMW8xc3dSQUF3LV8tOTNCOC1qN0hTSE5hRVFuSk1Gd2JWbFdNcW4zREYxX1lXdTR4VnpsMjZRdmNVSThQdm5LRHYwWXY3bzVEV2d6SGNjZzNBenVjRmhTYmUyeFl2RTc2OWJkeWYwNlY5TTdiY2FzVndmMktUTWlwalR1aHBn0gHHAkFVX3lxTE5tb0VzNTQ5WVVKOXJyUm81Y2JSMUJMa2ZwNTI2Umxtel93bl9Mc2xWQ0oxU09uM2N4amtqem1qQzRTWV9pUUxWT1JSSzU5cTFVbFJvVG4xdG85eXBUMUFKeG53ck9VUGpnM2pMdnRfRzZ6N3VQUWI2VEw2cHppcGowV0lmVjJZdFZZby14eG9VVldnMkdoaEFoM1VuVDZEVnowQ3ZPenJKazl6M2pwX2lPYXJJNEpsN2pHM1BNWmF4T0N0NjlDenl5QTdKdjRseTNMUkVwbFpKcVdSMVBDTmVRdjAwRnV4ZEdmZXh3OExUT3BibUFzaC1UUnYzaURwbnZnN1pfQVcxVXVaaU5GZ0VRcW5CT1Ric3JVa0VkTGJ3MmNpMnZYMkhrbHVTNlVIdXJSX1JPa01LXzd3cjRRT1ZUWm80MXdUVQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T03:42:00.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "banned"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "6f0cd1992006fbf7",
+          "title": "AWS cuts data center lease-to-service time to twelve months",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMk1GbFo1Z3lMMGJZd2tjSURiRGhrME13ZXVWUjgtRWlzVXY0bjRoRmdYdXJnRzdHU3Z3NWNJRG8tZFFJZ3BOR2F0dTEzQlpJeGYtTVRSMDByZHIzdDNCSmpUOWotVWFHMjhkemljcVFpRHdkaTZnTm14eElHLTIwTEVYbUlPRjhaU0NzYWRsY1l5MVU1cVlZX0Fja1lvY29kbEkxZEpCbUJpeWoycWlTUkEyOXdaalVVdGwwcmVGcm96NFFvc3EwQ05ETFlGbGV2Z0x2akxpbU92LTZIaUkweTlYOWRBa0lWU3p5OUFYeGc1Y2VweUVDYlVucHczbVg5WkZOdnpIMVJlVUU1RVdFcDQ3XzlfZDhu0gHoAUFVX3lxTE50OUdYRmpIT0Nuei11ZEx4YTMxMF8tbHg5UHQ4UUdXbFU1dlh1UDUtVm5JcFREbHJFNWM1R1c5NUdVdDFVX1d1NmdSVmEtM1N2cHo0bVVvQURFZjY4eUQycjV4c3FQdFU0MURUN1VQcU9KTjh1V1lhMjlBY1FhalBma2xBbEFLVm56UGcyTF9QcGxTRnp1bzJzenBYbU0xVzB2SFQyWWhsOXEwY1VTcXQxRUhhTzNBNFBPTm40QnVRWUswN1dIZE5PUGtKeWtZc2lfMW5UWHNfbUpJZ1J4aTdJQXR5Z3ZiSTA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T02:32:38.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "cuts"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "45abdb6bb73b8590",
+          "title": "AWS rebuilds Athena around DuckDB",
+          "url": "https://geekwire.com/2026/amazons-duckdb-bet-takes-shape-as-aws-rebuilds-athena-data-service-around-the-popular-database",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-05T19:38:33.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "1f9d7b497a7a1b90",
-          "title": "Nvidia core partner VSTECS linked to Chinese military and blacklisted entities",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOGlJbG54OVotOGtXLWdoYWhtMTZkSHZRYjkxX09JblBSaHk4V0tLY0FOYWFYMnZLVnVEcUNfcDZmVDJobHBjWThZNXhzeXpOTWV4cC1uTjYyLVctUFNoYlVPVFRScnR3WEFkV0J0ME5LRWdGRVRHTGJGNF9Fd1g3N2tPSzVOcHotUFptWkNNY0xqX3VxdzlCYnZET2lKZXRTU0F6ZU8zZWNvbnc5ZXRvNXp0WTBVbXhfdDFvVUtFLUM2U0NOTEVsVVhTOGF4ZGJMcDl4MWx5WU5pZGVmODJBbk1CdzV3QWRIaGstZXJLZkgxNHhnMWxsbVppc9IBxAFBVV95cUxQQkxTbHRuS05tR0RJcWVraE8wbFh5UGdnWXRSeENrMTZNOEllWEhrdngyeTE2Qkp4TWpEbGQwWVY5ZGlleWFXT0ZpLWdVc2ZEcllJakJTdDBVbVZQLUphQndKT2VKZnZpWE12TFNLSWpOLXJyaHRNYzFUQXJLREVKMHdsVnMwZk5pam5FeDZpWEdzUTI1T0VCX214OTZuVUx5U0dab1VucFktdmFNeVRQTDFsSmdXRXJ6ZkFxaURyQTFhcHhE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-06T01:30:12.000Z",
+          "id": "c9c2ff6cd4b54642",
+          "title": "Amazon's $5 Deception",
+          "url": "https://popular.info/p/amazons-5-deception",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-05T18:21:45.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f5d9c5807da7ea08",
+          "title": "A deep dive into Amazon's Re:Invent 2026 hardware announcements, including Trainium4, Trn3SR, and Graviton5, as Amazon gets ready to sell its chips externally (SemiAnalysis)",
+          "url": "https://techmeme.com/261205/p6",
+          "source": "techmeme",
+          "published_at": "2026-12-05T07:35:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "4f7f46625471251f",
+          "title": "Show HN: Amazon Ergo running on Apple M3 Ultras at up to 70 tok/sec",
+          "url": "https://github.com/thesnarkitecht/pragmatik",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-04T22:06:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1380,7 +1421,7 @@
           "title": "Gemini 4 Neon: Google Says AI Model Crossed 100 Trillion Tokens in Two Weeks",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQalNhS3o2TkVOVld4R1VFR3hkZ1VHVXhCdkJubUROLXJUNEw5XzYwV1hlam96SGJ0VWlON3VMY1N1OVR2a0pJRElIQWJrbjhTR1RfckFWWWVvQXhESS1OUkc4cVZJc0RURFhZZTU2UUlGWDZfWjVGQUtZbEs2dGNLN2VnWXBzcW9GTmc?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-06T03:05:33.000Z",
+          "published_at": "2026-12-06T04:43:13.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1472,50 +1513,6 @@
       ]
     },
     {
-      "id": "apple",
-      "name": "Apple",
-      "headlines": 3,
-      "index": -10.7,
-      "mean_headline": -1.3,
-      "sample": [
-        {
-          "id": "4f7f46625471251f",
-          "title": "Show HN: Amazon Ergo running on Apple M3 Ultras at up to 70 tok/sec",
-          "url": "https://github.com/thesnarkitecht/pragmatik",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-04T22:06:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "0bb24c78409738be",
-          "title": "Apple, Google, DeepSeek Warn of Encryption Risks From AI Discoveries",
-          "url": "https://bloomberg.com/news/newsletters/2026-12-04/apple-google-deepseek-warn-of-encryption-risks-from-ai-discoveries",
-          "source": "bloomberg-tech",
-          "published_at": "2026-12-04T11:31:46.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "risks"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "8f9aef2b2605aaf7",
-          "title": "Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?",
-          "url": "https://nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html",
-          "source": "nyt-tech",
-          "published_at": "2026-12-04T10:02:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
       "id": "deepseek",
       "name": "DeepSeek",
       "headlines": 6,
@@ -1595,12 +1592,93 @@
       ]
     },
     {
-      "id": "microsoft",
-      "name": "Microsoft",
-      "headlines": 6,
+      "id": "apple",
+      "name": "Apple",
+      "headlines": 4,
       "index": -16,
       "mean_headline": -2,
       "sample": [
+        {
+          "id": "a2cfa5edfc858ea7",
+          "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:23:51.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "4f7f46625471251f",
+          "title": "Show HN: Amazon Ergo running on Apple M3 Ultras at up to 70 tok/sec",
+          "url": "https://github.com/thesnarkitecht/pragmatik",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-04T22:06:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0bb24c78409738be",
+          "title": "Apple, Google, DeepSeek Warn of Encryption Risks From AI Discoveries",
+          "url": "https://bloomberg.com/news/newsletters/2026-12-04/apple-google-deepseek-warn-of-encryption-risks-from-ai-discoveries",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-04T11:31:46.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "risks"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "8f9aef2b2605aaf7",
+          "title": "Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?",
+          "url": "https://nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html",
+          "source": "nyt-tech",
+          "published_at": "2026-12-04T10:02:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "headlines": 8,
+      "index": -16,
+      "mean_headline": -2,
+      "sample": [
+        {
+          "id": "a2cfa5edfc858ea7",
+          "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeU4xcEplMjZzQkJNZ2tsb0Q0TFpJU0lfOXExZDZWV2l0TUI4c0Y3akc3Wkh6djdEcWU5QVhJUl9ERy1SYllsaDlsY1h0QTJtbWdJbnVIN0Z6WlhKalZZYS1TNHFvLWh3Z0pGUXJNT1k1dExyTXlEeGxZSlZUdWg0Q3pIRjkwRE1rMGFVUmF2UkNVZVk5OGo3VUxxS29JNk81RUNRanFYVUVxbFJWSENtbmc5X2JDLUNIUGZ6S3otNEdUYUxYRFJDZ0pyUlJ6ZGN2R3dKSjNPZnB6Z0NUcU1FdkFwTkEybkdpNUZCUXRsb2RFeFk0Q2kxTXhXMHZNc3kx?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:23:51.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "4a70764f02f3f036",
+          "title": "Microsoft’s Freehand outperforms traditional agent harnesses at lower cost",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12ZnVEd0RZUGRLeFhPMnJZbjF0TG4yNG1vZm5WdW5mUlZpN1B2NkdvV1kxOTdtWjdsc0UzUHFVT3kzQ1NqN0VhM0ZQN3JQd0tuSEpNd2UwMXBUZmpkTnY0YklnS3pKNndrV2tsbElIRk5XaHlMNGxUQjZWaw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-06T04:20:40.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "3b51c3ffd8495fdd",
           "title": "Microsoft Quantum Development Kit",
