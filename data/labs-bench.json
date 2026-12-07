@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T04:01:48.266Z",
+  "generated_at": "2026-12-07T04:33:55.454Z",
   "affects_index": false,
   "week": {
     "start": "2026-10-12",
@@ -20,16 +20,24 @@
       },
       {
         "repo": "huggingface/transformers",
-        "merged": 137,
+        "merged": 138,
         "agent_merged": 0,
         "share": 0,
-        "by_agent": []
+        "by_agent": [
+          {
+            "key": "app:google-labs-jules",
+            "name": "Google Jules",
+            "prs": null,
+            "error": "HTTP 403 rate limit exceeded from https://api.github.com/search/issues?q=is%3Apr"
+          }
+        ],
+        "approximate": true
       },
       {
         "repo": "vllm-project/vllm",
-        "merged": 500,
+        "merged": 501,
         "agent_merged": 21,
-        "share": 0.042,
+        "share": 0.0419,
         "by_agent": [
           {
             "key": "head:codex/",
@@ -66,11 +74,18 @@
             "key": "head:codex/",
             "name": "OpenAI Codex",
             "prs": 1
+          },
+          {
+            "key": "head:jules/",
+            "name": "Google Jules",
+            "prs": null,
+            "error": "HTTP 403 rate limit exceeded from https://api.github.com/search/issues?q=is%3Apr"
           }
-        ]
+        ],
+        "approximate": true
       }
     ],
-    "total_merged": 984,
+    "total_merged": 986,
     "total_agent": 25,
     "share": 0.0254,
     "note": "Agent PRs = merged pulls from a coding agent’s GitHub app account or from a branch named with an agent’s default prefix (codex/, claude/, …), same roster as Takeover Watch. Counts are summed across separate searches, so the share is an upper-bound proxy."
@@ -631,7 +646,7 @@
         "id": "openai",
         "name": "OpenAI",
         "days_silent": 0,
-        "news_7d": 79,
+        "news_7d": 80,
         "flag": "normal",
         "median_gap_days": 0,
         "principals": [
@@ -657,7 +672,7 @@
         "id": "anthropic",
         "name": "Anthropic",
         "days_silent": 4,
-        "news_7d": 59,
+        "news_7d": 58,
         "flag": "unusual",
         "median_gap_days": 0,
         "principals": [
@@ -737,7 +752,7 @@
         "id": "deepseek",
         "name": "DeepSeek",
         "days_silent": null,
-        "news_7d": 5,
+        "news_7d": 4,
         "flag": "unread",
         "median_gap_days": null,
         "principals": [
@@ -755,7 +770,7 @@
         "id": "mistral",
         "name": "Mistral",
         "days_silent": null,
-        "news_7d": 3,
+        "news_7d": 2,
         "flag": "quiet",
         "median_gap_days": null,
         "principals": [
@@ -773,7 +788,7 @@
         "id": "qwen",
         "name": "Qwen",
         "days_silent": null,
-        "news_7d": 9,
+        "news_7d": 7,
         "flag": "unread",
         "median_gap_days": null,
         "principals": []
