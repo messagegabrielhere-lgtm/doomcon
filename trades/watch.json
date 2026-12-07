@@ -1,4 +1,39 @@
 {
- "positions": [],
- "watches": []
+ "positions": [
+  {
+   "id": "SQQQ_1207",
+   "type": "stock",
+   "symbol": "SQQQ",
+   "qty": 2,
+   "cost": 46.62,
+   "stop": 41.03,
+   "target": 52.21,
+   "trail_pct": 0,
+   "trail_from": 0,
+   "broker": "GTC OCO 6b16c639 (stop 41.03 / target 52.21)",
+   "action": "Broker OCO covers stop/target. If BREACH and OCO not filled: SELL 2 SQQQ limit at live bid, regular_hours, after cancel_advanced_order 6b16c639."
+  }
+ ],
+ "watches": [
+  {
+   "id": "MG_SQQQ_BE",
+   "type": "stock",
+   "symbol": "SQQQ",
+   "side": "above",
+   "trigger": 50.35,
+   "score": "mgmt",
+   "setup": "SQQQ +8% from cost 46.62: cancel OCO 6b16c639 and re-place GTC OCO sell 2 SQQQ stop 46.62 (break-even) / target 52.21 (owner 11/24). Review first, fresh UUID.",
+   "expires": "2026-12-18"
+  },
+  {
+   "id": "MG_SQQQ_INV",
+   "type": "stock",
+   "symbol": "QQQ",
+   "side": "above",
+   "trigger": 654.41,
+   "score": "mgmt",
+   "setup": "INVALID: QQQ back above prior close 654.41. Re-quote live; if QQQ closes the day above 654.41, sell 2 SQQQ at the next fire (cancel OCO 6b16c639 first).",
+   "expires": "2026-12-18"
+  }
+ ]
 }
