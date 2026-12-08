@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T06:05:32.361Z",
+  "generated_at": "2026-12-08T06:37:07.464Z",
   "affects_index": false,
   "week": {
     "start": "2026-10-12",
@@ -20,23 +20,36 @@
       },
       {
         "repo": "huggingface/transformers",
-        "merged": 135,
+        "merged": 137,
         "agent_merged": 0,
         "share": 0,
         "by_agent": []
       },
       {
         "repo": "vllm-project/vllm",
-        "merged": 559,
-        "agent_merged": 25,
-        "share": 0.0447,
+        "merged": 563,
+        "agent_merged": 26,
+        "share": 0.0462,
         "by_agent": [
           {
             "key": "head:codex/",
             "name": "OpenAI Codex",
-            "prs": 25
+            "prs": 26
+          },
+          {
+            "key": "head:copilot/",
+            "name": "GitHub Copilot",
+            "prs": null,
+            "error": "HTTP 403 rate limit exceeded from https://api.github.com/search/issues?q=is%3Apr"
+          },
+          {
+            "key": "head:jules/",
+            "name": "Google Jules",
+            "prs": null,
+            "error": "HTTP 403 rate limit exceeded from https://api.github.com/search/issues?q=is%3Apr"
           }
-        ]
+        ],
+        "approximate": true
       },
       {
         "repo": "jax-ml/jax",
@@ -64,9 +77,9 @@
         "by_agent": []
       }
     ],
-    "total_merged": 1069,
-    "total_agent": 27,
-    "share": 0.0253,
+    "total_merged": 1075,
+    "total_agent": 28,
+    "share": 0.026,
     "note": "Agent PRs = merged pulls from a coding agent’s GitHub app account or from a branch named with an agent’s default prefix (codex/, claude/, …), same roster as Takeover Watch. Counts are summed across separate searches, so the share is an upper-bound proxy."
   },
   "horizon": {
@@ -625,7 +638,7 @@
         "id": "openai",
         "name": "OpenAI",
         "days_silent": 0,
-        "news_7d": 49,
+        "news_7d": 47,
         "flag": "normal",
         "median_gap_days": 0,
         "principals": [
@@ -651,7 +664,7 @@
         "id": "anthropic",
         "name": "Anthropic",
         "days_silent": 0,
-        "news_7d": 54,
+        "news_7d": 53,
         "flag": "normal",
         "median_gap_days": 0,
         "principals": [
@@ -669,7 +682,7 @@
         "id": "google-deepmind",
         "name": "Google DeepMind",
         "days_silent": 8,
-        "news_7d": 3,
+        "news_7d": 2,
         "flag": "unusual",
         "median_gap_days": 2,
         "principals": [
@@ -713,7 +726,7 @@
         "id": "meta",
         "name": "Meta",
         "days_silent": 14,
-        "news_7d": 13,
+        "news_7d": 14,
         "flag": "unusual",
         "median_gap_days": 7,
         "principals": [
