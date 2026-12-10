@@ -1,4 +1,4 @@
-ALERT 2026-12-10T03:26Z n=3
+ALERT 2026-12-10T03:27Z n=3
 SQQQ_1207 px=44.85 pnl=-3.8% stop=41.03 target=52.21 high=47.44 -> HOLD | Broker OCO covers stop/target. If BREACH and OCO not filled: SELL 2 SQQQ limit at live bid, regular_hours, after cancel_advanced_order 6b16c639.
 W:MG_SQQQ_BE px=44.85 above 50.35 score=mgmt -> WAIT | SQQQ +8% from cost 46.62: cancel OCO 6b16c639 and re-place GTC OCO sell 2 SQQQ stop 46.62 (break-even) / target 52.21 (owner 11/24). Review first, fresh UUID.
 W:MG_SQQQ_INV px=653.69 above 654.41 score=mgmt -> ALERT | INVALID: QQQ back above prior close 654.41. Re-quote live; if QQQ closes the day above 654.41, sell 2 SQQQ at the next fire (cancel OCO 6b16c639 first).
