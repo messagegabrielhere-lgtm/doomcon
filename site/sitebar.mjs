@@ -70,7 +70,7 @@ html[data-theme="dark"] #sitebar{background:rgba(20,24,32,.94);color:#e6e9ef;bor
 @media (max-width:360px){#sitebar #sitebar-x{display:none}}
 @media (max-width:440px){#sitebar{gap:6px;padding:3px 3px 3px 10px;max-width:calc(100vw - 68px)}#sitebar>span:first-of-type{display:none}#sitebar button{padding:8px 10px}}
 #sitebar{transition:transform .25s ease,opacity .25s ease}
-/* Tucked while the reader scrolls down so the pill never sits on the text; back on scroll-up, at the end, or when there is news. */
+/* Tucked while the reader scrolls down so the pill never sits on the text; back on scroll-up, at the end, or (desktop only) when there is news. */
 #sitebar.tuck{transform:translateY(calc(100% + 24px));opacity:0;pointer-events:none}
 html.sb-tuck #siren-intro.chip{opacity:0;pointer-events:none}#siren-intro.chip{transition:opacity .25s ease}
 @media (prefers-reduced-motion:reduce){#sitebar{transition:none}}
@@ -97,6 +97,7 @@ ${MONETIZE.tips && MONETIZE.tips.url ? `<a class="fb kofi" href="${MONETIZE.tips
 <script>
 (function(){
   var bar = document.getElementById("sitebar"), at = +bar.dataset.at;
+  var phone = !!(window.matchMedia && matchMedia("(max-width:560px)").matches);
   var tEl = document.getElementById("sitebar-at"), agoEl = document.getElementById("sitebar-ago"), btn = document.getElementById("sitebar-btn");
   function ago(ms){ var m = Math.round((Date.now() - ms) / 60000); return m < 1 ? "just now" : m < 60 ? m + " min ago" : m < 2880 ? Math.round(m / 60) + " h ago" : Math.round(m / 1440) + " days ago"; }
   var newsEl = document.getElementById("sitebar-news"), liveNews = +bar.dataset.news || 0;
@@ -219,7 +220,11 @@ ${MONETIZE.tips && MONETIZE.tips.url ? `<a class="fb kofi" href="${MONETIZE.tips
     var lbl = document.getElementById("sitebar-lbl");
     if (!lbl || btn.classList.contains("due")) return;
     lbl.textContent = label;
-    btn.classList.add("due"); bar.classList.remove("tuck"); document.documentElement.classList.remove("sb-tuck");
+    btn.classList.add("due");
+    // Phones: the new label waits for the reader's next scroll up. Popping the
+    // bar up here pinned it over the reading on nearly every inner page, since
+    // the newsroom moves every few minutes (2026-12-11).
+    if (!phone) { bar.classList.remove("tuck"); document.documentElement.classList.remove("sb-tuck"); }
     btn.setAttribute("aria-label", label + ". Refresh this page.");
   }
   function watch(){
@@ -241,13 +246,13 @@ ${MONETIZE.tips && MONETIZE.tips.url ? `<a class="fb kofi" href="${MONETIZE.tips
   addEventListener("resize", lift); addEventListener("load", function(){ requestAnimationFrame(lift); }); setTimeout(lift, 1500);
   // Phones start with it tucked: the first screen is the reading and the
   // signup, and the tab bar already sits at the bottom. A scroll up brings it.
-  var lastY = scrollY, tucked = !!(window.matchMedia && matchMedia("(max-width:560px)").matches) && !btn.classList.contains("due");
+  var lastY = scrollY, tucked = phone && !btn.classList.contains("due");
   if (tucked) { bar.classList.add("tuck"); document.documentElement.classList.add("sb-tuck"); }
   addEventListener("scroll", function(){
     var y = scrollY, d = y - lastY;
     if (Math.abs(d) < 8) return;
     var atEnd = innerHeight + y >= document.documentElement.scrollHeight - 48;
-    var t = d > 0 && y > 160 && !atEnd && !btn.classList.contains("due");
+    var t = d > 0 && y > 160 && !atEnd && (phone || !btn.classList.contains("due"));
     if (t !== tucked) { tucked = t; bar.classList.toggle("tuck", t); document.documentElement.classList.toggle("sb-tuck", t); }
     lastY = y;
   }, { passive: true });

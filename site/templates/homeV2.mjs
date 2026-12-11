@@ -295,6 +295,29 @@ function roomsGrid(ctx, href, img) {
 </section>`;
 }
 
+// SIX BASICS. Straight from the Supply Depot list: the same names, the same
+// notes and the same tagged Amazon search links (site/static/supply-depot.html),
+// so a homepage reader can act without a second click. Keys must exist on that
+// page; homeV2.prep.test.mjs checks they still do.
+export const PREP_BASICS = [
+  ['water-5-gallon-stackable-water-containers', '5-gallon stackable water containers', 'Stack in a closet; two cover one person for 10 days'],
+  ['comms-hand-crank-noaa-weather-radio', 'Hand crank NOAA weather radio', 'Official alerts with no power'],
+  ['solar-portable-power-station-300wh', 'Portable power station 300Wh', 'Phones, lights and a radio for days'],
+  ['firstaid-first-aid-kit-large', 'First aid kit large', 'The base of a home medical kit'],
+  ['light-rechargeable-headlamp', 'Rechargeable headlamp', 'No batteries to buy'],
+  ['food-freeze-dried-emergency-food-bucket', 'Freeze-dried emergency food bucket', 'Shelf life measured in decades'],
+];
+export const amazonSearch = (name) => `https://www.amazon.com/s?k=${encodeURIComponent(name).replace(/%20/g, '+')}&tag=${brand.AMAZON_TAG}`;
+
+function prepBasics(href) {
+  const items = PREP_BASICS.map(([, name, why]) => `<li><a href="${esc(amazonSearch(name))}" target="_blank" rel="sponsored noopener"><b>${esc(name)}</b><small>${esc(why)}</small><i>SHOP ON AMAZON ↗</i></a></li>`).join('');
+  return `<div class="v2-buy">
+      <h3 class="v2-buy__k">SIX BASICS TO START WITH</h3>
+      <ul class="v2-buy__l">${items}</ul>
+      <p class="v2-buy__note">Paid links: as an Amazon Associate, ${esc(brand.NAME)} earns from qualifying purchases. <a href="${href('/supply-depot.html')}">See all 1,003 supplies →</a></p>
+    </div>`;
+}
+
 // THE TOP SIX. One card per room people come back for, each with a live
 // number from data the build already has, so the first screen answers "what
 // can I do here?" in one glance. Every figure is read from ctx; no forecasts.
@@ -1096,6 +1119,7 @@ ${ticker(items, href)}
       <a href="${href('/prep-downloads.html')}"><img src="${img('px:download')}" width="48" height="48" alt="" loading="lazy"><b>Free downloads</b><small>Spreadsheets, calculators and printable checklists.</small></a>
       <a href="${href('/survival-llm.html')}"><img src="${img('px:chip')}" width="48" height="48" alt="" loading="lazy"><b>Survival LLM</b><small>A free AI and survival library that works with no internet.</small></a>
     </div>
+    ${prepBasics(href)}
   </section>
   ${supportBox({ agentToolsHref: href('/agent-tools.html'), sponsorHref: href('/sponsor.html'), img })}
   ${dash}
@@ -1468,6 +1492,18 @@ body.v2-body{margin:0;background:#000;color:#F3F4F6}
 .v2-fund{border-color:#FFB020;background:#141008}.v2-fund .v2-prep__k,.v2-fund .v2-prep__cards b{color:#FFB020}.v2-fund .v2-prep__cards a:hover,.v2-fund .v2-prep__cards a:focus-visible{border-color:#FFB020}
 .v2-fund__perks{margin:4px 0 0;padding-left:16px;font-size:13px;line-height:1.45;color:#D7DCE3}
 @media (max-width:860px){.v2-prep{grid-template-columns:1fr}}
+.v2-buy{grid-column:1/-1;border-top:1px solid #14532D;padding-top:16px}
+.v2-buy__k{margin:0 0 10px;font:700 12px/1.2 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.14em;color:#4ADE80}
+.v2-buy__l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.v2-buy__l a{display:flex;flex-direction:column;gap:4px;height:100%;box-sizing:border-box;padding:12px;border:1px solid #232C3B;border-radius:4px;background:#0E131D;color:#E6EAF0;text-decoration:none}
+.v2-buy__l a:hover,.v2-buy__l a:focus-visible{border-color:#FFB020}
+.v2-buy__l b{font:600 14px/1.3 "IBM Plex Sans",system-ui,sans-serif}
+.v2-buy__l small{font-size:13px;line-height:1.35;color:#AEB7C3}
+.v2-buy__l i{margin-top:auto;padding-top:6px;font:700 11px/1 "IBM Plex Mono",ui-monospace,monospace;font-style:normal;letter-spacing:.06em;color:#FFB020}
+.v2-buy__note{margin:10px 0 0;font:400 12px/1.45 "IBM Plex Sans",system-ui,sans-serif;color:#8B95A3}
+.v2-buy__note a{color:#4ADE80}
+@media (max-width:860px){.v2-buy__l{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.v2-buy__l small{display:none}.v2-buy__l a{padding:10px}}
 @media (max-width:560px){.v2-prep__cards{grid-template-columns:1fr}.v2-prep__cards a{grid-template-columns:48px 1fr;column-gap:12px}.v2-prep__cards a img{grid-row:span 2}}
 .v2-video{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px;align-items:center;margin:28px 0;padding:18px;border:1px solid #232C3B;border-radius:4px;background:#0E131D}
 .v2-video h2{margin:0 0 10px}.v2-video p{margin:0;color:#AEB7C3;font-size:15px;line-height:1.5}
