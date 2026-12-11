@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "index": "BLISS",
-  "generated_at": "2026-12-11T13:14:08.333Z",
+  "generated_at": "2026-12-11T14:08:44.247Z",
   "score": null,
   "level": null,
   "level_name": null,
@@ -166,7 +166,7 @@
       "label": "arXiv AI-method papers outside cs.*",
       "ok": false,
       "uncalibrated": false,
-      "error": "timeout after 40000ms: https://export.arxiv.org/api/query?search_query=(cat:q-bio.BM+OR+cat:q-bio.QM+OR+cat:q-bio.GN+OR+cat:cond-mat.mtrl-sci+OR+cat:physics.chem-ph+OR+cat:physics.med-ph+OR+cat:math.NA+OR+cat:astro-ph.IM)+AND+(abs:%22machine+learning%22+OR+abs:%22deep+learning%22+OR+abs:%22neural+network%22+OR+abs:%22foundation+model%22+OR+abs:%22language+model%22)+AND+submittedDate:[202612041314+TO+202612111314]&start=0&max_results=1",
+      "error": "arxiv-science-ai: timed out after 60000ms",
       "value": null,
       "unit": null,
       "score": null,
@@ -183,7 +183,7 @@
       "label": "OpenAlex AI-in-science articles",
       "ok": false,
       "uncalibrated": false,
-      "error": "HTTP 429 Too Many Requests from https://api.openalex.org/works?filter=from_publication_date:2026-11-11,to_publication_date:2026-12-11,type:article,title_and_abstract.search:(machine%20learning%20OR%20deep%20learning)%20AND%20(protein%20structure%20OR%20materials%20discovery)&per-page=1 — {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 39s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":39}",
+      "error": "HTTP 503 Service Unavailable from https://api.openalex.org/works?filter=from_publication_date:2026-11-11,to_publication_date:2026-12-11,type:article,title_and_abstract.search:(machine%20learning%20OR%20deep%20learning)%20AND%20(protein%20structure%20OR%20materials%20discovery)&per-page=1 — {\"error\":\"Search temporarily unavailable\",\"message\":\"Anonymous search is paused while the search cluster recovers from heavy load. Please retry shortly, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\"}",
       "value": null,
       "unit": null,
       "score": null,
@@ -206,9 +206,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-11T13:14:08.357Z",
+      "observed_at": "2026-12-11T14:08:44.270Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-11T13:14:08.357Z",
+      "last_ok": "2026-12-11T14:08:44.270Z",
       "meta": {
         "window_days": 180,
         "start_date_from": "2026-06-14",
@@ -232,9 +232,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-11T13:14:08.357Z",
+      "observed_at": "2026-12-11T14:08:44.271Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-11T13:14:08.357Z",
+      "last_ok": "2026-12-11T14:08:44.271Z",
       "meta": {
         "window_days": 30,
         "edat_from": "2026/11/11",
@@ -260,14 +260,14 @@
       "ok": false,
       "uncalibrated": true,
       "error": "awaiting_baseline: \"hf-permissive-models\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 1613,
+      "value": 1597,
       "unit": "models/24h",
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-11T13:14:08.357Z",
+      "observed_at": "2026-12-11T14:08:44.271Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-11T13:14:08.357Z",
+      "last_ok": "2026-12-11T14:08:44.271Z",
       "meta": {
         "window_hours": 24,
         "licences": [
@@ -275,8 +275,8 @@
           "mit"
         ],
         "per_licence": {
-          "apache-2.0": 1323,
-          "mit": 290
+          "apache-2.0": 1309,
+          "mit": 288
         },
         "pages_fetched": 3,
         "page_size": 1000
@@ -289,25 +289,25 @@
       "ok": false,
       "uncalibrated": true,
       "error": "awaiting_baseline: \"hf-permissive-share\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 0.401244,
+      "value": 0.39915,
       "unit": "share/24h",
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-11T13:14:08.357Z",
+      "observed_at": "2026-12-11T14:08:44.271Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-11T13:14:08.357Z",
+      "last_ok": "2026-12-11T14:08:44.271Z",
       "meta": {
         "window_hours": 24,
         "licences": [
           "apache-2.0",
           "mit"
         ],
-        "permissive_models": 1613,
-        "total_models": 4020,
+        "permissive_models": 1597,
+        "total_models": 4001,
         "per_licence": {
-          "apache-2.0": 1323,
-          "mit": 290
+          "apache-2.0": 1309,
+          "mit": 288
         },
         "pages_licence": 3,
         "pages_total": 5,
@@ -327,9 +327,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-11T13:14:08.358Z",
+      "observed_at": "2026-12-11T14:08:44.271Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-11T13:14:08.358Z",
+      "last_ok": "2026-12-11T14:08:44.271Z",
       "meta": {
         "percentile": 0.1,
         "usd_per_million_tokens": 0.11,
@@ -358,9 +358,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-11T13:14:08.358Z",
+      "observed_at": "2026-12-11T14:08:44.271Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-11T13:14:08.358Z",
+      "last_ok": "2026-12-11T14:08:44.271Z",
       "meta": {
         "basket": [
           "sentence-transformers/all-MiniLM-L6-v2",
@@ -398,9 +398,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-11T13:14:08.358Z",
+      "observed_at": "2026-12-11T14:08:44.271Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-11T13:14:08.358Z",
+      "last_ok": "2026-12-11T14:08:44.271Z",
       "meta": {
         "basket": [
           "openai",
@@ -440,9 +440,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-11T13:14:08.358Z",
+      "observed_at": "2026-12-11T14:08:44.272Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-11T13:14:08.358Z",
+      "last_ok": "2026-12-11T14:08:44.272Z",
       "meta": {
         "window_days": 365,
         "open_weight_models": 46,
@@ -471,14 +471,14 @@
       "ok": false,
       "uncalibrated": true,
       "error": "awaiting_baseline: \"github-permissive-ai\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 256,
+      "value": 259,
       "unit": "repos/30d",
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-11T13:14:08.358Z",
+      "observed_at": "2026-12-11T14:08:44.272Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-11T13:14:08.358Z",
+      "last_ok": "2026-12-11T14:08:44.272Z",
       "meta": {
         "window_days": 30,
         "created_from": "2026-11-11",
@@ -497,10 +497,10 @@
       "level_name": null
     },
     "doomcon": {
-      "score": 56.0124,
+      "score": 56.1766,
       "level": 4,
       "level_name": "ROUTINE",
-      "generated_at": "2026-12-11T13:03:01.407Z"
+      "generated_at": "2026-12-11T14:05:01.149Z"
     },
     "divergence": null,
     "divergence_band": 3,
