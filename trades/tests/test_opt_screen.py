@@ -143,3 +143,51 @@ def test_opt_health():
 
 if __name__ == "__main__":
     test_opt_health(); print("ok test_opt_health")
+
+def _offline(*a, **k):
+    raise RuntimeError("offline")
+
+def test_cboe_refusal_stops_asking():
+    """12/04-12/11: CBOE answered every read from the runner with HTTP 403 (~60 refused reads per scan, every ~10 min).
+    After 3 refusals and no success, a run stops asking CBOE (the refusal is respected; callers fall back), and the
+    ERRORS line still blocks AGGR-FIT entries."""
+    import urllib.error
+    calls = []
+    def fake_get(url, raw=False, tries=1, headers=None, timeout=12):
+        calls.append(url)
+        if "cdn.cboe.com" in url:
+            raise urllib.error.HTTPError(url, 403, "Forbidden", {}, None)
+        raise AssertionError("unexpected url " + url)
+    old = scan.get, scan.hist, scan.nq_px
+    scan.get, scan.hist = fake_get, _offline
+    scan.CBOE_STATE.update(refused=0, ok=0)
+    try:
+        op = scan.opt_screen([f"S{i}" for i in range(40)], {}, workers=1)
+        assert len(calls) == 3, len(calls)
+        assert op["scanned"] == 0 and op["errs"] == 3, op
+        msg = scan.opt_health(op)
+        assert "take no AGGR-FIT entry" in msg and "HTTP 403 x3" in msg and "skipped 37" in msg and "CBOE refused" in msg, msg
+        nq = []
+        scan.nq_px = lambda s: nq.append(s) or 50.0
+        assert scan.cboe_px("SQQQ") == 50.0 and len(calls) == 3 and nq == ["SQQQ"]   # falls back without asking CBOE
+    finally:
+        scan.get, scan.hist, scan.nq_px = old
+        scan.CBOE_STATE.update(refused=0, ok=0)
+
+def test_cboe_keeps_asking_after_a_success():
+    """A 403 on some chains while others answer is not a refusal of the runner: keep reading."""
+    calls = []
+    def fake_get(url, raw=False, tries=1, headers=None, timeout=12):
+        calls.append(url); return {"data": {"current_price": 7.0, "options": []}}
+    old = scan.get
+    scan.get = fake_get
+    scan.CBOE_STATE.update(refused=5, ok=1)
+    try:
+        assert scan.cboe_get("MARA")["current_price"] == 7.0 and len(calls) == 1
+    finally:
+        scan.get = old
+        scan.CBOE_STATE.update(refused=0, ok=0)
+
+if __name__ == "__main__":
+    test_cboe_refusal_stops_asking(); print("ok test_cboe_refusal_stops_asking")
+    test_cboe_keeps_asking_after_a_success(); print("ok test_cboe_keeps_asking_after_a_success")
