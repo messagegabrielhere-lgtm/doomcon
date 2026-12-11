@@ -70,3 +70,31 @@ def test_option_debounce(tmp=None):
 
 if __name__ == "__main__":
     test_option_debounce(); print("ok test_option_debounce")
+
+def test_unpriced_position_alerts():
+    """A held position the watcher cannot price (CBOE refuses option quotes since 12/04) must not read OK: after 2
+    failed readings in a row its row and the head turn ALERT, so MONITOR/fastwake get the session to re-quote it live.
+    One failed reading stays OK (a blip); a good reading clears the count."""
+    import json, tempfile, pathlib as pl
+    d = pl.Path(tempfile.mkdtemp())
+    old = check.WATCH, check.STATUS, check.price
+    check.WATCH, check.STATUS = d / "watch.json", d / "status.txt"
+    row = {"id": "OPT1", "type": "option", "symbol": "SOFI", "occ": "O", "cost": 0.30, "stop": 0.15, "target": 0.60,
+           "trail_from": 0.42, "trail_pct": 30}
+    check.WATCH.write_text(json.dumps({"positions": [row], "watches": []}))
+    def refused(p): raise OSError("HTTP Error 403: Forbidden")
+    try:
+        check.price = refused
+        check.main(); s = check.STATUS.read_text()
+        assert s.startswith("OK") and "-> ERR" in s, s
+        check.main(); s = check.STATUS.read_text()
+        assert s.startswith("ALERT") and "OPT1" in s and "-> ALERT(unpriced" in s, s
+        check.main(); assert json.loads(check.WATCH.read_text())["positions"][0]["err_n"] == 2   # capped: no churn
+        check.price = lambda p: 0.31
+        check.main(); s = check.STATUS.read_text()
+        assert s.startswith("OK") and "err_n" not in json.loads(check.WATCH.read_text())["positions"][0], s
+    finally:
+        check.WATCH, check.STATUS, check.price = old
+
+if __name__ == "__main__":
+    test_unpriced_position_alerts(); print("ok test_unpriced_position_alerts")

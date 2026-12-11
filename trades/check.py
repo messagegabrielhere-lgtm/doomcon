@@ -67,13 +67,20 @@ def watch_verdict(c, px, now):
 def main():
     w = json.loads(WATCH.read_text()) if WATCH.exists() else {"positions": []}
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
-    lines, breach = [], False
+    lines, breach, blind = [], False, []
     for p in w.get("positions", []):
         try:
             px = price(p)
             v = verdict(p, px)
+            p.pop("err_n", None)
         except Exception as e:
             px, v = None, f"ERR {type(e).__name__}: {str(e)[:120]}"
+            # A position the watcher cannot price is unwatched (CBOE refuses option quotes since 12/04, so PROFIT LOCK's
+            # minute trail is blind): after 2 failed readings in a row (one can be a blip) ALERT instead of a silent OK.
+            p["err_n"] = min(int(p.get("err_n") or 0) + 1, 2)
+            if p["err_n"] >= 2:
+                v = f"ALERT(unpriced 2+ readings, backup blind: re-quote live, apply exits) {v}"
+                blind.append(p["id"])
         # Option quotes are ~15 min delayed and jumpy: need 2 consecutive breach readings before waking anyone.
         if p.get("type") == "option":
             if v in ("STOP", "TARGET", "TRAIL"):
@@ -87,7 +94,7 @@ def main():
             breach = True
         pnl = f" pnl={(px / float(p['cost']) - 1) * 100:+.1f}%" if px and p.get("cost") else ""
         lines.append(f"{p['id']} px={px}{pnl} stop={p.get('stop')} target={p.get('target')} high={p.get('high')} -> {v} | {p.get('action','')}")
-    alert = False
+    alert = bool(blind)
     for c in w.get("watches", []):
         try:
             px = price(c)
