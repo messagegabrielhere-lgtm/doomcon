@@ -43,7 +43,7 @@ describe('home v2 six basics', () => {
       const row = depot.match(new RegExp(`<li data-k="${key}">[\\s\\S]*?</li>`));
       assert.ok(row, `${key} is no longer on supply-depot.html`);
       assert.ok(row[0].includes(`class="t">${name}<small>${why}</small>`), `${key}: name or note drifted from the depot`);
-      assert.ok(row[0].includes(`href="${amazonSearch(name).replace('&', '&amp;')}"`), `${key}: Amazon link drifted from the depot`);
+      assert.ok(row[0].includes(`href="${amazonSearch(name).replaceAll('&', '&amp;')}"`), `${key}: Amazon link drifted from the depot`);
     }
   });
 });
