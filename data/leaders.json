@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T17:33:36.029Z",
-  "news_generated_at": "2026-12-11T17:33:36.029Z",
+  "generated_at": "2026-12-11T18:09:59.389Z",
+  "news_generated_at": "2026-12-11T18:09:59.389Z",
   "matcher_version": "1.2.0",
   "window_days": 7,
-  "window_start": "2026-12-04T17:33:36.029Z",
+  "window_start": "2026-12-04T18:09:59.389Z",
   "rule": {
     "headline_only": true,
     "statement": "Only the headline is ever reproduced, exactly as the publication printed it. No quotation is generated, paraphrased, summarised or reconstructed anywhere in this file.",
@@ -141,14 +141,14 @@
     "scanned": 800,
     "max_items": 800,
     "window_binds": true,
-    "oldest_item_at": "2026-12-10T02:18:03.000Z",
-    "newest_item_at": "2026-12-11T17:30:00.000Z",
-    "named_without_cue": 21
+    "oldest_item_at": "2026-12-10T03:04:24.000Z",
+    "newest_item_at": "2026-12-11T18:07:10.000Z",
+    "named_without_cue": 22
   },
   "cross_check": {
     "source": "data/race.json",
     "present": true,
-    "race_generated_at": "2026-12-11T17:34:17.220Z",
+    "race_generated_at": "2026-12-11T18:10:18.059Z",
     "players_matched": 8,
     "wire_fills_gap": [
       "amodei",
@@ -159,12 +159,12 @@
     "leaders": 23,
     "on_record": 4,
     "no_line": 19,
-    "lines": 14,
-    "distinct_items": 12,
+    "lines": 15,
+    "distinct_items": 13,
     "quiet": 15,
     "unreachable": 4,
     "no_sources": 3,
-    "press_lines": 12,
+    "press_lines": 13,
     "direct_lines": 2
   },
   "direct": {
@@ -189,15 +189,15 @@
     "source": "Google News search RSS (news.google.com/rss/search), one exact-phrase query per person",
     "is_statement": false,
     "means": "Stories in the press that mention the person, counted as distinct (title, outlet) pairs ever observed. Coverage is not a statement: it never puts anyone on the record, and only the outlet's own headline is shown.",
-    "generated_at": "2026-12-11T17:35:15.142Z",
+    "generated_at": "2026-12-11T18:11:25.217Z",
     "min_interval_minutes": 15,
     "days": 14,
     "ran": true,
     "polled": 23,
     "leaders_with_data": 23,
     "leaders_dark": 0,
-    "total_24h": 490,
-    "total_7d": 2077,
+    "total_24h": 483,
+    "total_7d": 2078,
     "trend_means": "Week over week: this 7 days against the 7 before. Shown only once a full previous week has been observed; flat inside ±10% or ±2 stories.",
     "profile_source": "Wikipedia REST summary (en.wikipedia.org/api/rest_v1/page/summary), CC BY-SA 4.0, refreshed at most daily",
     "profile_min_interval_hours": 24,
@@ -260,7 +260,7 @@
           "ok": true,
           "error": null,
           "entries": 30,
-          "fetched_at": "2026-12-11T17:35:15.143Z",
+          "fetched_at": "2026-12-11T18:11:25.217Z",
           "attributed": 20,
           "newest_attributed_at": "2026-04-10T22:55:13.000Z"
         },
@@ -275,7 +275,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-11T17:35:15.754Z",
+          "fetched_at": "2026-12-11T18:11:25.740Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -290,7 +290,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-11T17:35:16.229Z",
+          "fetched_at": "2026-12-11T18:11:26.171Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -312,10 +312,10 @@
         "source": "Google News search (RSS)",
         "query": "\"Sam Altman\"",
         "url": "https://news.google.com/rss/search?q=%22Sam%20Altman%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:15.149Z",
+        "attempted_at": "2026-12-11T18:11:25.223Z",
         "fetched_at": "2026-12-11T17:35:15.149Z",
-        "error": null,
-        "state": "ok",
+        "error": "HTTP 429 Too Many Requests from https://news.google.com/rss/search?q=%22Sam%20Altman%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en — <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=",
+        "state": "stale",
         "headlines": [
           {
             "title": "Andrew Garfield Refuses to Call OpenAI CEO Sam Altman a ‘Villain’ After Playing Him in New Movie (Exclusive)",
@@ -449,41 +449,60 @@
         "Amodei"
       ],
       "state": "on_record",
-      "count": 1,
+      "count": 2,
       "sources": [
+        "gnews-ai",
         "techmeme"
       ],
       "latest": {
-        "item_id": "f59cb0a0e219550b",
-        "headline": "Time names Dario Amodei as its Person of the Year, citing Anthropic's role in AI and $1.5T IPO, and calls him a \"perplexing paradox\" and \"reluctant businessman\" (Billy Perrigo/Time)",
-        "source": "techmeme",
+        "item_id": "be749539a01694b7",
+        "headline": "Anthropic's Dario Amodei Says Tech Leaders Don't Understand AI. His Own Company Just Raised a Warning",
+        "source": "gnews-ai",
         "kind": "press",
-        "url": "https://techmeme.com/261210/p22",
-        "published_at": "2026-12-10T13:25:01.000Z",
-        "score": 67.3,
-        "pillar": "compute",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMFNOaUJIay1XQXZ4ZURpLWFNT0h0bDZzR3hDdVIwdE5kQWxJbFloQzFHUkx6bGJ5TVk0VG5EQWx5ZHA4ZFlUWmJ0REdqbXZINGhIaWhKaTJzNHJraTZpaF90T0ZNQVFRWHVFbkRvWlduRENLV0libVl4WnBXal9QMlVOQmg5REFtZm5jZ1Z3?oc=5",
+        "published_at": "2026-12-11T17:43:45.000Z",
+        "score": 36.6,
+        "pillar": "attention",
         "matched_alias": "Dario Amodei",
-        "cue": "quoted text",
+        "cue": "says",
         "cue_group": "core",
-        "cue_class": "quote",
-        "cue_text": "\"perplexing paradox\"",
+        "cue_class": "verb",
+        "cue_text": "Says",
         "cues": [
-          "quoted text"
+          "says",
+          "warning"
         ],
-        "corroboration": 8,
+        "corroboration": 1,
         "also_sources": [
-          "404media",
-          "bbc-tech",
-          "bluesky-ai",
-          "gnews-ai",
-          "guardian-ai",
-          "hn-fresh-ai",
-          "techmeme",
-          "wires-ai"
+          "gnews-ai"
         ],
         "via": "press"
       },
       "lines": [
+        {
+          "item_id": "be749539a01694b7",
+          "headline": "Anthropic's Dario Amodei Says Tech Leaders Don't Understand AI. His Own Company Just Raised a Warning",
+          "source": "gnews-ai",
+          "kind": "press",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMFNOaUJIay1XQXZ4ZURpLWFNT0h0bDZzR3hDdVIwdE5kQWxJbFloQzFHUkx6bGJ5TVk0VG5EQWx5ZHA4ZFlUWmJ0REdqbXZINGhIaWhKaTJzNHJraTZpaF90T0ZNQVFRWHVFbkRvWlduRENLV0libVl4WnBXal9QMlVOQmg5REFtZm5jZ1Z3?oc=5",
+          "published_at": "2026-12-11T17:43:45.000Z",
+          "score": 36.6,
+          "pillar": "attention",
+          "matched_alias": "Dario Amodei",
+          "cue": "says",
+          "cue_group": "core",
+          "cue_class": "verb",
+          "cue_text": "Says",
+          "cues": [
+            "says",
+            "warning"
+          ],
+          "corroboration": 1,
+          "also_sources": [
+            "gnews-ai"
+          ],
+          "via": "press"
+        },
         {
           "item_id": "f59cb0a0e219550b",
           "headline": "Time names Dario Amodei as its Person of the Year, citing Anthropic's role in AI and $1.5T IPO, and calls him a \"perplexing paradox\" and \"reluctant businessman\" (Billy Perrigo/Time)",
@@ -491,7 +510,7 @@
           "kind": "press",
           "url": "https://techmeme.com/261210/p22",
           "published_at": "2026-12-10T13:25:01.000Z",
-          "score": 67.3,
+          "score": 67.2,
           "pillar": "compute",
           "matched_alias": "Dario Amodei",
           "cue": "quoted text",
@@ -524,23 +543,24 @@
         "feed": null,
         "posts_30d": null,
         "verdict": "wire_fills_gap",
-        "note": "The watch floor reads no feed for Dario Amodei and that reading stands: it is about feeds we can fetch. The one line on the wire came from the press instead — techmeme — and links to the publication that printed it."
+        "note": "The watch floor reads no feed for Dario Amodei and that reading stands: it is about feeds we can fetch. All 2 lines on the wire came from the press instead — gnews-ai, techmeme — each linked to the publication that printed it."
       },
       "group": "on_record",
       "reason": null,
-      "press_count": 1,
+      "press_count": 2,
       "direct_count": 0,
       "press_sources": [
+        "gnews-ai",
         "techmeme"
       ],
-      "last_statement_at": "2026-12-11T15:02:36.000Z",
+      "last_statement_at": "2026-12-11T17:43:45.000Z",
       "last_statement": {
-        "headline": "Anthropic's Amodei Says Its AI Is Getting So Powerful That Even He is Struggling To Assess The Risks",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUGhpb3FGdXdYQTV2cVlSTHY3aElyMVlJWmtRMUEtZjVFcGhNdVFjRGQ1VzBiUEJ4SFIzZDhBRFlHNnhqczhFMW9FTXpaSXh1elVoLTJwWU52Xzl3MUF3cHltWWNwWHJUaEp6emJDaTJkNTR6SEhNTFBySXBVSVJSN2JLVEQ3bkRodjB3cU1RZURJQktFQU5rZXRn?oc=5",
+        "headline": "Anthropic's Dario Amodei Says Tech Leaders Don't Understand AI. His Own Company Just Raised a Warning",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMFNOaUJIay1XQXZ4ZURpLWFNT0h0bDZzR3hDdVIwdE5kQWxJbFloQzFHUkx6bGJ5TVk0VG5EQWx5ZHA4ZFlUWmJ0REdqbXZINGhIaWhKaTJzNHJraTZpaF90T0ZNQVFRWHVFbkRvWlduRENLV0libVl4WnBXal9QMlVOQmg5REFtZm5jZ1Z3?oc=5",
         "source": "gnews-ai",
-        "published_at": "2026-12-11T15:02:36.000Z",
+        "published_at": "2026-12-11T17:43:45.000Z",
         "via": "press",
-        "remembered": true
+        "remembered": false
       },
       "days_silent": 0,
       "sources_checked": 2,
@@ -557,7 +577,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-11T17:35:16.247Z",
+          "fetched_at": "2026-12-11T18:11:26.189Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -579,11 +599,17 @@
         "source": "Google News search (RSS)",
         "query": "\"Dario Amodei\"",
         "url": "https://news.google.com/rss/search?q=%22Dario%20Amodei%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:15.149Z",
-        "fetched_at": "2026-12-11T17:35:15.149Z",
+        "attempted_at": "2026-12-11T18:11:25.223Z",
+        "fetched_at": "2026-12-11T18:11:25.223Z",
         "error": null,
         "state": "ok",
         "headlines": [
+          {
+            "title": "Anthropic's Dario Amodei Says Tech Leaders Don't Understand AI. His Own Company Just Raised a Warning",
+            "outlet": "Inc.com",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMFNOaUJIay1XQXZ4ZURpLWFNT0h0bDZzR3hDdVIwdE5kQWxJbFloQzFHUkx6bGJ5TVk0VG5EQWx5ZHA4ZFlUWmJ0REdqbXZINGhIaWhKaTJzNHJraTZpaF90T0ZNQVFRWHVFbkRvWlduRENLV0libVl4WnBXal9QMlVOQmg5REFtZm5jZ1Z3?oc=5",
+            "published_at": "2026-12-11T17:43:45.000Z"
+          },
           {
             "title": "Anthropic CEO Dario Amodei Doesn’t Like ‘SNL’ Impression but Says Tech Billionaires ‘Have Thin Skin’ Regarding Media Portrayal: ‘You Need to Be a Grown-Up About It’",
             "outlet": "Variety",
@@ -603,6 +629,18 @@
             "published_at": "2026-12-11T15:42:00.000Z"
           },
           {
+            "title": "Anthropic CEO Dario Amodei named Time’s ’Person of the Year’ By Reuters",
+            "outlet": "Investing.com",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSXkySFRNZEMwMHZLM2VZXzhPMXNpSEZRMlBpVDFpMXNRODdWemhLVmZYYlB5aFZkRDRXbGRzU2RzZVg0aTc5ajFyZ0xDVF95RnNVYW1SelpmcGllNnB2NTVHTFVQLTBDdmxKQ01sQVhnSGN4bWdpank0NldCRndiU3ozb2Z5cENNa3pQaXRIWXhwVzZlRkhmZDNQOHBqQWF5YWljRmNVdXY0Y2JUOEU1MmlRRVQ?oc=5",
+            "published_at": "2026-12-11T15:39:15.000Z"
+          },
+          {
+            "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
+            "outlet": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5",
+            "published_at": "2026-12-11T15:30:31.000Z"
+          },
+          {
             "title": "Taking a survey. Who do YOU think should have been @time magazine’s Person of the Year? I will tell you my pick after I hear from some of you!!!",
             "outlet": "Instagram",
             "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EdGo2WFEwZmNnWmQwVEtacFlycUZvXzlpaUxfVUd3aDhMMklMWmhYd3R2aTQxNlZ1U3dYc0R4bnQ3RnpzTGJNeUcza3FHdjVBMmc?oc=5",
@@ -613,28 +651,10 @@
             "outlet": "The Rundown AI",
             "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pODRhV0tjdW9tU1NFQ0EyN213Z3Z5MlU5NkZwdm9DbEdkVmRIUWpJUUY4OGNZdnRVbU10U1N0WEJyY2ljVDN3bU56LVdvNkhIRTc4aUVSWW5Uc1R6X2pWM1Z2U0I0M2RnZWJsMEpOYmtwTFZqNDg5c0FKSVI?oc=5",
             "published_at": "2026-12-11T14:13:00.000Z"
-          },
-          {
-            "title": "Anthropic CEO Dario Amodei says he wondered early on in career if his AI concerns were \"crazy\"",
-            "outlet": "CBS News",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLWl4c0x6TkM3R0RZQS05ajRhUVFGTTdZSDhTYURQbUVJREJ0N3RPQXZ1bTF3MjBtM21yUDQzcl80VFllazdXMnNrNTVQSWZqLS1vZTF6UVVfWi04cHRLU091QUU0OXZtM2I3dEZJVGJtSDgwVUNGODRjekVOSVhJV1p5ZVA5ZTlveXE4bVpGSERLT3FZcTg0WDlOTWxEakNXczFPZnB6MkRpSzVCMDBuT1ZPMTd0aFJDTlltMndnbFA?oc=5",
-            "published_at": "2026-12-11T13:06:00.000Z"
-          },
-          {
-            "title": "Dario Amodei Is Time's Person of the Year. His Win Is a Lesson in Owning Your Brand Narrative",
-            "outlet": "Inc.com",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU18wQlpteUpnRFgxd2RzOHV6WTNKTGc4YUtDOHkyYW9HcTZKLXczU2lMZmlLMkx4R2o4WVA5RkVCQTh5Q3d5Z1BzTTAzOUhhLXJGM3ViblJucC05SmZiclp6Q21meE4xUEN1eVd2d0hJQU9YRTBXcXlFY1piUHItUndRdlJTTVFIdWR0YkFUbWlLV1lQV2dTUk9xSnliM3lt?oc=5",
-            "published_at": "2026-12-11T13:05:26.000Z"
-          },
-          {
-            "title": "Dario Amodei Is the 'TIME’ Person of the Year. His Win Is a Lesson in Owning Your Brand Narrative",
-            "outlet": "Inc.com",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU18wQlpteUpnRFgxd2RzOHV6WTNKTGc4YUtDOHkyYW9HcTZKLXczU2lMZmlLMkx4R2o4WVA5RkVCQTh5Q3d5Z1BzTTAzOUhhLXJGM3ViblJucC05SmZiclp6Q21meE4xUEN1eVd2d0hJQU9YRTBXcXlFY1piUHItUndRdlJTTVFIdWR0YkFUbWlLV1lQV2dTUk9xSnliM3lt?oc=5",
-            "published_at": "2026-12-11T13:05:26.000Z"
           }
         ],
-        "count_24h": 99,
-        "count_7d": 404,
+        "count_24h": 89,
+        "count_7d": 406,
         "count_prev_7d": 405,
         "daily": [
           {
@@ -691,12 +711,12 @@
           },
           {
             "day": "2026-12-11",
-            "n": 45
+            "n": 47
           }
         ],
         "trend": {
           "dir": "flat",
-          "delta": -1,
+          "delta": 1,
           "pct": 0,
           "baseline_complete": true
         },
@@ -760,7 +780,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-11T17:35:15.782Z",
+          "fetched_at": "2026-12-11T18:11:25.807Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -775,7 +795,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-11T17:35:15.824Z",
+          "fetched_at": "2026-12-11T18:11:25.850Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -790,7 +810,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-11T17:35:16.038Z",
+          "fetched_at": "2026-12-11T18:11:26.013Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -805,7 +825,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-11T17:35:16.265Z",
+          "fetched_at": "2026-12-11T18:11:26.208Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -827,8 +847,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Demis Hassabis\"",
         "url": "https://news.google.com/rss/search?q=%22Demis%20Hassabis%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:15.149Z",
-        "fetched_at": "2026-12-11T17:35:15.149Z",
+        "attempted_at": "2026-12-11T18:11:25.223Z",
+        "fetched_at": "2026-12-11T18:11:25.223Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -875,15 +895,15 @@
             "published_at": "2026-12-11T02:51:00.000Z"
           },
           {
-            "title": "Sebastian Mallaby says Hassabis stepped back from DeepMind partly over managing Sergey Brin",
-            "outlet": "Crypto Briefing",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WSUsxNVAxWW05Rnp0Y08ydVhDWTdVcWxiWEt6N2xmblNZVGhfUWkwVDBXOVZZRTlyVVkwU1RYMWw5X1VMYW9VVWxMb1Y4U2IwaUJhV1pyN3draHNhY1RpdmNxTEZtNmtBdkRIcE9KYndUQ3M?oc=5",
-            "published_at": "2026-12-11T02:01:39.000Z"
+            "title": "Google DeepMind announces 'AlphaFold Kinome,' an AI that can predict cell behavior.",
+            "outlet": "GIGAZINE",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TMHEyM2hYdldxS09ERDJ2OGZfSEI1UExER3I1UWhLQW9ZdUx2MkdYNFFnOE90ZldHbVUtczJDa2g5dkRBbEp4ZHhSNi02ZDJKSzdka0pDaXl2bm1PRFFJYTFJZk0yX0tMU0E?oc=5",
+            "published_at": "2026-12-11T02:42:00.000Z"
           }
         ],
-        "count_24h": 9,
-        "count_7d": 79,
-        "count_prev_7d": 128,
+        "count_24h": 10,
+        "count_7d": 77,
+        "count_prev_7d": 132,
         "daily": [
           {
             "day": "2026-11-28",
@@ -935,17 +955,17 @@
           },
           {
             "day": "2026-12-10",
-            "n": 9
+            "n": 10
           },
           {
             "day": "2026-12-11",
-            "n": 9
+            "n": 10
           }
         ],
         "trend": {
           "dir": "down",
-          "delta": -49,
-          "pct": -38,
+          "delta": -55,
+          "pct": -42,
           "baseline_complete": true
         },
         "saturated": false,
@@ -1008,7 +1028,7 @@
           "ok": true,
           "error": null,
           "entries": 1,
-          "fetched_at": "2026-12-11T17:35:16.472Z",
+          "fetched_at": "2026-12-11T18:11:26.293Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1023,7 +1043,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-11T17:35:16.591Z",
+          "fetched_at": "2026-12-11T18:11:26.352Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -1045,11 +1065,17 @@
         "source": "Google News search (RSS)",
         "query": "\"Elon Musk\"",
         "url": "https://news.google.com/rss/search?q=%22Elon%20Musk%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:15.149Z",
-        "fetched_at": "2026-12-11T17:35:15.149Z",
+        "attempted_at": "2026-12-11T18:11:25.223Z",
+        "fetched_at": "2026-12-11T18:11:25.223Z",
         "error": null,
         "state": "ok",
         "headlines": [
+          {
+            "title": "You Can See Elon Musk's SpaceXSI AI Data Center Pollution From Space",
+            "outlet": "Time Magazine",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IVGhianNXbE5aTVBESnNqVzNZU01ETEp3Q1ZQRnlzZmtiZGxPRHZzRmM0a1pDVWdIbDd2b1dGTGZ5WXRCcFhHNF95T3ZFY0RrZmpNaC00Q0dXSDNlU2ZYTloySktLMTZod3NBSEFodXE5QnNPal80cE1kOTM1c00?oc=5",
+            "published_at": "2026-12-11T17:50:24.000Z"
+          },
           {
             "title": "Angry Elon Musk in NYC court with baby mama Ashley St. Clair over nasty custody battle",
             "outlet": "New York Post",
@@ -1069,6 +1095,12 @@
             "published_at": "2026-12-11T15:15:34.000Z"
           },
           {
+            "title": "Elon Musk Spurs European Effort to Narrow Gaps in Global Space Race",
+            "outlet": "The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLXZvUGdOdUpjaFhwazlleGdDcmJ4S3huMUR6SFJudVFaMHpLdVc5MTA3dURlZmxoUHBhWXhQeTJJZjZ5U0dnU0ExelRZN19MWlpjS1UtRGdoMjd2ekYwcmlCbk5lY0JOQ1VBS21WX0gtZGlFSlBReWxib2gyMVpaMk1qRWFmWFEwcUxJaA?oc=5",
+            "published_at": "2026-12-11T15:06:53.000Z"
+          },
+          {
             "title": "Microsoft founder Bill Gates on Elon Musk: There's no feud",
             "outlet": "CNBC",
             "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORUpxRmI4Tk80enlsSG8zelNyUDQzblVvaHp6SjhGS1l3YnR3OGJUTkVDSFJRZi1KR25FOG1qV0JVTlEzOWJMNnh3SU42X0QzZDI3MW1PQXNMaEpoVkVvNVY1LU1WdFZBNDc0b09nRGdBT1VtUmZYV1liWS1KU18taklFODgwd05TTHhtVVZHYm1oQy1wenpES1N3YmUyLWEy?oc=5",
@@ -1085,23 +1117,11 @@
             "outlet": "Mashable",
             "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOakdBYlBUeDJFam5TWFRaNXJLdFI4eHhpOFE2clkyR0t3Z0Rrc05lYW5TdmJPdEczTkxUTV9zQ3JNOVdsTTBVNk5GdV9wb2xlOGVGd196ZHV3VTE4SndtaVVIajZ6R2lfYVJTM2o5MklBNlk2U3YtbkZwU3hxX2VpUjhXcEVKX1QtVVE?oc=5",
             "published_at": "2026-12-11T12:14:38.000Z"
-          },
-          {
-            "title": "Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise",
-            "outlet": "WSJ",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wSjY4Rkw4c3hYbDRxSWtUb01VS1U2SnhEaG54eU5DZlp2cHc4NVI0ZE9aa3ZWSS1OeTVabnRZRUoxVURPdlNmakcxSUl6NkstZ3VvbGNRRER1Qy10aklDQjZHekZqTG9naUJkOVdZLThzblFVLU9PejR5YVE?oc=5",
-            "published_at": "2026-12-11T10:30:00.000Z"
-          },
-          {
-            "title": "Elon Musk Spurs European Effort to Narrow Gaps in Global Space Race",
-            "outlet": "The New York Times",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLXZvUGdOdUpjaFhwazlleGdDcmJ4S3huMUR6SFJudVFaMHpLdVc5MTA3dURlZmxoUHBhWXhQeTJJZjZ5U0dnU0ExelRZN19MWlpjS1UtRGdoMjd2ekYwcmlCbk5lY0JOQ1VBS21WX0gtZGlFSlBReWxib2gyMVpaMk1qRWFmWFEwcUxJaA?oc=5",
-            "published_at": "2026-12-11T10:01:00.000Z"
           }
         ],
-        "count_24h": 13,
-        "count_7d": 158,
-        "count_prev_7d": 390,
+        "count_24h": 14,
+        "count_7d": 157,
+        "count_prev_7d": 388,
         "daily": [
           {
             "day": "2026-11-28",
@@ -1157,13 +1177,13 @@
           },
           {
             "day": "2026-12-11",
-            "n": 9
+            "n": 10
           }
         ],
         "trend": {
           "dir": "down",
-          "delta": -232,
-          "pct": -59,
+          "delta": -231,
+          "pct": -60,
           "baseline_complete": true
         },
         "saturated": true,
@@ -1194,7 +1214,7 @@
         "kind": "forum",
         "url": "https://x.com/i/trending/2131138534195245122",
         "published_at": "2026-12-10T22:26:47.000Z",
-        "score": 44.6,
+        "score": 44.5,
         "pillar": "attention",
         "matched_alias": "Zuckerberg",
         "cue": "quoted text",
@@ -1219,7 +1239,7 @@
           "kind": "forum",
           "url": "https://x.com/i/trending/2131138534195245122",
           "published_at": "2026-12-10T22:26:47.000Z",
-          "score": 44.6,
+          "score": 44.5,
           "pillar": "attention",
           "matched_alias": "Zuckerberg",
           "cue": "quoted text",
@@ -1279,7 +1299,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-11T17:35:16.140Z",
+          "fetched_at": "2026-12-11T18:11:26.108Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1294,7 +1314,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-11T17:35:16.446Z",
+          "fetched_at": "2026-12-11T18:11:26.262Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -1316,16 +1336,28 @@
         "source": "Google News search (RSS)",
         "query": "\"Mark Zuckerberg\"",
         "url": "https://news.google.com/rss/search?q=%22Mark%20Zuckerberg%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:15.799Z",
-        "fetched_at": "2026-12-11T17:35:15.799Z",
+        "attempted_at": "2026-12-11T18:11:25.677Z",
+        "fetched_at": "2026-12-11T18:11:25.677Z",
         "error": null,
         "state": "ok",
         "headlines": [
           {
+            "title": "‘I Don’t Think They Understand the Nature of These Systems’: Dario Amodei Takes Aim at Jensen Huang and Mark Zuckerberg as Anthropic Sounds the Alarm on AI Risks",
+            "outlet": "Barchart.com",
+            "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNZTA2eTRkVXR4NkJGendWenFuTFFKUlhVdmxDUjd6NDFEU1VBei1iYWozMkZXWGd1SkdZTkdMbURYUDhHNEpHZWFFQnZRUmZvbjZjYkdOZHlUUk1VcEJKVW1SSThDOWlRYVdzZFhnMHREcXp5QzUwQUw1XzRFcXRCZnJMRlNnamFESS1GOE9vU3RHT0JwVUd4Yzh5Mjk3aWVqQnFYMkx2SlJPQ2JoTGJRNWUxYUU5TTdpUnZudUhKV2w2c0Jfb2ZmX3ltV3RhZWE3c2tzaUFLV2drejlZbHhWQ2MxT1QxbFZxNkVrenl6aXJUNEZhTUFsWE8yYVdYNldjMnlRQUFwTndfTFRrTHJHMDhQWnd4Y1VmMXBzY2hFTThrNzFIY0U2eg?oc=5",
+            "published_at": "2026-12-11T17:40:34.000Z"
+          },
+          {
+            "title": "Mark Zuckerberg is Expecting His Fourth Child, But Being a Billionaire Doesn’t Mean His Kids Get Whatever They Want: ‘They Have Chores’",
+            "outlet": "Yahoo",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOME9VTGtDX1RRdmc5NDQ4NDF1U3Y0cm1mYW13Zk9MbjRyaEkxS21EMkllb0trTjRLQ1FEOTc3TlkxNVJETzZXSk1iVXhraDZETFlhRzB3aGtqMFBkd1BBU2ZrNk1qR2tCblNfMGNmMXRlSDByTDFma0c2VjBIYm1DYWZ6MVNVYVFKNHVEZVVMck8yQWRWQnV0ZXNCN2RxRnFkbUoyVzdvVENmcjU0eEFzNWZnT2FHUQ?oc=5",
+            "published_at": "2026-12-11T17:32:21.000Z"
+          },
+          {
             "title": "The Meta Executive Who Has to Make Zuckerberg’s Huge AI Bets Add Up",
             "outlet": "WSJ",
             "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zSzFtOVRKZ2NTclBzeDRqeEdZbjVMcTFtd2hJajNQU2Q4TW9TZU94d2EzRmJLTUJ2bjQ0eFNrdXF0OWhZTng4N2cyY2h1NXV0MVo0T1JLendTS1k?oc=5",
-            "published_at": "2026-12-11T17:19:51.000Z"
+            "published_at": "2026-12-11T17:19:00.000Z"
           },
           {
             "title": "Who Is Mark Zuckerberg’s Wife? What to Know About Dr. Priscilla Chan",
@@ -1356,22 +1388,10 @@
             "outlet": "Business Insider",
             "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXRUTzFDVGhhTUVrRUJjSXJXTF9XY2RFc3hWN3JPN19vRkxrcUtJVkJaVTNWbWRfZnZ4Nmh4YzhZT01xWElZNjd5ZWx0eVJaV1lQbERlQjJNcjN4YTRrZGpiN3hPY3JoTDZWT1J1ejF2QzJneUMzVW1QQUd3Z2lWSW1FdTlNU3pGRWswQkpZM08ySmhJb1RnZFpfY3V3STMtT3c?oc=5",
             "published_at": "2026-12-11T15:30:00.000Z"
-          },
-          {
-            "title": "Mark Zuckerberg and Priscilla Chan Announce They Are Expecting Fourth Child",
-            "outlet": "EasternEye",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ONjdNS0dqTC1JUWNRX0JQWXU3SEI3Wm14dWQ5WVBKR09ScDRQT2pjQ0k2MHVEVS0zWW4xZElYcEE3N2t6TnhZSHpSZ0lUSHBBRDFaem9VNTIwdV9vODJwUUFvVnByZmV0Y3RBdWtrd0YxNF9CMG15ZmZTMA?oc=5",
-            "published_at": "2026-12-11T14:57:07.000Z"
-          },
-          {
-            "title": "Mark Zuckerberg and Priscilla Chan announce fourth child with sweet pregnancy selfie",
-            "outlet": "EasternEye",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS0c0QnREZ1U5MVlBM3g3eUpqQWNfZnFJWk9vZnZqVGpUWGJTY1lERWw2b1lENFZMNEFMWnhTck9iQlpJZElKckVNaFd6Q0RNTFlBWFB2NGtmR1JyQ3VDTW9XLUNycTRxTFR4dGVBU18zOHJSUDVfTnVCZVlSOWpOcWFDd04wbXpkN3UyeTJKZzNRcEwtdFJNT2pyNWpiUlpFOXYyaDVvOGdxdWNuMkNYcWdR?oc=5",
-            "published_at": "2026-12-11T14:32:45.000Z"
           }
         ],
-        "count_24h": 165,
-        "count_7d": 260,
+        "count_24h": 167,
+        "count_7d": 262,
         "count_prev_7d": 176,
         "daily": [
           {
@@ -1428,13 +1448,13 @@
           },
           {
             "day": "2026-12-11",
-            "n": 86
+            "n": 88
           }
         ],
         "trend": {
           "dir": "up",
-          "delta": 84,
-          "pct": 48,
+          "delta": 86,
+          "pct": 49,
           "baseline_complete": true
         },
         "saturated": false,
@@ -1470,8 +1490,8 @@
         "source": "wires-ai",
         "kind": "press",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYnQwQ0pYNng2RkNMNkVCZ3YxbnV4TUpMaWhyeENsbnIwd092Qm1zLUt6RFlVUkYwdXpULWF3b2dYdHhUV3ZjRVlXQXk3cUJ4LWFlWnBfM09HQXlUZTQyVWFJUUp5M3ZxUVRjNWpzSkdlVEY2akdmTUtrM2xnbXp0RXRQSk9iNkdNU0tUY21oQ0pGX2FON2ZaNGtndzJienlMQXlLLWIwMnQ3enRO?oc=5",
-        "published_at": "2026-12-11T13:56:23.000Z",
-        "score": 40.5,
+        "published_at": "2026-12-11T16:56:23.000Z",
+        "score": 41.3,
         "pillar": "attention",
         "matched_alias": "Jensen Huang",
         "cue": "testimony",
@@ -1494,8 +1514,8 @@
           "source": "wires-ai",
           "kind": "press",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYnQwQ0pYNng2RkNMNkVCZ3YxbnV4TUpMaWhyeENsbnIwd092Qm1zLUt6RFlVUkYwdXpULWF3b2dYdHhUV3ZjRVlXQXk3cUJ4LWFlWnBfM09HQXlUZTQyVWFJUUp5M3ZxUVRjNWpzSkdlVEY2akdmTUtrM2xnbXp0RXRQSk9iNkdNU0tUY21oQ0pGX2FON2ZaNGtndzJienlMQXlLLWIwMnQ3enRO?oc=5",
-          "published_at": "2026-12-11T13:56:23.000Z",
-          "score": 40.5,
+          "published_at": "2026-12-11T16:56:23.000Z",
+          "score": 41.3,
           "pillar": "attention",
           "matched_alias": "Jensen Huang",
           "cue": "testimony",
@@ -1518,7 +1538,7 @@
           "kind": "press",
           "url": "https://ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
           "published_at": "2026-12-11T01:35:55.000Z",
-          "score": 34,
+          "score": 33.8,
           "pillar": "governance",
           "matched_alias": "Jensen Huang",
           "cue": "says",
@@ -1541,7 +1561,7 @@
           "kind": "forum",
           "url": "https://bsky.app/profile/wired.com/post/3n4dzlffonq2g",
           "published_at": "2026-12-10T23:21:20.000Z",
-          "score": 76.5,
+          "score": 76.3,
           "pillar": "attention",
           "matched_alias": "Jensen Huang",
           "cue": "testimony",
@@ -1565,7 +1585,7 @@
           "kind": "forum",
           "url": "https://x.com/i/trending/2131138534195245122",
           "published_at": "2026-12-10T22:26:47.000Z",
-          "score": 44.6,
+          "score": 44.5,
           "pillar": "attention",
           "matched_alias": "Jensen Huang",
           "cue": "quoted text",
@@ -1589,7 +1609,7 @@
           "kind": "forum",
           "url": "https://bsky.app/profile/theverge.com/post/3n4dt7h6ecr2r",
           "published_at": "2026-12-10T21:28:16.000Z",
-          "score": 51.3,
+          "score": 51.1,
           "pillar": "compute",
           "matched_alias": "Jensen Huang",
           "cue": "says",
@@ -1613,7 +1633,7 @@
           "kind": "press",
           "url": "https://techmeme.com/261210/p41",
           "published_at": "2026-12-10T19:15:01.000Z",
-          "score": 33.5,
+          "score": 33.4,
           "pillar": "attention",
           "matched_alias": "Jensen Huang",
           "cue": "tells",
@@ -1637,7 +1657,7 @@
           "kind": "press",
           "url": "https://techmeme.com/261210/p40",
           "published_at": "2026-12-10T19:05:00.000Z",
-          "score": 33.5,
+          "score": 33.3,
           "pillar": "governance",
           "matched_alias": "Jensen Huang",
           "cue": "tells",
@@ -1660,7 +1680,7 @@
           "kind": "press",
           "url": "https://bbc.co.uk/news/articles/cw62pd2vdv0go",
           "published_at": "2026-12-10T10:10:25.000Z",
-          "score": 30.6,
+          "score": 30.5,
           "pillar": "attention",
           "matched_alias": "Jensen Huang",
           "cue": "warns",
@@ -1683,7 +1703,7 @@
           "kind": "press",
           "url": "https://nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html",
           "published_at": "2026-12-10T10:04:37.000Z",
-          "score": 43.9,
+          "score": 43.8,
           "pillar": "governance",
           "matched_alias": "Jensen Huang",
           "cue": "testify",
@@ -1707,7 +1727,7 @@
           "kind": "press",
           "url": "https://scmp.com/tech/big-tech/article/3377532/nvidia-cuts-jensen-huangs-salary-us1-warns-penalties-linked-taiwan-shipments",
           "published_at": "2026-12-10T05:17:43.000Z",
-          "score": 29.6,
+          "score": 29.5,
           "pillar": "governance",
           "matched_alias": "Jensen Huang",
           "cue": "warns",
@@ -1748,12 +1768,12 @@
         "techmeme",
         "wires-ai"
       ],
-      "last_statement_at": "2026-12-11T13:56:23.000Z",
+      "last_statement_at": "2026-12-11T16:56:23.000Z",
       "last_statement": {
         "headline": "How Nvidia CEO Jensen Huang and His Top Lawyer Differed in Their Testimony",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYnQwQ0pYNng2RkNMNkVCZ3YxbnV4TUpMaWhyeENsbnIwd092Qm1zLUt6RFlVUkYwdXpULWF3b2dYdHhUV3ZjRVlXQXk3cUJ4LWFlWnBfM09HQXlUZTQyVWFJUUp5M3ZxUVRjNWpzSkdlVEY2akdmTUtrM2xnbXp0RXRQSk9iNkdNU0tUY21oQ0pGX2FON2ZaNGtndzJienlMQXlLLWIwMnQ3enRO?oc=5",
         "source": "wires-ai",
-        "published_at": "2026-12-11T13:56:23.000Z",
+        "published_at": "2026-12-11T16:56:23.000Z",
         "via": "press",
         "remembered": false
       },
@@ -1772,7 +1792,7 @@
           "ok": true,
           "error": null,
           "entries": 18,
-          "fetched_at": "2026-12-11T17:35:16.109Z",
+          "fetched_at": "2026-12-11T18:11:26.059Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1787,7 +1807,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-11T17:35:16.420Z",
+          "fetched_at": "2026-12-11T18:11:26.242Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -1809,11 +1829,17 @@
         "source": "Google News search (RSS)",
         "query": "\"Jensen Huang\"",
         "url": "https://news.google.com/rss/search?q=%22Jensen%20Huang%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:15.813Z",
-        "fetched_at": "2026-12-11T17:35:15.813Z",
+        "attempted_at": "2026-12-11T18:11:25.730Z",
+        "fetched_at": "2026-12-11T18:11:25.730Z",
         "error": null,
         "state": "ok",
         "headlines": [
+          {
+            "title": "Jensen Huang had another bad day in Congress",
+            "outlet": "TechCrunch",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS1ZwcHN0N0hvMU05MDRRTWpxU0VNRV8wV0IxN1MtNy1ZeHpXRUp6Ulo5YVRfaWxNZUpiU0hMZ2Rkc1pHVmZSSDBQdHZMbmhhQk54VlREOC1fc0RBN1dha1RNWTRVWGdnRzBXZVNtN0RsaGRjd0EwVWNYUkpSNVRNNVBBMHcyUQ?oc=5",
+            "published_at": "2026-12-11T15:59:27.000Z"
+          },
           {
             "title": "Eight New Things We Learned From the Jensen Huang Testimony Transcript",
             "outlet": "WSJ",
@@ -1855,15 +1881,9 @@
             "outlet": "ABC News - Breaking News, Latest News and Videos",
             "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUWFGdHJoT19Tb0xNajlVN1lOcFVGMUlpdzN2bTNTZ3kyMUp0akpoZER1czJQaldONWFRQ2lNdXZpVGxKR1NRT0NkWjZSOGxpWVJMZktWZkswbENFYm1hdGdTbWJXMDdtSWJjN3dyT0ZVcmNBamk5c1A3dkdMUkRScmV4RF9VQ3F1THFDaXlpR05RUGJsT09PTWZBbnd0WEFGbTlfQTUyVXVMd9IBrwFBVV95cUxNeml2WlZjMUdrcXV6ZjUtZUVxNzY3WkV3VUtRZXdLRVlFbDA2UEFRWnd1N19OOFl2cWp0RWlWZnZGX2pvUU51cFh5QnFZWU16RWt0RU5sRDJab21oMjdLRkVXaTc5Z0I0LUh2Smx3RzBsdlZpT01UbmNHVEZvSHV3Y3IycUJaZFl5dWd4b3dqNnQzVE9Na1FMc3JobEZmQ0Jjenc5SmFjaFNLV1BsMGJN?oc=5",
             "published_at": "2026-12-11T05:06:09.000Z"
-          },
-          {
-            "title": "Jensen Huang’s Story Has Shifted Across Three Hearings—Here’s How",
-            "outlet": "Newsweek",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZmJ3R2tUYW82UjQyX1pudFVxVXdLeTg1WXNNQlMwTXJOMEQ4N1hYa2gyWVhWREVYaDRkdEVCZE5Cek5NRnNfbm4zMmd4Wm9vUC1kR2I5NVJTb1JCd294aGNQRTE3elNzOGp0QjVhT2tGaEVWODg0eVQxRUN1YW01enFXSU4zSDFEMlRDUVFfdGNEV2FsSmhaOElwNDFuQQ?oc=5",
-            "published_at": "2026-12-11T03:19:00.000Z"
           }
         ],
-        "count_24h": 26,
+        "count_24h": 25,
         "count_7d": 146,
         "count_prev_7d": 862,
         "daily": [
@@ -1921,7 +1941,7 @@
           },
           {
             "day": "2026-12-11",
-            "n": 10
+            "n": 11
           }
         ],
         "trend": {
@@ -1989,7 +2009,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-11T17:35:15.933Z",
+          "fetched_at": "2026-12-11T18:11:25.941Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2004,7 +2024,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-11T17:35:15.994Z",
+          "fetched_at": "2026-12-11T18:11:26.003Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2019,7 +2039,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-11T17:35:16.407Z",
+          "fetched_at": "2026-12-11T18:11:26.229Z",
           "attributed": 2,
           "newest_attributed_at": "2026-11-18T03:03:23.000Z"
         }
@@ -2041,8 +2061,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Satya Nadella\"",
         "url": "https://news.google.com/rss/search?q=%22Satya%20Nadella%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:15.909Z",
-        "fetched_at": "2026-12-11T17:35:15.909Z",
+        "attempted_at": "2026-12-11T18:11:25.872Z",
+        "fetched_at": "2026-12-11T18:11:25.872Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -2097,7 +2117,7 @@
         ],
         "count_24h": 6,
         "count_7d": 165,
-        "count_prev_7d": 116,
+        "count_prev_7d": 115,
         "daily": [
           {
             "day": "2026-11-28",
@@ -2158,8 +2178,8 @@
         ],
         "trend": {
           "dir": "up",
-          "delta": 49,
-          "pct": 42,
+          "delta": 50,
+          "pct": 43,
           "baseline_complete": true
         },
         "saturated": false,
@@ -2221,7 +2241,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-11T17:35:15.824Z",
+          "fetched_at": "2026-12-11T18:11:25.850Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2236,7 +2256,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-11T17:35:15.911Z",
+          "fetched_at": "2026-12-11T18:11:25.926Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2251,7 +2271,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-11T17:35:16.038Z",
+          "fetched_at": "2026-12-11T18:11:26.013Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2266,7 +2286,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-11T17:35:16.389Z",
+          "fetched_at": "2026-12-11T18:11:26.227Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -2288,8 +2308,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Sundar Pichai\"",
         "url": "https://news.google.com/rss/search?q=%22Sundar%20Pichai%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:15.922Z",
-        "fetched_at": "2026-12-11T17:35:15.922Z",
+        "attempted_at": "2026-12-11T18:11:25.996Z",
+        "fetched_at": "2026-12-11T18:11:25.996Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -2342,7 +2362,7 @@
             "published_at": "2026-12-11T07:02:29.000Z"
           }
         ],
-        "count_24h": 12,
+        "count_24h": 11,
         "count_7d": 95,
         "count_prev_7d": 127,
         "daily": [
@@ -2468,7 +2488,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-11T17:35:15.933Z",
+          "fetched_at": "2026-12-11T18:11:25.941Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2483,7 +2503,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-11T17:35:15.994Z",
+          "fetched_at": "2026-12-11T18:11:26.003Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2498,7 +2518,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-11T17:35:16.407Z",
+          "fetched_at": "2026-12-11T18:11:26.229Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -2520,10 +2540,10 @@
         "source": "Google News search (RSS)",
         "query": "\"Mustafa Suleyman\" AI",
         "url": "https://news.google.com/rss/search?q=%22Mustafa%20Suleyman%22%20AI%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:16.274Z",
+        "attempted_at": "2026-12-11T18:11:26.122Z",
         "fetched_at": "2026-12-11T17:35:16.274Z",
-        "error": null,
-        "state": "ok",
+        "error": "HTTP 429 Too Many Requests from https://news.google.com/rss/search?q=%22Mustafa%20Suleyman%22%20AI%20when%3A7d&hl=en-US&gl=US&ceid=US:en — <html><head><meta http-equiv=\"content-type\" content=\"text/htm",
+        "state": "stale",
         "headlines": [
           {
             "title": "Startup Runlayer raises $90 million to secure enterprise AI agents",
@@ -2701,7 +2721,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-11T17:35:15.782Z",
+          "fetched_at": "2026-12-11T18:11:25.807Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2716,7 +2736,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-11T17:35:15.824Z",
+          "fetched_at": "2026-12-11T18:11:25.850Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2731,7 +2751,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-11T17:35:16.038Z",
+          "fetched_at": "2026-12-11T18:11:26.013Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2746,7 +2766,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-11T17:35:16.265Z",
+          "fetched_at": "2026-12-11T18:11:26.208Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -2758,8 +2778,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Koray Kavukcuoglu\"",
         "url": "https://news.google.com/rss/search?q=%22Koray%20Kavukcuoglu%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:16.284Z",
-        "fetched_at": "2026-12-11T17:35:16.284Z",
+        "attempted_at": "2026-12-11T18:11:26.253Z",
+        "fetched_at": "2026-12-11T18:11:26.253Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -2925,7 +2945,7 @@
         "via": "press",
         "remembered": true
       },
-      "days_silent": 17,
+      "days_silent": 18,
       "sources_checked": 1,
       "sources_ok": 1,
       "direct_sources": [],
@@ -2946,10 +2966,10 @@
         "source": "Google News search (RSS)",
         "query": "\"Yann LeCun\"",
         "url": "https://news.google.com/rss/search?q=%22Yann%20LeCun%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:16.292Z",
+        "attempted_at": "2026-12-11T18:11:26.269Z",
         "fetched_at": "2026-12-11T17:35:16.292Z",
-        "error": null,
-        "state": "ok",
+        "error": "HTTP 429 Too Many Requests from https://news.google.com/rss/search?q=%22Yann%20LeCun%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en — <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=",
+        "state": "stale",
         "headlines": [
           {
             "title": "Jean-Philippe Bouchaud vs. Yann LeCun: Who Is the Greatest French Quant Alive Today?",
@@ -3127,7 +3147,7 @@
           "ok": false,
           "error": "HTTP 403 Forbidden from https://vectorinstitute.ai/feed/ — <!DOCTYPE html> <html> <head> <title>Just a moment...</title> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initi",
           "entries": null,
-          "fetched_at": "2026-12-11T17:35:16.627Z",
+          "fetched_at": "2026-12-11T18:11:26.432Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -3149,10 +3169,10 @@
         "source": "Google News search (RSS)",
         "query": "\"Geoffrey Hinton\"",
         "url": "https://news.google.com/rss/search?q=%22Geoffrey%20Hinton%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:16.368Z",
+        "attempted_at": "2026-12-11T18:11:26.344Z",
         "fetched_at": "2026-12-11T17:35:16.368Z",
-        "error": null,
-        "state": "ok",
+        "error": "HTTP 429 Too Many Requests from https://news.google.com/rss/search?q=%22Geoffrey%20Hinton%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en — <html><head><meta http-equiv=\"content-type\" content=\"text/html; cha",
+        "state": "stale",
         "headlines": [
           {
             "title": "Geoffrey Hinton",
@@ -3397,7 +3417,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-11T17:35:15.147Z",
+          "fetched_at": "2026-12-11T18:11:25.221Z",
           "attributed": 10,
           "newest_attributed_at": "2026-12-09T18:55:31.000Z"
         },
@@ -3412,7 +3432,7 @@
           "ok": false,
           "error": "https://mila.quebec/en/feed/: served content-type \"text/html; charset=utf-8\" — this is an HTML page, not a feed (first 120 chars: <!DOCTYPE html> <html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/n",
           "entries": null,
-          "fetched_at": "2026-12-11T17:35:16.686Z",
+          "fetched_at": "2026-12-11T18:11:26.496Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -3434,8 +3454,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Yoshua Bengio\"",
         "url": "https://news.google.com/rss/search?q=%22Yoshua%20Bengio%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:16.481Z",
-        "fetched_at": "2026-12-11T17:35:16.481Z",
+        "attempted_at": "2026-12-11T18:11:26.400Z",
+        "fetched_at": "2026-12-11T18:11:26.400Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -3608,7 +3628,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-11T17:35:16.180Z",
+          "fetched_at": "2026-12-11T18:11:26.151Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -3630,8 +3650,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Arthur Mensch\" Mistral",
         "url": "https://news.google.com/rss/search?q=%22Arthur%20Mensch%22%20Mistral%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:16.500Z",
-        "fetched_at": "2026-12-11T17:35:16.500Z",
+        "attempted_at": "2026-12-11T18:11:26.427Z",
+        "fetched_at": "2026-12-11T18:11:26.427Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -3810,8 +3830,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Liang Wenfeng\"",
         "url": "https://news.google.com/rss/search?q=%22Liang%20Wenfeng%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:16.565Z",
-        "fetched_at": "2026-12-11T17:35:16.565Z",
+        "attempted_at": "2026-12-11T18:11:26.580Z",
+        "fetched_at": "2026-12-11T18:11:26.580Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -3996,11 +4016,17 @@
         "source": "Google News search (RSS)",
         "query": "\"Ilya Sutskever\"",
         "url": "https://news.google.com/rss/search?q=%22Ilya%20Sutskever%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:16.604Z",
-        "fetched_at": "2026-12-11T17:35:16.604Z",
+        "attempted_at": "2026-12-11T18:11:26.617Z",
+        "fetched_at": "2026-12-11T18:11:26.617Z",
         "error": null,
         "state": "ok",
         "headlines": [
+          {
+            "title": "‘Artificial’ LA Premiere Photos: Andrew Garfield, Yura Borisov, Billie Lourd & More",
+            "outlet": "Deadline",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNHhkV0VYeHpsbDdaWWdzZVZ5Y3hvNEFOUFpxam5BWTUyWWhlQ1VwWDdCdFp3aEhtU1VVbklpQnlkQkg4VVBtMXVfenlxWWlVVklUTmVEM0NDMFR4T2V0Uk9hZHB5a01KT3RaeWxCUDNna1lrUTZjS0VfS1pwVWhHb01aQ2FrZw?oc=5",
+            "published_at": "2026-12-11T17:45:00.000Z"
+          },
           {
             "title": "Audiences Ask the Innovators Who Changed the World ... “Who Entrusted Humanity’s Future to Them?”",
             "outlet": "매일경제",
@@ -4042,17 +4068,11 @@
             "outlet": "Big News Network.com",
             "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOXzJKemIzVHE1R3dZTGd0VGFTc1hQMXFNU3JyT2F0NjV6a21UUFJmV092U205cVkyTERndmFnTjE0U0V3a3ZjUU94dXVRYkRpalhNWW9PSDNOTHgzcU44OTlCTnpSb2RvZlZtWUllTzk1MHlYc0oySTZfdDBUSmZfQkFiMGlBbkloVTIzRUIxSTU4Z05RLUE?oc=5",
             "published_at": "2026-12-08T18:07:00.000Z"
-          },
-          {
-            "title": "REVIEW – ‘Artificial’ is provocative, compelling, and deeply alarming",
-            "outlet": "The Jam Report",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc3lBS01tdnhMRUN1WFNNU0s0eXJnWmEyV3JZRExPZ1FFaWF2a0RUYUNQeHp6MlpTY182QnBtZ2NRc0c0czUwZ0FjR01PSVdERW8ydFNqWDBVcDBfZVhqRHBWRTVDRW1pbXZtWTMxaFhCZUtmUkxyMElBQk1xN25aekhrX1Y2cUFEdm9DTlI5Q2E1OFREWWVtVG95Q01oZnZWQ0E?oc=5",
-            "published_at": "2026-12-08T05:05:21.000Z"
           }
         ],
-        "count_24h": 3,
+        "count_24h": 4,
         "count_7d": 18,
-        "count_prev_7d": 24,
+        "count_prev_7d": 25,
         "daily": [
           {
             "day": "2026-11-28",
@@ -4108,13 +4128,13 @@
           },
           {
             "day": "2026-12-11",
-            "n": 3
+            "n": 4
           }
         ],
         "trend": {
           "dir": "down",
-          "delta": -6,
-          "pct": -25,
+          "delta": -7,
+          "pct": -28,
           "baseline_complete": true
         },
         "saturated": false,
@@ -4169,7 +4189,7 @@
           "ok": false,
           "error": "HTTP 404 Not Found from https://thinkingmachines.ai/blog/index.xml — <!DOCTYPE html><html lang=\"en\" class=\"no-js\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width, initial",
           "entries": null,
-          "fetched_at": "2026-12-11T17:35:16.214Z",
+          "fetched_at": "2026-12-11T18:11:26.157Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -4191,11 +4211,17 @@
         "source": "Google News search (RSS)",
         "query": "\"Mira Murati\"",
         "url": "https://news.google.com/rss/search?q=%22Mira%20Murati%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:16.690Z",
-        "fetched_at": "2026-12-11T17:35:16.690Z",
+        "attempted_at": "2026-12-11T18:11:26.736Z",
+        "fetched_at": "2026-12-11T18:11:26.736Z",
         "error": null,
         "state": "ok",
         "headlines": [
+          {
+            "title": "‘Artificial’ LA Premiere Photos: Andrew Garfield, Yura Borisov, Billie Lourd & More",
+            "outlet": "Deadline",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNHhkV0VYeHpsbDdaWWdzZVZ5Y3hvNEFOUFpxam5BWTUyWWhlQ1VwWDdCdFp3aEhtU1VVbklpQnlkQkg4VVBtMXVfenlxWWlVVklUTmVEM0NDMFR4T2V0Uk9hZHB5a01KT3RaeWxCUDNna1lrUTZjS0VfS1pwVWhHb01aQ2FrZw?oc=5",
+            "published_at": "2026-12-11T17:45:00.000Z"
+          },
           {
             "title": "Andrew Garfield and Monica Barbaro Attend Artificial Premiere in Los Angeles",
             "outlet": "Wisevoter",
@@ -4237,16 +4263,10 @@
             "outlet": "Digg",
             "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5uOEFIZ1BtZEl3QU51TS1DOENXQ25XaDViRURZbGhRd0NkWGZFWWJIdzA4TDVQVmk2a2ppVDlncUJ4UQ?oc=5",
             "published_at": "2026-12-10T16:06:05.000Z"
-          },
-          {
-            "title": "Palantir Stock Rises on AI Platform Upgrade",
-            "outlet": "TradingView",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbnpBOS1Mamlqam84S2hzbWlUYVhHYy1Ia2htZkpvMjg2cVRqMlZFYW80NFllTTdJY3JIc1Y4LUl3RjEtdExCemlTUFpVcWc0VHBBWEFJbWVrb0tVOS10ajNibmItRDFvRXVsUEYzcGZnODFuNC10TGlYa2xFTGxLY09ZUVFkMXlEUHduVGgweTJ5NFNvTnZaYVRUWlpUdjIya2ktVTZ3?oc=5",
-            "published_at": "2026-12-10T14:48:48.000Z"
           }
         ],
-        "count_24h": 5,
-        "count_7d": 21,
+        "count_24h": 6,
+        "count_7d": 22,
         "count_prev_7d": 23,
         "daily": [
           {
@@ -4303,13 +4323,13 @@
           },
           {
             "day": "2026-12-11",
-            "n": 2
+            "n": 3
           }
         ],
         "trend": {
           "dir": "flat",
-          "delta": -2,
-          "pct": -9,
+          "delta": -1,
+          "pct": -4,
           "baseline_complete": true
         },
         "saturated": false,
@@ -4371,7 +4391,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-11T17:35:15.148Z",
+          "fetched_at": "2026-12-11T18:11:25.223Z",
           "attributed": 10,
           "newest_attributed_at": "2026-10-31T17:00:00.000Z"
         },
@@ -4386,7 +4406,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-11T17:35:15.149Z",
+          "fetched_at": "2026-12-11T18:11:25.223Z",
           "attributed": 10,
           "newest_attributed_at": "2026-02-12T07:00:00.000Z"
         },
@@ -4401,7 +4421,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-11T17:35:15.339Z",
+          "fetched_at": "2026-12-11T18:11:25.471Z",
           "attributed": 15,
           "newest_attributed_at": "2025-02-27T22:29:56.000Z"
         }
@@ -4423,10 +4443,10 @@
         "source": "Google News search (RSS)",
         "query": "\"Andrej Karpathy\"",
         "url": "https://news.google.com/rss/search?q=%22Andrej%20Karpathy%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:16.735Z",
+        "attempted_at": "2026-12-11T18:11:26.786Z",
         "fetched_at": "2026-12-11T17:35:16.735Z",
-        "error": null,
-        "state": "ok",
+        "error": "HTTP 429 Too Many Requests from https://news.google.com/rss/search?q=%22Andrej%20Karpathy%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en — <html><head><meta http-equiv=\"content-type\" content=\"text/html; cha",
+        "state": "stale",
         "headlines": [
           {
             "title": "The Blogs: AGI under 1Bn parameters – assessing Karpathy.",
@@ -4604,7 +4624,7 @@
           "ok": false,
           "error": "HTTP 404 Not Found from https://blog.gregbrockman.com/posts.atom — <!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <title>404 - Not found</title> <script>(function(d) {var config = {kit",
           "entries": null,
-          "fetched_at": "2026-12-11T17:35:15.428Z",
+          "fetched_at": "2026-12-11T18:11:25.486Z",
           "attributed": null,
           "newest_attributed_at": null
         },
@@ -4619,7 +4639,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-11T17:35:15.754Z",
+          "fetched_at": "2026-12-11T18:11:25.740Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -4634,7 +4654,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-11T17:35:16.229Z",
+          "fetched_at": "2026-12-11T18:11:26.171Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -4656,8 +4676,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Greg Brockman\"",
         "url": "https://news.google.com/rss/search?q=%22Greg%20Brockman%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:16.796Z",
-        "fetched_at": "2026-12-11T17:35:16.796Z",
+        "attempted_at": "2026-12-11T18:11:26.800Z",
+        "fetched_at": "2026-12-11T18:11:26.800Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -4837,7 +4857,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-11T17:35:15.464Z",
+          "fetched_at": "2026-12-11T18:11:25.544Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -4859,8 +4879,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Alex Karp\"",
         "url": "https://news.google.com/rss/search?q=%22Alex%20Karp%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:16.829Z",
-        "fetched_at": "2026-12-11T17:35:16.829Z",
+        "attempted_at": "2026-12-11T18:11:26.842Z",
+        "fetched_at": "2026-12-11T18:11:26.842Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -5025,7 +5045,7 @@
         "via": "press",
         "remembered": true
       },
-      "days_silent": 0,
+      "days_silent": 1,
       "sources_checked": 2,
       "sources_ok": 1,
       "direct_sources": [
@@ -5040,7 +5060,7 @@
           "ok": false,
           "error": "https://hai.stanford.edu/news/rss.xml: served content-type \"text/html; charset=utf-8\" — this is an HTML page, not a feed (first 120 chars: <!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><",
           "entries": null,
-          "fetched_at": "2026-12-11T17:35:16.594Z",
+          "fetched_at": "2026-12-11T18:11:26.383Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -5062,8 +5082,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Fei-Fei Li\" AI",
         "url": "https://news.google.com/rss/search?q=%22Fei-Fei%20Li%22%20AI%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:16.931Z",
-        "fetched_at": "2026-12-11T17:35:16.931Z",
+        "attempted_at": "2026-12-11T18:11:26.962Z",
+        "fetched_at": "2026-12-11T18:11:26.962Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -5241,7 +5261,7 @@
           "ok": false,
           "error": "https://cohere.com/blog/rss.xml: served content-type \"text/html; charset=utf-8\" — this is an HTML page, not a feed (first 120 chars: <!DOCTYPE html><html lang=\"en-US\" dir=\"ltr\"><head><meta charSet=\"ut",
           "entries": null,
-          "fetched_at": "2026-12-11T17:35:16.612Z",
+          "fetched_at": "2026-12-11T18:11:26.391Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -5263,10 +5283,10 @@
         "source": "Google News search (RSS)",
         "query": "\"Aidan Gomez\" Cohere",
         "url": "https://news.google.com/rss/search?q=%22Aidan%20Gomez%22%20Cohere%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:16.998Z",
+        "attempted_at": "2026-12-11T18:11:27.093Z",
         "fetched_at": "2026-12-11T17:35:16.998Z",
-        "error": null,
-        "state": "ok",
+        "error": "HTTP 429 Too Many Requests from https://news.google.com/rss/search?q=%22Aidan%20Gomez%22%20Cohere%20when%3A7d&hl=en-US&gl=US&ceid=US:en — <html><head><meta http-equiv=\"content-type\" content=\"text/html",
+        "state": "stale",
         "headlines": [
           {
             "title": "Cohere IPO Delayed? Revenue Undisclosed [2026]",
@@ -5414,7 +5434,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-11T17:35:16.618Z",
+          "fetched_at": "2026-12-11T18:11:26.411Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -5436,8 +5456,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Clem Delangue\"",
         "url": "https://news.google.com/rss/search?q=%22Clem%20Delangue%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-11T17:35:17.130Z",
-        "fetched_at": "2026-12-11T17:35:17.130Z",
+        "attempted_at": "2026-12-11T18:11:27.105Z",
+        "fetched_at": "2026-12-11T18:11:27.105Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -5490,9 +5510,9 @@
             "published_at": "2026-12-06T22:40:25.000Z"
           }
         ],
-        "count_24h": 2,
-        "count_7d": 13,
-        "count_prev_7d": 11,
+        "count_24h": 1,
+        "count_7d": 12,
+        "count_prev_7d": 12,
         "daily": [
           {
             "day": "2026-11-28",
@@ -5553,8 +5573,8 @@
         ],
         "trend": {
           "dir": "flat",
-          "delta": 2,
-          "pct": 18,
+          "delta": 0,
+          "pct": 0,
           "baseline_complete": true
         },
         "saturated": false,
@@ -5562,5 +5582,5 @@
       }
     }
   ],
-  "fingerprint": "4384c71ebdd22ef9"
+  "fingerprint": "10ada9087e1d3254"
 }
