@@ -31,6 +31,27 @@ def test_mgmt_watch_not_latched():
     assert check.watch_verdict(b, 50.62, now) == "ALERT" and b["fired"] == now
     assert check.watch_verdict(b, 49.9, now) == "WAIT"
 
+def test_stock_price_reads_yahoo_first():
+    """CBOE refuses the runner (HTTP 403), which cost ~3 refused reads a minute before every Yahoo fallback.
+    Stocks now read Yahoo first (also fresher than CBOE's 15-min delay) and ask CBOE only if Yahoo fails."""
+    calls = []
+    def yahoo_ok(url):
+        calls.append(url)
+        if "finance.yahoo.com" in url: return {"chart": {"result": [{"meta": {"regularMarketPrice": 49.2}}]}}
+        raise AssertionError("CBOE asked although Yahoo answered: " + url)
+    def yahoo_down(url):
+        calls.append(url)
+        if "finance.yahoo.com" in url: raise OSError("yahoo down")
+        return {"data": {"current_price": 49.25}}
+    old = check.get
+    try:
+        check.get = yahoo_ok
+        assert check.price({"type": "stock", "symbol": "SQQQ"}) == 49.2 and len(calls) == 1
+        check.get = yahoo_down
+        assert check.price({"type": "stock", "symbol": "SQQQ"}) == 49.25
+    finally:
+        check.get = old
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("ok", n)

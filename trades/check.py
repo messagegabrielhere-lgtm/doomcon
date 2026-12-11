@@ -21,11 +21,12 @@ def price(p):
     if t == "crypto":
         return float(get(f"https://api.coinbase.com/v2/prices/{p['symbol'].upper()}-USD/spot")["data"]["amount"])
     if t == "stock":
+        # Yahoo first: CBOE refuses this runner (HTTP 403 since 12/04) and is 15 min delayed; ask it only if Yahoo fails.
         try:
-            return float(cboe(p["symbol"])["current_price"])
-        except Exception:
             m = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{p['symbol']}?range=1d&interval=1m")
             return float(m["chart"]["result"][0]["meta"]["regularMarketPrice"])
+        except Exception:
+            return float(cboe(p["symbol"])["current_price"])
     if t == "option":
         opts = cboe(p["symbol"]).get("options") or []
         for o in opts:

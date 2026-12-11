@@ -4,7 +4,7 @@ Writes out/scan.md (short, for the LLM) and out/scan.json.
 Sources: Coinbase Exchange (all Robinhood coins), Nasdaq screener (all US stocks),
 stooq/Yahoo daily history, CBOE delayed quotes, Kalshi public markets,
 Yahoo chart quotes (futures/global), Nasdaq economic + earnings calendars, public news RSS."""
-import json, time, csv, io, datetime, pathlib, urllib.request, urllib.parse, sys, re, email.utils
+import json, time, csv, io, datetime, pathlib, urllib.request, urllib.error, urllib.parse, sys, re, email.utils, threading
 import xml.etree.ElementTree as ET
 import session as cal
 from concurrent.futures import ThreadPoolExecutor
@@ -158,9 +158,30 @@ def tech(sym, px=None, vol=None):
             "prev": cl[-2] if px and len(cl) > 1 else None}
 
 CBOE_UA = {"User-Agent": "Mozilla/5.0 (trade-watch)"}
+CBOE_STATE = {"refused": 0, "ok": 0}
+_CBOE_LOCK = threading.Lock()
+class CboeRefused(Exception):
+    pass
+def cboe_refused():
+    with _CBOE_LOCK:
+        return CBOE_STATE["refused"] >= 3 and not CBOE_STATE["ok"]
+def cboe_get(sym, timeout=12):
+    """One CBOE delayed-quotes read. CBOE has refused the runner with HTTP 403 since 12/04: after 3 refusals and no
+    success, this run stops asking (the refusal is respected; callers fall back or report the screen unknown)."""
+    if cboe_refused():
+        raise CboeRefused(sym)
+    try:
+        d = get(f"https://cdn.cboe.com/api/global/delayed_quotes/options/{sym}.json", headers=CBOE_UA, timeout=timeout)["data"]
+    except urllib.error.HTTPError as e:
+        if e.code == 403:
+            with _CBOE_LOCK: CBOE_STATE["refused"] += 1
+        raise
+    with _CBOE_LOCK: CBOE_STATE["ok"] += 1
+    return d
+
 def cboe_px(sym):
     try:
-        return float(get(f"https://cdn.cboe.com/api/global/delayed_quotes/options/{sym}.json", headers=CBOE_UA)["data"]["current_price"])
+        return float(cboe_get(sym)["current_price"])
     except Exception:
         return nq_px(sym.lstrip("_"))
 
@@ -283,7 +304,9 @@ def opt_screen(syms, trends, earn=(), budget=150, workers=6):
         """Returns (status, rows, rejects) for one symbol; runs in a worker thread."""
         if not B.ok(): return "skip", [], {}, [], ""
         try:
-            d = get(f"https://cdn.cboe.com/api/global/delayed_quotes/options/{s}.json", headers=CBOE_UA, timeout=15)["data"]
+            d = cboe_get(s, timeout=15)
+        except CboeRefused:
+            return "skip", [], {}, [], ""
         except Exception as e:
             code, why = getattr(e, "code", None), getattr(e, "reason", None)
             kind = f"HTTP {code}" if isinstance(code, int) else type(e).__name__ + (f" {type(why).__name__}" if isinstance(why, BaseException) else "")
@@ -314,7 +337,10 @@ def opt_screen(syms, trends, earn=(), budget=150, workers=6):
             for k, v in w.items(): why[k] = why.get(k, 0) + v
     rows.sort(key=lambda r: (r["earn"], r["trend_ok"] is False, r["fit"] if r["fit"] is not None else 9, -r["oi"]))
     flow.sort(key=lambda r: -r["prem"])
-    return {"rows": rows[:12], "scanned": scanned, "errs": errs, "err_kinds": kinds, "err_sample": sample, "n": len(syms), "rejects": why, "flow": flow[:6]}
+    out = {"rows": rows[:12], "scanned": scanned, "errs": errs, "err_kinds": kinds, "err_sample": sample, "n": len(syms), "rejects": why, "flow": flow[:6]}
+    if cboe_refused():
+        out["skipped"] = f"CBOE refused {CBOE_STATE['refused']} reads this run (HTTP 403), rest not asked"
+    return out
 
 def opt_health(op):
     """ERRORS text when the options screen read fewer than half its chains, so an empty OPTIONS line is not 'no fit'."""
@@ -372,7 +398,7 @@ def stocks():
     # regime
     try:
         spy = tech("SPY", px=cboe_px("SPY"))
-        try: vix = float(get("https://cdn.cboe.com/api/global/delayed_quotes/options/_VIX.json", headers=CBOE_UA)["data"]["current_price"])
+        try: vix = float(cboe_get("_VIX")["current_price"])
         except Exception as e: ERRS.append(f"vix {type(e).__name__}"); vix = 0
         out["regime"] = {"spy": spy, "vix": vix, "label": regime_label(spy, vix)}
     except Exception as e:
