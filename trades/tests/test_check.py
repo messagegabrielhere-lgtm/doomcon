@@ -21,6 +21,16 @@ def test_watch():
     assert check.watch_verdict({"trigger": 1, "expires": "2026-10-22"}, 2, now) == "EXPIRED"
     assert check.watch_verdict({"trigger": 725.2, "side": "below"}, 700, now) == "ALERT"
 
+def test_mgmt_watch_not_latched():
+    # Position-management watches (score "mgmt") track the live level: a past intraday hit must not keep ALERT on.
+    now = "2026-12-11T03:15Z"
+    c = {"trigger": 654.41, "side": "above", "score": "mgmt", "fired": "2026-12-09T15:07Z", "expires": "2026-12-18"}
+    assert check.watch_verdict(c, 627.0, now) == "WAIT"
+    assert check.watch_verdict(c, 655.0, now) == "ALERT" and c["fired"] == "2026-12-09T15:07Z"
+    b = {"trigger": 50.35, "side": "above", "score": "mgmt"}
+    assert check.watch_verdict(b, 50.62, now) == "ALERT" and b["fired"] == now
+    assert check.watch_verdict(b, 49.9, now) == "WAIT"
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("ok", n)

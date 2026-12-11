@@ -58,6 +58,9 @@ def watch_verdict(c, px, now):
     hit = px >= trig if c.get("side", "above") == "above" else px <= trig
     if hit and not c.get("fired"):
         c["fired"] = now
+    if c.get("score") == "mgmt":
+        # Position-management watch: report the live level, not a latched past hit.
+        return "ALERT" if hit else "WAIT"
     return "ALERT" if c.get("fired") else "WAIT"
 
 def main():
