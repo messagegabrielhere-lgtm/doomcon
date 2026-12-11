@@ -138,3 +138,4 @@ Files in trades/sb/ on main feed the Claude Trader Scoreboard live. One push_fil
 - Overnight (00-06 ET) coin entries on flat candles were chases into thin tape.
 - Scan prices are up to 45 min old; only a live Robinhood quote triggers.
 - HBAR (10/18-19): a weekend +5-20% gainer with BTC barely above its mark bled 9% in 24 h; coin moonshots need BTC clearly up on the day.
+- SQQQ 12/07-12/11 (score 5, x2 @ $46.62): printed $50.89 (+9.2%) in the overnight 24 Hour Market, so the stop went to break-even (+8% rule), but the regular-hours OCO target ($52.21) cannot fill overnight, and a chip-led QQQ rally took it back to the break-even stop at 11:30 ET: a $0.00 scratch. A regular-hours OCO cannot catch an overnight spike on a 3x ETF; whether to sell part in the 24 Hour Market at such a print, or lock +4% instead of break-even at +8%, is the owner's call (proposed in the 12/11 WEEK line).
