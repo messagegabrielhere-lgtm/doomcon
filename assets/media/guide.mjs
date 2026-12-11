@@ -546,6 +546,9 @@ function boot() {
     if (seen || !box.hidden) return;
     setTimeout(() => {
       if (!box.hidden) return;
+      // One bubble at a time: on phones the page's intro chip (site/sitebar.mjs)
+      // sits in this same corner, and the two used to land on top of each other.
+      if (document.getElementById('siren-intro') && window.matchMedia && matchMedia('(max-width:560px)').matches) return;
       const tip = document.createElement('div');
       tip.id = 'sg-tip';
       tip.setAttribute('role', 'status');
