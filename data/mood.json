@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-12T05:57:47.920Z",
-  "news_generated_at": "2026-12-12T05:57:47.920Z",
+  "generated_at": "2026-12-12T06:26:08.526Z",
+  "news_generated_at": "2026-12-12T06:26:08.526Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,10 +18,10 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 215,
+    "headlines_naming_a_company": 214,
     "companies_on_roster": 10,
     "companies_with_headlines": 10,
-    "negative_pair_share": 0.099
+    "negative_pair_share": 0.1
   },
   "glance": {
     "leading": {
@@ -32,12 +32,12 @@
     "trailing": {
       "id": "nvidia",
       "name": "NVIDIA",
-      "index": -4.2
+      "index": -4.1
     },
     "most_discussed": {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 66
+      "headlines": 69
     }
   },
   "companies": [
@@ -78,9 +78,33 @@
       "id": "openai",
       "name": "OpenAI",
       "headlines": 37,
-      "index": 3.9,
-      "mean_headline": 0.5,
+      "index": 4.5,
+      "mean_headline": 0.6,
       "sample": [
+        {
+          "id": "6570899627c3eb4d",
+          "title": "OpenAI enters China for hardware, not ChatGPT",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmRPT3NYZG5XUDhrcHlnYXlqR1cwWk8wNTFqdGRFU1JpS0x2MmtoSm9CSkEwTnB5TV81eUY5RW9US3hmajlaUGNGM3p2cUJZMkNtYUc3TEdSODBneFg4enQ1U2ZYWHMycjVNY210MGY1OEZIMV9HNFVYUlh6aTZFVkNrdlNuUzN5OTdGZ0ZwNWp5eDlWc1Q0?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T06:19:44.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "12125e2c02b732f9",
+          "title": "OpenAI launches GPT-6.3 Astra, claims superior performance at ‘one-tenth’ of rival's cost",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONWlLY19EdnB6aXpVem1YMDBSNEJTWkhIcEsySnhUaW9mT1M3d0phUWcxMU9kamZhTEhuRURUMnRkRWZVbkZZQVlnajhBaUx5S2IzdFNkOHRqSnlQMkxqQzhUcTF3M0s4RlQzMzE2Zi1nb0xTdElTSHBKQUcwb29GbWxobkZDU1UycTRhLWtxWUZmTi1WODM4ZjB1eVk5YTFWam9ScXAxUHhEWmJxS1RfU1lROWVHS3J6VG01dUlMRlJ4bmJuSnZQc3BMdTJtMXhuc0xIUllPbk5YUXpx?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T05:59:00.000Z",
+          "score": 3,
+          "positive": [
+            "launches"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "d23b2faf0e99d86f",
           "title": "OpenAI AI Model Asks Researchers for Penalty After Coding Error",
@@ -150,38 +174,49 @@
           ],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "7d6415f14530a761",
-          "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-12T05:00:56.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "764f346ef8240878",
-          "title": "OpenAI misses quarterly product sales target by 42 pc: Report",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTURYb09oVjViRjdhVS1GQkxhQVd1MGpXTkNPUUpCeWNXV0d3R0tRZUQtV3l0OWd2dEQ1RXdKU2x0b3dub3E1WWtGVGtDRmdhaTBvbG9Db3RsX0h4dUR2WVJ2MzROTF9qc2QycHpQbl9Pck5LQmk2Z0IwV3UtbjFwZHRQNnVDZlRaQXc0WmVrd0E3cUYwanZ0Q2xWN1JHRlha0gGgAUFVX3lxTE1NRFhvT2hWNWJGN2FVLUZCTGFBV3UwaldOQ09RSkJ5Y1dXR3dHS1FlRC1XeXQ5Z3Z0RDVFd0pTbHRvd25vcTVZa0ZUa0NGZ2FpMG9sb0NvdGxfSHh1RHZZUnYzNE5MX2pzZDJwelBuX09yTktCaTZnQjBXdS1uMXBkdFA2dUNmVFpBdzRaZWt3QTdxRjBqdnRDbFY3UkdGWFo?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T04:49:41.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 66,
-      "index": -4.2,
+      "headlines": 69,
+      "index": -4.1,
       "mean_headline": -0.5,
       "sample": [
+        {
+          "id": "2954e67a501b61f9",
+          "title": "Jane Street Ranks Nvidia 1st of 3,188 Stocks; Broadcom 7x",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUFud1lUdXhySUVSU21MOXFqc1EzVERQNzJsaEZGd1k4aUdTbEVjeWlTajNzSWdaaEhuVkptTmlRN0FlSjYwVnhtTUpQWWJBZEhGenZLMjVrOHVCODJFS0pLdzBTZm9rX2FWZ2x1YV92eVptcVZ2Z0I1TkFjd3drb2FjTmpITHRPRjNn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T06:08:11.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f7701094030061c3",
+          "title": "Joe Brennan: Accenture shows Nvidia how to handle an errant boss but faces its own AI questions",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVG9mYy1kakl3Z3RVQ2NyMkhLN3YwNFdNWklJMXM0aWJFQmxvUk5sbXNBWHI1clBqbFZya2tHYm9icVA4YzBHcVRfb1RKNzRvV2NqOFRWRHVKblJhSlhrSE1WazBid2RURVlCTm1ERDVMY0hYOTR3SzUyY2JRSTNFLU1CZXZnTWF1WW8wQ2g2dmZCMjl6aktTYXVFcF91d3prVXhXbHBhcENaUTFHMVdrWmozTnpyQVhqMGV4X1N2dEF3bl9Mclc2aGpR?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T06:08:02.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "11c0ad5cd97355ed",
+          "title": "AI: Nvidia Rents, AI Fear Arbitrage, Tokens Flip & More. AI-RTZ #1298",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wdnk4TUFvRExmQmQxZHhyX1BnQzdhaHZyZ3VTOVlzamlnNS1LbkQtTkZsbXNXa01iZGpFZngzSVhScUM5MjRVRV9kWlpDT0JFMjA4eGRLZm1QMWxQc3pHN0hBWm9LYnhUZGg4SFIwOWVobnlBOVhkZGN3?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T06:02:44.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "9b532b72cc93f07a",
           "title": "Nvidia Vera Rubin Ownership: Huang Dec. 10 Plan",
@@ -238,39 +273,6 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "20058beadc8db9c5",
-          "title": "Nvidia engineer’s agent-built WeaveLayer reportedly tops vLLM throughput by 144%",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tSzd6UzhhMWlDT0JqQ0p4Tm5HT0NEVFpJMm5PX1lUdmxzV0steXN1cjZ0OHhmcFh5YjZ3WFNiTnVlNG9ReGFnWVVDcHpqSF9lQjAzbUNDdjVMclNLM0UtdWxERzNSNHBLZ095N1BnMHdtR1ZNTDNpYWtmOThNdw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T04:38:19.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "3062e39723c0136b",
-          "title": "The Jensen Shockwave: How Nvidia’s CEO Resignation Threatens to Freeze the AI Startup Ecosystem",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeG5Kc2JWYS1IcVdKNDhnVkd6akJWR1pmdjZ2SWFtbGJHZ2RrRGM4UHdhZUdmcmtmRDc1ajZ4RG9SSFNVZ3c0aC03dy1hQ0ZIM0tCOFg1VE9JVlBzRGJPcWZ4eERKWDFqMUlJeVlycXN3d0hraE1FV3FBOTZhazdfVjdMUTJmUGlYQkJGZGpqcG9QTEVKWTZNRG1RaGI2N1hrenR3RWozQnR5SU9pNi1TdGFlVS1ycW8?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T04:10:21.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ecf3f08b4ba7fdb8",
-          "title": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHUzVHNJMExib2VyQ1lUdThmNUM5V1FKZmFCTUJWOEM5SXFlWUVSdXpENDlCQzVyeVNvQWczZlE2RjdpZ2NBSE5UV1IyT3hsSGg0OEZqSGF2TmhabFZGdjk5NUNGV0lpdGZJU09UQlV0TE92NzA3clV5NVJuZE9KakVZbDBleENaUWhMam94eHppMUV5VGhlYmRTd2tFWURwM0VLZFpnS3J4NUlJMDlMckY1LXR5WEFxMTBOOFNYLU8?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-12T02:40:24.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
@@ -298,6 +300,17 @@
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWTFIaGRxZC1DcjNVRVBzSFN6eFp6dHBFTmR4NWx6T2s5TWtIdElJeHB0bTBEbFIyZTVSM1lmVko1czBVUTdzYUpsbWZwMTRzVks3Y2ZVUzFNNHJXSVoxb0liaVZYOV9hNHdULWlUcVRjYnIwR1U0b2txdmprOEhsRTl0dW9TVlFLUTZhd1JHeVhoYUJSWTJOd0NqdmYyaGludzFySjNMNHI5MmF0eEQ5SHV3?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-12T05:30:02.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ed548a843605ac8f",
+          "title": "Nscale Pauses Construction of a Major Data Center for Anthropic",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-construction-major-data-232902967.html",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-12T05:27:03.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -359,25 +372,14 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "eb8398472f30513e",
-          "title": "Former Anthropic researcher says Claude’s share of the company’s AI R&D hit 26%",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NdkhHbjVjel9OU3NLbGZ1alhIZHQ5RzE2SThqUHkzT2YzcG1sanJJVVg1a1lqanJxRzRnUE9VN2ZsaC1yNld6T01Zd3ZGSVUzT2U5U3BZQzJJRGtLREZ4LUdqWWx6aVBINWtkWFN1bmluT1BHbHc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T03:43:38.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "meta",
       "name": "Meta",
-      "headlines": 10,
-      "index": -0.8,
+      "headlines": 9,
+      "index": -0.9,
       "mean_headline": -0.1,
       "sample": [
         {
@@ -386,17 +388,6 @@
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVUpVR2g5a2V4cUZSemNIUE9HdU8ydmZNUGtEVVFJal8tWWUyQnpEMTRYMG9WVWJsVlpZLWNMWUdBQ1ZYVnNLcWotam1lN3ZSYXlwWjhKbHdtZ2t5U3Q5cEd6Y0tEZFhGQkt4NzdrWWpMOUR2SmIxVGVsOEdqVHFHWk02Z0U4OXVidmFXN0pFdTNlT0NydjJFSFlBaHNESFBoem1sTEhlMHZhdWIwR1Q4UDQzQ2dNdVhoNkdldWk0aEVyUTlfZnlOSkR1cGtkd29ETVhRNGttdUxmM2tKNUlfZU5JQ08wVFdqUlhtR2pR?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-12T03:31:37.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "4ec5bb65298e2f1c",
-          "title": "Pony AI (PONY) Stock Looks Above Fair Value On Its 81% Slump",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaWJ0ZEQ4NmlSRkVNa2FGXzQwTWoybEFLZDJHSWNzVGhldVJET0M2Y3NrTHBVY3VyQTRYc0pUamZPdHhPcWZBOHFjNFBod3BZb0pEanlOdGloYmtqQzg4NWxMVUJtZHdiWHpmOFJLRTFTZUE0M1BxbjVqazNRSkxvcXVQV1JnNmo2dnF0STJ5M0pxTlpHa3NqQzE1VmVSMHMtb1ZZSXhJWHZJQTBJR3oyOHU2WTdwMFZqZDJ2VHJqU3XSAcYBQVVfeXFMUGs5ZkVSQTRPbnhDdnpsMXo1QjhZbjd3Mmh5all5cGUtWndCVmtXNG02S1liWDBtZk5jTW14T1FqQV9HYTRhd2lpam0xOHdGeEwtZFp3Z1ktSEhrVTd5c3J5ZXFVc1g1dGc2OWJvZmhXNFZCd29GbktCamEyeG5sVkRxQ1p1VDF6dm54MUZSWDRhanVURnhyUW1zUE0wV05IandzUGpTUEhyaWpIaU8zdEoxUlRSOUhTNlJ6RmtLWHRUcHBoVnl3?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T03:13:30.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -469,6 +460,19 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        },
+        {
+          "id": "adb9f8bfdb6ab29f",
+          "title": "Google Smart Glasses Review: Worthy Ray-Ban Meta Rival, But Still Controversial",
+          "url": "https://bloomberg.com/news/features/2026-12-10/google-smart-glasses-review-worthy-ray-ban-meta-rival-but-still-controversial",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-10T14:00:14.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "ban"
+          ],
+          "clickbait": []
         }
       ]
     },
@@ -495,16 +499,16 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 23,
-      "index": 2.8,
-      "mean_headline": 0.3,
+      "headlines": 22,
+      "index": 2.9,
+      "mean_headline": 0.4,
       "sample": [
         {
           "id": "404b67c90ff4d73e",
           "title": "Google's new Gemini models can transcribe 8 hours of audio — I put them to the test",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSm1yUFVnRC1fbDZQQ2xvdXhzMmQ4cE11RllQMWJWcU5HaFcyS1VQVTU5OVFIODFuVHJTSjZmM0ZPMmJrTHItYzlwRUM1ck1FYWxRUzJEaTM4ZjZQeFpqd29sazhNM0dEcXdwODhQSzBVTnBiUE9LVHdNSy1DUVhZQ3pBVmJ4TGh4QU9xcW9MaVJTbDd5aXhRVnlCblFrbDlxYTdMQWcyUXRLRFdnNlRLVUxBRzk5TlZCNDFHX1lnQ2c?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-12T05:52:45.000Z",
+          "published_at": "2026-12-12T05:45:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -557,17 +561,6 @@
           "clickbait": []
         },
         {
-          "id": "11cf3717dd6e4327",
-          "title": "Google to charge 1.25x for Gemini 4 cache writes from January 12",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQVdlREIwdnBtUmZpajYzUmtkSTROR2lHbjc4YktkNVpyclgxM0hEQk1pWXd1dmllZXlNVDZGWWVVdTl5aGdyOXhLVW8tekFhS3lodmVmdFdVbU5ac1BDd2J2RlR3TUozajRkSWZjSW5fYmY4RGdtaE5NOG5yQk91ZzFNdXZyaE53TTJ6MQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T03:25:19.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "a2d4c5c5993b16dd",
           "title": "Google’s SynthID Detector is checking for C2PA metadata now",
           "url": "https://bsky.app/profile/theverge.com/post/3n4gjidxkjd2h",
@@ -588,15 +581,28 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        },
+        {
+          "id": "8c4408d9cd533abd",
+          "title": "Google raises Gemini 4 prices by 25%",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-11T19:42:24.000Z",
+          "score": 3,
+          "positive": [
+            "raises"
+          ],
+          "negative": [],
+          "clickbait": []
         }
       ]
     },
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 20,
-      "index": -3.6,
-      "mean_headline": -0.4,
+      "headlines": 19,
+      "index": -3.8,
+      "mean_headline": -0.5,
       "sample": [
         {
           "id": "4906109578a4775c",
@@ -669,17 +675,6 @@
           "clickbait": []
         },
         {
-          "id": "c5f13c568509ede8",
-          "title": "Microsoft executive issues alarm on possible cyberattack in 60 days | CNN Business",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX0Z0Y3YyWHRVU1pDbXpZWnpsUm5fckY4WGFybjFDeHZDTUp3VnRvQkVsbndzWWZyZWY0VU5MYWVDaERiTmRzUzJ1SXI5Qk9EMlRaT0JTMzgxaGJ2cTJTaUhEWmY2S05DSjZ5c2lVWXk1cHVLRzJEeXBycTljWUttVmZ6b0hyd3NwSnlxNGl3ZUNNVmY5cjlESnZSWXFjRFZH?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T03:06:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "42740635c698652a",
           "title": "Microsoft AI Chief Warns of Deceptive AI, Calls for Tougher Rules",
           "url": "https://bloomberg.com/news/videos/2026-12-11/microsoft-ai-chief-warns-of-deceptive-ai-video",
@@ -691,14 +686,25 @@
             "warns"
           ],
           "clickbait": []
+        },
+        {
+          "id": "94fe4f450e781ed1",
+          "title": "This is Microsoft’s new Windows 11 wallpaper",
+          "url": "https://bsky.app/profile/theverge.com/post/3n4fzfdtjag2h",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-11T18:27:00.686Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
         }
       ]
     },
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 26,
-      "index": 4.6,
+      "headlines": 25,
+      "index": 4.8,
       "mean_headline": 0.6,
       "sample": [
         {
@@ -707,17 +713,6 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONTZOLXl0NGRWQ2UteDBORnRIMy1oQXB3WkhZZjdrWVBNWVN3ZWluWEx6V29CTi1KUk9HSnkxWjE1SWYtR3cxMFhnY3l5dTJlMEZtdG0xRTNZZ0N3MHB3dXhCN1kzc3VjMGZjcVJlT0RLa1FyalN6b2w4Vi1TWXhlN0VLdUlCNnZpbjRjYzk2WjV0SlBxZmF0VU0xS21XWGtEdGtF?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-12T04:01:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "0cbdcfeb453355c2",
-          "title": "AI Assistant Users Spend 50% More at Amazon, 40% at Walmart",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb09hX3V6U0lZTDFndmhBVDdJUk5nc3g4U0x1dkZCTXlfMVRpblJ6UkRtbzY4c3RySUJfMl9GWWVTNGdFOFBtcFN1TlhXNmxQb09vVGFBSloxdzFmSklsV25lc0xjX25zdnUxU1dBSkM0a3ZxRHBTSjRPSWFwV2xmOUsxTXR5VGdt?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T03:13:31.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -784,6 +779,17 @@
           "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
           "source": "aws-ml",
           "published_at": "2026-12-11T16:12:47.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ec874c2c384bc53c",
+          "title": "A look at growing data center protests in India, where the Ambani and Adani families, Google, Amazon, Microsoft, and others have $200B+ in planned investments (Bloomberg)",
+          "url": "https://techmeme.com/261211/p2",
+          "source": "techmeme",
+          "published_at": "2026-12-11T07:05:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -849,8 +855,8 @@
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 26,
-      "index": 4.6,
+      "headlines": 25,
+      "index": 4.8,
       "mean_headline": 0.6,
       "sample": [
         {
@@ -859,17 +865,6 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONTZOLXl0NGRWQ2UteDBORnRIMy1oQXB3WkhZZjdrWVBNWVN3ZWluWEx6V29CTi1KUk9HSnkxWjE1SWYtR3cxMFhnY3l5dTJlMEZtdG0xRTNZZ0N3MHB3dXhCN1kzc3VjMGZjcVJlT0RLa1FyalN6b2w4Vi1TWXhlN0VLdUlCNnZpbjRjYzk2WjV0SlBxZmF0VU0xS21XWGtEdGtF?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-12T04:01:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "0cbdcfeb453355c2",
-          "title": "AI Assistant Users Spend 50% More at Amazon, 40% at Walmart",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb09hX3V6U0lZTDFndmhBVDdJUk5nc3g4U0x1dkZCTXlfMVRpblJ6UkRtbzY4c3RySUJfMl9GWWVTNGdFOFBtcFN1TlhXNmxQb09vVGFBSloxdzFmSklsV25lc0xjX25zdnUxU1dBSkM0a3ZxRHBTSjRPSWFwV2xmOUsxTXR5VGdt?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T03:13:31.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -940,6 +935,17 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        },
+        {
+          "id": "ec874c2c384bc53c",
+          "title": "A look at growing data center protests in India, where the Ambani and Adani families, Google, Amazon, Microsoft, and others have $200B+ in planned investments (Bloomberg)",
+          "url": "https://techmeme.com/261211/p2",
+          "source": "techmeme",
+          "published_at": "2026-12-11T07:05:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
         }
       ]
     },
@@ -947,9 +953,33 @@
       "id": "openai",
       "name": "OpenAI",
       "headlines": 37,
-      "index": 3.9,
-      "mean_headline": 0.5,
+      "index": 4.5,
+      "mean_headline": 0.6,
       "sample": [
+        {
+          "id": "6570899627c3eb4d",
+          "title": "OpenAI enters China for hardware, not ChatGPT",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmRPT3NYZG5XUDhrcHlnYXlqR1cwWk8wNTFqdGRFU1JpS0x2MmtoSm9CSkEwTnB5TV81eUY5RW9US3hmajlaUGNGM3p2cUJZMkNtYUc3TEdSODBneFg4enQ1U2ZYWHMycjVNY210MGY1OEZIMV9HNFVYUlh6aTZFVkNrdlNuUzN5OTdGZ0ZwNWp5eDlWc1Q0?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T06:19:44.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "12125e2c02b732f9",
+          "title": "OpenAI launches GPT-6.3 Astra, claims superior performance at ‘one-tenth’ of rival's cost",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONWlLY19EdnB6aXpVem1YMDBSNEJTWkhIcEsySnhUaW9mT1M3d0phUWcxMU9kamZhTEhuRURUMnRkRWZVbkZZQVlnajhBaUx5S2IzdFNkOHRqSnlQMkxqQzhUcTF3M0s4RlQzMzE2Zi1nb0xTdElTSHBKQUcwb29GbWxobkZDU1UycTRhLWtxWUZmTi1WODM4ZjB1eVk5YTFWam9ScXAxUHhEWmJxS1RfU1lROWVHS3J6VG01dUlMRlJ4bmJuSnZQc3BMdTJtMXhuc0xIUllPbk5YUXpx?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T05:59:00.000Z",
+          "score": 3,
+          "positive": [
+            "launches"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "d23b2faf0e99d86f",
           "title": "OpenAI AI Model Asks Researchers for Penalty After Coding Error",
@@ -1019,44 +1049,22 @@
           ],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "7d6415f14530a761",
-          "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-12T05:00:56.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "764f346ef8240878",
-          "title": "OpenAI misses quarterly product sales target by 42 pc: Report",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTURYb09oVjViRjdhVS1GQkxhQVd1MGpXTkNPUUpCeWNXV0d3R0tRZUQtV3l0OWd2dEQ1RXdKU2x0b3dub3E1WWtGVGtDRmdhaTBvbG9Db3RsX0h4dUR2WVJ2MzROTF9qc2QycHpQbl9Pck5LQmk2Z0IwV3UtbjFwZHRQNnVDZlRaQXc0WmVrd0E3cUYwanZ0Q2xWN1JHRlha0gGgAUFVX3lxTE1NRFhvT2hWNWJGN2FVLUZCTGFBV3UwaldOQ09RSkJ5Y1dXR3dHS1FlRC1XeXQ5Z3Z0RDVFd0pTbHRvd25vcTVZa0ZUa0NGZ2FpMG9sb0NvdGxfSHh1RHZZUnYzNE5MX2pzZDJwelBuX09yTktCaTZnQjBXdS1uMXBkdFA2dUNmVFpBdzRaZWt3QTdxRjBqdnRDbFY3UkdGWFo?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T04:49:41.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "google",
       "name": "Google",
-      "headlines": 23,
-      "index": 2.8,
-      "mean_headline": 0.3,
+      "headlines": 22,
+      "index": 2.9,
+      "mean_headline": 0.4,
       "sample": [
         {
           "id": "404b67c90ff4d73e",
           "title": "Google's new Gemini models can transcribe 8 hours of audio — I put them to the test",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSm1yUFVnRC1fbDZQQ2xvdXhzMmQ4cE11RllQMWJWcU5HaFcyS1VQVTU5OVFIODFuVHJTSjZmM0ZPMmJrTHItYzlwRUM1ck1FYWxRUzJEaTM4ZjZQeFpqd29sazhNM0dEcXdwODhQSzBVTnBiUE9LVHdNSy1DUVhZQ3pBVmJ4TGh4QU9xcW9MaVJTbDd5aXhRVnlCblFrbDlxYTdMQWcyUXRLRFdnNlRLVUxBRzk5TlZCNDFHX1lnQ2c?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-12T05:52:45.000Z",
+          "published_at": "2026-12-12T05:45:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1109,17 +1117,6 @@
           "clickbait": []
         },
         {
-          "id": "11cf3717dd6e4327",
-          "title": "Google to charge 1.25x for Gemini 4 cache writes from January 12",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQVdlREIwdnBtUmZpajYzUmtkSTROR2lHbjc4YktkNVpyclgxM0hEQk1pWXd1dmllZXlNVDZGWWVVdTl5aGdyOXhLVW8tekFhS3lodmVmdFdVbU5ac1BDd2J2RlR3TUozajRkSWZjSW5fYmY4RGdtaE5NOG5yQk91ZzFNdXZyaE53TTJ6MQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T03:25:19.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "a2d4c5c5993b16dd",
           "title": "Google’s SynthID Detector is checking for C2PA metadata now",
           "url": "https://bsky.app/profile/theverge.com/post/3n4gjidxkjd2h",
@@ -1138,6 +1135,19 @@
           "published_at": "2026-12-11T20:42:43.000Z",
           "score": 0,
           "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8c4408d9cd533abd",
+          "title": "Google raises Gemini 4 prices by 25%",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-11T19:42:24.000Z",
+          "score": 3,
+          "positive": [
+            "raises"
+          ],
           "negative": [],
           "clickbait": []
         }
@@ -1186,8 +1196,8 @@
     {
       "id": "meta",
       "name": "Meta",
-      "headlines": 10,
-      "index": -0.8,
+      "headlines": 9,
+      "index": -0.9,
       "mean_headline": -0.1,
       "sample": [
         {
@@ -1196,17 +1206,6 @@
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVUpVR2g5a2V4cUZSemNIUE9HdU8ydmZNUGtEVVFJal8tWWUyQnpEMTRYMG9WVWJsVlpZLWNMWUdBQ1ZYVnNLcWotam1lN3ZSYXlwWjhKbHdtZ2t5U3Q5cEd6Y0tEZFhGQkt4NzdrWWpMOUR2SmIxVGVsOEdqVHFHWk02Z0U4OXVidmFXN0pFdTNlT0NydjJFSFlBaHNESFBoem1sTEhlMHZhdWIwR1Q4UDQzQ2dNdVhoNkdldWk0aEVyUTlfZnlOSkR1cGtkd29ETVhRNGttdUxmM2tKNUlfZU5JQ08wVFdqUlhtR2pR?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-12T03:31:37.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "4ec5bb65298e2f1c",
-          "title": "Pony AI (PONY) Stock Looks Above Fair Value On Its 81% Slump",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaWJ0ZEQ4NmlSRkVNa2FGXzQwTWoybEFLZDJHSWNzVGhldVJET0M2Y3NrTHBVY3VyQTRYc0pUamZPdHhPcWZBOHFjNFBod3BZb0pEanlOdGloYmtqQzg4NWxMVUJtZHdiWHpmOFJLRTFTZUE0M1BxbjVqazNRSkxvcXVQV1JnNmo2dnF0STJ5M0pxTlpHa3NqQzE1VmVSMHMtb1ZZSXhJWHZJQTBJR3oyOHU2WTdwMFZqZDJ2VHJqU3XSAcYBQVVfeXFMUGs5ZkVSQTRPbnhDdnpsMXo1QjhZbjd3Mmh5all5cGUtWndCVmtXNG02S1liWDBtZk5jTW14T1FqQV9HYTRhd2lpam0xOHdGeEwtZFp3Z1ktSEhrVTd5c3J5ZXFVc1g1dGc2OWJvZmhXNFZCd29GbktCamEyeG5sVkRxQ1p1VDF6dm54MUZSWDRhanVURnhyUW1zUE0wV05IandzUGpTUEhyaWpIaU8zdEoxUlRSOUhTNlJ6RmtLWHRUcHBoVnl3?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T03:13:30.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1279,6 +1278,19 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        },
+        {
+          "id": "adb9f8bfdb6ab29f",
+          "title": "Google Smart Glasses Review: Worthy Ray-Ban Meta Rival, But Still Controversial",
+          "url": "https://bloomberg.com/news/features/2026-12-10/google-smart-glasses-review-worthy-ray-ban-meta-rival-but-still-controversial",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-10T14:00:14.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "ban"
+          ],
+          "clickbait": []
         }
       ]
     },
@@ -1306,6 +1318,17 @@
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWTFIaGRxZC1DcjNVRVBzSFN6eFp6dHBFTmR4NWx6T2s5TWtIdElJeHB0bTBEbFIyZTVSM1lmVko1czBVUTdzYUpsbWZwMTRzVks3Y2ZVUzFNNHJXSVoxb0liaVZYOV9hNHdULWlUcVRjYnIwR1U0b2txdmprOEhsRTl0dW9TVlFLUTZhd1JHeVhoYUJSWTJOd0NqdmYyaGludzFySjNMNHI5MmF0eEQ5SHV3?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-12T05:30:02.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ed548a843605ac8f",
+          "title": "Nscale Pauses Construction of a Major Data Center for Anthropic",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-construction-major-data-232902967.html",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-12T05:27:03.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1367,26 +1390,15 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "eb8398472f30513e",
-          "title": "Former Anthropic researcher says Claude’s share of the company’s AI R&D hit 26%",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NdkhHbjVjel9OU3NLbGZ1alhIZHQ5RzE2SThqUHkzT2YzcG1sanJJVVg1a1lqanJxRzRnUE9VN2ZsaC1yNld6T01Zd3ZGSVUzT2U5U3BZQzJJRGtLREZ4LUdqWWx6aVBINWtkWFN1bmluT1BHbHc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T03:43:38.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 20,
-      "index": -3.6,
-      "mean_headline": -0.4,
+      "headlines": 19,
+      "index": -3.8,
+      "mean_headline": -0.5,
       "sample": [
         {
           "id": "4906109578a4775c",
@@ -1459,17 +1471,6 @@
           "clickbait": []
         },
         {
-          "id": "c5f13c568509ede8",
-          "title": "Microsoft executive issues alarm on possible cyberattack in 60 days | CNN Business",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX0Z0Y3YyWHRVU1pDbXpZWnpsUm5fckY4WGFybjFDeHZDTUp3VnRvQkVsbndzWWZyZWY0VU5MYWVDaERiTmRzUzJ1SXI5Qk9EMlRaT0JTMzgxaGJ2cTJTaUhEWmY2S05DSjZ5c2lVWXk1cHVLRzJEeXBycTljWUttVmZ6b0hyd3NwSnlxNGl3ZUNNVmY5cjlESnZSWXFjRFZH?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T03:06:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "42740635c698652a",
           "title": "Microsoft AI Chief Warns of Deceptive AI, Calls for Tougher Rules",
           "url": "https://bloomberg.com/news/videos/2026-12-11/microsoft-ai-chief-warns-of-deceptive-ai-video",
@@ -1481,16 +1482,60 @@
             "warns"
           ],
           "clickbait": []
+        },
+        {
+          "id": "94fe4f450e781ed1",
+          "title": "This is Microsoft’s new Windows 11 wallpaper",
+          "url": "https://bsky.app/profile/theverge.com/post/3n4fzfdtjag2h",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-11T18:27:00.686Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 66,
-      "index": -4.2,
+      "headlines": 69,
+      "index": -4.1,
       "mean_headline": -0.5,
       "sample": [
+        {
+          "id": "2954e67a501b61f9",
+          "title": "Jane Street Ranks Nvidia 1st of 3,188 Stocks; Broadcom 7x",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUFud1lUdXhySUVSU21MOXFqc1EzVERQNzJsaEZGd1k4aUdTbEVjeWlTajNzSWdaaEhuVkptTmlRN0FlSjYwVnhtTUpQWWJBZEhGenZLMjVrOHVCODJFS0pLdzBTZm9rX2FWZ2x1YV92eVptcVZ2Z0I1TkFjd3drb2FjTmpITHRPRjNn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T06:08:11.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f7701094030061c3",
+          "title": "Joe Brennan: Accenture shows Nvidia how to handle an errant boss but faces its own AI questions",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVG9mYy1kakl3Z3RVQ2NyMkhLN3YwNFdNWklJMXM0aWJFQmxvUk5sbXNBWHI1clBqbFZya2tHYm9icVA4YzBHcVRfb1RKNzRvV2NqOFRWRHVKblJhSlhrSE1WazBid2RURVlCTm1ERDVMY0hYOTR3SzUyY2JRSTNFLU1CZXZnTWF1WW8wQ2g2dmZCMjl6aktTYXVFcF91d3prVXhXbHBhcENaUTFHMVdrWmozTnpyQVhqMGV4X1N2dEF3bl9Mclc2aGpR?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T06:08:02.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "11c0ad5cd97355ed",
+          "title": "AI: Nvidia Rents, AI Fear Arbitrage, Tokens Flip & More. AI-RTZ #1298",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wdnk4TUFvRExmQmQxZHhyX1BnQzdhaHZyZ3VTOVlzamlnNS1LbkQtTkZsbXNXa01iZGpFZngzSVhScUM5MjRVRV9kWlpDT0JFMjA4eGRLZm1QMWxQc3pHN0hBWm9LYnhUZGg4SFIwOWVobnlBOVhkZGN3?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T06:02:44.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "9b532b72cc93f07a",
           "title": "Nvidia Vera Rubin Ownership: Huang Dec. 10 Plan",
@@ -1543,39 +1588,6 @@
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjY4RHp0YjZLbVFpVWdpQUQza2pkOWd6SGVTVWRBSi10Q3BCcW9Xa0xZVHZHMFpraFJIUFhXbHJKeDRLdHVRRjdTT2dyV1pCdlIybzd2VTJyQnpzT2hlNkxjYnFQd0NhWjB3b2c4cWR4Z1dxdHR6ak9meFJxNlI0OFh6SWJKR09pLU5hTHNMUmxzSmp3QWFiS2hNRlNIWlFo?oc=5",
           "source": "wires-ai",
           "published_at": "2026-12-12T04:49:10.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "20058beadc8db9c5",
-          "title": "Nvidia engineer’s agent-built WeaveLayer reportedly tops vLLM throughput by 144%",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tSzd6UzhhMWlDT0JqQ0p4Tm5HT0NEVFpJMm5PX1lUdmxzV0steXN1cjZ0OHhmcFh5YjZ3WFNiTnVlNG9ReGFnWVVDcHpqSF9lQjAzbUNDdjVMclNLM0UtdWxERzNSNHBLZ095N1BnMHdtR1ZNTDNpYWtmOThNdw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T04:38:19.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "3062e39723c0136b",
-          "title": "The Jensen Shockwave: How Nvidia’s CEO Resignation Threatens to Freeze the AI Startup Ecosystem",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeG5Kc2JWYS1IcVdKNDhnVkd6akJWR1pmdjZ2SWFtbGJHZ2RrRGM4UHdhZUdmcmtmRDc1ajZ4RG9SSFNVZ3c0aC03dy1hQ0ZIM0tCOFg1VE9JVlBzRGJPcWZ4eERKWDFqMUlJeVlycXN3d0hraE1FV3FBOTZhazdfVjdMUTJmUGlYQkJGZGpqcG9QTEVKWTZNRG1RaGI2N1hrenR3RWozQnR5SU9pNi1TdGFlVS1ycW8?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T04:10:21.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ecf3f08b4ba7fdb8",
-          "title": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHUzVHNJMExib2VyQ1lUdThmNUM5V1FKZmFCTUJWOEM5SXFlWUVSdXpENDlCQzVyeVNvQWczZlE2RjdpZ2NBSE5UV1IyT3hsSGg0OEZqSGF2TmhabFZGdjk5NUNGV0lpdGZJU09UQlV0TE92NzA3clV5NVJuZE9KakVZbDBleENaUWhMam94eHppMUV5VGhlYmRTd2tFWURwM0VLZFpnS3J4NUlJMDlMckY1LXR5WEFxMTBOOFNYLU8?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-12T02:40:24.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
