@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-12T22:22:55.206Z",
-  "news_generated_at": "2026-12-12T22:22:55.206Z",
+  "generated_at": "2026-12-12T22:59:16.554Z",
+  "news_generated_at": "2026-12-12T22:59:16.554Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,10 +18,10 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 209,
+    "headlines_naming_a_company": 206,
     "companies_on_roster": 10,
     "companies_with_headlines": 10,
-    "negative_pair_share": 0.1
+    "negative_pair_share": 0.101
   },
   "glance": {
     "leading": {
@@ -37,7 +37,7 @@
     "most_discussed": {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 61
+      "headlines": 60
     }
   },
   "companies": [
@@ -77,10 +77,21 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 41,
-      "index": 2.3,
-      "mean_headline": 0.3,
+      "headlines": 39,
+      "index": 3.1,
+      "mean_headline": 0.4,
       "sample": [
+        {
+          "id": "78abf4bc5cc370ba",
+          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "url": "https://math.mit.edu/~drew/erh",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-12T22:48:46.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "2a46d35b4e7d29d7",
           "title": "AI Daily: OpenAI 42% Behind Goal as IPO Odds Rise to 47.5%",
@@ -89,6 +100,19 @@
           "published_at": "2026-12-12T22:04:44.000Z",
           "score": 0,
           "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "7058b772aa4d6576",
+          "title": "Sam Altman Says 'Please Forgive Us for the Last Model' as OpenAI Unveils Its New Flagship GPT-6.3 Astra",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ1lFRzRIY1N2aFdRX3hWbjZLY0FsZFBYRnpaaHhlaFI1cVU0QnpzSXlmdmhkei1YVllYU2xQMTBLRTJlX0FuYUp0YzdreDA0WV9qSmhqNm1wakFNdE5nSWthTHc5RkhFUjluTmRJQmNON3ZiaVRVTTdXUGcxdng0SVEtUzBqZVlmZG5KRg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T22:04:28.000Z",
+          "score": 3,
+          "positive": [
+            "unveils"
+          ],
           "negative": [],
           "clickbait": []
         },
@@ -148,38 +172,14 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "f417e5f1def322dd",
-          "title": "Anthropic’s SDK Passed OpenAI’s on npm; Now Leads by 21%",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM2dKbFJOaU02ZFZRUXFydkhOSUxaMl9Ga29qalJjNFhqSzlGUzlqN19Qck12WGZia01wdzh4bzRPdnNqNEFRWTQwSFd4cGRHT09vTHgwVnc4dlJEMkthSkptTTNRUmF0b1I0d0FYMGdPamFmeWtpd1UwMHpFeFVpNjFsWXJMMEU?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T21:05:15.000Z",
-          "score": 3,
-          "positive": [
-            "leads"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "04f9f8b64be0c834",
-          "title": "OpenAI’s 12 new math manuscripts take aim at Riemann, abc and Schanuel",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8yTW1DOGxGTnBoNkNlOVpLNzB5Rnl3YzhNcmRfNk9ObmhINmVSMXM1ZEM4N245R2UybUNaei11RU9HLWZE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T21:04:15.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 61,
-      "index": -3.9,
+      "headlines": 60,
+      "index": -4,
       "mean_headline": -0.5,
       "sample": [
         {
@@ -264,11 +264,11 @@
           "clickbait": []
         },
         {
-          "id": "be152d88fbcd0718",
-          "title": "Nvidia Paid PwC $13.4M, Up 34%; the Next Test Is Its 10-K",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRXNOY1FLMmE0U25GY2JEcEpDdzU4aGEwanJVNElQWlViTDUxLWF0ZTFZT0Joc2kyNkZVM3A0T0loZEJtRGpJczRyRVlaQ1BKVzlPZFc0aEl3QXV4WElJREJUdVVzUG5aVENjZ3JTbVJ2YTZtTUJlcnJrUWRLYmRpNllSV0VTM25O?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T20:13:10.000Z",
+          "id": "ecf3f08b4ba7fdb8",
+          "title": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHUzVHNJMExib2VyQ1lUdThmNUM5V1FKZmFCTUJWOEM5SXFlWUVSdXpENDlCQzVyeVNvQWczZlE2RjdpZ2NBSE5UV1IyT3hsSGg0OEZqSGF2TmhabFZGdjk5NUNGV0lpdGZJU09UQlV0TE92NzA3clV5NVJuZE9KakVZbDBleENaUWhMam94eHppMUV5VGhlYmRTd2tFWURwM0VLZFpnS3J4NUlJMDlMckY1LXR5WEFxMTBOOFNYLU8?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-12T17:40:24.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -283,6 +283,28 @@
       "index": -0.7,
       "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "61544f0b4c75dcaa",
+          "title": "Skype co-founder Jaan Tallinn, Anthropic’s first big investor, calls for a halt to AI training and admits his safety bet fell short",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU1lidUM4VFd4VG83NnAydkgxN0kxUFNOa000dHRvUnF2cGxKWFVrOXRxdnpDUi1GNXJ6MDNaS0JETVZnVGI5MzcxeEV6c3EtVGV1YkpQMzItNkpYc1doWExlUDkyMkQxZms3TXZ0M1ZXZ0p0RWNBTHFCM09CcEF4SWNNTkRMWlZmNURLWnU5anZmbzF5SVdDOHliSVh2RnhtMkE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T22:41:27.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "229e82556d9986d8",
+          "title": "Anthropic to Enter Nasdaq 100 After 32 Days, Driving $12.7B Estimate",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzMEhqWW1tVl82eTJNZUxmOEtEQWxEaGNfWEZ4eXd6dENiV2dYWTd0Y0ZRcjFDZGZacEEwZnNmMmY5NDEwZTE2UlpWV0ZXTHN4Tng4VnBobFVWdw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T22:34:17.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "8cc607f34bc75df9",
           "title": "Senator Returned $35,000 From 5 Anthropic Staff, FEC Shows",
@@ -352,28 +374,6 @@
           "positive": [
             "leads"
           ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "193a08547c82c57c",
-          "title": "DeepSeek Kept 41% of New Users at 6 Months; Anthropic 37%",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaklGT2RtSnRWNnhHcGxqTWUxMWVPSl9nUU4zUEhEa2lHNkRFYVR1cWQ4bXV6N2ZrMUpQeE0wNUdSNElnM3l2NDhzUV9HZF9jR3RueElyY3p6LWtmRWJBV2pKOVUtMEFuc1Q2Q0FWU2tkZ3RmdEtPZjdJdDIwc1BDUEliTTZhWHQxM2c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T21:05:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "992767995529ec0e",
-          "title": "Anthropic Now Named in 27 SEC Filings, Up From 10 a Year Ago",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTE8yZkpQTVdFQXB1djZSZmpWLVJqbjVMVUI0cDJKNHVqRGVKa09ROS1aRW9LZ1JpVG1sVmc2RENEV2VQNlFhd0pqYnZVVllNNFNmaExoazdyWXhTLW93SG1vbFgtZklPZHhKd00waTVTSmM2RXNzZHdTVDhOejVkYS1iVkFpblRESU9oZ2gtbFc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T21:03:14.000Z",
-          "score": 0,
-          "positive": [],
           "negative": [],
           "clickbait": []
         }
@@ -501,8 +501,8 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 22,
-      "index": 1.8,
+      "headlines": 21,
+      "index": 1.9,
       "mean_headline": 0.2,
       "sample": [
         {
@@ -533,17 +533,6 @@
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWTJ5Rkw2MUcxbWEyNzBCekNacTFvWXNBV2hnNHFQSmxHYkRjakl4MlZwSkZRUXhPbFBYTVl2Tk5HUHlNeU5hWjZzekVQVk5YNkV4bzBCd1NNVE0wSjB3dW5VSzExT211UzVJQllGM1FEa2RHZVl0NEU1OFBtdGhaY1ZiSnVFc1c1WFMwXw?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-12T20:33:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a2b3498221a5bf5a",
-          "title": "Google rolls out Gemini 4 in Notebook to AI subscribers, touting fewer hallucinations",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyZmdLUm1fSGFQa0d4bmhUdmJMWnhRUlF3eTBTbWlIV21kZ1BMVHhRc1hCMzYtQ1I5OEVGOTc4b0M3c3U4c0xZWHR6SmdXNkpNWHgyYzRmcUh2SmdMaXBzOXVTTmNZZ1JaQ1JUMA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T20:14:01.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -590,6 +579,19 @@
           "published_at": "2026-12-11T23:13:05.000Z",
           "score": 0,
           "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8c4408d9cd533abd",
+          "title": "Google raises Gemini 4 prices by 25%",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-11T19:42:24.000Z",
+          "score": 3,
+          "positive": [
+            "raises"
+          ],
           "negative": [],
           "clickbait": []
         }
@@ -699,10 +701,21 @@
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 28,
-      "index": 2.3,
+      "headlines": 29,
+      "index": 2.2,
       "mean_headline": 0.3,
       "sample": [
+        {
+          "id": "4d648c04c1df1dcb",
+          "title": "Amazon Rewrites Java Code in Rust as Memory Runs Short",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMTVwamlvZWV4SGFiNUZyN1B1YXV1WDZybWFHLTJWVUl1ZEw0UE5seHhaQU0xQUFxV3daaFNvakZ2R2ZRSnRuUXdCYk8wTk1HNkxhTnhxODV5dkY4VHR4RkZJYXVLUHJWYjZUYm96Rks5aDBfQWR4N014dFpvX3lIVDJuVnhuMXNNbEE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T22:48:46.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "41f119c03c126366",
           "title": "Amazon testing four-legged delivery robots in Austin",
@@ -777,17 +790,6 @@
           "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount",
           "source": "hn-fresh-ai",
           "published_at": "2026-12-12T10:20:18.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "374658d4c4e90c9a",
-          "title": "Power On: Amazon’s Bet on Humanoid Robots",
-          "url": "https://bloomberg.com/news/videos/2026-12-11/power-on-amazon-s-bet-on-humanoid-robots",
-          "source": "bloomberg-tech",
-          "published_at": "2026-12-11T20:34:42.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -862,12 +864,124 @@
       ]
     },
     {
+      "id": "openai",
+      "name": "OpenAI",
+      "headlines": 39,
+      "index": 3.1,
+      "mean_headline": 0.4,
+      "sample": [
+        {
+          "id": "78abf4bc5cc370ba",
+          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "url": "https://math.mit.edu/~drew/erh",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-12T22:48:46.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "2a46d35b4e7d29d7",
+          "title": "AI Daily: OpenAI 42% Behind Goal as IPO Odds Rise to 47.5%",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DSmljYUI2VWpNTk1wZWNqZkgxU3BrZW1JeFlhLXE0eGZ0RFhBalA4TEhHeWliTUJZQkhmQWhEcGJQMFJFckcyMTJaMnRLdnl4Mk4xX1g2SjhITjFtdTBoMDhYa2tlbU5LM2N0N0xUSWZkRnlKaUtidUNWcHFiYzQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T22:04:44.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "7058b772aa4d6576",
+          "title": "Sam Altman Says 'Please Forgive Us for the Last Model' as OpenAI Unveils Its New Flagship GPT-6.3 Astra",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ1lFRzRIY1N2aFdRX3hWbjZLY0FsZFBYRnpaaHhlaFI1cVU0QnpzSXlmdmhkei1YVllYU2xQMTBLRTJlX0FuYUp0YzdreDA0WV9qSmhqNm1wakFNdE5nSWthTHc5RkhFUjluTmRJQmNON3ZiaVRVTTdXUGcxdng0SVEtUzBqZVlmZG5KRg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T22:04:28.000Z",
+          "score": 3,
+          "positive": [
+            "unveils"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "7429d8cd72fdeb68",
+          "title": "OpenAI math preprints: what the reported claims say",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vSTR1Q21ha2l2M0RxZVdxdERCamVwTmc5REFFNjdQSXBPd3lwdzE1LXhUYXZPSVpmNFhuTzBNZHIxenlXUV84OGYydmFyMGh1ejd4YVA3ekctZ09yOHJzbXJrRG5sc0xraWExQ0JzQ1BHV05uTWlfTHdiZw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T21:51:34.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "237f78bdc557c2ba",
+          "title": "Anthropic Beats OpenAI on 7 of 11 Data Signals Into 2027",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTWNfWGpLSFJjVTZIbzRMQlJXMVVEeF9hcEcwUzVqRGpDQlFPbW5UMjRnVEc5eFVxcE9CemgtM0dWbEVfSU1vdkdOcEpjNk5icy0yQkNYeVhzT1dwSk5LOFZRdk1FNzZjV2NiSDFDQkdpUE5ZekVhTFJLX0FZLUtYWUwyT3VoRkNfU3hPaA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T21:50:48.000Z",
+          "score": 3,
+          "positive": [
+            "beats"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "03fade185dea7601",
+          "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-12T21:35:37.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "543469e1945d25ae",
+          "title": "OpenAI Adds 12 Manuscripts Claiming Riemann and Abc Proofs",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTJqNjNoNnRrWi11eF8talpQeDYySm9ERjFCYjZsN3NCcTN6ZEJrdWd4emdmb2NVemNXZ3hVVGVDSDRBUkVneE9nWjdManZNX0lfY1lUY1dYOG5xVTBra2FmNG52c0lzOGoxVGcwYmVTNDhEX0oxazczNnJuZjVaU213LTktVUE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T21:23:03.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "7ba8bd513a7a3f11",
+          "title": "OpenAI Codex Persistent Mode: Setup and Limits",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDd5X2ROaFZ6UUNsVkRQTmhIbWJURlF3VlRfRlZpMVp1QUhmMHJEdFFBVVdVRTE3SFdWYW0tczVWS3RXOGJoY1czSmU3c21rX3ltMURKUmNXVEhMMml6T0pxbFF0VTlhT2pnR25GdWNzOXhCOUFyMWNub21xUnh0dWk2SUt3VUtpcnpJRnc5UnRxanRt?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T21:16:38.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 28,
-      "index": 2.3,
+      "headlines": 29,
+      "index": 2.2,
       "mean_headline": 0.3,
       "sample": [
+        {
+          "id": "4d648c04c1df1dcb",
+          "title": "Amazon Rewrites Java Code in Rust as Memory Runs Short",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMTVwamlvZWV4SGFiNUZyN1B1YXV1WDZybWFHLTJWVUl1ZEw0UE5seHhaQU0xQUFxV3daaFNvakZ2R2ZRSnRuUXdCYk8wTk1HNkxhTnhxODV5dkY4VHR4RkZJYXVLUHJWYjZUYm96Rks5aDBfQWR4N014dFpvX3lIVDJuVnhuMXNNbEE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T22:48:46.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "41f119c03c126366",
           "title": "Amazon testing four-legged delivery robots in Austin",
@@ -946,126 +1060,14 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "374658d4c4e90c9a",
-          "title": "Power On: Amazon’s Bet on Humanoid Robots",
-          "url": "https://bloomberg.com/news/videos/2026-12-11/power-on-amazon-s-bet-on-humanoid-robots",
-          "source": "bloomberg-tech",
-          "published_at": "2026-12-11T20:34:42.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "openai",
-      "name": "OpenAI",
-      "headlines": 41,
-      "index": 2.3,
-      "mean_headline": 0.3,
-      "sample": [
-        {
-          "id": "2a46d35b4e7d29d7",
-          "title": "AI Daily: OpenAI 42% Behind Goal as IPO Odds Rise to 47.5%",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DSmljYUI2VWpNTk1wZWNqZkgxU3BrZW1JeFlhLXE0eGZ0RFhBalA4TEhHeWliTUJZQkhmQWhEcGJQMFJFckcyMTJaMnRLdnl4Mk4xX1g2SjhITjFtdTBoMDhYa2tlbU5LM2N0N0xUSWZkRnlKaUtidUNWcHFiYzQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T22:04:44.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "7429d8cd72fdeb68",
-          "title": "OpenAI math preprints: what the reported claims say",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vSTR1Q21ha2l2M0RxZVdxdERCamVwTmc5REFFNjdQSXBPd3lwdzE1LXhUYXZPSVpmNFhuTzBNZHIxenlXUV84OGYydmFyMGh1ejd4YVA3ekctZ09yOHJzbXJrRG5sc0xraWExQ0JzQ1BHV05uTWlfTHdiZw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T21:51:34.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "237f78bdc557c2ba",
-          "title": "Anthropic Beats OpenAI on 7 of 11 Data Signals Into 2027",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTWNfWGpLSFJjVTZIbzRMQlJXMVVEeF9hcEcwUzVqRGpDQlFPbW5UMjRnVEc5eFVxcE9CemgtM0dWbEVfSU1vdkdOcEpjNk5icy0yQkNYeVhzT1dwSk5LOFZRdk1FNzZjV2NiSDFDQkdpUE5ZekVhTFJLX0FZLUtYWUwyT3VoRkNfU3hPaA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T21:50:48.000Z",
-          "score": 3,
-          "positive": [
-            "beats"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "03fade185dea7601",
-          "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-12T21:35:37.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "543469e1945d25ae",
-          "title": "OpenAI Adds 12 Manuscripts Claiming Riemann and Abc Proofs",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTJqNjNoNnRrWi11eF8talpQeDYySm9ERjFCYjZsN3NCcTN6ZEJrdWd4emdmb2NVemNXZ3hVVGVDSDRBUkVneE9nWjdManZNX0lfY1lUY1dYOG5xVTBra2FmNG52c0lzOGoxVGcwYmVTNDhEX0oxazczNnJuZjVaU213LTktVUE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T21:23:03.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "7ba8bd513a7a3f11",
-          "title": "OpenAI Codex Persistent Mode: Setup and Limits",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDd5X2ROaFZ6UUNsVkRQTmhIbWJURlF3VlRfRlZpMVp1QUhmMHJEdFFBVVdVRTE3SFdWYW0tczVWS3RXOGJoY1czSmU3c21rX3ltMURKUmNXVEhMMml6T0pxbFF0VTlhT2pnR25GdWNzOXhCOUFyMWNub21xUnh0dWk2SUt3VUtpcnpJRnc5UnRxanRt?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T21:16:38.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f417e5f1def322dd",
-          "title": "Anthropic’s SDK Passed OpenAI’s on npm; Now Leads by 21%",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM2dKbFJOaU02ZFZRUXFydkhOSUxaMl9Ga29qalJjNFhqSzlGUzlqN19Qck12WGZia01wdzh4bzRPdnNqNEFRWTQwSFd4cGRHT09vTHgwVnc4dlJEMkthSkptTTNRUmF0b1I0d0FYMGdPamFmeWtpd1UwMHpFeFVpNjFsWXJMMEU?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T21:05:15.000Z",
-          "score": 3,
-          "positive": [
-            "leads"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "04f9f8b64be0c834",
-          "title": "OpenAI’s 12 new math manuscripts take aim at Riemann, abc and Schanuel",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8yTW1DOGxGTnBoNkNlOVpLNzB5Rnl3YzhNcmRfNk9ObmhINmVSMXM1ZEM4N245R2UybUNaei11RU9HLWZE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T21:04:15.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "google",
       "name": "Google",
-      "headlines": 22,
-      "index": 1.8,
+      "headlines": 21,
+      "index": 1.9,
       "mean_headline": 0.2,
       "sample": [
         {
@@ -1096,17 +1098,6 @@
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWTJ5Rkw2MUcxbWEyNzBCekNacTFvWXNBV2hnNHFQSmxHYkRjakl4MlZwSkZRUXhPbFBYTVl2Tk5HUHlNeU5hWjZzekVQVk5YNkV4bzBCd1NNVE0wSjB3dW5VSzExT211UzVJQllGM1FEa2RHZVl0NEU1OFBtdGhaY1ZiSnVFc1c1WFMwXw?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-12T20:33:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a2b3498221a5bf5a",
-          "title": "Google rolls out Gemini 4 in Notebook to AI subscribers, touting fewer hallucinations",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyZmdLUm1fSGFQa0d4bmhUdmJMWnhRUlF3eTBTbWlIV21kZ1BMVHhRc1hCMzYtQ1I5OEVGOTc4b0M3c3U4c0xZWHR6SmdXNkpNWHgyYzRmcUh2SmdMaXBzOXVTTmNZZ1JaQ1JUMA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T20:14:01.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1153,6 +1144,19 @@
           "published_at": "2026-12-11T23:13:05.000Z",
           "score": 0,
           "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8c4408d9cd533abd",
+          "title": "Google raises Gemini 4 prices by 25%",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-11T19:42:24.000Z",
+          "score": 3,
+          "positive": [
+            "raises"
+          ],
           "negative": [],
           "clickbait": []
         }
@@ -1216,6 +1220,28 @@
       "index": -0.7,
       "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "61544f0b4c75dcaa",
+          "title": "Skype co-founder Jaan Tallinn, Anthropic’s first big investor, calls for a halt to AI training and admits his safety bet fell short",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU1lidUM4VFd4VG83NnAydkgxN0kxUFNOa000dHRvUnF2cGxKWFVrOXRxdnpDUi1GNXJ6MDNaS0JETVZnVGI5MzcxeEV6c3EtVGV1YkpQMzItNkpYc1doWExlUDkyMkQxZms3TXZ0M1ZXZ0p0RWNBTHFCM09CcEF4SWNNTkRMWlZmNURLWnU5anZmbzF5SVdDOHliSVh2RnhtMkE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T22:41:27.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "229e82556d9986d8",
+          "title": "Anthropic to Enter Nasdaq 100 After 32 Days, Driving $12.7B Estimate",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzMEhqWW1tVl82eTJNZUxmOEtEQWxEaGNfWEZ4eXd6dENiV2dYWTd0Y0ZRcjFDZGZacEEwZnNmMmY5NDEwZTE2UlpWV0ZXTHN4Tng4VnBobFVWdw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-12T22:34:17.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "8cc607f34bc75df9",
           "title": "Senator Returned $35,000 From 5 Anthropic Staff, FEC Shows",
@@ -1285,28 +1311,6 @@
           "positive": [
             "leads"
           ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "193a08547c82c57c",
-          "title": "DeepSeek Kept 41% of New Users at 6 Months; Anthropic 37%",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaklGT2RtSnRWNnhHcGxqTWUxMWVPSl9nUU4zUEhEa2lHNkRFYVR1cWQ4bXV6N2ZrMUpQeE0wNUdSNElnM3l2NDhzUV9HZF9jR3RueElyY3p6LWtmRWJBV2pKOVUtMEFuc1Q2Q0FWU2tkZ3RmdEtPZjdJdDIwc1BDUEliTTZhWHQxM2c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T21:05:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "992767995529ec0e",
-          "title": "Anthropic Now Named in 27 SEC Filings, Up From 10 a Year Ago",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTE8yZkpQTVdFQXB1djZSZmpWLVJqbjVMVUI0cDJKNHVqRGVKa09ROS1aRW9LZ1JpVG1sVmc2RENEV2VQNlFhd0pqYnZVVllNNFNmaExoazdyWXhTLW93SG1vbFgtZklPZHhKd00waTVTSmM2RXNzZHdTVDhOejVkYS1iVkFpblRESU9oZ2gtbFc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T21:03:14.000Z",
-          "score": 0,
-          "positive": [],
           "negative": [],
           "clickbait": []
         }
@@ -1414,8 +1418,8 @@
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 61,
-      "index": -3.9,
+      "headlines": 60,
+      "index": -4,
       "mean_headline": -0.5,
       "sample": [
         {
@@ -1500,11 +1504,11 @@
           "clickbait": []
         },
         {
-          "id": "be152d88fbcd0718",
-          "title": "Nvidia Paid PwC $13.4M, Up 34%; the Next Test Is Its 10-K",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRXNOY1FLMmE0U25GY2JEcEpDdzU4aGEwanJVNElQWlViTDUxLWF0ZTFZT0Joc2kyNkZVM3A0T0loZEJtRGpJczRyRVlaQ1BKVzlPZFc0aEl3QXV4WElJREJUdVVzUG5aVENjZ3JTbVJ2YTZtTUJlcnJrUWRLYmRpNllSV0VTM25O?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-12T20:13:10.000Z",
+          "id": "ecf3f08b4ba7fdb8",
+          "title": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHUzVHNJMExib2VyQ1lUdThmNUM5V1FKZmFCTUJWOEM5SXFlWUVSdXpENDlCQzVyeVNvQWczZlE2RjdpZ2NBSE5UV1IyT3hsSGg0OEZqSGF2TmhabFZGdjk5NUNGV0lpdGZJU09UQlV0TE92NzA3clV5NVJuZE9KakVZbDBleENaUWhMam94eHppMUV5VGhlYmRTd2tFWURwM0VLZFpnS3J4NUlJMDlMckY1LXR5WEFxMTBOOFNYLU8?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-12T17:40:24.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
