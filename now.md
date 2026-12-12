@@ -25,33 +25,33 @@ Also: [free tools](https://siren.watch/free-tools.html) · [verify a reading](ht
 
 ## Top 10 scored stories
 
-Newsroom window as of 2026-12-12 15:03 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
+Newsroom window as of 2026-12-12 15:32 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
 
-1. [GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day (Zac Hall/9to5Mac)](https://techmeme.com/261211/p22) — Techmeme front page (AI-filtered) · 2026-12-11 19:00 UTC · score 83.5 · attention
-2. [Netflix Wins Rights to FIFA Men’s World Cup, Outbidding Fox](https://bloomberg.com/news/videos/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-video) — Bloomberg Technology · 2026-12-11 17:14 UTC · score 76.5 · markets
-3. [Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21](https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-12 04:04 UTC · score 72.9 · attention
-4. [Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee](https://bsky.app/profile/wired.com/post/3n4dzlffonq2g) — Bluesky — AI posts from vetted newsrooms and reporters · 2026-12-10 23:21 UTC · score 71.7 · attention
-5. [Maryland Governor Wes Moore declares State of Emergency after cyberattacks](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVWZHOTFZLTk2WVdsNXNyNHFveDNxckZEZGtBcjRESU1FLTVDWVVWeFVOaHVnV1BuTzhJYVJTeVdIYWc3bUdZSFM4bm0xTDhvWkpydWNqTnNyQlQ1R2diSFBVc0puRXlod3I5UjA3VVl2Wi01RUEySGpmY202bXNmMEdWLTdjbWtTQk5keWhR0gGTAUFVX3lxTE5rSmctQWxlbXAzUzBWRHVXSEpTLWlhVC1OVUtOTkQwMkNOZ2RPWVQ3M3ZjMUR0OUdpSGxBSDJJT2VlMzVsempaOThGNUNXUzJEYW9lVEluVUZhTmNuTHBnNXYwY1pjeERPWjh5QnI0UnBHTXBJSjJGSkwyNnpPenY0b0dabnoyS3QxLVJyaXoxS211QQ?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-11 21:08 UTC · score 70.5 · attention
-6. [SoftBank Sold Data-Center Startup Over Possible Alice Huang Link](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkc1cTNBWWo5aHk5U2g1Z2pmVGhVWXppRjJFczJXNVRBNVc3d2tUSTBkaGFXQ2hkeDk4T2lpTklyTm1tTzdkQ295NHd6dDNHTjNBR2pHUWFrMU5PdjhhN1NfdEJ4QVlocU9KaTBSV0JVbEdJdTNVVzVBWDd1ZEc2YU1ERExpYWwwRjhDbFFGZ2xsWmRaTm1LWU5CM1BVTGs?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-12 04:40 UTC · score 70.4 · attention
-7. [Book publisher sues SpaceXSI over Grok AI training](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZjJSbWFvNm5NRzFkckRPeERBQjA5cTJYbWlGanVJbklSZEY0cGtIV0h3LXhkRDNNUVNoLTM3Mlhnc1VQUlh5bnhCN0NFdTFoU3dObGRxaXBrOXZ0VlUyR2l1d3ktQnRTUXhyVlU1bHlQY3BVNm9nX05tbHdYM3huRnZzY3d2cU5ZMmdvSzlrYTJ3bE9NUTQ1cjMwOHlpR3ZvU3JnR2tUaU5VUQ?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-11 23:51 UTC · score 69.8 · governance
-8. [AI upends mathematics as machines tackle problems once reserved for humans](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWxRR0ZxdExNZkgyYm81X1cxRE9WZ0JTT0N1MGsyZUhNcEJiZGxSQWhYeEprU3VzaGVRX2w3SXhHSEowcFJTWDlkN09ucUFmRl9SVFBSTUVGM2pFNk9yTHBxSmllTXFCQzVyUkJVRzBQZHVwUGFUSDktSHF6ZFZ6a3RqX0VSVTMyUXVJb0w5V0dTYTJNTERXN3hkTENaTi1tLVdRM25saUJ2LW1wWFQzM3Z3?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-12 11:10 UTC · score 68.6 · attention
-9. [Time names Dario Amodei as its Person of the Year, citing Anthropic's role in AI and $1.5T IPO, and calls him a "perplexing paradox" and "reluctant businessman" (Billy Perrigo/Time)](https://techmeme.com/261210/p22) — Techmeme front page (AI-filtered) · 2026-12-10 13:25 UTC · score 68.4 · compute
-10. [Trump Signs Memo to Boost Use of AI to Protect Federal Networks](https://news.google.com/rss/articles/CBMitAFBVV95cUxPWS1pOFpORC1kY0o4RXlhQUdnWjBQZ3BzTjFxTjdlM095eXhORkh3akNBMGNxcHhPLXY3WXdJakt1dUF3ZTN5REoxeUlFb0pBWXpFdTBBMTdHZExncTFNYURLNWI1RWRqM09XTHBaVDRqSU9neFYtMVlnaFdXQUdWS0dFSUM4dldKSVN6R2hsaXJNcHlBQzJ4cUY1VW1ObE9RNi12ZGt5dWp1a0RUaUZuUkd2N1o?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-11 21:45 UTC · score 68.0 · attention
+1. [GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day (Zac Hall/9to5Mac)](https://techmeme.com/261211/p22) — Techmeme front page (AI-filtered) · 2026-12-11 19:00 UTC · score 83.4 · attention
+2. [Netflix Wins Rights to FIFA Men’s World Cup, Outbidding Fox](https://bloomberg.com/news/videos/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-video) — Bloomberg Technology · 2026-12-11 17:14 UTC · score 76.4 · markets
+3. [Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21](https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-12 04:04 UTC · score 72.7 · attention
+4. [Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee](https://bsky.app/profile/wired.com/post/3n4dzlffonq2g) — Bluesky — AI posts from vetted newsrooms and reporters · 2026-12-10 23:21 UTC · score 71.6 · attention
+5. [Maryland Governor Wes Moore declares State of Emergency after cyberattacks](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVWZHOTFZLTk2WVdsNXNyNHFveDNxckZEZGtBcjRESU1FLTVDWVVWeFVOaHVnV1BuTzhJYVJTeVdIYWc3bUdZSFM4bm0xTDhvWkpydWNqTnNyQlQ1R2diSFBVc0puRXlod3I5UjA3VVl2Wi01RUEySGpmY202bXNmMEdWLTdjbWtTQk5keWhR0gGTAUFVX3lxTE5rSmctQWxlbXAzUzBWRHVXSEpTLWlhVC1OVUtOTkQwMkNOZ2RPWVQ3M3ZjMUR0OUdpSGxBSDJJT2VlMzVsempaOThGNUNXUzJEYW9lVEluVUZhTmNuTHBnNXYwY1pjeERPWjh5QnI0UnBHTXBJSjJGSkwyNnpPenY0b0dabnoyS3QxLVJyaXoxS211QQ?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-11 21:08 UTC · score 70.3 · attention
+6. [SoftBank Sold Data-Center Startup Over Possible Alice Huang Link](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkc1cTNBWWo5aHk5U2g1Z2pmVGhVWXppRjJFczJXNVRBNVc3d2tUSTBkaGFXQ2hkeDk4T2lpTklyTm1tTzdkQ295NHd6dDNHTjNBR2pHUWFrMU5PdjhhN1NfdEJ4QVlocU9KaTBSV0JVbEdJdTNVVzVBWDd1ZEc2YU1ERExpYWwwRjhDbFFGZ2xsWmRaTm1LWU5CM1BVTGs?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-12 04:40 UTC · score 70.2 · attention
+7. [Book publisher sues SpaceXSI over Grok AI training](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZjJSbWFvNm5NRzFkckRPeERBQjA5cTJYbWlGanVJbklSZEY0cGtIV0h3LXhkRDNNUVNoLTM3Mlhnc1VQUlh5bnhCN0NFdTFoU3dObGRxaXBrOXZ0VlUyR2l1d3ktQnRTUXhyVlU1bHlQY3BVNm9nX05tbHdYM3huRnZzY3d2cU5ZMmdvSzlrYTJ3bE9NUTQ1cjMwOHlpR3ZvU3JnR2tUaU5VUQ?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-11 23:51 UTC · score 69.7 · governance
+8. [Time names Dario Amodei as its Person of the Year, citing Anthropic's role in AI and $1.5T IPO, and calls him a "perplexing paradox" and "reluctant businessman" (Billy Perrigo/Time)](https://techmeme.com/261210/p22) — Techmeme front page (AI-filtered) · 2026-12-10 13:25 UTC · score 68.3 · compute
+9. [Trump Signs Memo to Boost Use of AI to Protect Federal Networks](https://news.google.com/rss/articles/CBMitAFBVV95cUxPWS1pOFpORC1kY0o4RXlhQUdnWjBQZ3BzTjFxTjdlM095eXhORkh3akNBMGNxcHhPLXY3WXdJakt1dUF3ZTN5REoxeUlFb0pBWXpFdTBBMTdHZExncTFNYURLNWI1RWRqM09XTHBaVDRqSU9neFYtMVlnaFdXQUdWS0dFSUM4dldKSVN6R2hsaXJNcHlBQzJ4cUY1VW1ObE9RNi12ZGt5dWp1a0RUaUZuUkd2N1o?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-11 21:45 UTC · score 67.9 · attention
+10. [Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup](https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-12 00:21 UTC · score 67.2 · attention
 
 ## Leaders most covered this week
 
 Stories in the press naming each person over the last 7 days (Google News search). Coverage is not a statement by the person.
 
-- Dario Amodei (Anthropic): 431+ stories
-- Mark Zuckerberg (Meta): 272 stories
+- Dario Amodei (Anthropic): 430+ stories
+- Mark Zuckerberg (Meta): 273 stories
 - Sam Altman (OpenAI): 256+ stories
-- Elon Musk (xAI): 169+ stories
+- Elon Musk (xAI): 170+ stories
 - Satya Nadella (Microsoft): 159 stories
 - Jensen Huang (Nvidia): 131+ stories
 - Greg Brockman (OpenAI): 123 stories
-- Demis Hassabis (Google DeepMind): 80 stories
+- Demis Hassabis (Google DeepMind): 79 stories
 - Sundar Pichai (Alphabet): 77 stories
-- Alex Karp (Palantir): 75 stories
+- Alex Karp (Palantir): 74 stories
 
 ## Takeover Watch
 
