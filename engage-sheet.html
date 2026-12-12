@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- INTERNAL CONSOLE. Do NOT add to sitemap.xml, nav, or robots Disallow. -->
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engage console — SIREN</title>
+<style>
+:root{--bg:#07080a;--panel:#0d1117;--panel2:#11161d;--rule:#21262d;--ink:#e6edf3;--dim:#8b949e;--faint:#6e7681;--ok:#2ea043;--warn:#d29922;--bad:#f85149;--accent:#2f81f7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 ui-sans-serif,system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.wrap{max-width:920px;margin:0 auto;padding:24px 16px 96px}
+header.top{display:flex;flex-wrap:wrap;gap:16px;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--rule);padding-bottom:16px;margin-bottom:8px}
+h1{font-size:22px;letter-spacing:3px;margin:0;font-weight:800}
+.sub{color:var(--dim);font-size:13px}
+.banner{border:1px solid var(--warn);background:rgba(210,153,34,.10);color:var(--warn);border-radius:8px;padding:10px 14px;margin:16px 0;font-size:13px;line-height:1.55}
+.banner.bad{border-color:var(--bad);background:rgba(248,81,73,.10);color:var(--bad)}
+.progress{display:flex;align-items:center;gap:12px;margin:18px 0 26px;font-size:13px;color:var(--dim)}
+.bar{flex:1;height:6px;background:var(--panel2);border-radius:3px;overflow:hidden}
+.bar span{display:block;height:100%;background:var(--ok);width:0;transition:width .2s}
+.card{border:1px solid var(--rule);border-radius:12px;background:var(--panel);margin:0 0 14px;overflow:hidden}
+.card.done{opacity:.55}
+.card.done .chead{background:rgba(46,160,67,.10)}
+.chead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid var(--rule);background:var(--panel2)}
+.rank{font-weight:800;font-size:13px;color:var(--faint);min-width:22px}
+.handle{font-weight:700}
+.pill{font-size:11px;letter-spacing:1px;font-weight:700;border-radius:999px;padding:3px 9px;background:var(--rule);color:var(--dim)}
+.pill.off{color:#79c0ff;background:rgba(47,129,247,.15)}
+.spacer{flex:1}
+label.tick{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--dim);cursor:pointer;user-select:none}
+label.tick input{width:18px;height:18px;accent-color:var(--ok);cursor:pointer}
+.body{padding:14px 16px 16px}
+.text{margin:0 0 10px;white-space:pre-wrap;color:var(--ink);font-size:14px;line-height:1.55}
+.why{margin:0 0 12px;font-size:12px;color:var(--faint)}
+.meta{margin:0 0 12px;font-size:12px;color:var(--dim)}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+a.btn,button{font:600 13px/1 inherit;padding:10px 14px;border-radius:8px;border:1px solid var(--rule);background:var(--panel2);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+a.btn:hover,button:hover{border-color:var(--faint)}
+a.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+a.btn.ghost,button.ghost{background:transparent;color:var(--dim)}
+footer{margin-top:40px;border-top:1px solid var(--rule);padding-top:16px;color:var(--faint);font-size:12px;line-height:1.8}
+.empty{border:1px dashed var(--rule);border-radius:12px;padding:40px;text-align:center;color:var(--dim)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div>
+    <h1>SIREN ENGAGE CONSOLE</h1>
+    <div class="sub mono">SIREN 4 · 51.1 of 100 · 14:53 UTC | SAT 12 DEC 2026</div>
+  </div>
+  <div class="sub">Internal. Not linked, not indexed.<br>Use from your <b>human</b> X account — never @SIRENutf6.</div>
+</header>
+
+<div class="banner bad">
+  <b>Policy hard stop.</b> Automated likes and reposts are prohibited for @SIRENutf6
+  (X Developer Policy + the binding use-case text in POSTING.md §6). This sheet
+  only opens X <code>intent</code> URLs so <b>you</b> confirm each action while
+  signed in as the managing human account. Stay in sync with what siren.watch
+  already published — do not invent engagement outside this list.
+</div>
+
+<div class="banner">
+  Source mix: 14 from the X wire,
+  4 newsroom status URLs,
+  showing 15. Tick liked / reposted after you confirm in X.
+</div>
+
+<div class="progress">
+  <span id="pcount" class="mono">0 of 0 fully synced</span>
+  <span class="bar"><span id="pbar"></span></span>
+  <button class="ghost" id="reset" type="button">Reset</button>
+</div>
+
+
+<article class="card" data-id="1056e4255b56a3a8">
+  <div class="chead">
+    <span class="rank">1</span>
+    <span class="handle mono">@ArtificialAnlys</span>
+    <span class="pill off">official</span>
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">GPT-6.3 Astra scores 96 on AA-Robotics v0.1, the highest we have measured on our zero-shot research preview tasks and 17 points above GPT-6.2 Astra (79) In the 14 weeks since GPT-6 Astra launched, AA-Robotics v0.1 scores for the Astra fami…</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 69.8 · 00:13 UTC | SAT 12 DEC 2026 · <a href="https://x.com/ArtificialAnlys/status/2131542968603668871" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2131542968603668871" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2131542968603668871" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/ArtificialAnlys/status/2131542968603668871" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="d80621037bd559f0">
+  <div class="chead">
+    <span class="rank">2</span>
+    <span class="handle mono">@sama</span>
+    <span class="pill off">official</span>
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">Think how happy you&#39;ll be for actual GPT-7! https://t.co/Bn7okfRvS8</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 68.5 · 19:31 UTC | FRI 11 DEC 2026 · <a href="https://x.com/sama/status/2131471874437841004" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2131471874437841004" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2131471874437841004" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/sama/status/2131471874437841004" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="adc6921f576397b6">
+  <div class="chead">
+    <span class="rank">3</span>
+    <span class="handle mono">@sama</span>
+    <span class="pill off">official</span>
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">Some early testers said 6.3 Astra is the best at pretty much everything--coding, getting work done, making videos and games, clear communication, long-horizon tasks, etc. They assumed it was going to be a very premium model. We are excited…</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 68.5 · 19:29 UTC | FRI 11 DEC 2026 · <a href="https://x.com/sama/status/2131471538729955377" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2131471538729955377" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2131471538729955377" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/sama/status/2131471538729955377" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="f9ae1427e7f37a62">
+  <div class="chead">
+    <span class="rank">4</span>
+    <span class="handle mono">@ArtificialAnlys</span>
+    <span class="pill off">official</span>
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">OpenAI&#39;s GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task Below 272K input tokens, GPT-6.3 Astra is priced at $8/$40, same as GPT-6.2 Astra. GPT-6.3 Ast…</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 68.4 · 19:14 UTC | FRI 11 DEC 2026 · <a href="https://x.com/ArtificialAnlys/status/2131467789378683090" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2131467789378683090" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2131467789378683090" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/ArtificialAnlys/status/2131467789378683090" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="1f99bd38d3d0a4ac">
+  <div class="chead">
+    <span class="rank">5</span>
+    <span class="handle mono">@OpenAI</span>
+    <span class="pill off">official</span>
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">GPT-6.3 Astra can build things end to end that no model could before. Including this video. It sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way. Rolling out today, with 3x mor…</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 68.4 · 19:11 UTC | FRI 11 DEC 2026 · <a href="https://x.com/OpenAI/status/2131466959531442389" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2131466959531442389" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2131466959531442389" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/OpenAI/status/2131466959531442389" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="691cf6358c99948a">
+  <div class="chead">
+    <span class="rank">6</span>
+    <span class="handle mono">@elliotarledge</span>
+    
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">Results are in for GPT-6.3 Astra on KernelBench-Mega! KernelBench-Mega asks the model to replace an entire 4-layer Kimi-Linear decode step (three linear-attention MoE layers plus one multi-head latent attention layer) with a single fused G…</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 32.9 · 11:14 UTC | SAT 12 DEC 2026 · <a href="https://x.com/elliotarledge/status/2131709203584856420" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2131709203584856420" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2131709203584856420" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/elliotarledge/status/2131709203584856420" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="75cd677f5e48dd16">
+  <div class="chead">
+    <span class="rank">7</span>
+    <span class="handle mono">@xjaxax</span>
+    
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">Its crazy how every new model launch gets the same test: ONE SHOT a Three.js game But GPT 6.3 Astra has even more rn Three.js game posts on X in the first 15 hours after launch: - GPT 6.3 Astra: 235 - Fable 5.2: 107 - GPT 6.2 Astra: 88 - G…</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 32.8 · 11:00 UTC | SAT 12 DEC 2026 · <a href="https://x.com/xjaxax/status/2131705641215340724" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2131705641215340724" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2131705641215340724" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/xjaxax/status/2131705641215340724" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="c60dba2523a0abfc">
+  <div class="chead">
+    <span class="rank">8</span>
+    <span class="handle mono">@simonandelle</span>
+    
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">The Astra 6.3 illusion shattered rather quickly. OpenAI only seems to listen to feedback so they can hide their so-called “safety interventions” better. They don’t actually listen to what users want. They use feedback to give people the il…</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 32.7 · 10:30 UTC | SAT 12 DEC 2026 · <a href="https://x.com/simonandelle/status/2131698116965400954" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2131698116965400954" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2131698116965400954" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/simonandelle/status/2131698116965400954" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="f4c26d0f0e23a30d">
+  <div class="chead">
+    <span class="rank">9</span>
+    <span class="handle mono">@niftynei</span>
+    
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">there are multiple companies right now that are essentially shut down due to cyber breaches https://t.co/KHbwQFbPEg</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 32.5 · 09:54 UTC | SAT 12 DEC 2026 · <a href="https://x.com/niftynei/status/2131689036154617962" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2131689036154617962" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2131689036154617962" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/niftynei/status/2131689036154617962" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="34826076213adc6a">
+  <div class="chead">
+    <span class="rank">10</span>
+    <span class="handle mono">@colonelsnap</span>
+    
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">This is exactly what I’ve been talking about. AI-assisted game dev is reaching a whole new level with every update. If you’re not impressed by what we have right now, just imagine where we’ll be in a year or two. Imagine the kinds of games…</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 32.5 · 09:48 UTC | SAT 12 DEC 2026 · <a href="https://x.com/colonelsnap/status/2131687613975482592" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2131687613975482592" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2131687613975482592" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/colonelsnap/status/2131687613975482592" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="0717b54988a747e2">
+  <div class="chead">
+    <span class="rank">11</span>
+    <span class="handle mono">@jcenters</span>
+    
+    <span class="pill">news</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">Claude suspected I was removing DRM from my Kindle books (which I own), so it peeked into my Downloads folder (without my permission) and then shut itself down. https://t.co/av944JwVFz</p>
+    <p class="why">Newsroom attention · score 41.7</p>
+    <p class="meta mono">rank 27.7 · 16:36 UTC | FRI 11 DEC 2026 · <a href="https://x.com/jcenters/status/2131159012800626885" target="_blank" rel="noopener">open post</a> · <a href="/item/claude-suspected-i-was-removing-drm-from-kindle-books-i-own-shut-8f02912c44664508.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2131159012800626885" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2131159012800626885" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/jcenters/status/2131159012800626885" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="177ed27a062b7fed">
+  <div class="chead">
+    <span class="rank">12</span>
+    <span class="handle mono">@bryced8</span>
+    
+    <span class="pill">news</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">My AWS key was stolen today</p>
+    <p class="why">Newsroom attention · score 32.6</p>
+    <p class="meta mono">rank 25.8 · 17:00 UTC | FRI 11 DEC 2026 · <a href="https://x.com/bryced8/status/2131247278317006974" target="_blank" rel="noopener">open post</a> · <a href="/item/my-aws-key-was-stolen-today-88632367bb351023.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2131247278317006974" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2131247278317006974" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/bryced8/status/2131247278317006974" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="7c7499066decaf1f">
+  <div class="chead">
+    <span class="rank">13</span>
+    <span class="handle mono">@franzbruckhoff</span>
+    
+    <span class="pill">news</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">Just came off a call. The situation is serious. There are rumors that right now, in exactly this moment, the government and frontier AI labs are plotting to kill off open-weight AI models. They likely do this for three main reasons: 1) Mor…</p>
+    <p class="why">Newsroom attention · score 42.9</p>
+    <p class="meta mono">rank 23.8 · 02:39 UTC | FRI 11 DEC 2026 · <a href="https://x.com/franzbruckhoff/status/2130839147124519241" target="_blank" rel="noopener">open post</a> · <a href="/item/us-govt-and-frontier-ai-labs-plotting-to-kill-off-open-weight-ai-ff5432ff1ab8b4d6.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2130839147124519241" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2130839147124519241" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/franzbruckhoff/status/2130839147124519241" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="043905dbd63596e0">
+  <div class="chead">
+    <span class="rank">14</span>
+    <span class="handle mono">@superalesha</span>
+    
+    <span class="pill">news</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">WAKE THE FUCK UP: the US House is moving TWO BIPARTISAN BILLS right now to CRUSH open-weight AI on both fronts, with up to $10M/DAY fines on US weights plus $10,000 USER FINES for downloading Qwen or DeepSeek off Hugging Face without ID! W…</p>
+    <p class="why">Newsroom attention · score 39.2</p>
+    <p class="meta mono">rank 21.7 · 18:59 UTC | THU 10 DEC 2026 · <a href="https://x.com/superalesha/status/2130956967006908910" target="_blank" rel="noopener">open post</a> · <a href="/item/two-house-bills-target-open-weight-ai-with-kyc-checks-and-weight-20fc6456c4f7302d.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2130956967006908910" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2130956967006908910" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/superalesha/status/2130956967006908910" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="3d71c4e2c33e6047">
+  <div class="chead">
+    <span class="rank">15</span>
+    <span class="handle mono">@echinaceous</span>
+    
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">Anthropic caught Claude making up a language to hide its reasoning; thankfully @IOLing_official has been preparing for this for decades! I was a IOL medalist way back when (&amp; way too prolific US olympiad author). Let&#39;s decode Gaberil lingu…</p>
+    <p class="why">Cited by Hacker News (526 points)</p>
+    <p class="meta mono">rank 17.6 · 04:13 UTC | THU 10 DEC 2026 · <a href="https://x.com/echinaceous/status/2130878499208724658" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2130878499208724658" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2130878499208724658" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/echinaceous/status/2130878499208724658" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  Built from <code>data/x-surface.json</code> and newsroom items whose canonical URL
+  is an x.com status. Progress is local to this browser (localStorage), same shape
+  as the posting console. Generated 15:19 UTC | SAT 12 DEC 2026.
+</footer>
+</div>
+<script>
+const ITEMS=[{"id":"1056e4255b56a3a8","status_id":"2131542968603668871"},{"id":"d80621037bd559f0","status_id":"2131471874437841004"},{"id":"adc6921f576397b6","status_id":"2131471538729955377"},{"id":"f9ae1427e7f37a62","status_id":"2131467789378683090"},{"id":"1f99bd38d3d0a4ac","status_id":"2131466959531442389"},{"id":"691cf6358c99948a","status_id":"2131709203584856420"},{"id":"75cd677f5e48dd16","status_id":"2131705641215340724"},{"id":"c60dba2523a0abfc","status_id":"2131698116965400954"},{"id":"f4c26d0f0e23a30d","status_id":"2131689036154617962"},{"id":"34826076213adc6a","status_id":"2131687613975482592"},{"id":"0717b54988a747e2","status_id":"2131159012800626885"},{"id":"177ed27a062b7fed","status_id":"2131247278317006974"},{"id":"7c7499066decaf1f","status_id":"2130839147124519241"},{"id":"043905dbd63596e0","status_id":"2130956967006908910"},{"id":"3d71c4e2c33e6047","status_id":"2130878499208724658"}];
+const SLATE_ID="2026-12-12T15-19-02Z";
+
+const KEY='siren.engagesheet.'+SLATE_ID;
+function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return {}}}
+function save(s){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
+let ticked=load();
+
+function refreshProgress(){
+  const total=ITEMS.length;
+  const liked=ITEMS.filter(p=>ticked[p.id]&&ticked[p.id].liked).length;
+  const reposted=ITEMS.filter(p=>ticked[p.id]&&ticked[p.id].reposted).length;
+  const done=ITEMS.filter(p=>ticked[p.id]&&ticked[p.id].liked&&ticked[p.id].reposted).length;
+  document.getElementById('pcount').textContent=done+' of '+total+' fully synced · '+liked+' liked · '+reposted+' reposted';
+  document.getElementById('pbar').style.width=(total?100*done/total:0)+'%';
+}
+
+function mark(id, field){
+  const row=ticked[id]||{};
+  row[field]=new Date().toISOString();
+  ticked[id]=row;
+  save(ticked);
+  const card=document.querySelector('.card[data-id="'+id+'"]');
+  if(card){
+    const box=card.querySelector('input[data-field="'+field+'"]');
+    if(box) box.checked=true;
+    const both=ticked[id].liked&&ticked[id].reposted;
+    card.classList.toggle('done',Boolean(both));
+  }
+  refreshProgress();
+}
+
+document.querySelectorAll('.card').forEach(function(card){
+  const id=card.dataset.id;
+  const row=ticked[id]||{};
+  card.querySelectorAll('input[type=checkbox]').forEach(function(box){
+    const field=box.dataset.field;
+    box.checked=Boolean(row[field]);
+    box.addEventListener('change',function(){
+      if(box.checked){
+        mark(id, field);
+      } else {
+        if(ticked[id]) { delete ticked[id][field]; if(!ticked[id].liked && !ticked[id].reposted) delete ticked[id]; }
+        save(ticked);
+        card.classList.toggle('done',Boolean(ticked[id]&&ticked[id].liked&&ticked[id].reposted));
+        refreshProgress();
+      }
+    });
+  });
+  card.classList.toggle('done',Boolean(row.liked&&row.reposted));
+  card.querySelectorAll('a[data-mark]').forEach(function(a){
+    a.addEventListener('click',function(){ mark(id, a.dataset.mark); });
+  });
+});
+
+document.getElementById('reset').addEventListener('click',function(){
+  ticked={}; save(ticked);
+  document.querySelectorAll('.card').forEach(c=>{
+    c.querySelectorAll('input[type=checkbox]').forEach(b=>b.checked=false);
+    c.classList.remove('done');
+  });
+  refreshProgress();
+});
+refreshProgress();
+
+</script>
+</body>
+</html>
