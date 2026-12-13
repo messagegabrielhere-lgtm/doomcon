@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "index": "BLISS",
-  "generated_at": "2026-12-13T06:55:45.258Z",
+  "generated_at": "2026-12-13T07:41:57.953Z",
   "score": null,
   "level": null,
   "level_name": null,
@@ -9,15 +9,16 @@
   "level_since": "2026-09-24T03:08:24.487Z",
   "delta_from_previous": null,
   "posture": "awaiting-baseline",
-  "degraded": false,
+  "degraded": true,
   "awaiting_baseline": true,
   "reference_present": false,
-  "dark_pillars": [],
+  "dark_pillars": [
+    "access",
+    "adoption"
+  ],
   "uncalibrated_pillars": [
     "science",
     "medicine",
-    "access",
-    "adoption",
     "openness"
   ],
   "uncalibrated_sources": [
@@ -25,16 +26,17 @@
     "openalex-ai-science",
     "clinicaltrials-ai",
     "pubmed-ai-clinical",
-    "hf-permissive-models",
-    "hf-permissive-share",
     "openrouter-cost-floor",
-    "hf-model-downloads",
     "npm-ai-installs",
     "epoch-open-weights",
     "github-permissive-ai"
   ],
-  "failed_sources": [],
-  "sources_reporting": 11,
+  "failed_sources": [
+    "hf-permissive-models",
+    "hf-permissive-share",
+    "hf-model-downloads"
+  ],
+  "sources_reporting": 8,
   "sources_total": 11,
   "rule_fired": "no_live_pillars",
   "decision": null,
@@ -127,8 +129,8 @@
       "percentile": null,
       "sources_ok": 0,
       "sources_total": 3,
-      "dark": false,
-      "uncalibrated": true,
+      "dark": true,
+      "uncalibrated": false,
       "blurb": "What a dollar buys, and what you may keep.",
       "description": "The price of a million tokens at the cheap frontier, the volume of weights published under a licence that lets a stranger run them commercially without asking, and the share of Hub uploads that carry that licence. Falling cost is not a proxy for broadening access. It is broadening access."
     },
@@ -139,8 +141,8 @@
       "percentile": null,
       "sources_ok": 0,
       "sources_total": 2,
-      "dark": false,
-      "uncalibrated": true,
+      "dark": true,
+      "uncalibrated": false,
       "blurb": "People building, not labs announcing.",
       "description": "Installs of the AI stack and downloads of widely deployed open models. Every other pillar counts what laboratories produce; this one counts what everybody else does with it."
     },
@@ -170,13 +172,13 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-13T06:55:45.272Z",
+      "observed_at": "2026-12-13T07:41:57.966Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-13T06:55:45.272Z",
+      "last_ok": "2026-12-13T07:41:57.966Z",
       "meta": {
         "window_days": 7,
-        "window_from": "202612060655",
-        "window_to": "202612130655",
+        "window_from": "202612060741",
+        "window_to": "202612130741",
         "categories": [
           "q-bio.BM",
           "q-bio.QM",
@@ -208,9 +210,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-13T06:55:45.276Z",
+      "observed_at": "2026-12-13T07:41:57.970Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-13T06:55:45.276Z",
+      "last_ok": "2026-12-13T07:41:57.970Z",
       "meta": {
         "window_days": 30,
         "window_from": "2026-11-13",
@@ -231,9 +233,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-13T06:55:45.277Z",
+      "observed_at": "2026-12-13T07:41:57.971Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-13T06:55:45.277Z",
+      "last_ok": "2026-12-13T07:41:57.971Z",
       "meta": {
         "window_days": 180,
         "start_date_from": "2026-06-16",
@@ -257,9 +259,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-13T06:55:45.277Z",
+      "observed_at": "2026-12-13T07:41:57.972Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-13T06:55:45.277Z",
+      "last_ok": "2026-12-13T07:41:57.972Z",
       "meta": {
         "window_days": 30,
         "edat_from": "2026/11/13",
@@ -283,62 +285,34 @@
       "pillar": "access",
       "label": "Open-weight models under a permissive licence",
       "ok": false,
-      "uncalibrated": true,
-      "error": "awaiting_baseline: \"hf-permissive-models\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 1608,
-      "unit": "models/24h",
+      "uncalibrated": false,
+      "error": "HTTP 429 Too Many Requests from https://huggingface.co/api/models?filter=license:apache-2.0&sort=createdAt&direction=-1&limit=1000 — {\"error\":\"We had to rate limit your IP (3.42.157.47). To continue using our service, create a HF account or login to your existing account, and make sure you pass a HF_TOKEN if you're using the API.\",\"retryAfter\":68}",
+      "value": null,
+      "unit": null,
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-13T06:55:45.277Z",
-      "age_seconds": 0,
+      "observed_at": null,
+      "age_seconds": null,
       "last_ok": "2026-12-13T06:55:45.277Z",
-      "meta": {
-        "window_hours": 24,
-        "licences": [
-          "apache-2.0",
-          "mit"
-        ],
-        "per_licence": {
-          "apache-2.0": 1334,
-          "mit": 274
-        },
-        "pages_fetched": 3,
-        "page_size": 1000
-      }
+      "meta": {}
     },
     {
       "id": "hf-permissive-share",
       "pillar": "access",
       "label": "Permissive share of new Hub models",
       "ok": false,
-      "uncalibrated": true,
-      "error": "awaiting_baseline: \"hf-permissive-share\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 0.469489,
-      "unit": "share/24h",
+      "uncalibrated": false,
+      "error": "HTTP 429 Too Many Requests from https://huggingface.co/api/models?filter=license:apache-2.0&sort=createdAt&direction=-1&limit=1000 — {\"error\":\"We had to rate limit your IP (3.42.157.47). To continue using our service, create a HF account or login to your existing account, and make sure you pass a HF_TOKEN if you're using the API.\",\"retryAfter\":67}",
+      "value": null,
+      "unit": null,
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-13T06:55:45.277Z",
-      "age_seconds": 0,
+      "observed_at": null,
+      "age_seconds": null,
       "last_ok": "2026-12-13T06:55:45.277Z",
-      "meta": {
-        "window_hours": 24,
-        "licences": [
-          "apache-2.0",
-          "mit"
-        ],
-        "permissive_models": 1608,
-        "total_models": 3425,
-        "per_licence": {
-          "apache-2.0": 1334,
-          "mit": 274
-        },
-        "pages_licence": 3,
-        "pages_total": 4,
-        "page_size": 1000,
-        "clamped_to_one": false
-      }
+      "meta": {}
     },
     {
       "id": "openrouter-cost-floor",
@@ -352,9 +326,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-13T06:55:45.277Z",
+      "observed_at": "2026-12-13T07:41:57.972Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-13T06:55:45.277Z",
+      "last_ok": "2026-12-13T07:41:57.972Z",
       "meta": {
         "percentile": 0.1,
         "usd_per_million_tokens": 0.11,
@@ -376,40 +350,17 @@
       "pillar": "adoption",
       "label": "Downloads of widely deployed open models",
       "ok": false,
-      "uncalibrated": true,
-      "error": "awaiting_baseline: \"hf-model-downloads\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 168240179,
-      "unit": "downloads/30d",
+      "uncalibrated": false,
+      "error": "HTTP 429 Too Many Requests from https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 — {\"error\":\"We had to rate limit your IP (3.42.157.47). To continue using our service, create a HF account or login to your existing account, and make sure you pass a HF_TOKEN if you're using the API.\",\"retryAfter\":66}",
+      "value": null,
+      "unit": null,
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-13T06:55:45.278Z",
-      "age_seconds": 0,
+      "observed_at": null,
+      "age_seconds": null,
       "last_ok": "2026-12-13T06:55:45.278Z",
-      "meta": {
-        "basket": [
-          "sentence-transformers/all-MiniLM-L6-v2",
-          "Qwen/Qwen2.5-7B-Instruct",
-          "meta-llama/Llama-3.1-8B-Instruct",
-          "openai/whisper-large-v3",
-          "stabilityai/stable-diffusion-xl-base-1.0",
-          "mistralai/Mistral-7B-Instruct-v0.3",
-          "google/gemma-2-9b-it",
-          "microsoft/Phi-3-mini-4k-instruct"
-        ],
-        "basket_size": 8,
-        "per_model": {
-          "sentence-transformers/all-MiniLM-L6-v2": 149603451,
-          "Qwen/Qwen2.5-7B-Instruct": 5073359,
-          "meta-llama/Llama-3.1-8B-Instruct": 3517310,
-          "openai/whisper-large-v3": 3052573,
-          "stabilityai/stable-diffusion-xl-base-1.0": 4687221,
-          "mistralai/Mistral-7B-Instruct-v0.3": 1545270,
-          "google/gemma-2-9b-it": 471435,
-          "microsoft/Phi-3-mini-4k-instruct": 289560
-        },
-        "field": "downloads (trailing 30d)"
-      }
+      "meta": {}
     },
     {
       "id": "npm-ai-installs",
@@ -418,14 +369,14 @@
       "ok": false,
       "uncalibrated": true,
       "error": "awaiting_baseline: \"npm-ai-installs\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 217163852,
+      "value": 217802898,
       "unit": "installs/7d",
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-13T06:55:45.278Z",
+      "observed_at": "2026-12-13T07:41:57.972Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-13T06:55:45.278Z",
+      "last_ok": "2026-12-13T07:41:57.972Z",
       "meta": {
         "basket": [
           "openai",
@@ -444,7 +395,7 @@
           "langchain": 4563877,
           "tiktoken": 2304213,
           "ollama": 997817,
-          "@anthropic-ai/sdk": 83861269,
+          "@anthropic-ai/sdk": 84500315,
           "@google/generative-ai": 4960452,
           "@huggingface/inference": 571716
         },
@@ -465,9 +416,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-13T06:55:45.278Z",
+      "observed_at": "2026-12-13T07:41:57.972Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-13T06:55:45.278Z",
+      "last_ok": "2026-12-13T07:41:57.972Z",
       "meta": {
         "window_days": 365,
         "open_weight_models": 46,
@@ -496,14 +447,14 @@
       "ok": false,
       "uncalibrated": true,
       "error": "awaiting_baseline: \"github-permissive-ai\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 267,
+      "value": 269,
       "unit": "repos/30d",
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-13T06:55:45.278Z",
+      "observed_at": "2026-12-13T07:41:57.972Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-13T06:55:45.278Z",
+      "last_ok": "2026-12-13T07:41:57.972Z",
       "meta": {
         "window_days": 30,
         "created_from": "2026-11-13",
@@ -522,10 +473,10 @@
       "level_name": null
     },
     "doomcon": {
-      "score": 47.0165,
+      "score": 46.3346,
       "level": 4,
       "level_name": "ROUTINE",
-      "generated_at": "2026-12-13T06:44:01.708Z"
+      "generated_at": "2026-12-13T07:40:36.428Z"
     },
     "divergence": null,
     "divergence_band": 3,
