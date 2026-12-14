@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-14T18:46:30.356Z",
-  "news_generated_at": "2026-12-14T18:46:30.356Z",
+  "generated_at": "2026-12-14T19:32:01.533Z",
+  "news_generated_at": "2026-12-14T19:32:01.533Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,36 +18,73 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 192,
+    "headlines_naming_a_company": 203,
     "companies_on_roster": 10,
     "companies_with_headlines": 9,
-    "negative_pair_share": 0.158
+    "negative_pair_share": 0.159
   },
   "glance": {
     "leading": {
       "id": "apple",
       "name": "Apple",
-      "index": 16
+      "index": 6.7
     },
     "trailing": {
       "id": "microsoft",
       "name": "Microsoft",
-      "index": -25.3
+      "index": -25
     },
     "most_discussed": {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 55
+      "headlines": 58
     }
   },
   "companies": [
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 9,
-      "index": 16,
-      "mean_headline": 2,
+      "headlines": 12,
+      "index": 6.7,
+      "mean_headline": 0.8,
       "sample": [
+        {
+          "id": "bc37e499e84681b6",
+          "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
+          "url": "https://bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-14T18:56:09.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "delays"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "57726dd9e9439522",
+          "title": "Apple releases macOS Golden Gate 27.3, adding Live Activities, AI privacy controls, including stronger Full Disk Access warnings, Safari vertical tabs, and more (Juli Clover/MacRumors)",
+          "url": "https://techmeme.com/261214/p42",
+          "source": "techmeme",
+          "published_at": "2026-12-14T18:55:01.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warnings"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "4bfbd085093f2361",
+          "title": "Apple Readies Major Product Push for iPhone’s 20th Anniversary",
+          "url": "https://bloomberg.com/news/videos/2026-12-14/apple-major-product-push-for-iphone-s-20th-anniversary-video",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-14T18:54:11.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "40e8652c85b2dbaa",
           "title": "Apple’s iOS 27.3 update expands Siri AI",
@@ -106,53 +143,15 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "ad60b30226fade5a",
-          "title": "Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps",
-          "url": "https://windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-14T15:32:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "19160af9e800082f",
-          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
-          "source": "techcrunch-ai",
-          "published_at": "2026-12-13T21:51:05.000Z",
-          "score": 3,
-          "positive": [
-            "launch"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "88e6abd01e7ac076",
-          "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more (Mark Gurman/Bloomberg)",
-          "url": "https://techmeme.com/261213/p15",
-          "source": "techmeme",
-          "published_at": "2026-12-13T16:20:01.000Z",
-          "score": 6,
-          "positive": [
-            "expansion",
-            "record"
-          ],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 36,
-      "index": 0.2,
-      "mean_headline": 0,
+      "headlines": 43,
+      "index": 1.3,
+      "mean_headline": 0.2,
       "sample": [
         {
           "id": "974ad9b2839a5e5f",
@@ -166,79 +165,79 @@
           "clickbait": []
         },
         {
-          "id": "8b2f015fa9d4c39c",
-          "title": "Google takes on Claude Duet and OpenAI’s Dots with new proactive Gemini agent",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pSjhUQVE0VUFMWWJfWEFWdktEdzY1RXVFRlhJTXRGSVZINE9NXzBXU0ExY3FFTzRxODBuRjlPb1BUT3lGbmk5NmJBQlRBZHBJWGctM1pwb0llQllOQXJWblQzSzAtWWV1?oc=5",
+          "id": "3fdad525fc933fd3",
+          "title": "OpenAI Merges ChatGPT’s Chat and Work, Starting With Pro",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVjMzSm9fRHQ3NmFudEQtbkZmQVBwcmRmTTY2cHVzNHY1XzJuTm5jTDZHVlVXaEJBX3hmQ2NGLXlQREJSNnJSREczbUtzTTdsaWpOaWhGTTB0QUZtaWpmblltb2J6VE5PbG9lNW5COTdsaE85Z3U0NVhkV1VDcTNCc1RPZGhpSUx2MVdSbzdyZEpoOTQ?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-14T17:35:09.000Z",
+          "published_at": "2026-12-14T19:30:40.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "38236b1b427b79a4",
-          "title": "OpenAI status: Elevated error rates in ChatGPT, Codex",
-          "url": "https://status.openai.com//incidents/01M9RNR3B60NGC52DM88NQ673R",
-          "source": "openai-status",
-          "published_at": "2026-12-14T17:27:34.103Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a6afafa6af365a54",
-          "title": "Anthropic vs. OpenAI: Which actually takes AI safety more seriously?",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMlU5YkZMS3lTVmhmMzBlb1Z6QWd4bU5Jd2xvUWtVa0QyU3NGRTJSTl8zVkVkd29tTDBTOXhoa3UwNjhSdjBhOUZ0NWV6QWFWOE5aTHRRaHZqVm9pTC1hTkcxNXNvemNndjFmczFWbDIwSzlldS1pdE1lQUo1Y3BrTmU5dkdhQQ?oc=5",
+          "id": "f012603c09d35fbf",
+          "title": "OpenAI is trying to make controlling your Mac as easy as on Star Trek",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUlFHcWdHRkd0SmE0eHhSWkZ6Q0ZOLVE5NjdQVFRUdnpDLVJfMEtERnIyRkJMVTJOa2EwQWhyUDNRM282ZGdaTUpiXzhHX0lBRkMyWlNYa1NmcFFlWjJScEVUcmZhVGlNZDRURGROQmx3ODFhZjBSQXJSS19HRlZBOEd5S21TODZFY3RsU3dDYTNqNlEzRHYtOHBuU2tZYldsczdUbnM4dG5wU0plYWl0S0JR?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-14T17:05:40.000Z",
+          "published_at": "2026-12-14T19:27:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "5151d34fe5b3f846",
-          "title": "Artists Protest MoMA’s OpenAI Party With Guerrilla Projection on Museum Facade",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTWdXVW10enhyWjBVODE5RlZGSkR2d0VVZHdLQXZGNkpOZ3MtNUdVRkszenlKU3JDTWlQNFdfdUg2MmhTbmFtTVBEQmRfaXZYYjBtb1NRSjh2WksxNUk1TjZUV0tXeTY2RHBEV2ZmeHA4b0Vxb1huT0pWWFo5c0pXYk5KeHBOTnI2S19NbllpYWJRem85aDdkS3hsckotdFo0RzJCWFFyZw?oc=5",
+          "id": "f510c29d4ab73b39",
+          "title": "OpenAI's Skydive utilizes users' voices to drive AI tasks at higher speeds",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUXRDWWtqSFFWNC0zMlV5S2xzQ09uODRsVmdLYjYwQ3d3UmdEdXExT285RTBfUEpnblZXa1FBUGdWZk5zNTAwZllQX0xrQU00TDhzRlRpOVVNMzJYdm5hNUZJeUtsT0ZSSzc3QnhkSERUVFhCaV9BTHRsQXdXU2hPVUxZZGtkMzdjYi12dUdqZkE2bHBvRXZ0RldXSzVMN1BUV3BjeGNrV2pHMW95Ync?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-14T17:03:24.000Z",
+          "published_at": "2026-12-14T19:24:07.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "dc2f2595ff59f46e",
-          "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR3JxNzNvVEc4Z2hGS2lUM1ZWSDNubTRoSVFveVd1YlJ3VF9GRXpBT3d2aGowTGVLS3M3b3JIdDJxSkJvRzBfZ1E4UDBScjBtWVRGQVNnTU0xdTF1OGp5bnFKRDNrQkRjckxhajFEZWU3LU9BZkJYSWpTVGM4SWx4QjlfcXBET0kzZUlxRUs0em9NYmJMM21IVU9OZFNyZkdqTUwtZlZBRjM0bHNJX0Iw?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-14T17:00:00.000Z",
+          "id": "f33125baa0ba650e",
+          "title": "OpenAI Rolls Out Skydive for Faster Computer Control on macOS",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNelREUWdjcUJld3otcnVMdXVFbWNxYWk3SGx3MkhqR3lwdVA1cFlNdTJzR1pQeFYyMmVUbUh3b3hWZVpQTDNOWlZUMXFfNnpNbXNsdkgwd0lKeHhuU1ZjbERNVnpBYUZZdlVXbGJMTllRbnlUMGRkMzNNQkNoT3IzMkktVVhUdDV1OGlB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:18:03.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "cb4b6e71fa6b9c2b",
+          "title": "OpenAI says Skydive uses a live video feed to inform its actions and is built on top of GPT-6.1 Terra (Nat Rubio-Licht/The Deep View)",
+          "url": "https://techmeme.com/261214/p45",
+          "source": "techmeme",
+          "published_at": "2026-12-14T19:15:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "587e4ecf21839bbb",
+          "title": "OpenAI and Google Unveil AI Agents That Control PCs and Payments",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1EwR01ZcjFmWUc4WS1rb191WWpCVEZndS1IQVA1MkJXWVJDM01aQ3JmbGhiUmlUVGFQUTdPc3p3TnZDX1Ezb1B0OFlvbnczeVhUNExhRFZULWFtajQ0ZEhTUl9kYUFDc2RwaFpMdXJVZncybWdwcWdVaXBEWVRRZTZwVGgwS0xr?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:06:07.000Z",
           "score": 3,
           "positive": [
-            "launches"
+            "unveil"
           ],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "d01a687dee19c31f",
-          "title": "What Is Project Primrose? OpenAI Plans Major New Texas Data Center",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdVhPZWl4dnFRMExOajkwTi1fYmJGRzBZR05hVElnNENLUnhQZFVtbkVPcExsX0F1b3RTNFByZ29RZXF1clBzcVU1TFlTWWtPeHdDV2ZwcUNWbGcxZ1ZLQW5WQW54MHZZR2VZUEo5eWswQkpEWWxQRWlwOURscEVhZjY4Wms3aEMtNmJUeV8zbUQ5RDg0SDJLdTdMQ0lXUjZu?oc=5",
+          "id": "35e0cb60cb902cfe",
+          "title": "OpenAI’s New ChatGPT Tool Skydive Can Quick-Control Your Mac Completely With Voice",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcURPTDNIZTBfUXloUU1paWJ1eWNndHBiLUpLMjM1aTMyLXpwcUhpdXJCVTMzTnl4dV9NdWVNZ1E0NmVnUUxZV0N5SFdwYVZVXzd2SDVRRDh0bHdjdVJJRk5pTGFuMWZfdUdPOEl0UFdMYUFXMVIxV1U1UVd1OTZoMHhCVnRqV1lWWmFWS0JTSFJOckM5Qi1reVVB?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-14T16:54:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a2975ff67662291d",
-          "title": "OpenAI Livestream",
-          "url": "https://twitter.com/OpenAI/status/2132513502808182876",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-14T16:33:29.000Z",
+          "published_at": "2026-12-14T19:00:14.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -249,10 +248,32 @@
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 33,
-      "index": -2.4,
-      "mean_headline": -0.3,
+      "headlines": 35,
+      "index": -3,
+      "mean_headline": -0.4,
       "sample": [
+        {
+          "id": "084dbdf58cf68a08",
+          "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSkpiSk5uMk1walNqeVk5UFE0SFdRUzQyVnlSaGw4UzA0RHBFMzdmUW5MZjR0Mm1pdXp0akNPRGRSTlFQRzh6MWlWS01RWmhLUXBNcjhMRmx5YkV5SEtVV1JlMnRKZ0JaZVFtTWpXcC1BVjR5cjZtSEJGdGxiYmNFM3ZVTDNUQ0NhakRNV0RUUGlqNnRJb2xiNEJhTDZYMi1vVGJ5RVpKWjNEZFhjZDBYX3VGSVZaZ0ZqeHBGRG5rYXpRMTNnZXhVdWpnMzRwbkdMWHFDZ0JQb2dwNms?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:15:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "1df416ef1da97a6b",
+          "title": "Remember when DeepSeek wiped $589 billion off Nvidia (NVDA) in a day? It just revealed a new AI model trai",
+          "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQNjV3YV9pajd5TlllNHBMaWd0NjBJUDZfRllDanZidWppNFdrV2xVaU82TkNYQ2NkQW9MTFpLNy00N0x0b0ZmZ1pOLVpLZ3N3OU5aUUZmYVpqckJfTTktaDkyZG9SLW84cU5LbWswWnhXbmN3NGJhS0xvenlwWEVSS0dNZy1DbVR1d2k2aml4RXQ5M1dkOWVLWWJjMTN3NVNiemVkX2tKcjFKTVpnYXh5NnNGNzRoeFpKVUJMNmRickxaQnVzT3ByZi0yMkhjX19SekZBVDZmVk5SRnRpLWJaLWozN05KX2NhVWxfM1d3YWhJNkNXbUZGRFR6LW44TGQ4cU9MTTRTSGVFWVk2YXpGTUFRcXBYOW1oeTJQTjl0dE1KNnMwcmRPM0g4VW5hU2VOZnI1ZlpjdGhRXzdnTHRKRjZMU3JzTExCNW1uTWJmSnFPX1JrTHBuTnVaQVk5cmtQZWfSAecCQVVfeXFMTm1TYzB6eGd3UEhTcHRJcEVrbzBSbU1zN1gzRDFNU08zZDZoSkFVN0JwbUJ4NWpadXBoY1VwQzhNZVNMTjlEYjJIV0pLNHl6eTBjNEtXSzh3V2h3MWxzMktFd1ZOYVJaRzVqQzlTZ1VXMWh5V1VKTEg3dV9rOHFHOGhTS0NNOTFuNGdQM3VnM0dibE5FdUpJb1FPVTJpbG9BUVNCLVpXQVRGZVE4ODNxRm9PdnJ2WjFZbHVnTjBkZjZhZ2tacldtamdKWHdpNWVVWGZ2NFl4U05xLV9aa3Q3WUE3cndBcWJrZ3lsVWJNdDRVZEZjMWp1MTBLUXFTNHJ5bjBQN2dhalJTRXlwdzJRMUN0NGtFUlZEeXhzOHB2LVFBME9xOWtNUW1VaXhiT0F5eW1TdE1nM1lfWEE4c0tMUkk2S0xQVG1rT3FTUDc2d3hzVkNFbHIzU2NEYm0wZUw1WDMxRERuQzg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:13:16.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "b0045fad678a723d",
           "title": "Can Congress Stop Nvidia From Selling AI Chips to China?",
@@ -265,15 +286,24 @@
           "clickbait": []
         },
         {
+          "id": "061e762fe8c7602f",
+          "title": "The latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for US-China relations",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUh4YzRjMkt3NXFsdkJKWFJwaGFLT3lfVlZfR2FlbkpNbGhYT0FqaDZVUlRic2Z5bWFlbW9YLVR1Y0x2M3dqcXd2emtJTmFGcWkxaFB3SkFKZFBoY2FvT01vZUJhSjFiWHk2UGNvRnVMb084VEtRZXV0cGViWHh1NUV6UVktTWNIMW5NMjln?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-14T18:28:48.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
           "id": "d6d4917386d961a4",
-          "title": "Aravind Srinivas says Perplexity closed a financing deal \"with substantial backing\" from Nvidia at a $35B valuation; it was last valued at $20B in August (Micah Barkley/Bloomberg)",
+          "title": "Perplexity CEO Aravind Srinivas says the AI search startup closed a round \"with substantial backing\" from Nvidia at a $35B valuation, up from $20B in August (Micah Barkley/Bloomberg)",
           "url": "https://techmeme.com/261214/p33",
           "source": "techmeme",
           "published_at": "2026-12-14T17:20:01.000Z",
-          "score": 3,
-          "positive": [
-            "deal"
-          ],
+          "score": 0,
+          "positive": [],
           "negative": [],
           "clickbait": []
         },
@@ -283,17 +313,6 @@
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTI2RXQza1dIbm5rdUhOR3FaU0o1Sml3ZmJhYjQ4RlNtX0t5S1NDZ05LU2FQZ09oeFFRMGMwSUFESHhOUGNJbmVxbjFuSUQ4MjJ5WjFGYmtkdFRhMFRmc3FDbkYzUm5NMzJaMlo4MUtQeXVKYk9xMHZUUTlpUWFfcE81bXFKTF9IWnhidW9lcE45RUlWTXQyTE5zOGp3VDk2eHA3NGJEQngyeHVaZDN2V2RCVmdic0daLXB2ald4Xy1LSUk?oc=5",
           "source": "wires-ai",
           "published_at": "2026-12-14T17:11:03.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "1e24dd886b00870b",
-          "title": "Security, Credit and Nvidia: What Will Define AI in 2027",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2JWTFFWMTJtWndXNS1ESmpFbHI0ZngzSkx3ejhISTNmSXFJWFc4S1pwYXR5S3BMQ28tMG5kTmlRUXpXeW5nSVg5Y3J5d2txa2RlcEY0UEN4Qi1CZ0FFNzNMMk9RNWcxRDJXSU0waFVYSGFfSW02dTQwOUN1VWVZeEZWVDlMTEs3dnc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T17:00:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -320,127 +339,103 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "06fe9a0412b7085e",
-          "title": "Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic (Cory Weinberg/New York Times)",
-          "url": "https://techmeme.com/261214/p27",
-          "source": "techmeme",
-          "published_at": "2026-12-14T15:10:02.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5154d2d4305011af",
-          "title": "Senators will call on Lutnick to launch Nvidia chip export crackdown",
-          "url": "https://bsky.app/profile/washingtonpost.com/post/3n4n4pko4y32a",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-14T14:15:04.351Z",
-          "score": 3,
-          "positive": [
-            "launch"
-          ],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 55,
-      "index": -3.8,
-      "mean_headline": -0.5,
+      "headlines": 58,
+      "index": -4.6,
+      "mean_headline": -0.6,
       "sample": [
         {
-          "id": "e31fe86956fa77c6",
+          "id": "d7c038c869d5b926",
+          "title": "Anthropic’s game-changing math results verified by independent mathematician",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbTZiQ3lIYVczMVBNQl9PUGJhUFVoSS1kN0Zycmx6M0s5Y1g5bUthbzRiS0pXRjZNSUhXQlRKWldUd2ZGOGhHMzUzUHdqU0NMRHZNaGQ3M0NGR1loZmNNU0Y4VEk4dnZfMk1EaVBVVTlNSEpvckdoM3ZOU0ZleWZuUlNMNXFQek5HMERnazBSRTZEVTV1WThUWDNPZHJXckRObVJ2dGI1Zy1tSGwtYzl6dzUwRlp0TG12VEZZ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:20:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "a5e63601797f6b3f",
+          "title": "Anthropic CEO Amodei Reiterates His Warnings About AI. He Gave His Current Estimate of Extinction Chances.",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1JPaWliY25RWGtRMlVnaDI5cFdob0F2NTJucVhIcTlCa0IwQ1RGUncxeWEzaGlCQnAxQktVc2pGdFEzYWNLckNXaWtTcTJpUHQtdUdZVUNYS2V3N0YzWTg4a1Q2RmY0QzRLSXFvU01mN2NqNTlubkRkNUxSNEkxTHNjbWFrMlFt?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:04:47.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warnings"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "a55989d9b9489715",
+          "title": "'Leading the charge to singularity': The 6 most interesting takes from Wall Street's bullish Anthropic coverage",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSC1jS3RaUjQxMWFoV1drdTRTYkNnM0VDNkNESkt2eHEzS1V2dVJjdkN6ZjRtNlhjc1UwLVZMNlUxV19CeTZ4cWhZeEllQzFUM3paMnkwTlQtVVRlRjJJQWxUTkV4UGhyanJrTUlnTVlhclpKeEZLdVkzUDZxbW9NWThlazg0UnJwZ2hTd1dkU0huR2JtN3ZONFk4YjZjWnJJS3RR?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T18:58:00.000Z",
+          "score": 3,
+          "positive": [
+            "leading"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "99d3d31dd6fd4e4f",
           "title": "Why Anthropic Stock Is Up Again",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jcFVKVGRZVTUtQjYtaVhPSjVCdm42TlQ5dmVhbWVWT25lczdEeFFUb2hCaTd5czRubURXNlBuRUw5SFBpbXZ1Rk9IcDVvdExwNlExcHY0WmtDVjJXc2dqSEdkSWhKSjFmOFZKaldRRTU2WGJIdEkwSGotaUplYTg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMUhYakdJeXVTbGtxVEdfT0NuX3dndFltODBkbjBPNkhXb1RKVHpILWdwWDJBbWtzYlNSb1pBby0tOG16cmEteHJZek5mTDdKcEJuYko3WjBfN2lScVVWdUpJdkpUelZBa3BBQUlnZWV4RFcyWTZkeVlMampCU0kwVjBtbW1HcmVaeVI2X0JENk9vMTBn?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-14T18:33:02.000Z",
+          "published_at": "2026-12-14T18:53:02.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "4c2274617581da53",
-          "title": "Wall Street banks bullish on Anthropic as quiet period ends",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaHlkZlZoNDVpSGtMVXlEaFVfX3AxTm5FZ0d5UWt0enIyc3V5RGw0eUtndmlENFhIMGxfcWl5OG4yQ3c3TTdCS1BHWGFwVUdHdnY5S2RwU0dYWWdNWW9LejRKYjJ0eFBJcEE3a2lOZDlva3lPLUJqanRhd083U1VaUE9lSHU?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-14T18:30:36.000Z",
+          "id": "e79ce2345f28de25",
+          "title": "G20 AI Talks as Wall Street Turns Bullish on Anthropic",
+          "url": "https://bloomberg.com/news/videos/2026-12-14/bloomberg-tech-12-14-2026-video",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-14T18:52:09.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "c37f3a4caf0be674",
-          "title": "Anthropic to Benefit From Frontier AI's Impact on Humanity, Deutsche Says",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdFA5OGc4Ym1vSkNuLXVKVGhOc1Y5V2w5VEhSZXpzYmxWZHM0YmZnWTJ0V0RiS2pvQWtJUDE3dzlGMWNsSWdFQllwOW1iX3NaUHhYbEFRR2RoVFhvWmttY3FEMndPdXdwM0JqeEhwSTJkcmt1NHF1MzhCWG9rMlhmSWJ3dzNvR0RMbkRYeVFOWWtOMFdrS3lWaVdJRmxHTTdNdTU0eldRbnpNNlZKb253N0RCamhrSlFLRWoxTjdNNDctelk?oc=5",
+          "id": "a45a6d5c9b48e7fb",
+          "title": "Could Investing $100 a Month in Anthropic Help You Retire a Millionaire?",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYlRxYmNZS0IzM3BIZGpoYTNOMVpmamM0RlVxeG13QlA4VVdYWVBURW5NN2J3S3p2bHlhR1BMcDVhOS1yN1BXWGIxUTBYaWRUcUlJbnJKNzk2ZngtNldLUGpEaEpxSWJCNWJZN1pTdDR0RlZUdk50UHFVYTNyS1BQZDM3bDlRcVhLLTd4THlpUTVoRVpoR3JSQmE2RQ?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-14T18:28:22.000Z",
+          "published_at": "2026-12-14T18:50:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "107fb7ddab55d7e2",
-          "title": "What We Learned About Anthropic From Its 40 Buy Ratings",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWGRmWk9qOXdhbDN6TTQzaG9oZ0dkR3hNQVdKcGlGQ3ZNdFVFYWRqSDRjclozQ1VrcC1sTEdnaWp6RkhISnZmR0loWmZtdjBWejQ2RFVWSTFCU0hRMFFVOXhVVUNnR0szTFpIbENBTmxYWE9UNWNudUNaYnVlWjFwMDNROWtGSmhDLUcxN1JuYlhmMk10WGJCQmxkZ0RCZw?oc=5",
+          "id": "fdd625970a562e59",
+          "title": "Anthropic Stock Gains From New Buy Ratings",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85eFM3NHM4WkxlLXBoZDNHYXpNczl2TDVYVUdxZVVRTFN3WlhkVWhPN2Fia2NGeFlfbURiUUlGNnBOT1lsZC1lNGtBbnppWTVVVEd4LVpHUTVEN2RTTlMxYVRtUlBZLXFiU0tHejk5NGdUakU?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-14T18:28:00.000Z",
+          "published_at": "2026-12-14T18:48:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "558cc342856b275a",
-          "title": "Anthropic Stock Jumps to Record Levels Amid Flurry of Wall Street Analysts’ Reports",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN1ZZRExkWlNOSW9meXNJN0VGOGxMbWFhTkxuWU1PQUZlbEJzMlJLTUtaZUY0bkNlWVQ3M0toR1pLbkZjRnN1czFHOTlkd1pHeW5GOWFmM0NSNndNTW5meTRHRTdvSnNIX3dfcXlReWdUN1lFbDI0U204RGQ1d01QRW56XzNQQjk4MXFubTFIbGV0ZU5tZXVZVnFOTmlaSGFLSXRsSEJweXJFdmtFS2hwbjBwVFBvWHhISWhiWTF3VXVlZw?oc=5",
+          "id": "30787fbbbf66ebaa",
+          "title": "More computing power will help Anthropic build better AI models: Morgan Stanley's Brian Nowak",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUXJTeUdDVGRlRHdQV0hrRjBMS1VuNlNvUGVCRDQ1dFlNZGpQejQ3U0oxajV1SklLZDMwQkZLUlhFZUxfWDFBVFN0QldYM09Db1RnNVhyNXpMc2J0QWFYQjQ4MGpScDZHZlpRa09WZDVCcEwyV09wbVhhdWM5QzRLWUJkRi14UmZhLVV4RHdRcnNGT0dzVWtXYkxsdWlBbzV1R3FteGl1N3A5T3gwQlNhZlZSdUtHcVo3RlRUNmJBWVJtaFpWQndCYmI3VUo4dzg?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-14T18:27:54.000Z",
-          "score": 3,
-          "positive": [
-            "record"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "927127e99ed3260b",
-          "title": "Anthropic Launches Claude-Built Home Screen Widgets in Beta",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSHBWS0hxNzQ3UWZ3anJNUHotNDlSMFV5NDJYUTc5Q3FhSkg0TWk1NTZTSVBYOVFYQlI5SUlMUUZMTURHOXo0aE93UzZ2ZDhFMW1FU09Gc0NjbTBHQ2ltX2RSbkpadzZJdWdLcmE2MkM2RElYcVVfRGs0RVp1eC1SY1U1UlIyYUJF?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T18:27:07.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b654ad0098ab0d27",
-          "title": "Dear Anthropic Stock Fans, Mark Your Calendars for December 15",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUkNLR2FNVWY1S3ZPSGs2VjQycGl6RXYydTZxZlJOUG1yYlVuZVI5ZTN5c0xLakhYTWZ1cHJ4ZnlsYWtMeDMtREtPcDRDWm5JX1BUR2Rma0pvSm9BdThHbnEtNG5MeGh1enp1Q21wS3E3d2hHTzdzOVA5UF9HSW1qMWRaODRMZ29kdVJJZHgtc25fVUtsdlFqTGFvSlJTXy1id2hBRnhDQ1k?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T18:22:03.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "c8071bea156d8439",
-          "title": "Anthropic CEO Downplays Colleague's AI Doom Odds, Calls for 'Speed Limit'",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS1J5dTF2UVd6cG1RT1ZZM1EtcmY3U2ozUkFFcV9RbmJ0SDh6WUFEMUlEbURoeFc5OUdWRE4zSURVM0g1dmRYY1V3U0VYd283NnRHc05SemlzbU9Hd3NpdURCVFFoTlhla1dfOHNFZTFJdFd3LW10WmNfYWk4U08zY3E2ZW9nLTVvajlKX09Uaw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T18:14:53.000Z",
+          "published_at": "2026-12-14T18:46:49.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -452,26 +447,28 @@
       "id": "meta",
       "name": "Meta",
       "headlines": 10,
-      "index": -4,
-      "mean_headline": -0.5,
+      "index": -7.2,
+      "mean_headline": -0.9,
       "sample": [
+        {
+          "id": "059874a1633a293a",
+          "title": "The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favoring its own AI tools on the app (Unnamalai L/Reuters)",
+          "url": "https://techmeme.com/261214/p41",
+          "source": "techmeme",
+          "published_at": "2026-12-14T18:50:01.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "probes"
+          ],
+          "clickbait": []
+        },
         {
           "id": "df5f0e7cb3fad828",
           "title": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5",
           "source": "wires-ai",
           "published_at": "2026-12-14T18:32:26.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "adbce4c2d7530b16",
-          "title": "Google Cloud Up 103%: Alphabet vs Meta AI Stock",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUl91VXRJWTkwNG94WlZTUEtQUV9fQXVBeEJCWmZrVE4wMGlWNkx3dXpSeGxpLWNSNXVyell0OElLenVEUHU4dDliSnZ3ekVMejREN2NMeU0wOEZqeTlOcG5fbnFqM0FBbHRkTGtIRWRTT3FrWG5icVdFanY0OFl3Uko3T24zTi1MNnI1dQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T17:10:23.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -563,15 +560,50 @@
       "id": "google",
       "name": "Google",
       "headlines": 18,
-      "index": 4,
-      "mean_headline": 0.5,
+      "index": 5.3,
+      "mean_headline": 0.7,
       "sample": [
+        {
+          "id": "587e4ecf21839bbb",
+          "title": "OpenAI and Google Unveil AI Agents That Control PCs and Payments",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1EwR01ZcjFmWUc4WS1rb191WWpCVEZndS1IQVA1MkJXWVJDM01aQ3JmbGhiUmlUVGFQUTdPc3p3TnZDX1Ezb1B0OFlvbnczeVhUNExhRFZULWFtajQ0ZEhTUl9kYUFDc2RwaFpMdXJVZncybWdwcWdVaXBEWVRRZTZwVGgwS0xr?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:06:07.000Z",
+          "score": 3,
+          "positive": [
+            "unveil"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "dcba38f70b940431",
+          "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+          "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant",
+          "source": "the-decoder",
+          "published_at": "2026-12-14T18:52:49.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "af459807f960e4e6",
+          "title": "Google, Microsoft Back AI Cooling Startup Karman",
+          "url": "https://bloomberg.com/news/videos/2026-12-14/google-microsoft-back-ai-cooling-startup-karman-video",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-14T18:50:54.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "9ef43a7d0653e981",
           "title": "Google launches Gemini AI assistant to handle emails and errands",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWlZaVFNyTkJWNU9ZNWpBemo1UFVyY0tmWnY2OWtaQTZJckl0aTQ0UUo3VXF3MXRtekVUQ2FQNGVjLXI2WW9ZcDZQTVVQeWNTSE9iZ1ZQaklFRXRZb1p2ZDFGeGE2OEZPUENvSWpmZjVVUk5wWV81X2RwaU1YQWdrN0RfZ2ZZd2pFUmFremM1ZkJvQU1rZW1RWDNYdUd5Ml9uaFVTSQ?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-14T18:11:12.000Z",
+          "published_at": "2026-12-14T18:13:09.000Z",
           "score": 3,
           "positive": [
             "launches"
@@ -613,17 +645,6 @@
           "clickbait": []
         },
         {
-          "id": "adbce4c2d7530b16",
-          "title": "Google Cloud Up 103%: Alphabet vs Meta AI Stock",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUl91VXRJWTkwNG94WlZTUEtQUV9fQXVBeEJCWmZrVE4wMGlWNkx3dXpSeGxpLWNSNXVyell0OElLenVEUHU4dDliSnZ3ekVMejREN2NMeU0wOEZqeTlOcG5fbnFqM0FBbHRkTGtIRWRTT3FrWG5icVdFanY0OFl3Uko3T24zTi1MNnI1dQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T17:10:23.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "a01ec74321c30864",
           "title": "Google announces the Gemini agent, a free and proactive assistant with a continuous conversation thread, available via Gemini apps, RCS, iMessage, and email (Reece Rogers/Wired)",
           "url": "https://techmeme.com/261214/p31",
@@ -633,40 +654,27 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "ec100849f38c7711",
-          "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTTlhcnZLdE9vOWJzYlZSVUtFdXF1cUV5aVRRUEtIdTFYV2hxR0pDQXZHT00xbWdGSFNsdzEzNDZQM0k5Y1BYaWV1elJnYktWWC1MWXJIRE90VklTSExQdjgzS1ZfSXRDUGZkZHlsMXB2bUxoQlZB0gF8QVVfeXFMUGY1LVRyZlU2bnlGd2hKWHd4M0dRYjBkb0xqVVJrbnRPNGxMbFlfZTB1WkVSVThmRXVubS1qRWVYMExjUlBhbWlvUlFhcEhoWk1KZVNQYVRyUkVkVUNZSEJZOURybDg1Q1BNS3Y4d3lfZ3R2QU1qZ1Njd0JQcA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T17:00:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5a042c05ec59ae08",
-          "title": "Google Unveils Redesigned Personal Agent for Gemini",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTjY5Vm5wU0NlbFlNU3Z4c2VlaUF2eTkyZjdubmZUVGtGM0lPTVBPbVlBaUxQanA2N296RldmVEdkeXdIeUJfTjdWUnlLYktXNGJ3QUF6cmpUVmZGTzNCN1VmRkxvbWFMYlpMZjZ4aHA1Y0xRZXdpMkdqZ0lLVkxNNjJrYnc0bzk0QmNsRVdyM2ZlQQ?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-14T17:00:00.000Z",
-          "score": 3,
-          "positive": [
-            "unveils"
-          ],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 24,
-      "index": -25.3,
-      "mean_headline": -3.2,
+      "headlines": 23,
+      "index": -25,
+      "mean_headline": -3.1,
       "sample": [
+        {
+          "id": "af459807f960e4e6",
+          "title": "Google, Microsoft Back AI Cooling Startup Karman",
+          "url": "https://bloomberg.com/news/videos/2026-12-14/google-microsoft-back-ai-cooling-startup-karman-video",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-14T18:50:54.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "d4673edaca986244",
           "title": "AI-powered hackers exploited one Microsoft flaw to strike 80+ U.S. organizations, NASA included",
@@ -752,28 +760,15 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "918c56f6559246fe",
-          "title": "Hackers Use AI to Breach U.S. Government Systems Through Microsoft IIS Vulnerability: 9 outlets compared",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNjdJYjZJd3RuWFNrcmVOekpRWXB5Z0N5M29NRGtfWUFnT3BKSGRsYW5TU2dPX19IUUFUSGQtN3VpTUY4bktuNDFnaWVPN2xqSm54dUJzSEZiTTRBYXBEX19aR1hwVzZsbnVNaUtCanNSZHlMLU0xNnBrdmktdmhvcDl5VlkxLTNSU19TODI3R0xoak5jcG1TZ3NwS2NCMjNHeU13TW1yUk9RcWVmWnZ0dEVzUDgzZUs3LXR2cDhETFVFdWxyb2pnNkhNOF9pOGU2emNRcHcyX1VoRm9iZVFSc0pxZThPRUp4LUE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T17:21:50.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "breach"
-          ],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 13,
-      "index": 3.1,
-      "mean_headline": 0.4,
+      "headlines": 11,
+      "index": 6.5,
+      "mean_headline": 0.8,
       "sample": [
         {
           "id": "2d7364aee2f870a5",
@@ -791,22 +786,11 @@
           "title": "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
           "url": "https://bsky.app/profile/apnews.com/post/3n4nlavrmyz2t",
           "source": "bluesky-ai",
-          "published_at": "2026-12-14T18:35:18.000Z",
+          "published_at": "2026-12-14T18:26:00.000Z",
           "score": 3,
           "positive": [
             "leader"
           ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b282d5547a48ab13",
-          "title": "Homesage.ai Lands on AWS Marketplace, Putting Real Estate AI One Click From Every AWS Account",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQelZVWkQ3VUhDQV85NFc2V1Z3SHo3OVBtU3B1THBFSGJZbUdwMUI3bXdnQUM0R3VCeXlqbk8tQUNpUDY4ZTFtVlhmLWF3eUNYMW16N3FoR2g4VlhLX1p1dEhCWER3QXhSNkZNcDZ0UHRnY0Y3emhyeTVZeFFBclNwZGdtRm1FT0pHeTBnTHpUdTNBY0xMbGh1MnJ0eFg1NXMwZUU0bkxObkxEWjN1UWNSaVp5SV9FdzZGNS1RODZvR25LQ3Z6TWZJUHF4cGRnMnptdk1EcGdkNUc2dw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T17:22:01.000Z",
-          "score": 0,
-          "positive": [],
           "negative": [],
           "clickbait": []
         },
@@ -822,19 +806,6 @@
             "open-sources"
           ],
           "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "7f7a2576e5e2bdc0",
-          "title": "Fake Amazon, eBay and Best Buy websites? New AI scams target holiday shoppers",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ0FmRVdObE1IUVhvTk1xOGZTZ0hMZmp5czh0OF9FbVlXc3FmSk9OWE9CbHBPa2U2dEtoVjNkWXFLdjU2TWRGaEdodUVTWFJCMGRRNEl1NXR4dEFfZ19MTTAzR2pRbnBBNVNUWTFmd1ViTk5YQnRReW43V0FESzMxLTRBaEprNkdZaEctVWVQUV9EU0VvX0VrMDJsSlkzQlNTOURmTFIyWVVFTENjcHo4ajBEVG4wMWpGVUJGOTR6X2JleVVtZHFRZXpkUUVaTDdILUZsQjZR0gHqAUFVX3lxTE1BQVJsS1pDQjMxenplX3VJa2E2MXRfdjBWVXk2eG45d0pSazlLeXJNaTRPNzVTdXNPRzR5ZFV6ckhHM1QxUF92LVBIRjNPNnBpdnM5YXAxWFlEeWRjdU5QOXRwR2ExbDZVZXpoN3hQLVRYR1ZtZk16SjRGWXBvaGRFcl9mUHIxenc0dVZ0U3FfbzBJU2hLN1h0OW91T1BDNHJSZmdlSl9HeVV3MnpCQ1NsRVhyVV93eTlFRkl3dENzUFJwWWlsZy03V3M3emR5dVVLT1BNcWdvQmxsMUxLdEJfZ0VINVJUaDAydw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T16:46:57.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "scams"
-          ],
           "clickbait": []
         },
         {
@@ -869,6 +840,28 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        },
+        {
+          "id": "628be10afa6662ea",
+          "title": "Mysterious blobs found in the Amazon turned out to be centuries-old bread",
+          "url": "https://smithsonianmag.com/smart-news/archaeologists-kept-finding-mysterious-doughy-blobs-in-the-amazon-what-they-thought-was-fungus-turned-out-to-be-centuries-old-loaves-of-bread-180990042",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-14T15:28:14.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "2569d0e3f7b8eebb",
+          "title": "Researchers: planting \"game lures\" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models (Bill Toulas/BleepingComputer)",
+          "url": "https://techmeme.com/261213/p14",
+          "source": "techmeme",
+          "published_at": "2026-12-13T15:35:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
         }
       ]
     },
@@ -879,6 +872,28 @@
       "index": 2.8,
       "mean_headline": 0.4,
       "sample": [
+        {
+          "id": "084dbdf58cf68a08",
+          "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSkpiSk5uMk1walNqeVk5UFE0SFdRUzQyVnlSaGw4UzA0RHBFMzdmUW5MZjR0Mm1pdXp0akNPRGRSTlFQRzh6MWlWS01RWmhLUXBNcjhMRmx5YkV5SEtVV1JlMnRKZ0JaZVFtTWpXcC1BVjR5cjZtSEJGdGxiYmNFM3ZVTDNUQ0NhakRNV0RUUGlqNnRJb2xiNEJhTDZYMi1vVGJ5RVpKWjNEZFhjZDBYX3VGSVZaZ0ZqeHBGRG5rYXpRMTNnZXhVdWpnMzRwbkdMWHFDZ0JQb2dwNms?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:15:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "1df416ef1da97a6b",
+          "title": "Remember when DeepSeek wiped $589 billion off Nvidia (NVDA) in a day? It just revealed a new AI model trai",
+          "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQNjV3YV9pajd5TlllNHBMaWd0NjBJUDZfRllDanZidWppNFdrV2xVaU82TkNYQ2NkQW9MTFpLNy00N0x0b0ZmZ1pOLVpLZ3N3OU5aUUZmYVpqckJfTTktaDkyZG9SLW84cU5LbWswWnhXbmN3NGJhS0xvenlwWEVSS0dNZy1DbVR1d2k2aml4RXQ5M1dkOWVLWWJjMTN3NVNiemVkX2tKcjFKTVpnYXh5NnNGNzRoeFpKVUJMNmRickxaQnVzT3ByZi0yMkhjX19SekZBVDZmVk5SRnRpLWJaLWozN05KX2NhVWxfM1d3YWhJNkNXbUZGRFR6LW44TGQ4cU9MTTRTSGVFWVk2YXpGTUFRcXBYOW1oeTJQTjl0dE1KNnMwcmRPM0g4VW5hU2VOZnI1ZlpjdGhRXzdnTHRKRjZMU3JzTExCNW1uTWJmSnFPX1JrTHBuTnVaQVk5cmtQZWfSAecCQVVfeXFMTm1TYzB6eGd3UEhTcHRJcEVrbzBSbU1zN1gzRDFNU08zZDZoSkFVN0JwbUJ4NWpadXBoY1VwQzhNZVNMTjlEYjJIV0pLNHl6eTBjNEtXSzh3V2h3MWxzMktFd1ZOYVJaRzVqQzlTZ1VXMWh5V1VKTEg3dV9rOHFHOGhTS0NNOTFuNGdQM3VnM0dibE5FdUpJb1FPVTJpbG9BUVNCLVpXQVRGZVE4ODNxRm9PdnJ2WjFZbHVnTjBkZjZhZ2tacldtamdKWHdpNWVVWGZ2NFl4U05xLV9aa3Q3WUE3cndBcWJrZ3lsVWJNdDRVZEZjMWp1MTBLUXFTNHJ5bjBQN2dhalJTRXlwdzJRMUN0NGtFUlZEeXhzOHB2LVFBME9xOWtNUW1VaXhiT0F5eW1TdE1nM1lfWEE4c0tMUkk2S0xQVG1rT3FTUDc2d3hzVkNFbHIzU2NEYm0wZUw1WDMxRERuQzg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:13:16.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "607def157eab5453",
           "title": "DeepSeek V4.1 Flash 1214 adds computer use and open weights at the same API price",
@@ -911,28 +926,6 @@
           "positive": [
             "beat"
           ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a3c2e0a1fb80b2b2",
-          "title": "DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License with autonomous desktop control",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS0hNYnpWQTgtX1NWWktYY2dzd1NvTEU0aGIwMWJkS1NTV2Y1QklmQkt2XzdrZHFjelVYOWFQajNzLUN6cmxvRTlTd3V3Z3RFc2NRaEdmeXJqQWQzVDlvNmZUbU8xanF0cjVBMHRHM2tpMnZGcl9ueF9KVWZKdlkwOENWQVd2TE5NTGIyS2piV0N3M29KeDFEQmJWTVlqcHFYQlJ0a1lLekltOEJpd2R5X09pTG43alA4cGo5YWxKanl5MXJvT0tqcURxUmhmdw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T17:32:37.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b06be13fd7e59652",
-          "title": "vLLM Ascend Benchmarks DeepSeek-V4.1-Flash",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjSkNzY1lOSnN6MWcxWDg3QldmZ05rcnppd0taeVl5NkVQX1VfWmlVWlRCcUx5NVZMVERDUGlraFlFQ1VNNUkwckpDdnhQQXRLdTBYRHV3N1VVZDlGNkNkampHRkEzTjlYanRoX19aRE82STdpR2FjcGRlTUY?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T17:22:42.000Z",
-          "score": 0,
-          "positive": [],
           "negative": [],
           "clickbait": []
         },
@@ -978,10 +971,47 @@
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 9,
-      "index": 16,
-      "mean_headline": 2,
+      "headlines": 12,
+      "index": 6.7,
+      "mean_headline": 0.8,
       "sample": [
+        {
+          "id": "bc37e499e84681b6",
+          "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
+          "url": "https://bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-14T18:56:09.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "delays"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "57726dd9e9439522",
+          "title": "Apple releases macOS Golden Gate 27.3, adding Live Activities, AI privacy controls, including stronger Full Disk Access warnings, Safari vertical tabs, and more (Juli Clover/MacRumors)",
+          "url": "https://techmeme.com/261214/p42",
+          "source": "techmeme",
+          "published_at": "2026-12-14T18:55:01.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warnings"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "4bfbd085093f2361",
+          "title": "Apple Readies Major Product Push for iPhone’s 20th Anniversary",
+          "url": "https://bloomberg.com/news/videos/2026-12-14/apple-major-product-push-for-iphone-s-20th-anniversary-video",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-14T18:54:11.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "40e8652c85b2dbaa",
           "title": "Apple’s iOS 27.3 update expands Siri AI",
@@ -1040,42 +1070,106 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
+        }
+      ]
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "headlines": 11,
+      "index": 6.5,
+      "mean_headline": 0.8,
+      "sample": [
         {
-          "id": "ad60b30226fade5a",
-          "title": "Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps",
-          "url": "https://windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-14T15:32:14.000Z",
+          "id": "2d7364aee2f870a5",
+          "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+          "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands",
+          "source": "aws-ml",
+          "published_at": "2026-12-14T18:44:07.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "19160af9e800082f",
-          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
-          "source": "techcrunch-ai",
-          "published_at": "2026-12-13T21:51:05.000Z",
+          "id": "673d395ff8bacc13",
+          "title": "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
+          "url": "https://bsky.app/profile/apnews.com/post/3n4nlavrmyz2t",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-14T18:26:00.000Z",
           "score": 3,
           "positive": [
-            "launch"
+            "leader"
           ],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "88e6abd01e7ac076",
-          "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more (Mark Gurman/Bloomberg)",
-          "url": "https://techmeme.com/261213/p15",
-          "source": "techmeme",
-          "published_at": "2026-12-13T16:20:01.000Z",
+          "id": "033c3ff94c9926fa",
+          "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMkFsV3hKY3gxdkYxbktOTXNGYm1nQWlWWklaYkpmbFA2eVZ2Y2YtTFdtUXBvWGFpb1R3MmJvSXl6TWJLNzRJbld1NnJOcVhqTG5td1gySElRSTBmSXBid1VCX2o0VFk?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T17:20:00.000Z",
           "score": 6,
           "positive": [
-            "expansion",
-            "record"
+            "open sources",
+            "open-sources"
           ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5c544bf181ce4730",
+          "title": "New York’s Challenge to Amazon May Serve as a Model for Other Cities",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdU9sVEJncWU3cEF6ckQyYW5rcDAzT2ZFUkM2b2N2ZFo3bmFadTVZZzRzS3EwRGxBUHcyMERQLVlKeW9QRkc2eHRJWWVTNVZqckZIcVB6Q1dDa3hrbmZFWHpCeEFtWHN3NndyUk1qR1Y3eTNiRGtDcVlhTjEyTUc1Wm1LNU10ZjZsUVZ3eW1sNXlRaWJOcFlDWTJBVU5LVHZVTUU3eUwzZVMzdVE3UXJiVXRDSQ?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-14T16:36:52.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5dc9e910908e852c",
+          "title": "NYC Is Poised to Pass a Major Win for Amazon Workers",
+          "url": "https://jacobin.com/2026/12/new-york-dpa-amazon-teamsters",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-14T16:17:53.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "4431c99a4021a5be",
+          "title": "What Mamdani’s Amazon Bill Means for America’s Largest Company—and Its Customers",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZHhXSGQtNl9vNU84S2Q4OG9VTmI0VWlONGdqeTdObXVVbVFHU295ZkNOX1NjbFVSUXlnaWhYX2dSYVdqTlcxWXNJTzdyT0o3a3VGRHlEZ1JNQ2lFY1ZpUHlvSEpfQThMNEVRQmVHNGpLM3ZkM01CcGNnM1pfT0tRb19PZGRJYkk?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-14T15:45:58.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "628be10afa6662ea",
+          "title": "Mysterious blobs found in the Amazon turned out to be centuries-old bread",
+          "url": "https://smithsonianmag.com/smart-news/archaeologists-kept-finding-mysterious-doughy-blobs-in-the-amazon-what-they-thought-was-fungus-turned-out-to-be-centuries-old-loaves-of-bread-180990042",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-14T15:28:14.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "2569d0e3f7b8eebb",
+          "title": "Researchers: planting \"game lures\" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models (Bill Toulas/BleepingComputer)",
+          "url": "https://techmeme.com/261213/p14",
+          "source": "techmeme",
+          "published_at": "2026-12-13T15:35:01.000Z",
+          "score": 0,
+          "positive": [],
           "negative": [],
           "clickbait": []
         }
@@ -1085,15 +1179,50 @@
       "id": "google",
       "name": "Google",
       "headlines": 18,
-      "index": 4,
-      "mean_headline": 0.5,
+      "index": 5.3,
+      "mean_headline": 0.7,
       "sample": [
+        {
+          "id": "587e4ecf21839bbb",
+          "title": "OpenAI and Google Unveil AI Agents That Control PCs and Payments",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1EwR01ZcjFmWUc4WS1rb191WWpCVEZndS1IQVA1MkJXWVJDM01aQ3JmbGhiUmlUVGFQUTdPc3p3TnZDX1Ezb1B0OFlvbnczeVhUNExhRFZULWFtajQ0ZEhTUl9kYUFDc2RwaFpMdXJVZncybWdwcWdVaXBEWVRRZTZwVGgwS0xr?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:06:07.000Z",
+          "score": 3,
+          "positive": [
+            "unveil"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "dcba38f70b940431",
+          "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+          "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant",
+          "source": "the-decoder",
+          "published_at": "2026-12-14T18:52:49.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "af459807f960e4e6",
+          "title": "Google, Microsoft Back AI Cooling Startup Karman",
+          "url": "https://bloomberg.com/news/videos/2026-12-14/google-microsoft-back-ai-cooling-startup-karman-video",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-14T18:50:54.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "9ef43a7d0653e981",
           "title": "Google launches Gemini AI assistant to handle emails and errands",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWlZaVFNyTkJWNU9ZNWpBemo1UFVyY0tmWnY2OWtaQTZJckl0aTQ0UUo3VXF3MXRtekVUQ2FQNGVjLXI2WW9ZcDZQTVVQeWNTSE9iZ1ZQaklFRXRZb1p2ZDFGeGE2OEZPUENvSWpmZjVVUk5wWV81X2RwaU1YQWdrN0RfZ2ZZd2pFUmFremM1ZkJvQU1rZW1RWDNYdUd5Ml9uaFVTSQ?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-14T18:11:12.000Z",
+          "published_at": "2026-12-14T18:13:09.000Z",
           "score": 3,
           "positive": [
             "launches"
@@ -1135,150 +1264,11 @@
           "clickbait": []
         },
         {
-          "id": "adbce4c2d7530b16",
-          "title": "Google Cloud Up 103%: Alphabet vs Meta AI Stock",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUl91VXRJWTkwNG94WlZTUEtQUV9fQXVBeEJCWmZrVE4wMGlWNkx3dXpSeGxpLWNSNXVyell0OElLenVEUHU4dDliSnZ3ekVMejREN2NMeU0wOEZqeTlOcG5fbnFqM0FBbHRkTGtIRWRTT3FrWG5icVdFanY0OFl3Uko3T24zTi1MNnI1dQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T17:10:23.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "a01ec74321c30864",
           "title": "Google announces the Gemini agent, a free and proactive assistant with a continuous conversation thread, available via Gemini apps, RCS, iMessage, and email (Reece Rogers/Wired)",
           "url": "https://techmeme.com/261214/p31",
           "source": "techmeme",
           "published_at": "2026-12-14T17:10:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ec100849f38c7711",
-          "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTTlhcnZLdE9vOWJzYlZSVUtFdXF1cUV5aVRRUEtIdTFYV2hxR0pDQXZHT00xbWdGSFNsdzEzNDZQM0k5Y1BYaWV1elJnYktWWC1MWXJIRE90VklTSExQdjgzS1ZfSXRDUGZkZHlsMXB2bUxoQlZB0gF8QVVfeXFMUGY1LVRyZlU2bnlGd2hKWHd4M0dRYjBkb0xqVVJrbnRPNGxMbFlfZTB1WkVSVThmRXVubS1qRWVYMExjUlBhbWlvUlFhcEhoWk1KZVNQYVRyUkVkVUNZSEJZOURybDg1Q1BNS3Y4d3lfZ3R2QU1qZ1Njd0JQcA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T17:00:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5a042c05ec59ae08",
-          "title": "Google Unveils Redesigned Personal Agent for Gemini",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTjY5Vm5wU0NlbFlNU3Z4c2VlaUF2eTkyZjdubmZUVGtGM0lPTVBPbVlBaUxQanA2N296RldmVEdkeXdIeUJfTjdWUnlLYktXNGJ3QUF6cmpUVmZGTzNCN1VmRkxvbWFMYlpMZjZ4aHA1Y0xRZXdpMkdqZ0lLVkxNNjJrYnc0bzk0QmNsRVdyM2ZlQQ?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-14T17:00:00.000Z",
-          "score": 3,
-          "positive": [
-            "unveils"
-          ],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "amazon",
-      "name": "Amazon",
-      "headlines": 13,
-      "index": 3.1,
-      "mean_headline": 0.4,
-      "sample": [
-        {
-          "id": "2d7364aee2f870a5",
-          "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
-          "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands",
-          "source": "aws-ml",
-          "published_at": "2026-12-14T18:44:07.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "673d395ff8bacc13",
-          "title": "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
-          "url": "https://bsky.app/profile/apnews.com/post/3n4nlavrmyz2t",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-14T18:35:18.000Z",
-          "score": 3,
-          "positive": [
-            "leader"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b282d5547a48ab13",
-          "title": "Homesage.ai Lands on AWS Marketplace, Putting Real Estate AI One Click From Every AWS Account",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQelZVWkQ3VUhDQV85NFc2V1Z3SHo3OVBtU3B1THBFSGJZbUdwMUI3bXdnQUM0R3VCeXlqbk8tQUNpUDY4ZTFtVlhmLWF3eUNYMW16N3FoR2g4VlhLX1p1dEhCWER3QXhSNkZNcDZ0UHRnY0Y3emhyeTVZeFFBclNwZGdtRm1FT0pHeTBnTHpUdTNBY0xMbGh1MnJ0eFg1NXMwZUU0bkxObkxEWjN1UWNSaVp5SV9FdzZGNS1RODZvR25LQ3Z6TWZJUHF4cGRnMnptdk1EcGdkNUc2dw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T17:22:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "033c3ff94c9926fa",
-          "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMkFsV3hKY3gxdkYxbktOTXNGYm1nQWlWWklaYkpmbFA2eVZ2Y2YtTFdtUXBvWGFpb1R3MmJvSXl6TWJLNzRJbld1NnJOcVhqTG5td1gySElRSTBmSXBid1VCX2o0VFk?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T17:20:00.000Z",
-          "score": 6,
-          "positive": [
-            "open sources",
-            "open-sources"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "7f7a2576e5e2bdc0",
-          "title": "Fake Amazon, eBay and Best Buy websites? New AI scams target holiday shoppers",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ0FmRVdObE1IUVhvTk1xOGZTZ0hMZmp5czh0OF9FbVlXc3FmSk9OWE9CbHBPa2U2dEtoVjNkWXFLdjU2TWRGaEdodUVTWFJCMGRRNEl1NXR4dEFfZ19MTTAzR2pRbnBBNVNUWTFmd1ViTk5YQnRReW43V0FESzMxLTRBaEprNkdZaEctVWVQUV9EU0VvX0VrMDJsSlkzQlNTOURmTFIyWVVFTENjcHo4ajBEVG4wMWpGVUJGOTR6X2JleVVtZHFRZXpkUUVaTDdILUZsQjZR0gHqAUFVX3lxTE1BQVJsS1pDQjMxenplX3VJa2E2MXRfdjBWVXk2eG45d0pSazlLeXJNaTRPNzVTdXNPRzR5ZFV6ckhHM1QxUF92LVBIRjNPNnBpdnM5YXAxWFlEeWRjdU5QOXRwR2ExbDZVZXpoN3hQLVRYR1ZtZk16SjRGWXBvaGRFcl9mUHIxenc0dVZ0U3FfbzBJU2hLN1h0OW91T1BDNHJSZmdlSl9HeVV3MnpCQ1NsRVhyVV93eTlFRkl3dENzUFJwWWlsZy03V3M3emR5dVVLT1BNcWdvQmxsMUxLdEJfZ0VINVJUaDAydw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T16:46:57.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "scams"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "5c544bf181ce4730",
-          "title": "New York’s Challenge to Amazon May Serve as a Model for Other Cities",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdU9sVEJncWU3cEF6ckQyYW5rcDAzT2ZFUkM2b2N2ZFo3bmFadTVZZzRzS3EwRGxBUHcyMERQLVlKeW9QRkc2eHRJWWVTNVZqckZIcVB6Q1dDa3hrbmZFWHpCeEFtWHN3NndyUk1qR1Y3eTNiRGtDcVlhTjEyTUc1Wm1LNU10ZjZsUVZ3eW1sNXlRaWJOcFlDWTJBVU5LVHZVTUU3eUwzZVMzdVE3UXJiVXRDSQ?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-14T16:36:52.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5dc9e910908e852c",
-          "title": "NYC Is Poised to Pass a Major Win for Amazon Workers",
-          "url": "https://jacobin.com/2026/12/new-york-dpa-amazon-teamsters",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-14T16:17:53.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "4431c99a4021a5be",
-          "title": "What Mamdani’s Amazon Bill Means for America’s Largest Company—and Its Customers",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZHhXSGQtNl9vNU84S2Q4OG9VTmI0VWlONGdqeTdObXVVbVFHU295ZkNOX1NjbFVSUXlnaWhYX2dSYVdqTlcxWXNJTzdyT0o3a3VGRHlEZ1JNQ2lFY1ZpUHlvSEpfQThMNEVRQmVHNGpLM3ZkM01CcGNnM1pfT0tRb19PZGRJYkk?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-14T15:45:58.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1293,6 +1283,28 @@
       "index": 2.8,
       "mean_headline": 0.4,
       "sample": [
+        {
+          "id": "084dbdf58cf68a08",
+          "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSkpiSk5uMk1walNqeVk5UFE0SFdRUzQyVnlSaGw4UzA0RHBFMzdmUW5MZjR0Mm1pdXp0akNPRGRSTlFQRzh6MWlWS01RWmhLUXBNcjhMRmx5YkV5SEtVV1JlMnRKZ0JaZVFtTWpXcC1BVjR5cjZtSEJGdGxiYmNFM3ZVTDNUQ0NhakRNV0RUUGlqNnRJb2xiNEJhTDZYMi1vVGJ5RVpKWjNEZFhjZDBYX3VGSVZaZ0ZqeHBGRG5rYXpRMTNnZXhVdWpnMzRwbkdMWHFDZ0JQb2dwNms?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:15:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "1df416ef1da97a6b",
+          "title": "Remember when DeepSeek wiped $589 billion off Nvidia (NVDA) in a day? It just revealed a new AI model trai",
+          "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQNjV3YV9pajd5TlllNHBMaWd0NjBJUDZfRllDanZidWppNFdrV2xVaU82TkNYQ2NkQW9MTFpLNy00N0x0b0ZmZ1pOLVpLZ3N3OU5aUUZmYVpqckJfTTktaDkyZG9SLW84cU5LbWswWnhXbmN3NGJhS0xvenlwWEVSS0dNZy1DbVR1d2k2aml4RXQ5M1dkOWVLWWJjMTN3NVNiemVkX2tKcjFKTVpnYXh5NnNGNzRoeFpKVUJMNmRickxaQnVzT3ByZi0yMkhjX19SekZBVDZmVk5SRnRpLWJaLWozN05KX2NhVWxfM1d3YWhJNkNXbUZGRFR6LW44TGQ4cU9MTTRTSGVFWVk2YXpGTUFRcXBYOW1oeTJQTjl0dE1KNnMwcmRPM0g4VW5hU2VOZnI1ZlpjdGhRXzdnTHRKRjZMU3JzTExCNW1uTWJmSnFPX1JrTHBuTnVaQVk5cmtQZWfSAecCQVVfeXFMTm1TYzB6eGd3UEhTcHRJcEVrbzBSbU1zN1gzRDFNU08zZDZoSkFVN0JwbUJ4NWpadXBoY1VwQzhNZVNMTjlEYjJIV0pLNHl6eTBjNEtXSzh3V2h3MWxzMktFd1ZOYVJaRzVqQzlTZ1VXMWh5V1VKTEg3dV9rOHFHOGhTS0NNOTFuNGdQM3VnM0dibE5FdUpJb1FPVTJpbG9BUVNCLVpXQVRGZVE4ODNxRm9PdnJ2WjFZbHVnTjBkZjZhZ2tacldtamdKWHdpNWVVWGZ2NFl4U05xLV9aa3Q3WUE3cndBcWJrZ3lsVWJNdDRVZEZjMWp1MTBLUXFTNHJ5bjBQN2dhalJTRXlwdzJRMUN0NGtFUlZEeXhzOHB2LVFBME9xOWtNUW1VaXhiT0F5eW1TdE1nM1lfWEE4c0tMUkk2S0xQVG1rT3FTUDc2d3hzVkNFbHIzU2NEYm0wZUw1WDMxRERuQzg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:13:16.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "607def157eab5453",
           "title": "DeepSeek V4.1 Flash 1214 adds computer use and open weights at the same API price",
@@ -1325,28 +1337,6 @@
           "positive": [
             "beat"
           ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a3c2e0a1fb80b2b2",
-          "title": "DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License with autonomous desktop control",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS0hNYnpWQTgtX1NWWktYY2dzd1NvTEU0aGIwMWJkS1NTV2Y1QklmQkt2XzdrZHFjelVYOWFQajNzLUN6cmxvRTlTd3V3Z3RFc2NRaEdmeXJqQWQzVDlvNmZUbU8xanF0cjVBMHRHM2tpMnZGcl9ueF9KVWZKdlkwOENWQVd2TE5NTGIyS2piV0N3M29KeDFEQmJWTVlqcHFYQlJ0a1lLekltOEJpd2R5X09pTG43alA4cGo5YWxKanl5MXJvT0tqcURxUmhmdw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T17:32:37.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b06be13fd7e59652",
-          "title": "vLLM Ascend Benchmarks DeepSeek-V4.1-Flash",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjSkNzY1lOSnN6MWcxWDg3QldmZ05rcnppd0taeVl5NkVQX1VfWmlVWlRCcUx5NVZMVERDUGlraFlFQ1VNNUkwckpDdnhQQXRLdTBYRHV3N1VVZDlGNkNkampHRkEzTjlYanRoX19aRE82STdpR2FjcGRlTUY?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T17:22:42.000Z",
-          "score": 0,
-          "positive": [],
           "negative": [],
           "clickbait": []
         },
@@ -1390,9 +1380,9 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 36,
-      "index": 0.2,
-      "mean_headline": 0,
+      "headlines": 43,
+      "index": 1.3,
+      "mean_headline": 0.2,
       "sample": [
         {
           "id": "974ad9b2839a5e5f",
@@ -1406,79 +1396,79 @@
           "clickbait": []
         },
         {
-          "id": "8b2f015fa9d4c39c",
-          "title": "Google takes on Claude Duet and OpenAI’s Dots with new proactive Gemini agent",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pSjhUQVE0VUFMWWJfWEFWdktEdzY1RXVFRlhJTXRGSVZINE9NXzBXU0ExY3FFTzRxODBuRjlPb1BUT3lGbmk5NmJBQlRBZHBJWGctM1pwb0llQllOQXJWblQzSzAtWWV1?oc=5",
+          "id": "3fdad525fc933fd3",
+          "title": "OpenAI Merges ChatGPT’s Chat and Work, Starting With Pro",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVjMzSm9fRHQ3NmFudEQtbkZmQVBwcmRmTTY2cHVzNHY1XzJuTm5jTDZHVlVXaEJBX3hmQ2NGLXlQREJSNnJSREczbUtzTTdsaWpOaWhGTTB0QUZtaWpmblltb2J6VE5PbG9lNW5COTdsaE85Z3U0NVhkV1VDcTNCc1RPZGhpSUx2MVdSbzdyZEpoOTQ?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-14T17:35:09.000Z",
+          "published_at": "2026-12-14T19:30:40.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "38236b1b427b79a4",
-          "title": "OpenAI status: Elevated error rates in ChatGPT, Codex",
-          "url": "https://status.openai.com//incidents/01M9RNR3B60NGC52DM88NQ673R",
-          "source": "openai-status",
-          "published_at": "2026-12-14T17:27:34.103Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a6afafa6af365a54",
-          "title": "Anthropic vs. OpenAI: Which actually takes AI safety more seriously?",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMlU5YkZMS3lTVmhmMzBlb1Z6QWd4bU5Jd2xvUWtVa0QyU3NGRTJSTl8zVkVkd29tTDBTOXhoa3UwNjhSdjBhOUZ0NWV6QWFWOE5aTHRRaHZqVm9pTC1hTkcxNXNvemNndjFmczFWbDIwSzlldS1pdE1lQUo1Y3BrTmU5dkdhQQ?oc=5",
+          "id": "f012603c09d35fbf",
+          "title": "OpenAI is trying to make controlling your Mac as easy as on Star Trek",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUlFHcWdHRkd0SmE0eHhSWkZ6Q0ZOLVE5NjdQVFRUdnpDLVJfMEtERnIyRkJMVTJOa2EwQWhyUDNRM282ZGdaTUpiXzhHX0lBRkMyWlNYa1NmcFFlWjJScEVUcmZhVGlNZDRURGROQmx3ODFhZjBSQXJSS19HRlZBOEd5S21TODZFY3RsU3dDYTNqNlEzRHYtOHBuU2tZYldsczdUbnM4dG5wU0plYWl0S0JR?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-14T17:05:40.000Z",
+          "published_at": "2026-12-14T19:27:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "5151d34fe5b3f846",
-          "title": "Artists Protest MoMA’s OpenAI Party With Guerrilla Projection on Museum Facade",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTWdXVW10enhyWjBVODE5RlZGSkR2d0VVZHdLQXZGNkpOZ3MtNUdVRkszenlKU3JDTWlQNFdfdUg2MmhTbmFtTVBEQmRfaXZYYjBtb1NRSjh2WksxNUk1TjZUV0tXeTY2RHBEV2ZmeHA4b0Vxb1huT0pWWFo5c0pXYk5KeHBOTnI2S19NbllpYWJRem85aDdkS3hsckotdFo0RzJCWFFyZw?oc=5",
+          "id": "f510c29d4ab73b39",
+          "title": "OpenAI's Skydive utilizes users' voices to drive AI tasks at higher speeds",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUXRDWWtqSFFWNC0zMlV5S2xzQ09uODRsVmdLYjYwQ3d3UmdEdXExT285RTBfUEpnblZXa1FBUGdWZk5zNTAwZllQX0xrQU00TDhzRlRpOVVNMzJYdm5hNUZJeUtsT0ZSSzc3QnhkSERUVFhCaV9BTHRsQXdXU2hPVUxZZGtkMzdjYi12dUdqZkE2bHBvRXZ0RldXSzVMN1BUV3BjeGNrV2pHMW95Ync?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-14T17:03:24.000Z",
+          "published_at": "2026-12-14T19:24:07.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "dc2f2595ff59f46e",
-          "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR3JxNzNvVEc4Z2hGS2lUM1ZWSDNubTRoSVFveVd1YlJ3VF9GRXpBT3d2aGowTGVLS3M3b3JIdDJxSkJvRzBfZ1E4UDBScjBtWVRGQVNnTU0xdTF1OGp5bnFKRDNrQkRjckxhajFEZWU3LU9BZkJYSWpTVGM4SWx4QjlfcXBET0kzZUlxRUs0em9NYmJMM21IVU9OZFNyZkdqTUwtZlZBRjM0bHNJX0Iw?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-14T17:00:00.000Z",
+          "id": "f33125baa0ba650e",
+          "title": "OpenAI Rolls Out Skydive for Faster Computer Control on macOS",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNelREUWdjcUJld3otcnVMdXVFbWNxYWk3SGx3MkhqR3lwdVA1cFlNdTJzR1pQeFYyMmVUbUh3b3hWZVpQTDNOWlZUMXFfNnpNbXNsdkgwd0lKeHhuU1ZjbERNVnpBYUZZdlVXbGJMTllRbnlUMGRkMzNNQkNoT3IzMkktVVhUdDV1OGlB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:18:03.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "cb4b6e71fa6b9c2b",
+          "title": "OpenAI says Skydive uses a live video feed to inform its actions and is built on top of GPT-6.1 Terra (Nat Rubio-Licht/The Deep View)",
+          "url": "https://techmeme.com/261214/p45",
+          "source": "techmeme",
+          "published_at": "2026-12-14T19:15:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "587e4ecf21839bbb",
+          "title": "OpenAI and Google Unveil AI Agents That Control PCs and Payments",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1EwR01ZcjFmWUc4WS1rb191WWpCVEZndS1IQVA1MkJXWVJDM01aQ3JmbGhiUmlUVGFQUTdPc3p3TnZDX1Ezb1B0OFlvbnczeVhUNExhRFZULWFtajQ0ZEhTUl9kYUFDc2RwaFpMdXJVZncybWdwcWdVaXBEWVRRZTZwVGgwS0xr?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:06:07.000Z",
           "score": 3,
           "positive": [
-            "launches"
+            "unveil"
           ],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "d01a687dee19c31f",
-          "title": "What Is Project Primrose? OpenAI Plans Major New Texas Data Center",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdVhPZWl4dnFRMExOajkwTi1fYmJGRzBZR05hVElnNENLUnhQZFVtbkVPcExsX0F1b3RTNFByZ29RZXF1clBzcVU1TFlTWWtPeHdDV2ZwcUNWbGcxZ1ZLQW5WQW54MHZZR2VZUEo5eWswQkpEWWxQRWlwOURscEVhZjY4Wms3aEMtNmJUeV8zbUQ5RDg0SDJLdTdMQ0lXUjZu?oc=5",
+          "id": "35e0cb60cb902cfe",
+          "title": "OpenAI’s New ChatGPT Tool Skydive Can Quick-Control Your Mac Completely With Voice",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcURPTDNIZTBfUXloUU1paWJ1eWNndHBiLUpLMjM1aTMyLXpwcUhpdXJCVTMzTnl4dV9NdWVNZ1E0NmVnUUxZV0N5SFdwYVZVXzd2SDVRRDh0bHdjdVJJRk5pTGFuMWZfdUdPOEl0UFdMYUFXMVIxV1U1UVd1OTZoMHhCVnRqV1lWWmFWS0JTSFJOckM5Qi1reVVB?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-14T16:54:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a2975ff67662291d",
-          "title": "OpenAI Livestream",
-          "url": "https://twitter.com/OpenAI/status/2132513502808182876",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-14T16:33:29.000Z",
+          "published_at": "2026-12-14T19:00:14.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1489,10 +1479,32 @@
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 33,
-      "index": -2.4,
-      "mean_headline": -0.3,
+      "headlines": 35,
+      "index": -3,
+      "mean_headline": -0.4,
       "sample": [
+        {
+          "id": "084dbdf58cf68a08",
+          "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSkpiSk5uMk1walNqeVk5UFE0SFdRUzQyVnlSaGw4UzA0RHBFMzdmUW5MZjR0Mm1pdXp0akNPRGRSTlFQRzh6MWlWS01RWmhLUXBNcjhMRmx5YkV5SEtVV1JlMnRKZ0JaZVFtTWpXcC1BVjR5cjZtSEJGdGxiYmNFM3ZVTDNUQ0NhakRNV0RUUGlqNnRJb2xiNEJhTDZYMi1vVGJ5RVpKWjNEZFhjZDBYX3VGSVZaZ0ZqeHBGRG5rYXpRMTNnZXhVdWpnMzRwbkdMWHFDZ0JQb2dwNms?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:15:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "1df416ef1da97a6b",
+          "title": "Remember when DeepSeek wiped $589 billion off Nvidia (NVDA) in a day? It just revealed a new AI model trai",
+          "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQNjV3YV9pajd5TlllNHBMaWd0NjBJUDZfRllDanZidWppNFdrV2xVaU82TkNYQ2NkQW9MTFpLNy00N0x0b0ZmZ1pOLVpLZ3N3OU5aUUZmYVpqckJfTTktaDkyZG9SLW84cU5LbWswWnhXbmN3NGJhS0xvenlwWEVSS0dNZy1DbVR1d2k2aml4RXQ5M1dkOWVLWWJjMTN3NVNiemVkX2tKcjFKTVpnYXh5NnNGNzRoeFpKVUJMNmRickxaQnVzT3ByZi0yMkhjX19SekZBVDZmVk5SRnRpLWJaLWozN05KX2NhVWxfM1d3YWhJNkNXbUZGRFR6LW44TGQ4cU9MTTRTSGVFWVk2YXpGTUFRcXBYOW1oeTJQTjl0dE1KNnMwcmRPM0g4VW5hU2VOZnI1ZlpjdGhRXzdnTHRKRjZMU3JzTExCNW1uTWJmSnFPX1JrTHBuTnVaQVk5cmtQZWfSAecCQVVfeXFMTm1TYzB6eGd3UEhTcHRJcEVrbzBSbU1zN1gzRDFNU08zZDZoSkFVN0JwbUJ4NWpadXBoY1VwQzhNZVNMTjlEYjJIV0pLNHl6eTBjNEtXSzh3V2h3MWxzMktFd1ZOYVJaRzVqQzlTZ1VXMWh5V1VKTEg3dV9rOHFHOGhTS0NNOTFuNGdQM3VnM0dibE5FdUpJb1FPVTJpbG9BUVNCLVpXQVRGZVE4ODNxRm9PdnJ2WjFZbHVnTjBkZjZhZ2tacldtamdKWHdpNWVVWGZ2NFl4U05xLV9aa3Q3WUE3cndBcWJrZ3lsVWJNdDRVZEZjMWp1MTBLUXFTNHJ5bjBQN2dhalJTRXlwdzJRMUN0NGtFUlZEeXhzOHB2LVFBME9xOWtNUW1VaXhiT0F5eW1TdE1nM1lfWEE4c0tMUkk2S0xQVG1rT3FTUDc2d3hzVkNFbHIzU2NEYm0wZUw1WDMxRERuQzg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:13:16.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "b0045fad678a723d",
           "title": "Can Congress Stop Nvidia From Selling AI Chips to China?",
@@ -1505,15 +1517,24 @@
           "clickbait": []
         },
         {
+          "id": "061e762fe8c7602f",
+          "title": "The latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for US-China relations",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUh4YzRjMkt3NXFsdkJKWFJwaGFLT3lfVlZfR2FlbkpNbGhYT0FqaDZVUlRic2Z5bWFlbW9YLVR1Y0x2M3dqcXd2emtJTmFGcWkxaFB3SkFKZFBoY2FvT01vZUJhSjFiWHk2UGNvRnVMb084VEtRZXV0cGViWHh1NUV6UVktTWNIMW5NMjln?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-14T18:28:48.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
           "id": "d6d4917386d961a4",
-          "title": "Aravind Srinivas says Perplexity closed a financing deal \"with substantial backing\" from Nvidia at a $35B valuation; it was last valued at $20B in August (Micah Barkley/Bloomberg)",
+          "title": "Perplexity CEO Aravind Srinivas says the AI search startup closed a round \"with substantial backing\" from Nvidia at a $35B valuation, up from $20B in August (Micah Barkley/Bloomberg)",
           "url": "https://techmeme.com/261214/p33",
           "source": "techmeme",
           "published_at": "2026-12-14T17:20:01.000Z",
-          "score": 3,
-          "positive": [
-            "deal"
-          ],
+          "score": 0,
+          "positive": [],
           "negative": [],
           "clickbait": []
         },
@@ -1523,17 +1544,6 @@
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTI2RXQza1dIbm5rdUhOR3FaU0o1Sml3ZmJhYjQ4RlNtX0t5S1NDZ05LU2FQZ09oeFFRMGMwSUFESHhOUGNJbmVxbjFuSUQ4MjJ5WjFGYmtkdFRhMFRmc3FDbkYzUm5NMzJaMlo4MUtQeXVKYk9xMHZUUTlpUWFfcE81bXFKTF9IWnhidW9lcE45RUlWTXQyTE5zOGp3VDk2eHA3NGJEQngyeHVaZDN2V2RCVmdic0daLXB2ald4Xy1LSUk?oc=5",
           "source": "wires-ai",
           "published_at": "2026-12-14T17:11:03.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "1e24dd886b00870b",
-          "title": "Security, Credit and Nvidia: What Will Define AI in 2027",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2JWTFFWMTJtWndXNS1ESmpFbHI0ZngzSkx3ejhISTNmSXFJWFc4S1pwYXR5S3BMQ28tMG5kTmlRUXpXeW5nSVg5Y3J5d2txa2RlcEY0UEN4Qi1CZ0FFNzNMMk9RNWcxRDJXSU0waFVYSGFfSW02dTQwOUN1VWVZeEZWVDlMTEs3dnc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T17:00:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1560,127 +1570,103 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "06fe9a0412b7085e",
-          "title": "Source: Nscale has been in discussions with Nvidia about a financial guarantee that would help it secure loans to keep building a data center to serve Anthropic (Cory Weinberg/New York Times)",
-          "url": "https://techmeme.com/261214/p27",
-          "source": "techmeme",
-          "published_at": "2026-12-14T15:10:02.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5154d2d4305011af",
-          "title": "Senators will call on Lutnick to launch Nvidia chip export crackdown",
-          "url": "https://bsky.app/profile/washingtonpost.com/post/3n4n4pko4y32a",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-14T14:15:04.351Z",
-          "score": 3,
-          "positive": [
-            "launch"
-          ],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 55,
-      "index": -3.8,
-      "mean_headline": -0.5,
+      "headlines": 58,
+      "index": -4.6,
+      "mean_headline": -0.6,
       "sample": [
         {
-          "id": "e31fe86956fa77c6",
+          "id": "d7c038c869d5b926",
+          "title": "Anthropic’s game-changing math results verified by independent mathematician",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbTZiQ3lIYVczMVBNQl9PUGJhUFVoSS1kN0Zycmx6M0s5Y1g5bUthbzRiS0pXRjZNSUhXQlRKWldUd2ZGOGhHMzUzUHdqU0NMRHZNaGQ3M0NGR1loZmNNU0Y4VEk4dnZfMk1EaVBVVTlNSEpvckdoM3ZOU0ZleWZuUlNMNXFQek5HMERnazBSRTZEVTV1WThUWDNPZHJXckRObVJ2dGI1Zy1tSGwtYzl6dzUwRlp0TG12VEZZ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:20:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "a5e63601797f6b3f",
+          "title": "Anthropic CEO Amodei Reiterates His Warnings About AI. He Gave His Current Estimate of Extinction Chances.",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1JPaWliY25RWGtRMlVnaDI5cFdob0F2NTJucVhIcTlCa0IwQ1RGUncxeWEzaGlCQnAxQktVc2pGdFEzYWNLckNXaWtTcTJpUHQtdUdZVUNYS2V3N0YzWTg4a1Q2RmY0QzRLSXFvU01mN2NqNTlubkRkNUxSNEkxTHNjbWFrMlFt?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T19:04:47.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warnings"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "a55989d9b9489715",
+          "title": "'Leading the charge to singularity': The 6 most interesting takes from Wall Street's bullish Anthropic coverage",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSC1jS3RaUjQxMWFoV1drdTRTYkNnM0VDNkNESkt2eHEzS1V2dVJjdkN6ZjRtNlhjc1UwLVZMNlUxV19CeTZ4cWhZeEllQzFUM3paMnkwTlQtVVRlRjJJQWxUTkV4UGhyanJrTUlnTVlhclpKeEZLdVkzUDZxbW9NWThlazg0UnJwZ2hTd1dkU0huR2JtN3ZONFk4YjZjWnJJS3RR?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-14T18:58:00.000Z",
+          "score": 3,
+          "positive": [
+            "leading"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "99d3d31dd6fd4e4f",
           "title": "Why Anthropic Stock Is Up Again",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jcFVKVGRZVTUtQjYtaVhPSjVCdm42TlQ5dmVhbWVWT25lczdEeFFUb2hCaTd5czRubURXNlBuRUw5SFBpbXZ1Rk9IcDVvdExwNlExcHY0WmtDVjJXc2dqSEdkSWhKSjFmOFZKaldRRTU2WGJIdEkwSGotaUplYTg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMUhYakdJeXVTbGtxVEdfT0NuX3dndFltODBkbjBPNkhXb1RKVHpILWdwWDJBbWtzYlNSb1pBby0tOG16cmEteHJZek5mTDdKcEJuYko3WjBfN2lScVVWdUpJdkpUelZBa3BBQUlnZWV4RFcyWTZkeVlMampCU0kwVjBtbW1HcmVaeVI2X0JENk9vMTBn?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-14T18:33:02.000Z",
+          "published_at": "2026-12-14T18:53:02.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "4c2274617581da53",
-          "title": "Wall Street banks bullish on Anthropic as quiet period ends",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaHlkZlZoNDVpSGtMVXlEaFVfX3AxTm5FZ0d5UWt0enIyc3V5RGw0eUtndmlENFhIMGxfcWl5OG4yQ3c3TTdCS1BHWGFwVUdHdnY5S2RwU0dYWWdNWW9LejRKYjJ0eFBJcEE3a2lOZDlva3lPLUJqanRhd083U1VaUE9lSHU?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-14T18:30:36.000Z",
+          "id": "e79ce2345f28de25",
+          "title": "G20 AI Talks as Wall Street Turns Bullish on Anthropic",
+          "url": "https://bloomberg.com/news/videos/2026-12-14/bloomberg-tech-12-14-2026-video",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-14T18:52:09.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "c37f3a4caf0be674",
-          "title": "Anthropic to Benefit From Frontier AI's Impact on Humanity, Deutsche Says",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdFA5OGc4Ym1vSkNuLXVKVGhOc1Y5V2w5VEhSZXpzYmxWZHM0YmZnWTJ0V0RiS2pvQWtJUDE3dzlGMWNsSWdFQllwOW1iX3NaUHhYbEFRR2RoVFhvWmttY3FEMndPdXdwM0JqeEhwSTJkcmt1NHF1MzhCWG9rMlhmSWJ3dzNvR0RMbkRYeVFOWWtOMFdrS3lWaVdJRmxHTTdNdTU0eldRbnpNNlZKb253N0RCamhrSlFLRWoxTjdNNDctelk?oc=5",
+          "id": "a45a6d5c9b48e7fb",
+          "title": "Could Investing $100 a Month in Anthropic Help You Retire a Millionaire?",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYlRxYmNZS0IzM3BIZGpoYTNOMVpmamM0RlVxeG13QlA4VVdYWVBURW5NN2J3S3p2bHlhR1BMcDVhOS1yN1BXWGIxUTBYaWRUcUlJbnJKNzk2ZngtNldLUGpEaEpxSWJCNWJZN1pTdDR0RlZUdk50UHFVYTNyS1BQZDM3bDlRcVhLLTd4THlpUTVoRVpoR3JSQmE2RQ?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-14T18:28:22.000Z",
+          "published_at": "2026-12-14T18:50:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "107fb7ddab55d7e2",
-          "title": "What We Learned About Anthropic From Its 40 Buy Ratings",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWGRmWk9qOXdhbDN6TTQzaG9oZ0dkR3hNQVdKcGlGQ3ZNdFVFYWRqSDRjclozQ1VrcC1sTEdnaWp6RkhISnZmR0loWmZtdjBWejQ2RFVWSTFCU0hRMFFVOXhVVUNnR0szTFpIbENBTmxYWE9UNWNudUNaYnVlWjFwMDNROWtGSmhDLUcxN1JuYlhmMk10WGJCQmxkZ0RCZw?oc=5",
+          "id": "fdd625970a562e59",
+          "title": "Anthropic Stock Gains From New Buy Ratings",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85eFM3NHM4WkxlLXBoZDNHYXpNczl2TDVYVUdxZVVRTFN3WlhkVWhPN2Fia2NGeFlfbURiUUlGNnBOT1lsZC1lNGtBbnppWTVVVEd4LVpHUTVEN2RTTlMxYVRtUlBZLXFiU0tHejk5NGdUakU?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-14T18:28:00.000Z",
+          "published_at": "2026-12-14T18:48:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "558cc342856b275a",
-          "title": "Anthropic Stock Jumps to Record Levels Amid Flurry of Wall Street Analysts’ Reports",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN1ZZRExkWlNOSW9meXNJN0VGOGxMbWFhTkxuWU1PQUZlbEJzMlJLTUtaZUY0bkNlWVQ3M0toR1pLbkZjRnN1czFHOTlkd1pHeW5GOWFmM0NSNndNTW5meTRHRTdvSnNIX3dfcXlReWdUN1lFbDI0U204RGQ1d01QRW56XzNQQjk4MXFubTFIbGV0ZU5tZXVZVnFOTmlaSGFLSXRsSEJweXJFdmtFS2hwbjBwVFBvWHhISWhiWTF3VXVlZw?oc=5",
+          "id": "30787fbbbf66ebaa",
+          "title": "More computing power will help Anthropic build better AI models: Morgan Stanley's Brian Nowak",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUXJTeUdDVGRlRHdQV0hrRjBMS1VuNlNvUGVCRDQ1dFlNZGpQejQ3U0oxajV1SklLZDMwQkZLUlhFZUxfWDFBVFN0QldYM09Db1RnNVhyNXpMc2J0QWFYQjQ4MGpScDZHZlpRa09WZDVCcEwyV09wbVhhdWM5QzRLWUJkRi14UmZhLVV4RHdRcnNGT0dzVWtXYkxsdWlBbzV1R3FteGl1N3A5T3gwQlNhZlZSdUtHcVo3RlRUNmJBWVJtaFpWQndCYmI3VUo4dzg?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-14T18:27:54.000Z",
-          "score": 3,
-          "positive": [
-            "record"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "927127e99ed3260b",
-          "title": "Anthropic Launches Claude-Built Home Screen Widgets in Beta",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSHBWS0hxNzQ3UWZ3anJNUHotNDlSMFV5NDJYUTc5Q3FhSkg0TWk1NTZTSVBYOVFYQlI5SUlMUUZMTURHOXo0aE93UzZ2ZDhFMW1FU09Gc0NjbTBHQ2ltX2RSbkpadzZJdWdLcmE2MkM2RElYcVVfRGs0RVp1eC1SY1U1UlIyYUJF?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T18:27:07.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b654ad0098ab0d27",
-          "title": "Dear Anthropic Stock Fans, Mark Your Calendars for December 15",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUkNLR2FNVWY1S3ZPSGs2VjQycGl6RXYydTZxZlJOUG1yYlVuZVI5ZTN5c0xLakhYTWZ1cHJ4ZnlsYWtMeDMtREtPcDRDWm5JX1BUR2Rma0pvSm9BdThHbnEtNG5MeGh1enp1Q21wS3E3d2hHTzdzOVA5UF9HSW1qMWRaODRMZ29kdVJJZHgtc25fVUtsdlFqTGFvSlJTXy1id2hBRnhDQ1k?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T18:22:03.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "c8071bea156d8439",
-          "title": "Anthropic CEO Downplays Colleague's AI Doom Odds, Calls for 'Speed Limit'",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS1J5dTF2UVd6cG1RT1ZZM1EtcmY3U2ozUkFFcV9RbmJ0SDh6WUFEMUlEbURoeFc5OUdWRE4zSURVM0g1dmRYY1V3U0VYd283NnRHc05SemlzbU9Hd3NpdURCVFFoTlhla1dfOHNFZTFJdFd3LW10WmNfYWk4U08zY3E2ZW9nLTVvajlKX09Uaw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T18:14:53.000Z",
+          "published_at": "2026-12-14T18:46:49.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1692,26 +1678,28 @@
       "id": "meta",
       "name": "Meta",
       "headlines": 10,
-      "index": -4,
-      "mean_headline": -0.5,
+      "index": -7.2,
+      "mean_headline": -0.9,
       "sample": [
+        {
+          "id": "059874a1633a293a",
+          "title": "The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favoring its own AI tools on the app (Unnamalai L/Reuters)",
+          "url": "https://techmeme.com/261214/p41",
+          "source": "techmeme",
+          "published_at": "2026-12-14T18:50:01.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "probes"
+          ],
+          "clickbait": []
+        },
         {
           "id": "df5f0e7cb3fad828",
           "title": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5",
           "source": "wires-ai",
           "published_at": "2026-12-14T18:32:26.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "adbce4c2d7530b16",
-          "title": "Google Cloud Up 103%: Alphabet vs Meta AI Stock",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUl91VXRJWTkwNG94WlZTUEtQUV9fQXVBeEJCWmZrVE4wMGlWNkx3dXpSeGxpLWNSNXVyell0OElLenVEUHU4dDliSnZ3ekVMejREN2NMeU0wOEZqeTlOcG5fbnFqM0FBbHRkTGtIRWRTT3FrWG5icVdFanY0OFl3Uko3T24zTi1MNnI1dQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T17:10:23.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1794,10 +1782,21 @@
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 24,
-      "index": -25.3,
-      "mean_headline": -3.2,
+      "headlines": 23,
+      "index": -25,
+      "mean_headline": -3.1,
       "sample": [
+        {
+          "id": "af459807f960e4e6",
+          "title": "Google, Microsoft Back AI Cooling Startup Karman",
+          "url": "https://bloomberg.com/news/videos/2026-12-14/google-microsoft-back-ai-cooling-startup-karman-video",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-14T18:50:54.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "d4673edaca986244",
           "title": "AI-powered hackers exploited one Microsoft flaw to strike 80+ U.S. organizations, NASA included",
@@ -1882,19 +1881,6 @@
           "score": 0,
           "positive": [],
           "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "918c56f6559246fe",
-          "title": "Hackers Use AI to Breach U.S. Government Systems Through Microsoft IIS Vulnerability: 9 outlets compared",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNjdJYjZJd3RuWFNrcmVOekpRWXB5Z0N5M29NRGtfWUFnT3BKSGRsYW5TU2dPX19IUUFUSGQtN3VpTUY4bktuNDFnaWVPN2xqSm54dUJzSEZiTTRBYXBEX19aR1hwVzZsbnVNaUtCanNSZHlMLU0xNnBrdmktdmhvcDl5VlkxLTNSU19TODI3R0xoak5jcG1TZ3NwS2NCMjNHeU13TW1yUk9RcWVmWnZ0dEVzUDgzZUs3LXR2cDhETFVFdWxyb2pnNkhNOF9pOGU2emNRcHcyX1VoRm9iZVFSc0pxZThPRUp4LUE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-14T17:21:50.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "breach"
-          ],
           "clickbait": []
         }
       ]

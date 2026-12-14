@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-14T18:46:30.356Z",
-  "news_generated_at": "2026-12-14T18:46:30.356Z",
+  "generated_at": "2026-12-14T19:32:01.533Z",
+  "news_generated_at": "2026-12-14T19:32:01.533Z",
   "matcher_version": "1.2.0",
   "window_days": 7,
-  "window_start": "2026-12-07T18:46:30.356Z",
+  "window_start": "2026-12-07T19:32:01.533Z",
   "rule": {
     "headline_only": true,
     "statement": "Only the headline is ever reproduced, exactly as the publication printed it. No quotation is generated, paraphrased, summarised or reconstructed anywhere in this file.",
@@ -141,30 +141,31 @@
     "scanned": 800,
     "max_items": 800,
     "window_binds": true,
-    "oldest_item_at": "2026-12-11T11:21:58.000Z",
+    "oldest_item_at": "2026-12-11T12:01:04.000Z",
     "newest_item_at": "2026-12-14T20:00:00.000Z",
-    "named_without_cue": 11
+    "named_without_cue": 12
   },
   "cross_check": {
     "source": "data/race.json",
     "present": true,
-    "race_generated_at": "2026-12-14T18:46:49.806Z",
+    "race_generated_at": "2026-12-14T19:32:18.810Z",
     "players_matched": 8,
     "wire_fills_gap": [
+      "altman",
       "amodei",
       "musk"
     ]
   },
   "totals": {
     "leaders": 23,
-    "on_record": 5,
-    "no_line": 18,
-    "lines": 10,
-    "distinct_items": 9,
-    "quiet": 15,
+    "on_record": 6,
+    "no_line": 17,
+    "lines": 12,
+    "distinct_items": 11,
+    "quiet": 14,
     "unreachable": 3,
     "no_sources": 3,
-    "press_lines": 8,
+    "press_lines": 10,
     "direct_lines": 2
   },
   "direct": {
@@ -189,15 +190,15 @@
     "source": "Google News search RSS (news.google.com/rss/search), one exact-phrase query per person",
     "is_statement": false,
     "means": "Stories in the press that mention the person, counted as distinct (title, outlet) pairs ever observed. Coverage is not a statement: it never puts anyone on the record, and only the outlet's own headline is shown.",
-    "generated_at": "2026-12-14T18:55:46.382Z",
+    "generated_at": "2026-12-14T19:41:15.082Z",
     "min_interval_minutes": 15,
     "days": 14,
     "ran": true,
     "polled": 23,
     "leaders_with_data": 23,
     "leaders_dark": 0,
-    "total_24h": 291,
-    "total_7d": 2105,
+    "total_24h": 297,
+    "total_7d": 2110,
     "trend_means": "Week over week: this 7 days against the 7 before. Shown only once a full previous week has been observed; flat inside ±10% or ±2 stories.",
     "profile_source": "Wikipedia REST summary (en.wikipedia.org/api/rest_v1/page/summary), CC BY-SA 4.0, refreshed at most daily",
     "profile_min_interval_hours": 24,
@@ -215,11 +216,59 @@
         "Sam Altman",
         "Altman"
       ],
-      "state": "no_line",
-      "count": 0,
-      "sources": [],
-      "latest": null,
-      "lines": [],
+      "state": "on_record",
+      "count": 1,
+      "sources": [
+        "techmeme"
+      ],
+      "latest": {
+        "item_id": "2033645d407dbdbf",
+        "headline": "An interview with Sam Altman, who likens controlling a Mac by voice at human speed through Skydive to the shift from mouse and keyboard to multitouch (Bloomberg)",
+        "source": "techmeme",
+        "kind": "press",
+        "url": "https://techmeme.com/261214/p46",
+        "published_at": "2026-12-14T19:30:01.000Z",
+        "score": 43.5,
+        "pillar": "attention",
+        "matched_alias": "Sam Altman",
+        "cue": "interview",
+        "cue_group": "core",
+        "cue_class": "appearance",
+        "cue_text": "interview",
+        "cues": [
+          "interview"
+        ],
+        "corroboration": 1,
+        "also_sources": [
+          "techmeme"
+        ],
+        "via": "press"
+      },
+      "lines": [
+        {
+          "item_id": "2033645d407dbdbf",
+          "headline": "An interview with Sam Altman, who likens controlling a Mac by voice at human speed through Skydive to the shift from mouse and keyboard to multitouch (Bloomberg)",
+          "source": "techmeme",
+          "kind": "press",
+          "url": "https://techmeme.com/261214/p46",
+          "published_at": "2026-12-14T19:30:01.000Z",
+          "score": 43.5,
+          "pillar": "attention",
+          "matched_alias": "Sam Altman",
+          "cue": "interview",
+          "cue_group": "core",
+          "cue_class": "appearance",
+          "cue_text": "interview",
+          "cues": [
+            "interview"
+          ],
+          "corroboration": 1,
+          "also_sources": [
+            "techmeme"
+          ],
+          "via": "press"
+        }
+      ],
       "watch_floor": {
         "tracked": true,
         "player_id": "openai",
@@ -228,22 +277,24 @@
         "reason": null,
         "feed": "blog.samaltman.com",
         "posts_30d": 0,
-        "verdict": "both_quiet",
-        "note": "The watch floor reads dormant and no headline in this window named Sam Altman beside a speech cue. Two separate silences, neither imputed from the other."
+        "verdict": "wire_fills_gap",
+        "note": "The watch floor reads dormant for Sam Altman and that reading stands: it is about feeds we can fetch. The one line on the wire came from the press instead — techmeme — and links to the publication that printed it."
       },
-      "group": "quiet",
-      "reason": "quiet",
-      "press_count": 0,
+      "group": "on_record",
+      "reason": null,
+      "press_count": 1,
       "direct_count": 0,
-      "press_sources": [],
-      "last_statement_at": "2026-12-14T06:16:06.000Z",
+      "press_sources": [
+        "techmeme"
+      ],
+      "last_statement_at": "2026-12-14T19:30:01.000Z",
       "last_statement": {
-        "headline": "Altman says no evidence OpenAI behind Australia cyberattacks | Technology News",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEhuVmU2Qzk5YWJZQlhxWjVFbkFxOTRmYmsxVFpMSFBCTWhBaFZoSWxLT0RDWWpkRVFzbWUwbmJ2cmRVN210ZlRtMkIwVzl6YUtJOE9acHV2Sk8wQlBERDZBaEo0dnlSM1NrUy1PSk1MNHpYZ1pSdllTcnRnNkM4em84ckl1QUxvSXlvaWRvbnlYdXR2V1hETUpaZ1ItdC1MMFZzUDNHcw?oc=5",
-        "source": "gnews-ai",
-        "published_at": "2026-12-14T06:16:06.000Z",
+        "headline": "An interview with Sam Altman, who likens controlling a Mac by voice at human speed through Skydive to the shift from mouse and keyboard to multitouch (Bloomberg)",
+        "url": "https://techmeme.com/261214/p46",
+        "source": "techmeme",
+        "published_at": "2026-12-14T19:30:01.000Z",
         "via": "press",
-        "remembered": true
+        "remembered": false
       },
       "days_silent": 0,
       "sources_checked": 4,
@@ -260,7 +311,7 @@
           "ok": true,
           "error": null,
           "entries": 30,
-          "fetched_at": "2026-12-14T18:55:46.383Z",
+          "fetched_at": "2026-12-14T19:41:15.082Z",
           "attributed": 20,
           "newest_attributed_at": "2026-04-10T22:55:13.000Z"
         },
@@ -275,7 +326,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-14T18:55:46.831Z",
+          "fetched_at": "2026-12-14T19:41:15.776Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -290,7 +341,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-14T18:55:47.308Z",
+          "fetched_at": "2026-12-14T19:41:16.190Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -312,16 +363,34 @@
         "source": "Google News search (RSS)",
         "query": "\"Sam Altman\"",
         "url": "https://news.google.com/rss/search?q=%22Sam%20Altman%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:46.389Z",
-        "fetched_at": "2026-12-14T18:55:46.389Z",
+        "attempted_at": "2026-12-14T19:41:15.087Z",
+        "fetched_at": "2026-12-14T19:41:15.087Z",
         "error": null,
         "state": "ok",
         "headlines": [
+          {
+            "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+            "outlet": "CNBC",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUtMc2VTVXJZSkNURl9uRUw1LVlqREpjOFdsaFBSOXAyTlFwUE1wLUdIWHlJNEhUcDA1bnRaNHhkdFcyakxQRzNOTUZ0MWJVSndZVUphSDRxMFNEVmpoSW0yYk5BVkZkN09hc01SWlBqZHYxbGgwa2twQUoxNl9LZXZEMXM1MGxQWk1yTzExaUhXcnUwdl9TbzBqLVJ1anpYczRlaDY3TDFFQdIBrwFBVV95cUxPWEhmQnRfdWpDdG52WWFCTHJzYmlaOHZPbGQtTndTRkRMSE9IVzh5c3NnMjN2M1d4MGxsSklJZUVoeUw0QVZsTE9JalBodmJaT3ZtYi1rQ1ZlRi1sV3hXU3lOcFp0R0gtRHNEX183b3NzYjFDQWFOQVZxamp0U0ptYTJfTFB1ZFNJQUp6by1SWXFJQzFFTWhGQ3Q4V1hhQVMwVERvWlgtdWFDV3Y2ZGRR?oc=5",
+            "published_at": "2026-12-14T19:34:39.000Z"
+          },
+          {
+            "title": "UK Prime Minister Burnham meets Apple’s Tim Cook and OpenAI’s Sam Altman",
+            "outlet": "Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQ3dZSUZ1Y2FmWjBXUE5VWHhHQlRrUlR4T1ExMjh2a0E3QldqRmRmSDhlT0tZdnloa3cwQzBnN2VpM2ZwTjdrLXBpUk96cWxpbXBRbktILUtjRTlZNVNaYWNEUFFJcWFsMjJRb0d3MGM0TmN5U0E?oc=5",
+            "published_at": "2026-12-14T19:08:15.000Z"
+          },
           {
             "title": "Dario Amodei keeps saying he doesn’t know how AI really works. He’s not the only AI CEO saying it",
             "outlet": "Fortune",
             "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSkRVTnhVUmlwMHZ0QlFjT3lXdHhUb0hfU0tZR0NUV0RWUk1PeVMzVFNIX1NqWjlYM2xqVTJOUEY4TTVrRmItQ3hkalg0NHlibnZoS1pjWGJVT0Rhb0lpUWZoQkNwN1BpeHBOVV8wN3htNzc3OW8yUnh5OFZsZDh0ZEJOUHVlVlk2X1huWlNMaklFWElHS0RWREMxVzJKNXBxa1dxT2d3?oc=5",
             "published_at": "2026-12-14T17:59:00.000Z"
+          },
+          {
+            "title": "Trump’s Mar-a-Lago power dinner draws tech’s biggest names, but one titan is notably absent",
+            "outlet": "Fox News",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaHJselpBaFBsRFp2YmRIVWhOcm5wY2dpV2ZKZDE3R2l0U1VJaElkLXdjM3lLUzljc2cxUjlWei1DdVYxTDhaNHVrcGRxcFBkdWtwbURtaEF3aXpibTUzbGRHR2N4M2E4T3d3MDBQMTc5NFMwM1VycndMcDdUMWZzejNtekY1VTk4Q0N1cWdaQ2RDZEs4cEViWWtoVlNFVm43clp1YW1idzhUaHI3by1vckVXWE4?oc=5",
+            "published_at": "2026-12-14T17:34:03.000Z"
           },
           {
             "title": "Tokayev Meets Rubio and OpenAI’s Sam Altman Ahead of Miami G20",
@@ -346,29 +415,11 @@
             "outlet": "Business Insider",
             "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVVVhNmFyT2o3VzEwc01NdnFjREFmcEZhQm1LM3ZzMUJYczhqdk9uN0dWeGpmeVRydEJDZjdDWWJPSTNhd0h4MHg3el91VGxQb1FfSFdzaDNXN0Q3QnYwRVNQcjRlaHM3Z3FsUVZtMGJFNDNOZWp4OUNhMjNDSXREMkNTR1dnOW9LdzVxY25uSHI0NmkxcEVod3gwRzY4ZEIyMk9DYWtCdw?oc=5",
             "published_at": "2026-12-14T10:00:00.000Z"
-          },
-          {
-            "title": "Sam Altman Pitches GPT-6.3 Astra: “Give It Something Hard!” Microsoft Needs It to Restart OpenAI’s Revenue",
-            "outlet": "TIKR.com",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVTI4QzNlVklKbnpfTklUenowbWNIUm9ycXhEZlZuZFdzelAzUlhVTWtzNG5hY3lYNEJpdE5DbXNzYzZCYXhWVS0yQzdZOE1PVGlPMlJUZFJNdXkwSXhZbUpzYTV0VVE4VzdHd0ZMaFZRUW55QWpycEJtaGVsdEwxQ0xIQnAwbTJZR2ZGLU1lbWkzUlBmRXdPX2EtQ25MWWZ0czduSXJwbUtxcXhnNGRxb29PTEJCbnVzMldNZTVqUU9ITThkNEE?oc=5",
-            "published_at": "2026-12-14T09:12:03.000Z"
-          },
-          {
-            "title": "Following Jensen Huang, Sam Altman Faces Potential CEO Ouster – Is a Massive AI Industry Shake-Up Imminent?",
-            "outlet": "36Kr",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Tbjk2Y2Q4bUxCOHFsSWdqSVlxTlRKaEt6Y043WWlqUGRRSVJSLXFENVUwck5BNGF3ZDVULU9SNmJhbTFVXzhZaERIdVQzUUlDX1hz?oc=5",
-            "published_at": "2026-12-14T09:01:24.000Z"
-          },
-          {
-            "title": "Kazakhstani president proposes AI partnership to OpenAI’s Sam Altman",
-            "outlet": "Kursiv Media",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcUNld3Z6VmgtVXB6NlBYdHhHQ0VPOHNOcjJtX29PSDNUMFFTZ1YtQ3ZMUkROYWtYaWpxSDNZLWR6NElybFBLWmZpVlFNYml6eW9QYmYtSkJuQ0xSTEMzYlViTHc5RV9md2JYLXdMbXVwYm9Fekx4S3ZPcUNYS3ZoUHY1QnllX1JLQU44SEZtQmZGMWU3YWtrc2ZmZzFMSTVVVHNGNjgzOXhaWWxidk1GenF1cHVibTA?oc=5",
-            "published_at": "2026-12-14T07:11:30.000Z"
           }
         ],
-        "count_24h": 14,
-        "count_7d": 184,
-        "count_prev_7d": 417,
+        "count_24h": 17,
+        "count_7d": 186,
+        "count_prev_7d": 406,
         "daily": [
           {
             "day": "2026-12-01",
@@ -424,13 +475,13 @@
           },
           {
             "day": "2026-12-14",
-            "n": 14
+            "n": 17
           }
         ],
         "trend": {
           "dir": "down",
-          "delta": -233,
-          "pct": -56,
+          "delta": -220,
+          "pct": -54,
           "baseline_complete": true
         },
         "saturated": true,
@@ -449,37 +500,60 @@
         "Amodei"
       ],
       "state": "on_record",
-      "count": 4,
+      "count": 5,
       "sources": [
         "bloomberg-tech",
+        "gnews-ai",
         "hn-fresh-ai",
         "techmeme"
       ],
       "latest": {
-        "item_id": "0b10d6d6cbfc1ee5",
-        "headline": "Anthropic CEO Dario Amodei says he talks to his horse when making big decisions",
-        "source": "hn-fresh-ai",
-        "kind": "forum",
-        "url": "https://tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face",
-        "published_at": "2026-12-14T14:03:34.000Z",
-        "score": 38.6,
+        "item_id": "a5e63601797f6b3f",
+        "headline": "Anthropic CEO Amodei Reiterates His Warnings About AI. He Gave His Current Estimate of Extinction Chances.",
+        "source": "gnews-ai",
+        "kind": "press",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1JPaWliY25RWGtRMlVnaDI5cFdob0F2NTJucVhIcTlCa0IwQ1RGUncxeWEzaGlCQnAxQktVc2pGdFEzYWNLckNXaWtTcTJpUHQtdUdZVUNYS2V3N0YzWTg4a1Q2RmY0QzRLSXFvU01mN2NqNTlubkRkNUxSNEkxTHNjbWFrMlFt?oc=5",
+        "published_at": "2026-12-14T19:04:47.000Z",
+        "score": 36.6,
         "pillar": "attention",
-        "matched_alias": "Dario Amodei",
-        "cue": "says",
+        "matched_alias": "Amodei",
+        "cue": "warnings",
         "cue_group": "core",
         "cue_class": "verb",
-        "cue_text": "says",
+        "cue_text": "Warnings",
         "cues": [
-          "says",
-          "talks"
+          "warnings"
         ],
         "corroboration": 1,
         "also_sources": [
-          "hn-fresh-ai"
+          "gnews-ai"
         ],
         "via": "press"
       },
       "lines": [
+        {
+          "item_id": "a5e63601797f6b3f",
+          "headline": "Anthropic CEO Amodei Reiterates His Warnings About AI. He Gave His Current Estimate of Extinction Chances.",
+          "source": "gnews-ai",
+          "kind": "press",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1JPaWliY25RWGtRMlVnaDI5cFdob0F2NTJucVhIcTlCa0IwQ1RGUncxeWEzaGlCQnAxQktVc2pGdFEzYWNLckNXaWtTcTJpUHQtdUdZVUNYS2V3N0YzWTg4a1Q2RmY0QzRLSXFvU01mN2NqNTlubkRkNUxSNEkxTHNjbWFrMlFt?oc=5",
+          "published_at": "2026-12-14T19:04:47.000Z",
+          "score": 36.6,
+          "pillar": "attention",
+          "matched_alias": "Amodei",
+          "cue": "warnings",
+          "cue_group": "core",
+          "cue_class": "verb",
+          "cue_text": "Warnings",
+          "cues": [
+            "warnings"
+          ],
+          "corroboration": 1,
+          "also_sources": [
+            "gnews-ai"
+          ],
+          "via": "press"
+        },
         {
           "item_id": "0b10d6d6cbfc1ee5",
           "headline": "Anthropic CEO Dario Amodei says he talks to his horse when making big decisions",
@@ -487,7 +561,7 @@
           "kind": "forum",
           "url": "https://tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face",
           "published_at": "2026-12-14T14:03:34.000Z",
-          "score": 38.6,
+          "score": 38.3,
           "pillar": "attention",
           "matched_alias": "Dario Amodei",
           "cue": "says",
@@ -511,7 +585,7 @@
           "kind": "press",
           "url": "https://techmeme.com/261213/p29",
           "published_at": "2026-12-14T04:20:01.000Z",
-          "score": 43.6,
+          "score": 38.4,
           "pillar": "attention",
           "matched_alias": "Dario Amodei",
           "cue": "says",
@@ -535,7 +609,7 @@
           "kind": "press",
           "url": "https://techmeme.com/261213/p28",
           "published_at": "2026-12-14T04:10:00.000Z",
-          "score": 32.6,
+          "score": 32.4,
           "pillar": "attention",
           "matched_alias": "Dario Amodei",
           "cue": "interview",
@@ -558,7 +632,7 @@
           "kind": "press",
           "url": "https://bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video",
           "published_at": "2026-12-14T02:49:16.000Z",
-          "score": 38,
+          "score": 37.8,
           "pillar": "markets",
           "matched_alias": "Amodei",
           "cue": "says",
@@ -584,23 +658,24 @@
         "feed": null,
         "posts_30d": null,
         "verdict": "wire_fills_gap",
-        "note": "The watch floor reads no feed for Dario Amodei and that reading stands: it is about feeds we can fetch. All 4 lines on the wire came from the press instead — bloomberg-tech, hn-fresh-ai, techmeme — each linked to the publication that printed it."
+        "note": "The watch floor reads no feed for Dario Amodei and that reading stands: it is about feeds we can fetch. All 5 lines on the wire came from the press instead — bloomberg-tech, gnews-ai, hn-fresh-ai, techmeme — each linked to the publication that printed it."
       },
       "group": "on_record",
       "reason": null,
-      "press_count": 4,
+      "press_count": 5,
       "direct_count": 0,
       "press_sources": [
         "bloomberg-tech",
+        "gnews-ai",
         "hn-fresh-ai",
         "techmeme"
       ],
-      "last_statement_at": "2026-12-14T14:03:34.000Z",
+      "last_statement_at": "2026-12-14T19:04:47.000Z",
       "last_statement": {
-        "headline": "Anthropic CEO Dario Amodei says he talks to his horse when making big decisions",
-        "url": "https://tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face",
-        "source": "hn-fresh-ai",
-        "published_at": "2026-12-14T14:03:34.000Z",
+        "headline": "Anthropic CEO Amodei Reiterates His Warnings About AI. He Gave His Current Estimate of Extinction Chances.",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1JPaWliY25RWGtRMlVnaDI5cFdob0F2NTJucVhIcTlCa0IwQ1RGUncxeWEzaGlCQnAxQktVc2pGdFEzYWNLckNXaWtTcTJpUHQtdUdZVUNYS2V3N0YzWTg4a1Q2RmY0QzRLSXFvU01mN2NqNTlubkRkNUxSNEkxTHNjbWFrMlFt?oc=5",
+        "source": "gnews-ai",
+        "published_at": "2026-12-14T19:04:47.000Z",
         "via": "press",
         "remembered": false
       },
@@ -619,7 +694,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-14T18:55:47.399Z",
+          "fetched_at": "2026-12-14T19:41:16.321Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -641,11 +716,29 @@
         "source": "Google News search (RSS)",
         "query": "\"Dario Amodei\"",
         "url": "https://news.google.com/rss/search?q=%22Dario%20Amodei%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:46.389Z",
-        "fetched_at": "2026-12-14T18:55:46.389Z",
+        "attempted_at": "2026-12-14T19:41:15.087Z",
+        "fetched_at": "2026-12-14T19:41:15.087Z",
         "error": null,
         "state": "ok",
         "headlines": [
+          {
+            "title": "12 Takeaways From Anthropic CEO Dario Amodei's '60 Minutes' Interview",
+            "outlet": "Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVUdTcDBjTHBwcTEwUDlBbUtuSjlhYkpkaE9TbGtCUVh5MFhSdXRlS1pJcEJrOUtLdXdndmVaQk9GcmR3Vk5HUGN4XzNSWkd3U2ZMQXVObzg4a1JfUWhELWhzMzVLUW1hMGNoYlNwdGFlMndXQzZyZEdRZ1hodUxDMHhpWFNvYWRuVUNpaWxvbGtBa3BPelRYTWhodHZrd2ZWS2QxdA?oc=5",
+            "published_at": "2026-12-14T19:17:00.000Z"
+          },
+          {
+            "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
+            "outlet": "Decrypt",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZHl2VkY5QndrVjVmOGFqbVRrMmpkTnFjallWLVhYRVpvQXRjYkRKd3dvZ2liTHc3M2tiai1KdG5palo2SEF4NXFsUURBOGM0YTZadWlFRkxyWkdPTm9yemV1Mms4cHhMYTFKSVMyaVRzUlZQenVHbzNRQ2g0RUZEbHZTX3R2MnhES3lXS3VldEZka040dDluSA?oc=5",
+            "published_at": "2026-12-14T19:09:41.000Z"
+          },
+          {
+            "title": "Anthropic CEO Dario Amodei says he consults his horse for decisions",
+            "outlet": "NewsNation",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM1BpZ1hxS3JqYkhxekNTeEZDMDZpVWFSZTJSNkJ0bUtsMlZ6Y3FNX0ZvMDdCRDYwWW5UYzB6WWdteGlDVW50aW5PQUtidTkxZTFOVHU5czVRZXQ2Ry0tc3hwaG1TSG9nU1hxWDlWcjI0d1VKY21fS2VSZDV1ZlZEZEVzZV9JSnliczkxck12SUvSAZYBQVVfeXFMTWRmbU9NUDVpaHQwRUhHX3NKU2I2dU00amM4SGRKQmswZzJPVEtuTXJRYTE0WjdHRFN1ZUlTTzBzZl9pMWYyZ29uZEE1cTBHaEh2aHFUS0F3enlqa2RfbzJvclJlX1Q0a3JhcGNyeHFYY3U0WWstT0gtX3hjYTVxMFRaMzZFUUtmX0FpTjNlancyVUNJMHB3?oc=5",
+            "published_at": "2026-12-14T18:57:53.000Z"
+          },
           {
             "title": "Dario Amodei Admits Top AI Labs Have No Idea How Frontier Models Actually Work",
             "outlet": "Futurism",
@@ -675,29 +768,11 @@
             "outlet": "Inc.com",
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcmtJX2NSTVpzZTRuUXZ0S3VjSngyLWc2UW5xMDRWRkRyaHZ1bXpaa2tIVlM3bTN2SlJJcjI5NVRqd1IwTHl1ek50QTRBdm5aeFZ4TXltSGRUY05WRExKemo2c0dtWmpaZTlUTDhnbkhJVmlrTzI4UGNMZ0FETlVWSnFfWnIxeFpLUG8w?oc=5",
             "published_at": "2026-12-14T17:46:25.000Z"
-          },
-          {
-            "title": "National security expert: Dario Amodei did not lay to rest concerns Americans have about AI",
-            "outlet": "CNN",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONzNMdzlpLTRiM3hCdTFYcXA3Y0NFVk0wbmpTZEg0YllEZk5UbXR4OWhzOHZmUzNPams2TGxMYlhKSDd0bEJZQ0xTaGlNLVRZZ2dEX3VZNW9CNnh2Y1p3Q3VZTVdITUJjZGFnZFBUVGxmVUlub0IwZVF2RXFBYVpySktDSGdXSkxPcXV4dkNaZVV2SHl3OWhXMmJYemlQV1lUcHJkejIyZExWbTMzUTdsNUhwMm9zMzVMajZnMHN1WjU1aUQyNHFmaDZfT2V6Ylk?oc=5",
-            "published_at": "2026-12-14T14:33:25.000Z"
-          },
-          {
-            "title": "Dario Amodei talks to his horse. He's not the first CEO to seek advice from a pet.",
-            "outlet": "Business Insider",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa0RJcHlKcmEzMXFUM2NzblN0aHpxNVdtU1FXbk5RQk0xay1pYk5abGhZRnhIQW1Vd0Rjb09xbWM0MFdtU1JmTE5TdTdMal9IRm5fdnJTd0FsVHk5YWlYc0JBdTRvUTVmLXNCQnZ0MWFQQVN4dG0wWWpCZHZmWXBmT2VBQUdaSkxWNFJwMUYyTElMb05iVFItUVkyMTZZdXlZZnc?oc=5",
-            "published_at": "2026-12-14T13:45:56.000Z"
-          },
-          {
-            "title": "Anthropic's Amodei tells 60 Minutes rival tech chiefs misread AI safety",
-            "outlet": "Quartz",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYQUpUdUhBSENrb3BvYldWQ2NoVWF5aGNxdUNGd2txMXFhalAwMVN5LVRGUnpWRXRqOTFSYkNibXZIN2thdzkxMlI3aUQydFlYYk9rX2dzQ1QwSXJOR2JFVXhlM1BIcDBkSVBlSjB5RG03MHhEVDNadmpHNA?oc=5",
-            "published_at": "2026-12-14T13:30:51.000Z"
           }
         ],
-        "count_24h": 44,
-        "count_7d": 430,
-        "count_prev_7d": 338,
+        "count_24h": 47,
+        "count_7d": 434,
+        "count_prev_7d": 331,
         "daily": [
           {
             "day": "2026-12-01",
@@ -753,13 +828,13 @@
           },
           {
             "day": "2026-12-14",
-            "n": 42
+            "n": 46
           }
         ],
         "trend": {
           "dir": "up",
-          "delta": 92,
-          "pct": 27,
+          "delta": 103,
+          "pct": 31,
           "baseline_complete": true
         },
         "saturated": true,
@@ -822,7 +897,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-14T18:55:46.946Z",
+          "fetched_at": "2026-12-14T19:41:15.844Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -837,7 +912,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-14T18:55:46.993Z",
+          "fetched_at": "2026-12-14T19:41:15.862Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -852,7 +927,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-14T18:55:47.203Z",
+          "fetched_at": "2026-12-14T19:41:16.100Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -867,7 +942,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-14T18:55:47.423Z",
+          "fetched_at": "2026-12-14T19:41:16.329Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -889,8 +964,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Demis Hassabis\"",
         "url": "https://news.google.com/rss/search?q=%22Demis%20Hassabis%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:46.389Z",
-        "fetched_at": "2026-12-14T18:55:46.389Z",
+        "attempted_at": "2026-12-14T19:41:15.087Z",
+        "fetched_at": "2026-12-14T19:41:15.087Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -1037,7 +1112,7 @@
         "kind": "press",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR0ZSWVJhdzk1bk5tZ1hzcTJyMmoyRTNRQndxdk9zdWI5UHNlVWlUYm5TWG4yNFI0cDhkaHVxMS1vcnBnX21FaWR5TUJvTWNqcU04XzhQYjRQSW55a0cxM3B1VEU4NFAtOW5Yd3V4Q3EyV1A4UzNxTW1SVGFQLUcwcXFHZW9BLUZnNjFn?oc=5",
         "published_at": "2026-12-14T18:01:53.000Z",
-        "score": 44.5,
+        "score": 44.2,
         "pillar": "compute",
         "matched_alias": "Musk",
         "cue": "talks",
@@ -1061,7 +1136,7 @@
           "kind": "press",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR0ZSWVJhdzk1bk5tZ1hzcTJyMmoyRTNRQndxdk9zdWI5UHNlVWlUYm5TWG4yNFI0cDhkaHVxMS1vcnBnX21FaWR5TUJvTWNqcU04XzhQYjRQSW55a0cxM3B1VEU4NFAtOW5Yd3V4Q3EyV1A4UzNxTW1SVGFQLUcwcXFHZW9BLUZnNjFn?oc=5",
           "published_at": "2026-12-14T18:01:53.000Z",
-          "score": 44.5,
+          "score": 44.2,
           "pillar": "compute",
           "matched_alias": "Musk",
           "cue": "talks",
@@ -1120,7 +1195,7 @@
           "ok": true,
           "error": null,
           "entries": 1,
-          "fetched_at": "2026-12-14T18:55:47.480Z",
+          "fetched_at": "2026-12-14T19:41:16.388Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1135,7 +1210,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-14T18:55:47.489Z",
+          "fetched_at": "2026-12-14T19:41:16.485Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -1157,10 +1232,10 @@
         "source": "Google News search (RSS)",
         "query": "\"Elon Musk\"",
         "url": "https://news.google.com/rss/search?q=%22Elon%20Musk%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:46.390Z",
+        "attempted_at": "2026-12-14T19:41:15.087Z",
         "fetched_at": "2026-12-14T18:55:46.390Z",
-        "error": null,
-        "state": "ok",
+        "error": "HTTP 429 Too Many Requests from https://news.google.com/rss/search?q=%22Elon%20Musk%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en — <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=u",
+        "state": "stale",
         "headlines": [
           {
             "title": "Watch CNBC's full interview with 'Elon Musk' author Walter Isaacson",
@@ -1211,9 +1286,9 @@
             "published_at": "2026-12-13T06:00:00.000Z"
           }
         ],
-        "count_24h": 4,
+        "count_24h": 3,
         "count_7d": 151,
-        "count_prev_7d": 302,
+        "count_prev_7d": 299,
         "daily": [
           {
             "day": "2026-12-01",
@@ -1274,8 +1349,8 @@
         ],
         "trend": {
           "dir": "down",
-          "delta": -151,
-          "pct": -50,
+          "delta": -148,
+          "pct": -49,
           "baseline_complete": true
         },
         "saturated": true,
@@ -1339,7 +1414,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-14T18:55:47.254Z",
+          "fetched_at": "2026-12-14T19:41:16.132Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1354,7 +1429,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-14T18:55:47.476Z",
+          "fetched_at": "2026-12-14T19:41:16.383Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -1376,8 +1451,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Mark Zuckerberg\"",
         "url": "https://news.google.com/rss/search?q=%22Mark%20Zuckerberg%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:47.035Z",
-        "fetched_at": "2026-12-14T18:55:47.035Z",
+        "attempted_at": "2026-12-14T19:41:15.492Z",
+        "fetched_at": "2026-12-14T19:41:15.492Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -1525,7 +1600,7 @@
         "kind": "forum",
         "url": "https://bsky.app/profile/wired.com/post/3n4lqfiquwt2z",
         "published_at": "2026-12-14T01:02:01.121Z",
-        "score": 45.3,
+        "score": 45.1,
         "pillar": "governance",
         "matched_alias": "Jensen Huang",
         "cue": "warns",
@@ -1549,7 +1624,7 @@
           "kind": "forum",
           "url": "https://bsky.app/profile/wired.com/post/3n4lqfiquwt2z",
           "published_at": "2026-12-14T01:02:01.121Z",
-          "score": 45.3,
+          "score": 45.1,
           "pillar": "governance",
           "matched_alias": "Jensen Huang",
           "cue": "warns",
@@ -1572,7 +1647,7 @@
           "kind": "press",
           "url": "https://techmeme.com/261211/p41",
           "published_at": "2026-12-12T01:30:01.000Z",
-          "score": 26.2,
+          "score": 26.1,
           "pillar": "governance",
           "matched_alias": "Jensen Huang",
           "cue": "say",
@@ -1631,7 +1706,7 @@
           "ok": true,
           "error": null,
           "entries": 18,
-          "fetched_at": "2026-12-14T18:55:47.241Z",
+          "fetched_at": "2026-12-14T19:41:16.122Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1646,7 +1721,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-14T18:55:47.463Z",
+          "fetched_at": "2026-12-14T19:41:16.378Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -1668,8 +1743,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Jensen Huang\"",
         "url": "https://news.google.com/rss/search?q=%22Jensen%20Huang%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:47.141Z",
-        "fetched_at": "2026-12-14T18:55:47.141Z",
+        "attempted_at": "2026-12-14T19:41:15.520Z",
+        "fetched_at": "2026-12-14T19:41:15.520Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -1704,12 +1779,6 @@
             "published_at": "2026-12-13T01:20:00.000Z"
           },
           {
-            "title": "'Counterintelligence catastrophe': Republicans and Dems speak out after Jensen Huang's classified hearing",
-            "outlet": "ABC News - Breaking News, Latest News and Videos",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUWFGdHJoT19Tb0xNajlVN1lOcFVGMUlpdzN2bTNTZ3kyMUp0akpoZER1czJQaldONWFRQ2lNdXZpVGxKR1NRT0NkWjZSOGxpWVJMZktWZkswbENFYm1hdGdTbWJXMDdtSWJjN3dyT0ZVcmNBamk5c1A3dkdMUkRScmV4RF9VQ3F1THFDaXlpR05RUGJsT09PTWZBbnd0WEFGbTlfQTUyVXVMd9IBrwFBVV95cUxNeml2WlZjMUdrcXV6ZjUtZUVxNzY3WkV3VUtRZXdLRVlFbDA2UEFRWnd1N19OOFl2cWp0RWlWZnZGX2pvUU51cFh5QnFZWU16RWt0RU5sRDJab21oMjdLRkVXaTc5Z0I0LUh2Smx3RzBsdlZpT01UbmNHVEZvSHV3Y3IycUJaZFl5dWd4b3dqNnQzVE9Na1FMc3JobEZmQ0Jjenc5SmFjaFNLV1BsMGJN?oc=5",
-            "published_at": "2026-12-13T00:56:24.000Z"
-          },
-          {
             "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
             "outlet": "The New York Times",
             "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZUZTJiLTFWUm1yMEhkLVdTNEczbDBYdjZyTno1NktmUnFPQmlOS0hDbTZMdWxkYzQtb3dtX0toRVBqM2IwNElpLTVDMV9PdTNWbWkxd3h5VExuOVBOWnd3TVhOc3dxa3ZkN1ZiU0hJcWo5c2NPclZVUVpQeWloeXdieFgxRWthc0s5d25GVGcweUtmaG5vTU1MZWY?oc=5",
@@ -1720,11 +1789,17 @@
             "outlet": "Yahoo Finance",
             "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUpqLTNFZHhEeUNETy1WRW5GQUhuT0lNVm5aME5NYy0yN0tjREoycFQ3c1hCR0NmTjNMd1Y1Z18tM0VHMTZ2MzI2Si0wdW4zRnBNRDNwZGVoRWN2RVlnMEp5REtwVUlTNVZrbVJpWXUxUm1kV2xMSVZiOHdRTFNZRkFPQ3FKYVBwTklzV0tkWmp1NzRPMmxQN0tkdVRWSmRlcHRv?oc=5",
             "published_at": "2026-12-12T18:35:02.000Z"
+          },
+          {
+            "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+            "outlet": "The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMWMtcmVCTGhZVHBhZTFUMWpNOTEyZ1ZGTEFDTlp0Tl9ZZ3RLbllkaUpBNEtsNWhINGZSbW9wYi0yZl84WjQwVHhRcXhwWm5ZTy1MbTI3ZHEyOWZQRENsdWh4ejI0S2JUX0xRR2tKUUtldjlxY1VZaUxvZm9QUHQtZ09FdHljMzU3M3BNdA?oc=5",
+            "published_at": "2026-12-12T17:07:00.000Z"
           }
         ],
         "count_24h": 2,
-        "count_7d": 132,
-        "count_prev_7d": 770,
+        "count_7d": 131,
+        "count_prev_7d": 766,
         "daily": [
           {
             "day": "2026-12-01",
@@ -1760,7 +1835,7 @@
           },
           {
             "day": "2026-12-09",
-            "n": 18
+            "n": 20
           },
           {
             "day": "2026-12-10",
@@ -1785,7 +1860,7 @@
         ],
         "trend": {
           "dir": "down",
-          "delta": -638,
+          "delta": -635,
           "pct": -83,
           "baseline_complete": true
         },
@@ -1848,7 +1923,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-14T18:55:47.085Z",
+          "fetched_at": "2026-12-14T19:41:15.995Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1863,7 +1938,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-14T18:55:47.164Z",
+          "fetched_at": "2026-12-14T19:41:16.053Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1878,7 +1953,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-14T18:55:47.453Z",
+          "fetched_at": "2026-12-14T19:41:16.370Z",
           "attributed": 2,
           "newest_attributed_at": "2026-11-18T03:03:23.000Z"
         }
@@ -1900,8 +1975,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Satya Nadella\"",
         "url": "https://news.google.com/rss/search?q=%22Satya%20Nadella%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:47.228Z",
-        "fetched_at": "2026-12-14T18:55:47.228Z",
+        "attempted_at": "2026-12-14T19:41:15.657Z",
+        "fetched_at": "2026-12-14T19:41:15.657Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -1955,8 +2030,8 @@
           }
         ],
         "count_24h": 4,
-        "count_7d": 95,
-        "count_prev_7d": 163,
+        "count_7d": 93,
+        "count_prev_7d": 165,
         "daily": [
           {
             "day": "2026-12-01",
@@ -2017,8 +2092,8 @@
         ],
         "trend": {
           "dir": "down",
-          "delta": -68,
-          "pct": -42,
+          "delta": -72,
+          "pct": -44,
           "baseline_complete": true
         },
         "saturated": false,
@@ -2080,7 +2155,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-14T18:55:46.993Z",
+          "fetched_at": "2026-12-14T19:41:15.862Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2095,7 +2170,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-14T18:55:47.022Z",
+          "fetched_at": "2026-12-14T19:41:15.908Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2110,7 +2185,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-14T18:55:47.203Z",
+          "fetched_at": "2026-12-14T19:41:16.100Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2125,7 +2200,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-14T18:55:47.426Z",
+          "fetched_at": "2026-12-14T19:41:16.367Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -2147,11 +2222,17 @@
         "source": "Google News search (RSS)",
         "query": "\"Sundar Pichai\"",
         "url": "https://news.google.com/rss/search?q=%22Sundar%20Pichai%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:47.305Z",
-        "fetched_at": "2026-12-14T18:55:47.305Z",
+        "attempted_at": "2026-12-14T19:41:15.664Z",
+        "fetched_at": "2026-12-14T19:41:15.664Z",
         "error": null,
         "state": "ok",
         "headlines": [
+          {
+            "title": "In Photos: PM Modi meets Sundar Pichai, Tim Cook and global leaders in Miami",
+            "outlet": "Mid-Day",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRVF0MXdBMFdGNWVyUWhsQWNxV0tkdF9vWjJqWUptZ1JQQVo3V0dhRzdVUjVpN3pNeFFDUXA5cmRqZWx2TVc3ZlB1WGx0amhNOUdZTHZQNkppbXBVSnRDbmVMaVZoQUpMVVphTWM1M1pxejJHR1VaZERzSFNfcFJiVkRGSmZzbzhKWFR4NXFxRjQ2RTZlV1Uwd0RyYWNJaFByakFDeU5Mb3JrR1BGUUlncnVNakVLM0NhQWY2R2Rrby03X1k4SWc?oc=5",
+            "published_at": "2026-12-14T18:42:17.000Z"
+          },
           {
             "title": "Huang said to skip G20's dinner as tech CEOs gather",
             "outlet": "Breakingthenews.net",
@@ -2163,6 +2244,12 @@
             "outlet": "Fortune",
             "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSkRVTnhVUmlwMHZ0QlFjT3lXdHhUb0hfU0tZR0NUV0RWUk1PeVMzVFNIX1NqWjlYM2xqVTJOUEY4TTVrRmItQ3hkalg0NHlibnZoS1pjWGJVT0Rhb0lpUWZoQkNwN1BpeHBOVV8wN3htNzc3OW8yUnh5OFZsZDh0ZEJOUHVlVlk2X1huWlNMaklFWElHS0RWREMxVzJKNXBxa1dxT2d3?oc=5",
             "published_at": "2026-12-14T17:59:00.000Z"
+          },
+          {
+            "title": "PM Modi hails limitless potential in Google-India tech talent collaboration",
+            "outlet": "FlipItMoney",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzUteHU0Njdyd2hobmlEMFVUWkdlamI5cFVSSXdCVExKYzZTWDBGdkZybUNkRVNqalI1X0tzVFNfeDV1eFVOVTJqb2hGS2xidGxueWEyRExHLXVkYUQtS1hzTzM5bVF4Wm9maU13YTVWbml6d1NkTUduYzlnQW1sWTR6c3AzU3lWSmdLN0tVeTNVSXY0UFRoWVhzelB5STFYZHRUMg?oc=5",
+            "published_at": "2026-12-14T17:57:36.000Z"
           },
           {
             "title": "Vizag AI Hub Progress Reviewed As Pichai Meets PM at G20 Summit",
@@ -2187,22 +2274,10 @@
             "outlet": "Business Insider",
             "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcklwR1FlNXdybE9WSkRueUJ2ckdhMnlpV0dsY0dJQ2VOajl3RGUyVTdOWV8xdFJNR0NXZlBQMUJQQmMwTVhfOEZEakxibmZ1cXZvVDA4cmhLQnFnT2tQaW5GRHRpeDE0cEVhQ1BaVHFNZDVsbi1Sd3lqT3V0VzVxZUNlNjhhRUh2dm5OeU5meVdvZw?oc=5",
             "published_at": "2026-12-14T17:00:00.000Z"
-          },
-          {
-            "title": "‘Modi-Modi’ chants resonate in Miami; Sundar Pichai, Tim Cook, and the UK Prime Minister express delight after meeting PM Modi.",
-            "outlet": "Gallinews",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVldENGhWZE10YzZXejFXcXB0cDBncWJMaC1Td2RrU1BtTUp0RUdRRFBfSVpFblJ5Wk1OZVNRR2wtWUtYeFZNbTV0WUluVGFYTlJCcVd6Snl2Qmp1dEhiTGc3MTVYeHVLZVJCaXB3QVFEdVg1bWJ6dXNFN09telVSMzB1MHJjdHpJenlwUUVwcTQ3WWRUMG1OMHZHUFE1NWZ3UFNJbGhvbzlpUHd5dkV6aDNMX0p5VkNxSnFZMFY1UWtvVmh1dUxvN2lyblF0OXZoOEFFUWM1NEVTSmFJ?oc=5",
-            "published_at": "2026-12-14T15:08:01.000Z"
-          },
-          {
-            "title": "PM Modi Meets Google CEO Sundar Pichai In Miami, Discusses AI Investments And India's Tech Push",
-            "outlet": "NDTV",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeENieFBEWTdoUGFXUDF4ZVFQSFpFNGZINXZiWTUtMDdDVmxzMWk0MmRQc2dRbV9FbDRxdmU4c05zUXlrY1J5SG5pWHVlb3dEUVlDaWl6enJxY1dzd1NncFhHbnFjQjhqLTloRWRsTFJZMGY1MFVrTVYxRHZvemZtREhFeHN3YUpmZkppS0hrcXJMWE1WZEFTSHFZMS1rSHo4aEVvUUhIZ3FtUEdlb2pUMXo0Um51VmZzVVk4UXdpZmxSaGpLWmlqMDdR?oc=5",
-            "published_at": "2026-12-14T13:13:57.000Z"
           }
         ],
-        "count_24h": 159,
-        "count_7d": 225,
+        "count_24h": 160,
+        "count_7d": 226,
         "count_prev_7d": 127,
         "daily": [
           {
@@ -2259,13 +2334,13 @@
           },
           {
             "day": "2026-12-14",
-            "n": 152
+            "n": 153
           }
         ],
         "trend": {
           "dir": "up",
-          "delta": 98,
-          "pct": 77,
+          "delta": 99,
+          "pct": 78,
           "baseline_complete": true
         },
         "saturated": true,
@@ -2327,7 +2402,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-14T18:55:47.085Z",
+          "fetched_at": "2026-12-14T19:41:15.995Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2342,7 +2417,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-14T18:55:47.164Z",
+          "fetched_at": "2026-12-14T19:41:16.053Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2357,7 +2432,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-14T18:55:47.453Z",
+          "fetched_at": "2026-12-14T19:41:16.370Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -2379,11 +2454,17 @@
         "source": "Google News search (RSS)",
         "query": "\"Mustafa Suleyman\" AI",
         "url": "https://news.google.com/rss/search?q=%22Mustafa%20Suleyman%22%20AI%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:47.451Z",
-        "fetched_at": "2026-12-14T18:55:47.451Z",
+        "attempted_at": "2026-12-14T19:41:15.941Z",
+        "fetched_at": "2026-12-14T19:41:15.941Z",
         "error": null,
         "state": "ok",
         "headlines": [
+          {
+            "title": "Microsoft AI CEO Calls AI That Refuses To Be Shut Down An “Existential Threat To Humans,” Warns Of Self-Sustaining AI Agents In 2027",
+            "outlet": "Wccftech",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeVpZWWxOWEJfOHpwSWdfaGNUVktraDhOVU9LdnZZakNRc0x3RmxMS1U0eW9UZ1FRWTlVVTRudU1Rd1kzMFp2eVpNZUZHYzZDS1hZWTBmaXpVc1BSSjktQV9nREZBbEl6T0pLbDE5MDh1dlNHUmRDNzRLU2FXUDY4YV9sM1VGSTNfQ2hkaDY4NnJDNVYxNlltWlR2bV9lSi1KdzFnU0ZoUndmZElyX3IzOGNIZlhkaGJJcmRkVzkyaUpRZGxlMDNNeEpJTm50LXJ1QXIyWnNSTDF4bmJhelNLRzhVYS1wZ9IB6wFBVV95cUxQQm9aWEJNNWx1RHljMTBsZ1QwYkh0THNabm1lb1N4aTRmVmxDanUycllSc1ZreWNjY2IwMkVhZVpEWUgxQTAtd1JaN2pHOTZlV0hVNVJuZ2dkaGVfZnRicWFTWTJLTXRZWWJ2bjFPMWJuajhuVlBxSVZ3a2NxSjhGQnRUSW9wVF9aQl9vbmNjeVNQZkhSM2EteVppQjNxMXdjZmplUW9IU0RfdTZZSnZUalZscm83M0JnMC1ZOEtMNVpGTkVXUV9PVG53TmczUmcteVpPM0hSRjlhTG5XSEl3LVRkMWJILUo1Umdn?oc=5",
+            "published_at": "2026-12-14T19:24:18.000Z"
+          },
           {
             "title": "Microsoft AI Chief Warns Artificial Intelligence Is Advancing Too Quickly: ‘We’ve Been Boiling the Frog’",
             "outlet": "Belaaz",
@@ -2425,16 +2506,10 @@
             "outlet": "TIKR.com",
             "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaFdTdHV4cjNCbVZYQWZxeVpLNFJFWTdYVFpNMWNSOU5DQi1LUjNsaEhDU1llMmpqMFc4XzNnLU1obUpONDV5OE9MaVVsSFcxdkxPY3IwMGRhR1FHaUEyck5lLUNDVFNKRlNWbWZwaERRTWI4V3NUVXVTVHVWX09oVlo4X1hkVVdKR2xHNTRjb28zT2pPblEySHpJaGhkZUtPYnhxa1ZVcjBFOWZYTjhiOUlBS2VHaHNOOUdZOGcxa0R3V0JxeHJoa1BYVUhpaG0ybDNwTEpWQ3pqOXc?oc=5",
             "published_at": "2026-12-13T17:55:37.000Z"
-          },
-          {
-            "title": "AI: Suleyman Defends Huang and Zuckerberg Against Amodei",
-            "outlet": "Brief IA",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeDRHV2ZuNGdEcGE2WGU5cXBiQTlCcnB4SFlBakJlZTF2eC01b09qRElhRzBic1lDR1FTMkFzblF5cWRBYS1abGxyOFVPeXdjZlVKdnVCcXpENmJBT0w0ODBXZDdTb0NRTDBFWXVrdVA0SjlSTVcwakVKOHFiSFhsVjFVRnZlb2dGU1lUVXJpSQ?oc=5",
-            "published_at": "2026-12-13T15:05:05.000Z"
           }
         ],
-        "count_24h": 5,
-        "count_7d": 57,
+        "count_24h": 6,
+        "count_7d": 58,
         "count_prev_7d": 70,
         "daily": [
           {
@@ -2491,13 +2566,13 @@
           },
           {
             "day": "2026-12-14",
-            "n": 5
+            "n": 6
           }
         ],
         "trend": {
           "dir": "down",
-          "delta": -13,
-          "pct": -19,
+          "delta": -12,
+          "pct": -17,
           "baseline_complete": true
         },
         "saturated": false,
@@ -2560,7 +2635,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-14T18:55:46.946Z",
+          "fetched_at": "2026-12-14T19:41:15.844Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2575,7 +2650,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-14T18:55:46.993Z",
+          "fetched_at": "2026-12-14T19:41:15.862Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2590,7 +2665,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-14T18:55:47.203Z",
+          "fetched_at": "2026-12-14T19:41:16.100Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2605,7 +2680,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-14T18:55:47.423Z",
+          "fetched_at": "2026-12-14T19:41:16.329Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -2617,8 +2692,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Koray Kavukcuoglu\"",
         "url": "https://news.google.com/rss/search?q=%22Koray%20Kavukcuoglu%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:47.670Z",
-        "fetched_at": "2026-12-14T18:55:47.670Z",
+        "attempted_at": "2026-12-14T19:41:15.968Z",
+        "fetched_at": "2026-12-14T19:41:15.968Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -2805,8 +2880,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Yann LeCun\"",
         "url": "https://news.google.com/rss/search?q=%22Yann%20LeCun%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:47.744Z",
-        "fetched_at": "2026-12-14T18:55:47.744Z",
+        "attempted_at": "2026-12-14T19:41:15.979Z",
+        "fetched_at": "2026-12-14T19:41:15.979Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -2954,7 +3029,7 @@
         "kind": "press",
         "url": "https://scmp.com/tech/big-tech/article/3377923/good-chance-major-banks-will-get-taken-down-says-godfather-ai-geoffrey-hinton",
         "published_at": "2026-12-14T03:00:14.000Z",
-        "score": 35.1,
+        "score": 34.8,
         "pillar": "attention",
         "matched_alias": "Geoffrey Hinton",
         "cue": "says",
@@ -2978,7 +3053,7 @@
           "kind": "press",
           "url": "https://scmp.com/tech/big-tech/article/3377923/good-chance-major-banks-will-get-taken-down-says-godfather-ai-geoffrey-hinton",
           "published_at": "2026-12-14T03:00:14.000Z",
-          "score": 35.1,
+          "score": 34.8,
           "pillar": "attention",
           "matched_alias": "Geoffrey Hinton",
           "cue": "says",
@@ -3036,7 +3111,7 @@
           "ok": false,
           "error": "HTTP 403 Forbidden from https://vectorinstitute.ai/feed/ — <!DOCTYPE html> <html> <head> <title>Just a moment...</title> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initi",
           "entries": null,
-          "fetched_at": "2026-12-14T18:55:47.614Z",
+          "fetched_at": "2026-12-14T19:41:16.770Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -3058,8 +3133,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Geoffrey Hinton\"",
         "url": "https://news.google.com/rss/search?q=%22Geoffrey%20Hinton%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:47.769Z",
-        "fetched_at": "2026-12-14T18:55:47.769Z",
+        "attempted_at": "2026-12-14T19:41:16.111Z",
+        "fetched_at": "2026-12-14T19:41:16.111Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -3291,7 +3366,7 @@
         "via": "feed",
         "remembered": false
       },
-      "days_silent": 4,
+      "days_silent": 5,
       "sources_checked": 3,
       "sources_ok": 2,
       "direct_sources": [
@@ -3306,7 +3381,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-14T18:55:46.388Z",
+          "fetched_at": "2026-12-14T19:41:15.086Z",
           "attributed": 10,
           "newest_attributed_at": "2026-12-09T18:55:31.000Z"
         },
@@ -3321,7 +3396,7 @@
           "ok": false,
           "error": "https://mila.quebec/en/feed/: served content-type \"text/html; charset=utf-8\" — this is an HTML page, not a feed (first 120 chars: <!DOCTYPE html> <html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/n",
           "entries": null,
-          "fetched_at": "2026-12-14T18:55:47.618Z",
+          "fetched_at": "2026-12-14T19:41:16.826Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -3343,8 +3418,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Yoshua Bengio\"",
         "url": "https://news.google.com/rss/search?q=%22Yoshua%20Bengio%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:47.857Z",
-        "fetched_at": "2026-12-14T18:55:47.857Z",
+        "attempted_at": "2026-12-14T19:41:16.153Z",
+        "fetched_at": "2026-12-14T19:41:16.153Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -3517,7 +3592,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-14T18:55:47.263Z",
+          "fetched_at": "2026-12-14T19:41:16.140Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -3539,8 +3614,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Arthur Mensch\" Mistral",
         "url": "https://news.google.com/rss/search?q=%22Arthur%20Mensch%22%20Mistral%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:47.961Z",
-        "fetched_at": "2026-12-14T18:55:47.961Z",
+        "attempted_at": "2026-12-14T19:41:16.175Z",
+        "fetched_at": "2026-12-14T19:41:16.175Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -3719,8 +3794,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Liang Wenfeng\"",
         "url": "https://news.google.com/rss/search?q=%22Liang%20Wenfeng%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:47.977Z",
-        "fetched_at": "2026-12-14T18:55:47.977Z",
+        "attempted_at": "2026-12-14T19:41:16.214Z",
+        "fetched_at": "2026-12-14T19:41:16.214Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -3905,10 +3980,10 @@
         "source": "Google News search (RSS)",
         "query": "\"Ilya Sutskever\"",
         "url": "https://news.google.com/rss/search?q=%22Ilya%20Sutskever%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:48.008Z",
+        "attempted_at": "2026-12-14T19:41:16.339Z",
         "fetched_at": "2026-12-14T18:55:48.008Z",
-        "error": null,
-        "state": "ok",
+        "error": "HTTP 429 Too Many Requests from https://news.google.com/rss/search?q=%22Ilya%20Sutskever%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en — <html><head><meta http-equiv=\"content-type\" content=\"text/html; char",
+        "state": "stale",
         "headlines": [
           {
             "title": "The real story behind 'Artificial'",
@@ -4078,7 +4153,7 @@
           "ok": false,
           "error": "HTTP 404 Not Found from https://thinkingmachines.ai/blog/index.xml — <!DOCTYPE html><html lang=\"en\" class=\"no-js\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width, initial",
           "entries": null,
-          "fetched_at": "2026-12-14T18:55:47.285Z",
+          "fetched_at": "2026-12-14T19:41:16.167Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -4100,8 +4175,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Mira Murati\"",
         "url": "https://news.google.com/rss/search?q=%22Mira%20Murati%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:48.113Z",
-        "fetched_at": "2026-12-14T18:55:48.113Z",
+        "attempted_at": "2026-12-14T19:41:16.385Z",
+        "fetched_at": "2026-12-14T19:41:16.385Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -4280,7 +4355,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-14T18:55:46.389Z",
+          "fetched_at": "2026-12-14T19:41:15.086Z",
           "attributed": 10,
           "newest_attributed_at": "2026-10-31T17:00:00.000Z"
         },
@@ -4295,7 +4370,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-14T18:55:46.389Z",
+          "fetched_at": "2026-12-14T19:41:15.086Z",
           "attributed": 10,
           "newest_attributed_at": "2026-02-12T07:00:00.000Z"
         },
@@ -4310,7 +4385,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-14T18:55:46.702Z",
+          "fetched_at": "2026-12-14T19:41:15.290Z",
           "attributed": 15,
           "newest_attributed_at": "2025-02-27T22:29:56.000Z"
         }
@@ -4332,8 +4407,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Andrej Karpathy\"",
         "url": "https://news.google.com/rss/search?q=%22Andrej%20Karpathy%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:48.186Z",
-        "fetched_at": "2026-12-14T18:55:48.186Z",
+        "attempted_at": "2026-12-14T19:41:16.387Z",
+        "fetched_at": "2026-12-14T19:41:16.387Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -4513,7 +4588,7 @@
           "ok": false,
           "error": "HTTP 404 Not Found from https://blog.gregbrockman.com/posts.atom — <!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <title>404 - Not found</title> <script>(function(d) {var config = {kit",
           "entries": null,
-          "fetched_at": "2026-12-14T18:55:46.797Z",
+          "fetched_at": "2026-12-14T19:41:15.308Z",
           "attributed": null,
           "newest_attributed_at": null
         },
@@ -4528,7 +4603,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-14T18:55:46.831Z",
+          "fetched_at": "2026-12-14T19:41:15.776Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -4543,7 +4618,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-14T18:55:47.308Z",
+          "fetched_at": "2026-12-14T19:41:16.190Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -4565,8 +4640,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Greg Brockman\"",
         "url": "https://news.google.com/rss/search?q=%22Greg%20Brockman%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:48.242Z",
-        "fetched_at": "2026-12-14T18:55:48.242Z",
+        "attempted_at": "2026-12-14T19:41:16.420Z",
+        "fetched_at": "2026-12-14T19:41:16.420Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -4621,7 +4696,7 @@
         ],
         "count_24h": 7,
         "count_7d": 109,
-        "count_prev_7d": 197,
+        "count_prev_7d": 186,
         "daily": [
           {
             "day": "2026-12-01",
@@ -4682,8 +4757,8 @@
         ],
         "trend": {
           "dir": "down",
-          "delta": -88,
-          "pct": -45,
+          "delta": -77,
+          "pct": -41,
           "baseline_complete": true
         },
         "saturated": false,
@@ -4746,7 +4821,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-14T18:55:46.802Z",
+          "fetched_at": "2026-12-14T19:41:15.601Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -4768,8 +4843,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Alex Karp\"",
         "url": "https://news.google.com/rss/search?q=%22Alex%20Karp%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:48.250Z",
-        "fetched_at": "2026-12-14T18:55:48.250Z",
+        "attempted_at": "2026-12-14T19:41:16.575Z",
+        "fetched_at": "2026-12-14T19:41:16.575Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -4822,9 +4897,9 @@
             "published_at": "2026-12-13T07:26:26.000Z"
           }
         ],
-        "count_24h": 4,
+        "count_24h": 3,
         "count_7d": 79,
-        "count_prev_7d": 50,
+        "count_prev_7d": 49,
         "daily": [
           {
             "day": "2026-12-01",
@@ -4885,8 +4960,8 @@
         ],
         "trend": {
           "dir": "up",
-          "delta": 29,
-          "pct": 58,
+          "delta": 30,
+          "pct": 61,
           "baseline_complete": true
         },
         "saturated": false,
@@ -4949,7 +5024,7 @@
           "ok": false,
           "error": "https://hai.stanford.edu/news/rss.xml: served content-type \"text/html; charset=utf-8\" — this is an HTML page, not a feed (first 120 chars: <!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><",
           "entries": null,
-          "fetched_at": "2026-12-14T18:55:47.501Z",
+          "fetched_at": "2026-12-14T19:41:16.520Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -4971,8 +5046,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Fei-Fei Li\" AI",
         "url": "https://news.google.com/rss/search?q=%22Fei-Fei%20Li%22%20AI%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:48.393Z",
-        "fetched_at": "2026-12-14T18:55:48.393Z",
+        "attempted_at": "2026-12-14T19:41:16.618Z",
+        "fetched_at": "2026-12-14T19:41:16.618Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -5150,7 +5225,7 @@
           "ok": false,
           "error": "https://cohere.com/blog/rss.xml: served content-type \"text/html; charset=utf-8\" — this is an HTML page, not a feed (first 120 chars: <!DOCTYPE html><html lang=\"en-US\" dir=\"ltr\"><head><meta charSet=\"ut",
           "entries": null,
-          "fetched_at": "2026-12-14T18:55:47.504Z",
+          "fetched_at": "2026-12-14T19:41:16.563Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -5172,10 +5247,10 @@
         "source": "Google News search (RSS)",
         "query": "\"Aidan Gomez\" Cohere",
         "url": "https://news.google.com/rss/search?q=%22Aidan%20Gomez%22%20Cohere%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:48.408Z",
+        "attempted_at": "2026-12-14T19:41:16.759Z",
         "fetched_at": "2026-12-14T18:55:48.408Z",
-        "error": null,
-        "state": "ok",
+        "error": "HTTP 429 Too Many Requests from https://news.google.com/rss/search?q=%22Aidan%20Gomez%22%20Cohere%20when%3A7d&hl=en-US&gl=US&ceid=US:en — <html><head><meta http-equiv=\"content-type\" content=\"text/html",
+        "state": "stale",
         "headlines": [
           {
             "title": "Federal departments now using AI to find contraband, review disability applications",
@@ -5347,7 +5422,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-14T18:55:47.534Z",
+          "fetched_at": "2026-12-14T19:41:16.619Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -5369,8 +5444,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Clem Delangue\"",
         "url": "https://news.google.com/rss/search?q=%22Clem%20Delangue%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-14T18:55:48.564Z",
-        "fetched_at": "2026-12-14T18:55:48.564Z",
+        "attempted_at": "2026-12-14T19:41:16.842Z",
+        "fetched_at": "2026-12-14T19:41:16.842Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -5489,5 +5564,5 @@
       }
     }
   ],
-  "fingerprint": "db25b509f4dffde4"
+  "fingerprint": "bd81f37a1f5e4068"
 }
