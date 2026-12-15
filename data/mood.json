@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-15T03:02:43.316Z",
-  "news_generated_at": "2026-12-15T03:02:43.316Z",
+  "generated_at": "2026-12-15T03:37:39.257Z",
+  "news_generated_at": "2026-12-15T03:37:39.257Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,36 +18,49 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 214,
+    "headlines_naming_a_company": 201,
     "companies_on_roster": 10,
     "companies_with_headlines": 9,
-    "negative_pair_share": 0.15
+    "negative_pair_share": 0.136
   },
   "glance": {
     "leading": {
       "id": "amazon",
       "name": "Amazon",
-      "index": 8
+      "index": 8.7
     },
     "trailing": {
       "id": "microsoft",
       "name": "Microsoft",
-      "index": -19.6
+      "index": -18.8
     },
     "most_discussed": {
-      "id": "anthropic",
-      "name": "Anthropic",
-      "headlines": 53
+      "id": "openai",
+      "name": "OpenAI",
+      "headlines": 48
     }
   },
   "companies": [
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 13,
-      "index": -0.6,
-      "mean_headline": -0.1,
+      "headlines": 14,
+      "index": 1.1,
+      "mean_headline": 0.1,
       "sample": [
+        {
+          "id": "45c67979db654757",
+          "title": "Apple (AAPL) Launches Apple Intelligence in China with Alibaba Qwen Support",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeTFUWG4tNHdfNnVMcjNkdUNuNDdDczhvcFFvUHFZVEY2aWc3dmZ6cktxNkNiTng0RWVfSGR3VWg1ZkE2OGpHQVlwWXk3Zlg1QUR5S3pfUTJVZGtZcElkbHRJb2pxNmNMczJtb2Y5cWZITmF4ellKME16MTVTY1RHcUlkOUZZYTJaU01RMmJKMUxXSFlEci0xR3l0NUowbW4xTHByc3R4Uk9hOWFmTWNMQXhn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:21:41.000Z",
+          "score": 3,
+          "positive": [
+            "launches"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "a0f0fb09b4205728",
           "title": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports",
@@ -134,39 +147,61 @@
           ],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "627a7c7c6c62dfc3",
-          "title": "Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more (Zac Hall/9to5Mac)",
-          "url": "https://techmeme.com/261214/p39",
-          "source": "techmeme",
-          "published_at": "2026-12-14T18:30:01.000Z",
-          "score": 3,
-          "positive": [
-            "expanded"
-          ],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 52,
-      "index": 1.1,
+      "headlines": 48,
+      "index": 0.5,
       "mean_headline": 0.1,
       "sample": [
+        {
+          "id": "cda549e75493319b",
+          "title": "OpenAI Skydive: Voice Control for Mac, 10x Faster",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcW5POWVrLUlKVTdtd0NCQnhqbVhEQjRVenh5Tk1MNC1hcjRUeUJzdFFLUDAxQU9VcEsxZEFtdmM2YTlocHFNcTYxZktqejR6dlBxM1RCUVAzSG9VRVlTRDVnNXg3QUZ0UUtDcWpMRTlZZ2FDN3RaQVE5aTNBVzIwRmkwLUpfVGNH?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:19:39.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "a195b16a6ed53912",
+          "title": "OpenAI faces wrongful death lawsuits over ChatGPT’s alleged role in suicides",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2tSQllFaVVFdUlmcFZpZHl4dHpNeW4xby1CYllQYm1GVC1fOWs3YnZCVG51TXdfU252YVhLbWtSSlBtbldDX3VyTWIwTWxCd3lwUFdVUDFyMG5HcndCMVY0NUF4UENPekJVMUFWSUZ0d1FRZ3RtLTlIeXNlUHBZbEVWUEE0TmlGNm5uN3NIVXlPb2RPUTA5VnEwam5DSXd6MkV1Tm9R?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:10:41.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "lawsuits"
+          ],
+          "clickbait": []
+        },
         {
           "id": "8a20ba6909894eeb",
           "title": "OpenAI launches AI interface for controlling computer by voice",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXBtdklyNjFBMkdiU3l4NzBmUFhidVdJd244QlBPcHhWb2xBcWRLcDI3QjNCZC1GYVZFMG85UHJ2SzFLWkk2V0g3R2VnV2NfNlZmTWQzQ2p6cDhQb3VaWm1qS19FMmRxM3o3Q29jYnV6TktRSDJDQXBrcFltbmROanVadkowRk9jLWRqc1RSNkhxWTNNS19WbkZQT20wWk5ZQTFMYkhHZ3dCSVXSAbABQVVfeXFMUDZ6Rkt0SThVVmFyVHpKMkdnRlVXZk04MmJGZ1EteW9sUzdmTkZrdHM3ek9oMVRJSDM5TjBQZDY4ZUhlNVlqWGkzb01XQWtGbHdKa2dBVjFNTXgzZlZQNDQtQ3pjMFBTWXFtY0YtMVZIZHVBT1JaS0o0eDJBdkVUTmNuN3hmbE9GQ2dBT09xZlp4LTZNM0NkdlNxb0hqV2pKd2d5dS1XbFk5NVZ2cG15UFc?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-15T03:00:00.000Z",
+          "published_at": "2026-12-15T03:00:55.000Z",
           "score": 3,
           "positive": [
             "launches"
           ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "505856144ef3de06",
+          "title": "Google takes on Meta and OpenAI with a free AI that makes calls and shops for you",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOekR3REU4ZUxNQ2g1MmVVVW1lVUpmWm1CbDJSTzlTYURDX0w5dUdoTVdXaktSNWxIc3VmaEVvbzNIa01mN0g0TzAtU1VUX0NkSU9yZ1NsZGx2cjF5a2dpVlpIcUhia1dZYzJGOGJ2TXZydEUwQ2FLeWYydlJBMkwwUWEwQ1djVDQydGR1Q0pIOUhkSTJwb0p1cHZpNmxZTjN2MGstNEdSTHY1VGduSExHSmxmLXZrZERMWFNHUkxCeE9EMVJ1UWpWYTJuQnNlakt1eURyS3JwdTd0UFFKR01VQWdR0gHnAUFVX3lxTE1Zb3QwcXR5WmtDb0UzenZ5cnN2ZWhEUkRNS3h5Y28ydzY3YXJnUDJ2YkpKTUtkTVZ0YkdfeGJBck5tTk51RWJQNW4yQnpWR0NqTlFNRzRYY3lpUm94LWU1WlFqNXdFODMtUEFZVlZSbXN4YzJkX1RKd1ZSQ3BsRUVrdVl6REcwZmhUdjNiN1ZBNEtGd21QaUNZaFdUWEZOYUNyQUJhYlJScWpyVjBsSF9PSWJhX3hYMmo3Z0hneUk3TXdzMzF2aDNaNGtXMzRzbU0taUlIVTJoeGpxSGdsR1h2VVJNeWlIOA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T02:59:06.000Z",
+          "score": 0,
+          "positive": [],
           "negative": [],
           "clickbait": []
         },
@@ -176,6 +211,17 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pcEZLQkNmMlRVRkpOOHBzNjluelBoUlBtUVBScWtxRjVQMjkwTVVNQ2JJd1BpOFBOb1E3dEUyZHNHd0lWZWpHTmlrSmVEMFZlcGxlYQ?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-15T02:57:06.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "03d702c90ea98623",
+          "title": "ORCL Stock Rises Overnight: Oracle Reassures On OpenAI Exposure, Analysts Cheer AI Cloud Growth",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORm10TXZtQm5hVXZoY1pfLU55OFl1RFE1XzBmNkd1X2xYZWZxUkdiNGk5b0lQMmctVHYxdG1OeV9HQUZfaG1IRHptLUx5aVgtZ2V5dWlMWWxBOUdSQm85djRzbm9ENTlON000QlhSY1Y5UU5OeWNCSXVCTnk5WDdlYkU5bzdIZU9MYTZCb21SX2ZULTBrLVQzYUxQOTdCSHR0cGpjWGxvQXRpR1dtSVluZ0pQZFc5TlJOUzRzZ2dmT2htbHlQLWMtUkF6dllJRHc2NjZqMkVaN191Y2NlRXlDZVA4TWhkdV90QWc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T02:56:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -202,62 +248,38 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "244476d7fb92baab",
-          "title": "OpenAI’s Skydive controls Macs at lightning-speed, and it’s blowing people’s minds",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lb1VrWnF4eVducTRXdGJYUm1mdzdHV0hIRVBiQ2s0bVRoX1VKWXdScS1VNEFqTjR4TVpyRlVlNVpGSXVRVldfZUlXLWRUYklnN3VvdWdQdmpTYmpIZ0QtUks4SEhtQW1wYnlUSHdSMU5hcXFi?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T02:06:19.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "8382dc980a09c683",
-          "title": "OpenAI Applies Invisible Text Watermark to ChatGPT and Codex in EU",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WZ2VCT0RWZkdKTTk0WG5STldFMTdCRTJ1bXJ5c3VFZHg2YkRBSUxVcDNJM2V1WnlIbTc4Z0NjWG5VbllvdmlQVVVZRmo5aG8yTFJBbnNnemc4NWc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T02:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b35716faab5cba5d",
-          "title": "OpenAI Vows to Help Australia’s Defenses as Cyberattacks Drag On",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbkNlcE9xQ3pzLURvUnBCUXhPOXlDR25fRmpRMXI0UlpuX0c3Ym8tNTNFZGx1NE02OXp0TVdXVzlqdWJpMDFxRXZUNGoxRW84SWhtenBxQ1hoMzF5VEZqZ3p3ZmVGX0xfT3E3OFFneHpQT0F3Qmxqck02SEFFYkNiOUU3VFdEWW9KZXpqclFvQzBjZVpLUVZ5TGt1WmlxdUR0cGFlSmZOVXJkbS1ubG9XZDUzTXdFUQ?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-15T01:55:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "d45958cc87862412",
-          "title": "Fish Audio Debuts Open-Source Voice AI at $1.20 an Hour, Undercutting OpenAI and Google",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jb0M0MmlGc21RQWQwS29HQlhoSlMxMW10N2I2ZEJFOUxiVFFGOHNQTUk2M3ktdktHMnlVbl9fSFpKNDB3Smh1RUt0SC1GY1FPUWFsM1hlNjZqSWE5b01rektES3VoSUM0c0NEdUhSRHVMb0JSRnc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T01:55:00.000Z",
-          "score": 3,
-          "positive": [
-            "debuts"
-          ],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 40,
-      "index": -3.8,
-      "mean_headline": -0.5,
+      "headlines": 37,
+      "index": -3.2,
+      "mean_headline": -0.4,
       "sample": [
+        {
+          "id": "ea894a56d2f6ec66",
+          "title": "Washington’s Nvidia obsession misses the real AI moat",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY2F3MzRpMDVDc3VwNE82TGM3U3MzaW9nTHc4RE5NV1h1WmFGaUYyaDVzemZualdjNThzY0w5YjhDY2tYejBRTjlDSUtIdDVkM19od0tJYVk1MmZZNXdKM0JBREkzaHdrZUNSVVplT1gxSXUwQl95YWNOTDdSb3JBZElTN3pwYzNhMXBoTFZIV2xQdkwzU2dSNVV0R21BNko5Z2JZ0gGjAUFVX3lxTE9Tajh3MGRVLW1sOFNST2dLOExjUnp5WXhmWi1hWVE4V0dNNHBxQ29OX19KNFlIcW5hN0lmN2NGbEhEdGNjaXEwQmptMXllREJOSGx6THhkY040bkJQNmRDdmp3X0FrRU5fNDlOUGUwT1EyQnpuYXM1ek1DSmw5RXg2dkZvcEhRT0tlcFZwZDhKUFl4LTRFR0pjRlA4WjdfNF9TMkU?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:30:08.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "02b0b29d14312044",
+          "title": "NVIDIA’s 20-Year Solid CUDA Moat: How DeepSeek Takes a Shortcut to Boost Huawei Chips Performance",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dXBlX0FTN3dPVlZFZTNUYlZzZUUzVkRSNVdESEZ1N3E2bERBRmhiMDMtQlNEV3l0RG1pUnB2eVZtVFhacFMxT1lpajhpYTlPLW9v?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:04:15.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "cc4f8fc7e535af12",
           "title": "Nvidia CEO Jensen Huang skips Trump’s Mar-a-Lago G20 dinner amid China export scrutiny",
@@ -327,44 +349,57 @@
             "down"
           ],
           "clickbait": []
-        },
-        {
-          "id": "8cbeda015bfe2b84",
-          "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
-          "url": "https://nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
-          "source": "nyt-tech",
-          "published_at": "2026-12-15T01:00:02.104Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2e4f6f936bddc43f",
-          "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaHJlamRpcDRaRjczWllmRjJwY0dmYk9MWnFPTG9jZnZROVBqWWNhWUpHSUh5a2RkdTB3YkNXVjR0ZERFZlUyTmpnQlZsZFlkRlREVHE3c1lSX0gwMTNzanlXeWQ0TUFTbXRJcU5sWW4xNzRFbk1vQXhRTHBnSXVSdFRral9ieS1DVWZkcTNzZ25nc3M?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T00:55:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 53,
+      "headlines": 47,
       "index": -1.4,
       "mean_headline": -0.2,
       "sample": [
+        {
+          "id": "40592457bae1c544",
+          "title": "Anthropic Expands Enterprise AI Push in South Korea and Japan",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaVRfdW1UbXU1cktGb2ctMWY3T2x4X3lHTmNDMTZCQjlVNG54em9jRFhxSGp0NkJFcGlMSk5ycFZEeU9XUEZRTG52M0hNWTB0eVdhMGU0S0pHLWVfRnJqejdpSEhpb3BYTmFCMWlPZUVya0pKREdiU0wzYVl4R1dTM3FTQUw5dVJydFNaaWFJajZHMWM2V2s0?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:30:49.000Z",
+          "score": 3,
+          "positive": [
+            "expands"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ac81876c9045b4df",
+          "title": "Macquarie Tech signs $709 mln data center contract with Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTXV0a2lKa0VrVmFQYlYxQ2xNZ0NyVi1kb0VoU1pJZ3hMZmRvTm1rQ01VYzFzMWVLX0tPVUQ2ME5JRXlYRzBrV0pWUWdqSXBHdVpSSFB2c0pKbUhRb3Z6SjduSEZMUXpCdEx6M3p5Nm5UVnYybDF2YVhCMHNhTVRfeUZiWm5peU9iajU2QjlINkFMOE9ZLUZ3RXJ3dmdvem9pZ2NvTDdTZF9rMFVIclVhODl2RF9IYVkwSS05WEtB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:30:33.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "1a162d70a91d094b",
+          "title": "UBS Rates ‘Buy’ on Anthropic, Predicts $160 Target With Soaring Revenues and AI Demand Through 2028",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oNjBRVzIzbWFsY05OcEQ4eWQyanFjVXZINWY1Um8zRE1DbW1veXZrQkNYNWtlV2ZucTlHTW02UV8tSzlKRE85VHdEakpfektWTEYyY3o3U3l3dENvWERXVg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:12:47.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "b752387b3be144be",
           "title": "Australia's Macquarie Technology soars on $710 million Anthropic data centre lease",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZGRiLW5md0trV2RNeTZPQ0pyNTFXZ0ZRdy1tX20yM2dVdkVuM0pQWVJlYlBRQVZfT2x4cWF0SnhNeTB2c1RpWkdUNkZadXlRY1I0ZFBrN0IxYlllT29wZDVKQllJeGFLSTlfbjdvdlJjV05SRFozVjJxb1h4endqUzBScUhFY29QVlhQRDRtVi1TSGtrT2FwZjhYTDVldmphX3NnSUJMSF94bGlEUFRtRTRaZDRLTFNHckc0aDZlSVFHaktEUk01MEtMZGl0blU?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-15T02:59:12.000Z",
+          "published_at": "2026-12-15T02:58:35.000Z",
           "score": 3,
           "positive": [
             "soars"
@@ -417,51 +452,27 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "177094bb07ed536d",
-          "title": "‘It Really Matters’: Dario Amodei Ties Father’s Death to Anthropic’s Push for AI-Driven Medical Breakthroughs",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYmpWTUdMUHR4RnBRcDJlVE1CMFR2cHdMY2E1WDJvNXRRUW9NS0h0VHQ0UmhYb2gyLWtoWlpPbWpfMHNmbThZUENTdWpkWVRkY2RQNkRiM09ldVNPM1p4ZkZSbFF4UG5lX2RMQmpmS3FuSS1jbmt4MmdFMXpDOTlHZC13UnFHUTVBUVl6NnBZZw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T02:17:25.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "fd95d44fc4556b7b",
-          "title": "Macquarie Lands A 15-Year Anthropic Deal For A Sydney Data Center",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaVRjNzA1bUI2NXQ1bGVZdzN6YnBRYi1ucjBWaVRubGNEbFVfelNxbGpuZG1fZXlmWnpOWEN0dU9Cb1V5TWh6T081bE4wUWxqeW16aE5sSU8tSHo4U1lDWm1wQjQ5UlhSOEdXX0dJV0V3WXVEQkpCbDBnWkVDbV9DQTN1S0VLV1c0Nng5WWNBOW81b3lYYzNCWUpn?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T02:04:26.000Z",
-          "score": 3,
-          "positive": [
-            "deal"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a0aa77bd06221f4d",
-          "title": "SK AX Joins Anthropic Partner Network",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DN18tVjJYZW9LakNxTzdxZ2JPOW9uR1ZkNVpqV29jXzlrbm0xSEhJWDFva0hVMmhSZGd4S2FROTFEdDNaMkJTNVZ0ZlhYZ2toVlFnRHRkdVFvbC1KYktmdzBrLVFtYzhTUURDQ2JtY1NRMDBB?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T01:53:12.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "meta",
       "name": "Meta",
-      "headlines": 12,
-      "index": -6.7,
+      "headlines": 13,
+      "index": -6.2,
       "mean_headline": -0.8,
       "sample": [
+        {
+          "id": "505856144ef3de06",
+          "title": "Google takes on Meta and OpenAI with a free AI that makes calls and shops for you",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOekR3REU4ZUxNQ2g1MmVVVW1lVUpmWm1CbDJSTzlTYURDX0w5dUdoTVdXaktSNWxIc3VmaEVvbzNIa01mN0g0TzAtU1VUX0NkSU9yZ1NsZGx2cjF5a2dpVlpIcUhia1dZYzJGOGJ2TXZydEUwQ2FLeWYydlJBMkwwUWEwQ1djVDQydGR1Q0pIOUhkSTJwb0p1cHZpNmxZTjN2MGstNEdSTHY1VGduSExHSmxmLXZrZERMWFNHUkxCeE9EMVJ1UWpWYTJuQnNlakt1eURyS3JwdTd0UFFKR01VQWdR0gHnAUFVX3lxTE1Zb3QwcXR5WmtDb0UzenZ5cnN2ZWhEUkRNS3h5Y28ydzY3YXJnUDJ2YkpKTUtkTVZ0YkdfeGJBck5tTk51RWJQNW4yQnpWR0NqTlFNRzRYY3lpUm94LWU1WlFqNXdFODMtUEFZVlZSbXN4YzJkX1RKd1ZSQ3BsRUVrdVl6REcwZmhUdjNiN1ZBNEtGd21QaUNZaFdUWEZOYUNyQUJhYlJScWpyVjBsSF9PSWJhX3hYMmo3Z0hneUk3TXdzMzF2aDNaNGtXMzRzbU0taUlIVTJoeGpxSGdsR1h2VVJNeWlIOA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T02:59:06.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "fd202c1b9c626b9c",
           "title": "Meta cuts up a million books for AI, and Washington calls China the thief",
@@ -548,17 +559,6 @@
           ],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "484fb13bc835caac",
-          "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
-          "url": "https://bsky.app/profile/404media.co/post/3n4ncbhiyi22d",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-14T15:51:10.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
@@ -578,6 +578,17 @@
       "mean_headline": 0.5,
       "sample": [
         {
+          "id": "505856144ef3de06",
+          "title": "Google takes on Meta and OpenAI with a free AI that makes calls and shops for you",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOekR3REU4ZUxNQ2g1MmVVVW1lVUpmWm1CbDJSTzlTYURDX0w5dUdoTVdXaktSNWxIc3VmaEVvbzNIa01mN0g0TzAtU1VUX0NkSU9yZ1NsZGx2cjF5a2dpVlpIcUhia1dZYzJGOGJ2TXZydEUwQ2FLeWYydlJBMkwwUWEwQ1djVDQydGR1Q0pIOUhkSTJwb0p1cHZpNmxZTjN2MGstNEdSTHY1VGduSExHSmxmLXZrZERMWFNHUkxCeE9EMVJ1UWpWYTJuQnNlakt1eURyS3JwdTd0UFFKR01VQWdR0gHnAUFVX3lxTE1Zb3QwcXR5WmtDb0UzenZ5cnN2ZWhEUkRNS3h5Y28ydzY3YXJnUDJ2YkpKTUtkTVZ0YkdfeGJBck5tTk51RWJQNW4yQnpWR0NqTlFNRzRYY3lpUm94LWU1WlFqNXdFODMtUEFZVlZSbXN4YzJkX1RKd1ZSQ3BsRUVrdVl6REcwZmhUdjNiN1ZBNEtGd21QaUNZaFdUWEZOYUNyQUJhYlJScWpyVjBsSF9PSWJhX3hYMmo3Z0hneUk3TXdzMzF2aDNaNGtXMzRzbU0taUlIVTJoeGpxSGdsR1h2VVJNeWlIOA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T02:59:06.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
           "id": "d45958cc87862412",
           "title": "Fish Audio Debuts Open-Source Voice AI at $1.20 an Hour, Undercutting OpenAI and Google",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jb0M0MmlGc21RQWQwS29HQlhoSlMxMW10N2I2ZEJFOUxiVFFGOHNQTUk2M3ktdktHMnlVbl9fSFpKNDB3Smh1RUt0SC1GY1FPUWFsM1hlNjZqSWE5b01rektES3VoSUM0c0NEdUhSRHVMb0JSRnc?oc=5",
@@ -596,17 +607,6 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3dXRfcUVibTlPQXpGMmpDSXpDZ2l3VVlOeV9fclJLSWlEeFl4eHE0a1VkcWhRcHpKd19UUjRWb3VzOG1DOXp0YVBITVpvWVBfNUwzblFxZ21aLVdaY0lnRDkyeEJsZkcxUllLV2ExRTczV3R4UXBQRQ?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-15T01:21:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "269244f042372969",
-          "title": "Google Overhauls Gemini AI Agent in Third Iteration to Battle Muse and Dots Across Autonomous Commerce, Voice Calls, and Inbox Workflows + Video",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqYzMzU1dhZ3VNYnlVUjAxQTJUMmhORkE4VHdINDUtMHJSSlVURGMtMTBqcmhTbFJLZEdN?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T00:53:23.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -674,10 +674,21 @@
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 18,
-      "index": -19.6,
+      "headlines": 17,
+      "index": -18.8,
       "mean_headline": -2.4,
       "sample": [
+        {
+          "id": "80c5e9529f6c87c4",
+          "title": "Microsoft AI CEO Mustafa Suleyman sends a 'message' to Dario Amodei after his public criticism of Mark Zu",
+          "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQeTM3Nmpyc2hzTUEtY0hLUFJfRW84YVlUQmFkSFVRZmpOSXNLNG5weEsxbklndEZpdm5WMDI2RnZGcjJIcGl3SDVkSGdCWkQyNVR5UFlEaDN2WFlYek5CbS16UXNUa3dUOXdPTTlJVXZCeEJ3NFZTSzM5S0hXTmN5b3cxTjlnME9Qdl96ZEFGbG1fUDlUbnoweEdtS1V6U1V4bkE3WXF2V2RGZEg0TjFfRjFSbGRyeVdRcDRVYnVWUEhFc1prOTNlRS1TdVBuN1dDZmdjSGVuWmpQVkRBMmpZenlLejJHZ2JEZlRBa1o2SjdwVzYzTzNncGR3QmJkQS1pNGdva2FzdURRNEhVY0ZzOUp1SXY5Q2FMTE1laFYyOTQycTBYdGdOQy1Db3dKMDBYaHo0Z1kwUERSR056aGcxelY4ZFhrTnoyRk9JTlNBbno0SHlfOEJWZlN30gHfAkFVX3lxTE1fR0dqTjUzak9MU083ZjFqWmkteW1BT1oxQldnaks0d2V5Q2NaZHM4a1VUWUFLR3pfYjVCTldCMlhxWHV2ZlRyWnJZbDVEV09OaUNaR0IyVVJkeHQ3dHFwRFctQVhhSTR6NkNqRks3U25xVWl3RXEwMEI5LU52b1FFT2N0SlRackpQTVNkc1FPQUlzMFkweTd4akItQlQxVzRBVk00ZTRyMkVWZjlLZWtndzlvZVFzYmw3YWxBTkcyamNFZ0FKckl0emhHYW54UUpXUzI4SzY0aFU5VFBBdERfVndQTjI4allReEpSdHFFYjd4R2lFYmRubmZHNUVtLThTb1ZJZFloX1gzMDNvMFlDNWVwTDF3amE1Z0dzdm44aXVYQTh5SG0tQWtzd2NTancyek1jek5yWGNFN3dEdGpSY1o2aTEwdEhRVDlXMUdSU2Zjc01rbVQ1WHJCWkh2Zw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:13:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "428231521b47fb0c",
           "title": "Researchers: hackers used a Microsoft .NET flaw to target 80+ federal, state, and municipal government agencies in recent days, including NASA, DOE, and USPTO (Maggie Miller/Politico)",
@@ -695,17 +706,6 @@
           "url": "https://bsky.app/profile/techcrunch.com/post/3n4obet2oze2f",
           "source": "bluesky-ai",
           "published_at": "2026-12-15T01:11:12.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "13931ff7ee1577d8",
-          "title": "Microsoft Calls for Limiting Fully Autonomous AI Agents in Cloud Operations",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVWVuRWl1YlFPQUhZNTNNWXllY1FBQTFtR1g1WnVwYkU4NzBoS3NOSldLODFIQUVLWE5TS0RtU1IwRUo0anVPVXZ0QmVfSWFiQlR4eUdEaVFxSjM5UnlQV3pETlpEa2JIVERvZV9oS0pNUlF4ZnJFZXNMNHdpaVpFcFhQYXh5Wld6ZjA4TjZVMnVaa1l2dUJ6cE0yVGx4VDQ1OXFjYVVBSTBseWRNV1gxWDlwSGhTSExTcElMakFKQWliYTFza2JuY3NNTFhYZ1ZlcW9VaFBQV3MtdnM?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T00:37:48.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -777,9 +777,9 @@
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 12,
-      "index": 8,
-      "mean_headline": 1,
+      "headlines": 11,
+      "index": 8.7,
+      "mean_headline": 1.1,
       "sample": [
         {
           "id": "975337c2ae4c44e3",
@@ -881,38 +881,27 @@
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "headlines": 15,
-      "index": 1.6,
+      "headlines": 14,
+      "index": 1.7,
       "mean_headline": 0.2,
       "sample": [
+        {
+          "id": "02b0b29d14312044",
+          "title": "NVIDIA’s 20-Year Solid CUDA Moat: How DeepSeek Takes a Shortcut to Boost Huawei Chips Performance",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dXBlX0FTN3dPVlZFZTNUYlZzZUUzVkRSNVdESEZ1N3E2bERBRmhiMDMtQlNEV3l0RG1pUnB2eVZtVFhacFMxT1lpajhpYTlPLW9v?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:04:15.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "6a89d88de94e290b",
           "title": "DeepSeek Trains Top Model With Nvidia and Huawei Chips",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVl9zYTZCc0JVQ3NSaDgwLXFMMzZBTE1SSnBSWUxVeE5qY3FncmxoS243OV9OWUJZNkRyeEJJaU11cU8zT2ZhckRmTVRhc1VFRmRDY2pNcmIyTDc5eFN1QVl2amF6RGp4MTZtSklwcDNvOW1SbG5WMXdsUEhNdDEzekJSQ2lfcVVhNDNHU1B1WTcyLXpUdzJEUXhR?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-15T01:30:03.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "e6a610eca0c28a13",
-          "title": "Crypto Morning Brief: South Korea's central bank resumes gold purchases, DeepSeek releases V4.1-Flash-1214 model",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUmRHMW1La29GaDR3NVdIZDhfNXd1ZnVIUmRKRzNCV2xkRDRsTDhmYVlWRkVxYWQ1UFBUZ25lVl9ISW01N2QxaWZiUkFQekg4LTFFaDB1Z3BPQndIUkVYeTF0SnFreV96N2dPLVRzenhubmNXMlYzMDBqbVFCQTF2dWRKelFfS0pXdXAwS1NKam0tTWFTR2thejhkdnZyQ1E2M0d5WWU0cE16QXFxa0E1T2ltUjZ6ZDg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T00:56:39.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "76037744ca7be7a3",
-          "title": "DeepSeek Model Takes Top Open-Model Spot in Code Arena WebDev",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhck5kVkdNeG9EdE9Reld3YkI5QmFJZDBzdFk3QzBpanFXN3Vxa045NXV2VWJpWWM1c1IwSEVEMExSaGg4ZjM4cWt6clVfOHpWbGIyQTVlSVFsTzA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T00:39:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -974,6 +963,17 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        },
+        {
+          "id": "5868a64bd2cbba2a",
+          "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI)",
+          "url": "https://techmeme.com/261214/p22",
+          "source": "techmeme",
+          "published_at": "2026-12-14T13:56:47.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
         }
       ]
     }
@@ -982,9 +982,9 @@
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 12,
-      "index": 8,
-      "mean_headline": 1,
+      "headlines": 11,
+      "index": 8.7,
+      "mean_headline": 1.1,
       "sample": [
         {
           "id": "975337c2ae4c44e3",
@@ -1091,6 +1091,17 @@
       "mean_headline": 0.5,
       "sample": [
         {
+          "id": "505856144ef3de06",
+          "title": "Google takes on Meta and OpenAI with a free AI that makes calls and shops for you",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOekR3REU4ZUxNQ2g1MmVVVW1lVUpmWm1CbDJSTzlTYURDX0w5dUdoTVdXaktSNWxIc3VmaEVvbzNIa01mN0g0TzAtU1VUX0NkSU9yZ1NsZGx2cjF5a2dpVlpIcUhia1dZYzJGOGJ2TXZydEUwQ2FLeWYydlJBMkwwUWEwQ1djVDQydGR1Q0pIOUhkSTJwb0p1cHZpNmxZTjN2MGstNEdSTHY1VGduSExHSmxmLXZrZERMWFNHUkxCeE9EMVJ1UWpWYTJuQnNlakt1eURyS3JwdTd0UFFKR01VQWdR0gHnAUFVX3lxTE1Zb3QwcXR5WmtDb0UzenZ5cnN2ZWhEUkRNS3h5Y28ydzY3YXJnUDJ2YkpKTUtkTVZ0YkdfeGJBck5tTk51RWJQNW4yQnpWR0NqTlFNRzRYY3lpUm94LWU1WlFqNXdFODMtUEFZVlZSbXN4YzJkX1RKd1ZSQ3BsRUVrdVl6REcwZmhUdjNiN1ZBNEtGd21QaUNZaFdUWEZOYUNyQUJhYlJScWpyVjBsSF9PSWJhX3hYMmo3Z0hneUk3TXdzMzF2aDNaNGtXMzRzbU0taUlIVTJoeGpxSGdsR1h2VVJNeWlIOA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T02:59:06.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
           "id": "d45958cc87862412",
           "title": "Fish Audio Debuts Open-Source Voice AI at $1.20 an Hour, Undercutting OpenAI and Google",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jb0M0MmlGc21RQWQwS29HQlhoSlMxMW10N2I2ZEJFOUxiVFFGOHNQTUk2M3ktdktHMnlVbl9fSFpKNDB3Smh1RUt0SC1GY1FPUWFsM1hlNjZqSWE5b01rektES3VoSUM0c0NEdUhSRHVMb0JSRnc?oc=5",
@@ -1109,17 +1120,6 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3dXRfcUVibTlPQXpGMmpDSXpDZ2l3VVlOeV9fclJLSWlEeFl4eHE0a1VkcWhRcHpKd19UUjRWb3VzOG1DOXp0YVBITVpvWVBfNUwzblFxZ21aLVdaY0lnRDkyeEJsZkcxUllLV2ExRTczV3R4UXBQRQ?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-15T01:21:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "269244f042372969",
-          "title": "Google Overhauls Gemini AI Agent in Third Iteration to Battle Muse and Dots Across Autonomous Commerce, Voice Calls, and Inbox Workflows + Video",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqYzMzU1dhZ3VNYnlVUjAxQTJUMmhORkE4VHdINDUtMHJSSlVURGMtMTBqcmhTbFJLZEdN?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T00:53:23.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1187,38 +1187,27 @@
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "headlines": 15,
-      "index": 1.6,
+      "headlines": 14,
+      "index": 1.7,
       "mean_headline": 0.2,
       "sample": [
+        {
+          "id": "02b0b29d14312044",
+          "title": "NVIDIA’s 20-Year Solid CUDA Moat: How DeepSeek Takes a Shortcut to Boost Huawei Chips Performance",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dXBlX0FTN3dPVlZFZTNUYlZzZUUzVkRSNVdESEZ1N3E2bERBRmhiMDMtQlNEV3l0RG1pUnB2eVZtVFhacFMxT1lpajhpYTlPLW9v?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:04:15.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "6a89d88de94e290b",
           "title": "DeepSeek Trains Top Model With Nvidia and Huawei Chips",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVl9zYTZCc0JVQ3NSaDgwLXFMMzZBTE1SSnBSWUxVeE5qY3FncmxoS243OV9OWUJZNkRyeEJJaU11cU8zT2ZhckRmTVRhc1VFRmRDY2pNcmIyTDc5eFN1QVl2amF6RGp4MTZtSklwcDNvOW1SbG5WMXdsUEhNdDEzekJSQ2lfcVVhNDNHU1B1WTcyLXpUdzJEUXhR?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-15T01:30:03.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "e6a610eca0c28a13",
-          "title": "Crypto Morning Brief: South Korea's central bank resumes gold purchases, DeepSeek releases V4.1-Flash-1214 model",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUmRHMW1La29GaDR3NVdIZDhfNXd1ZnVIUmRKRzNCV2xkRDRsTDhmYVlWRkVxYWQ1UFBUZ25lVl9ISW01N2QxaWZiUkFQekg4LTFFaDB1Z3BPQndIUkVYeTF0SnFreV96N2dPLVRzenhubmNXMlYzMDBqbVFCQTF2dWRKelFfS0pXdXAwS1NKam0tTWFTR2thejhkdnZyQ1E2M0d5WWU0cE16QXFxa0E1T2ltUjZ6ZDg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T00:56:39.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "76037744ca7be7a3",
-          "title": "DeepSeek Model Takes Top Open-Model Spot in Code Arena WebDev",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhck5kVkdNeG9EdE9Reld3YkI5QmFJZDBzdFk3QzBpanFXN3Vxa045NXV2VWJpWWM1c1IwSEVEMExSaGg4ZjM4cWt6clVfOHpWbGIyQTVlSVFsTzA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T00:39:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1280,105 +1269,15 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "openai",
-      "name": "OpenAI",
-      "headlines": 52,
-      "index": 1.1,
-      "mean_headline": 0.1,
-      "sample": [
-        {
-          "id": "8a20ba6909894eeb",
-          "title": "OpenAI launches AI interface for controlling computer by voice",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXBtdklyNjFBMkdiU3l4NzBmUFhidVdJd244QlBPcHhWb2xBcWRLcDI3QjNCZC1GYVZFMG85UHJ2SzFLWkk2V0g3R2VnV2NfNlZmTWQzQ2p6cDhQb3VaWm1qS19FMmRxM3o3Q29jYnV6TktRSDJDQXBrcFltbmROanVadkowRk9jLWRqc1RSNkhxWTNNS19WbkZQT20wWk5ZQTFMYkhHZ3dCSVXSAbABQVVfeXFMUDZ6Rkt0SThVVmFyVHpKMkdnRlVXZk04MmJGZ1EteW9sUzdmTkZrdHM3ek9oMVRJSDM5TjBQZDY4ZUhlNVlqWGkzb01XQWtGbHdKa2dBVjFNTXgzZlZQNDQtQ3pjMFBTWXFtY0YtMVZIZHVBT1JaS0o0eDJBdkVUTmNuN3hmbE9GQ2dBT09xZlp4LTZNM0NkdlNxb0hqV2pKd2d5dS1XbFk5NVZ2cG15UFc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T03:00:00.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
-          "clickbait": []
         },
         {
-          "id": "bf5bf3133b9bedd4",
-          "title": "Sionic AI Named OpenAI Select Partner, Sets Sights on B2B Market",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pcEZLQkNmMlRVRkpOOHBzNjluelBoUlBtUVBScWtxRjVQMjkwTVVNQ2JJd1BpOFBOb1E3dEUyZHNHd0lWZWpHTmlrSmVEMFZlcGxlYQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T02:57:06.000Z",
+          "id": "5868a64bd2cbba2a",
+          "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI)",
+          "url": "https://techmeme.com/261214/p22",
+          "source": "techmeme",
+          "published_at": "2026-12-14T13:56:47.000Z",
           "score": 0,
           "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "aa050ea96d3408aa",
-          "title": "OpenAI plans $8b data center campus in Texas",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRmJxSktrSlkzSWxrRWhiSm5SREpycnBmYklMcmcwbHRGcUI1T1dlX1FuV0JmdmZ1c1VBcW5qZlZna2ZxaDYxWUdLeGlCa0llSXdxRC1qNU52QnRaVjE5X1pEamxzN3ZIeE1Haldjc3BNbUJmcnlZalR3Z0cxNWtOSw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T02:15:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "95be95641c1ff813",
-          "title": "OpenAI’s first gadget skips its big reveal this year, with no explanation offered",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQmdtdTIwcDRnOFlGVGhVUkJwb0hzSzU3ckpfYndCcll2djJlQUNxbmVKb0lrc0dHR3VIYlRhQVpvZFotWjZzR1hkQVNiX1M5c1dZcWoxdjlsN0FTSmtEc2J0UUNiWGJDcTBsNGdpRHZuaVZtTmN1TlZBMWFHNVlNVHIxTVNkYjRSUFJpSlRxYnE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T02:14:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "244476d7fb92baab",
-          "title": "OpenAI’s Skydive controls Macs at lightning-speed, and it’s blowing people’s minds",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lb1VrWnF4eVducTRXdGJYUm1mdzdHV0hIRVBiQ2s0bVRoX1VKWXdScS1VNEFqTjR4TVpyRlVlNVpGSXVRVldfZUlXLWRUYklnN3VvdWdQdmpTYmpIZ0QtUks4SEhtQW1wYnlUSHdSMU5hcXFi?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T02:06:19.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "8382dc980a09c683",
-          "title": "OpenAI Applies Invisible Text Watermark to ChatGPT and Codex in EU",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WZ2VCT0RWZkdKTTk0WG5STldFMTdCRTJ1bXJ5c3VFZHg2YkRBSUxVcDNJM2V1WnlIbTc4Z0NjWG5VbllvdmlQVVVZRmo5aG8yTFJBbnNnemc4NWc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T02:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b35716faab5cba5d",
-          "title": "OpenAI Vows to Help Australia’s Defenses as Cyberattacks Drag On",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbkNlcE9xQ3pzLURvUnBCUXhPOXlDR25fRmpRMXI0UlpuX0c3Ym8tNTNFZGx1NE02OXp0TVdXVzlqdWJpMDFxRXZUNGoxRW84SWhtenBxQ1hoMzF5VEZqZ3p3ZmVGX0xfT3E3OFFneHpQT0F3Qmxqck02SEFFYkNiOUU3VFdEWW9KZXpqclFvQzBjZVpLUVZ5TGt1WmlxdUR0cGFlSmZOVXJkbS1ubG9XZDUzTXdFUQ?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-15T01:55:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "d45958cc87862412",
-          "title": "Fish Audio Debuts Open-Source Voice AI at $1.20 an Hour, Undercutting OpenAI and Google",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jb0M0MmlGc21RQWQwS29HQlhoSlMxMW10N2I2ZEJFOUxiVFFGOHNQTUk2M3ktdktHMnlVbl9fSFpKNDB3Smh1RUt0SC1GY1FPUWFsM1hlNjZqSWE5b01rektES3VoSUM0c0NEdUhSRHVMb0JSRnc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T01:55:00.000Z",
-          "score": 3,
-          "positive": [
-            "debuts"
-          ],
           "negative": [],
           "clickbait": []
         }
@@ -1387,10 +1286,23 @@
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 13,
-      "index": -0.6,
-      "mean_headline": -0.1,
+      "headlines": 14,
+      "index": 1.1,
+      "mean_headline": 0.1,
       "sample": [
+        {
+          "id": "45c67979db654757",
+          "title": "Apple (AAPL) Launches Apple Intelligence in China with Alibaba Qwen Support",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeTFUWG4tNHdfNnVMcjNkdUNuNDdDczhvcFFvUHFZVEY2aWc3dmZ6cktxNkNiTng0RWVfSGR3VWg1ZkE2OGpHQVlwWXk3Zlg1QUR5S3pfUTJVZGtZcElkbHRJb2pxNmNMczJtb2Y5cWZITmF4ellKME16MTVTY1RHcUlkOUZZYTJaU01RMmJKMUxXSFlEci0xR3l0NUowbW4xTHByc3R4Uk9hOWFmTWNMQXhn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:21:41.000Z",
+          "score": 3,
+          "positive": [
+            "launches"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "a0f0fb09b4205728",
           "title": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports",
@@ -1477,17 +1389,105 @@
           ],
           "negative": [],
           "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "headlines": 48,
+      "index": 0.5,
+      "mean_headline": 0.1,
+      "sample": [
+        {
+          "id": "cda549e75493319b",
+          "title": "OpenAI Skydive: Voice Control for Mac, 10x Faster",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcW5POWVrLUlKVTdtd0NCQnhqbVhEQjRVenh5Tk1MNC1hcjRUeUJzdFFLUDAxQU9VcEsxZEFtdmM2YTlocHFNcTYxZktqejR6dlBxM1RCUVAzSG9VRVlTRDVnNXg3QUZ0UUtDcWpMRTlZZ2FDN3RaQVE5aTNBVzIwRmkwLUpfVGNH?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:19:39.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
         },
         {
-          "id": "627a7c7c6c62dfc3",
-          "title": "Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more (Zac Hall/9to5Mac)",
-          "url": "https://techmeme.com/261214/p39",
-          "source": "techmeme",
-          "published_at": "2026-12-14T18:30:01.000Z",
+          "id": "a195b16a6ed53912",
+          "title": "OpenAI faces wrongful death lawsuits over ChatGPT’s alleged role in suicides",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2tSQllFaVVFdUlmcFZpZHl4dHpNeW4xby1CYllQYm1GVC1fOWs3YnZCVG51TXdfU252YVhLbWtSSlBtbldDX3VyTWIwTWxCd3lwUFdVUDFyMG5HcndCMVY0NUF4UENPekJVMUFWSUZ0d1FRZ3RtLTlIeXNlUHBZbEVWUEE0TmlGNm5uN3NIVXlPb2RPUTA5VnEwam5DSXd6MkV1Tm9R?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:10:41.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "lawsuits"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "8a20ba6909894eeb",
+          "title": "OpenAI launches AI interface for controlling computer by voice",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXBtdklyNjFBMkdiU3l4NzBmUFhidVdJd244QlBPcHhWb2xBcWRLcDI3QjNCZC1GYVZFMG85UHJ2SzFLWkk2V0g3R2VnV2NfNlZmTWQzQ2p6cDhQb3VaWm1qS19FMmRxM3o3Q29jYnV6TktRSDJDQXBrcFltbmROanVadkowRk9jLWRqc1RSNkhxWTNNS19WbkZQT20wWk5ZQTFMYkhHZ3dCSVXSAbABQVVfeXFMUDZ6Rkt0SThVVmFyVHpKMkdnRlVXZk04MmJGZ1EteW9sUzdmTkZrdHM3ek9oMVRJSDM5TjBQZDY4ZUhlNVlqWGkzb01XQWtGbHdKa2dBVjFNTXgzZlZQNDQtQ3pjMFBTWXFtY0YtMVZIZHVBT1JaS0o0eDJBdkVUTmNuN3hmbE9GQ2dBT09xZlp4LTZNM0NkdlNxb0hqV2pKd2d5dS1XbFk5NVZ2cG15UFc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:00:55.000Z",
           "score": 3,
           "positive": [
-            "expanded"
+            "launches"
           ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "505856144ef3de06",
+          "title": "Google takes on Meta and OpenAI with a free AI that makes calls and shops for you",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOekR3REU4ZUxNQ2g1MmVVVW1lVUpmWm1CbDJSTzlTYURDX0w5dUdoTVdXaktSNWxIc3VmaEVvbzNIa01mN0g0TzAtU1VUX0NkSU9yZ1NsZGx2cjF5a2dpVlpIcUhia1dZYzJGOGJ2TXZydEUwQ2FLeWYydlJBMkwwUWEwQ1djVDQydGR1Q0pIOUhkSTJwb0p1cHZpNmxZTjN2MGstNEdSTHY1VGduSExHSmxmLXZrZERMWFNHUkxCeE9EMVJ1UWpWYTJuQnNlakt1eURyS3JwdTd0UFFKR01VQWdR0gHnAUFVX3lxTE1Zb3QwcXR5WmtDb0UzenZ5cnN2ZWhEUkRNS3h5Y28ydzY3YXJnUDJ2YkpKTUtkTVZ0YkdfeGJBck5tTk51RWJQNW4yQnpWR0NqTlFNRzRYY3lpUm94LWU1WlFqNXdFODMtUEFZVlZSbXN4YzJkX1RKd1ZSQ3BsRUVrdVl6REcwZmhUdjNiN1ZBNEtGd21QaUNZaFdUWEZOYUNyQUJhYlJScWpyVjBsSF9PSWJhX3hYMmo3Z0hneUk3TXdzMzF2aDNaNGtXMzRzbU0taUlIVTJoeGpxSGdsR1h2VVJNeWlIOA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T02:59:06.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "bf5bf3133b9bedd4",
+          "title": "Sionic AI Named OpenAI Select Partner, Sets Sights on B2B Market",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pcEZLQkNmMlRVRkpOOHBzNjluelBoUlBtUVBScWtxRjVQMjkwTVVNQ2JJd1BpOFBOb1E3dEUyZHNHd0lWZWpHTmlrSmVEMFZlcGxlYQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T02:57:06.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "03d702c90ea98623",
+          "title": "ORCL Stock Rises Overnight: Oracle Reassures On OpenAI Exposure, Analysts Cheer AI Cloud Growth",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORm10TXZtQm5hVXZoY1pfLU55OFl1RFE1XzBmNkd1X2xYZWZxUkdiNGk5b0lQMmctVHYxdG1OeV9HQUZfaG1IRHptLUx5aVgtZ2V5dWlMWWxBOUdSQm85djRzbm9ENTlON000QlhSY1Y5UU5OeWNCSXVCTnk5WDdlYkU5bzdIZU9MYTZCb21SX2ZULTBrLVQzYUxQOTdCSHR0cGpjWGxvQXRpR1dtSVluZ0pQZFc5TlJOUzRzZ2dmT2htbHlQLWMtUkF6dllJRHc2NjZqMkVaN191Y2NlRXlDZVA4TWhkdV90QWc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T02:56:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "aa050ea96d3408aa",
+          "title": "OpenAI plans $8b data center campus in Texas",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRmJxSktrSlkzSWxrRWhiSm5SREpycnBmYklMcmcwbHRGcUI1T1dlX1FuV0JmdmZ1c1VBcW5qZlZna2ZxaDYxWUdLeGlCa0llSXdxRC1qNU52QnRaVjE5X1pEamxzN3ZIeE1Haldjc3BNbUJmcnlZalR3Z0cxNWtOSw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T02:15:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "95be95641c1ff813",
+          "title": "OpenAI’s first gadget skips its big reveal this year, with no explanation offered",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQmdtdTIwcDRnOFlGVGhVUkJwb0hzSzU3ckpfYndCcll2djJlQUNxbmVKb0lrc0dHR3VIYlRhQVpvZFotWjZzR1hkQVNiX1M5c1dZcWoxdjlsN0FTSmtEc2J0UUNiWGJDcTBsNGdpRHZuaVZtTmN1TlZBMWFHNVlNVHIxTVNkYjRSUFJpSlRxYnE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T02:14:00.000Z",
+          "score": 0,
+          "positive": [],
           "negative": [],
           "clickbait": []
         }
@@ -1496,16 +1496,51 @@
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 53,
+      "headlines": 47,
       "index": -1.4,
       "mean_headline": -0.2,
       "sample": [
+        {
+          "id": "40592457bae1c544",
+          "title": "Anthropic Expands Enterprise AI Push in South Korea and Japan",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaVRfdW1UbXU1cktGb2ctMWY3T2x4X3lHTmNDMTZCQjlVNG54em9jRFhxSGp0NkJFcGlMSk5ycFZEeU9XUEZRTG52M0hNWTB0eVdhMGU0S0pHLWVfRnJqejdpSEhpb3BYTmFCMWlPZUVya0pKREdiU0wzYVl4R1dTM3FTQUw5dVJydFNaaWFJajZHMWM2V2s0?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:30:49.000Z",
+          "score": 3,
+          "positive": [
+            "expands"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ac81876c9045b4df",
+          "title": "Macquarie Tech signs $709 mln data center contract with Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTXV0a2lKa0VrVmFQYlYxQ2xNZ0NyVi1kb0VoU1pJZ3hMZmRvTm1rQ01VYzFzMWVLX0tPVUQ2ME5JRXlYRzBrV0pWUWdqSXBHdVpSSFB2c0pKbUhRb3Z6SjduSEZMUXpCdEx6M3p5Nm5UVnYybDF2YVhCMHNhTVRfeUZiWm5peU9iajU2QjlINkFMOE9ZLUZ3RXJ3dmdvem9pZ2NvTDdTZF9rMFVIclVhODl2RF9IYVkwSS05WEtB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:30:33.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "1a162d70a91d094b",
+          "title": "UBS Rates ‘Buy’ on Anthropic, Predicts $160 Target With Soaring Revenues and AI Demand Through 2028",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oNjBRVzIzbWFsY05OcEQ4eWQyanFjVXZINWY1Um8zRE1DbW1veXZrQkNYNWtlV2ZucTlHTW02UV8tSzlKRE85VHdEakpfektWTEYyY3o3U3l3dENvWERXVg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:12:47.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "b752387b3be144be",
           "title": "Australia's Macquarie Technology soars on $710 million Anthropic data centre lease",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZGRiLW5md0trV2RNeTZPQ0pyNTFXZ0ZRdy1tX20yM2dVdkVuM0pQWVJlYlBRQVZfT2x4cWF0SnhNeTB2c1RpWkdUNkZadXlRY1I0ZFBrN0IxYlllT29wZDVKQllJeGFLSTlfbjdvdlJjV05SRFozVjJxb1h4endqUzBScUhFY29QVlhQRDRtVi1TSGtrT2FwZjhYTDVldmphX3NnSUJMSF94bGlEUFRtRTRaZDRLTFNHckc0aDZlSVFHaktEUk01MEtMZGl0blU?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-15T02:59:12.000Z",
+          "published_at": "2026-12-15T02:58:35.000Z",
           "score": 3,
           "positive": [
             "soars"
@@ -1558,51 +1593,38 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "177094bb07ed536d",
-          "title": "‘It Really Matters’: Dario Amodei Ties Father’s Death to Anthropic’s Push for AI-Driven Medical Breakthroughs",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYmpWTUdMUHR4RnBRcDJlVE1CMFR2cHdMY2E1WDJvNXRRUW9NS0h0VHQ0UmhYb2gyLWtoWlpPbWpfMHNmbThZUENTdWpkWVRkY2RQNkRiM09ldVNPM1p4ZkZSbFF4UG5lX2RMQmpmS3FuSS1jbmt4MmdFMXpDOTlHZC13UnFHUTVBUVl6NnBZZw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T02:17:25.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "fd95d44fc4556b7b",
-          "title": "Macquarie Lands A 15-Year Anthropic Deal For A Sydney Data Center",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaVRjNzA1bUI2NXQ1bGVZdzN6YnBRYi1ucjBWaVRubGNEbFVfelNxbGpuZG1fZXlmWnpOWEN0dU9Cb1V5TWh6T081bE4wUWxqeW16aE5sSU8tSHo4U1lDWm1wQjQ5UlhSOEdXX0dJV0V3WXVEQkpCbDBnWkVDbV9DQTN1S0VLV1c0Nng5WWNBOW81b3lYYzNCWUpn?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T02:04:26.000Z",
-          "score": 3,
-          "positive": [
-            "deal"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a0aa77bd06221f4d",
-          "title": "SK AX Joins Anthropic Partner Network",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DN18tVjJYZW9LakNxTzdxZ2JPOW9uR1ZkNVpqV29jXzlrbm0xSEhJWDFva0hVMmhSZGd4S2FROTFEdDNaMkJTNVZ0ZlhYZ2toVlFnRHRkdVFvbC1KYktmdzBrLVFtYzhTUURDQ2JtY1NRMDBB?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T01:53:12.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 40,
-      "index": -3.8,
-      "mean_headline": -0.5,
+      "headlines": 37,
+      "index": -3.2,
+      "mean_headline": -0.4,
       "sample": [
+        {
+          "id": "ea894a56d2f6ec66",
+          "title": "Washington’s Nvidia obsession misses the real AI moat",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY2F3MzRpMDVDc3VwNE82TGM3U3MzaW9nTHc4RE5NV1h1WmFGaUYyaDVzemZualdjNThzY0w5YjhDY2tYejBRTjlDSUtIdDVkM19od0tJYVk1MmZZNXdKM0JBREkzaHdrZUNSVVplT1gxSXUwQl95YWNOTDdSb3JBZElTN3pwYzNhMXBoTFZIV2xQdkwzU2dSNVV0R21BNko5Z2JZ0gGjAUFVX3lxTE9Tajh3MGRVLW1sOFNST2dLOExjUnp5WXhmWi1hWVE4V0dNNHBxQ29OX19KNFlIcW5hN0lmN2NGbEhEdGNjaXEwQmptMXllREJOSGx6THhkY040bkJQNmRDdmp3X0FrRU5fNDlOUGUwT1EyQnpuYXM1ek1DSmw5RXg2dkZvcEhRT0tlcFZwZDhKUFl4LTRFR0pjRlA4WjdfNF9TMkU?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:30:08.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "02b0b29d14312044",
+          "title": "NVIDIA’s 20-Year Solid CUDA Moat: How DeepSeek Takes a Shortcut to Boost Huawei Chips Performance",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dXBlX0FTN3dPVlZFZTNUYlZzZUUzVkRSNVdESEZ1N3E2bERBRmhiMDMtQlNEV3l0RG1pUnB2eVZtVFhacFMxT1lpajhpYTlPLW9v?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:04:15.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "cc4f8fc7e535af12",
           "title": "Nvidia CEO Jensen Huang skips Trump’s Mar-a-Lago G20 dinner amid China export scrutiny",
@@ -1672,38 +1694,27 @@
             "down"
           ],
           "clickbait": []
-        },
-        {
-          "id": "8cbeda015bfe2b84",
-          "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
-          "url": "https://nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
-          "source": "nyt-tech",
-          "published_at": "2026-12-15T01:00:02.104Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2e4f6f936bddc43f",
-          "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaHJlamRpcDRaRjczWllmRjJwY0dmYk9MWnFPTG9jZnZROVBqWWNhWUpHSUh5a2RkdTB3YkNXVjR0ZERFZlUyTmpnQlZsZFlkRlREVHE3c1lSX0gwMTNzanlXeWQ0TUFTbXRJcU5sWW4xNzRFbk1vQXhRTHBnSXVSdFRral9ieS1DVWZkcTNzZ25nc3M?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T00:55:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "meta",
       "name": "Meta",
-      "headlines": 12,
-      "index": -6.7,
+      "headlines": 13,
+      "index": -6.2,
       "mean_headline": -0.8,
       "sample": [
+        {
+          "id": "505856144ef3de06",
+          "title": "Google takes on Meta and OpenAI with a free AI that makes calls and shops for you",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOekR3REU4ZUxNQ2g1MmVVVW1lVUpmWm1CbDJSTzlTYURDX0w5dUdoTVdXaktSNWxIc3VmaEVvbzNIa01mN0g0TzAtU1VUX0NkSU9yZ1NsZGx2cjF5a2dpVlpIcUhia1dZYzJGOGJ2TXZydEUwQ2FLeWYydlJBMkwwUWEwQ1djVDQydGR1Q0pIOUhkSTJwb0p1cHZpNmxZTjN2MGstNEdSTHY1VGduSExHSmxmLXZrZERMWFNHUkxCeE9EMVJ1UWpWYTJuQnNlakt1eURyS3JwdTd0UFFKR01VQWdR0gHnAUFVX3lxTE1Zb3QwcXR5WmtDb0UzenZ5cnN2ZWhEUkRNS3h5Y28ydzY3YXJnUDJ2YkpKTUtkTVZ0YkdfeGJBck5tTk51RWJQNW4yQnpWR0NqTlFNRzRYY3lpUm94LWU1WlFqNXdFODMtUEFZVlZSbXN4YzJkX1RKd1ZSQ3BsRUVrdVl6REcwZmhUdjNiN1ZBNEtGd21QaUNZaFdUWEZOYUNyQUJhYlJScWpyVjBsSF9PSWJhX3hYMmo3Z0hneUk3TXdzMzF2aDNaNGtXMzRzbU0taUlIVTJoeGpxSGdsR1h2VVJNeWlIOA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T02:59:06.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "fd202c1b9c626b9c",
           "title": "Meta cuts up a million books for AI, and Washington calls China the thief",
@@ -1790,27 +1801,27 @@
           ],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "484fb13bc835caac",
-          "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
-          "url": "https://bsky.app/profile/404media.co/post/3n4ncbhiyi22d",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-14T15:51:10.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 18,
-      "index": -19.6,
+      "headlines": 17,
+      "index": -18.8,
       "mean_headline": -2.4,
       "sample": [
+        {
+          "id": "80c5e9529f6c87c4",
+          "title": "Microsoft AI CEO Mustafa Suleyman sends a 'message' to Dario Amodei after his public criticism of Mark Zu",
+          "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQeTM3Nmpyc2hzTUEtY0hLUFJfRW84YVlUQmFkSFVRZmpOSXNLNG5weEsxbklndEZpdm5WMDI2RnZGcjJIcGl3SDVkSGdCWkQyNVR5UFlEaDN2WFlYek5CbS16UXNUa3dUOXdPTTlJVXZCeEJ3NFZTSzM5S0hXTmN5b3cxTjlnME9Qdl96ZEFGbG1fUDlUbnoweEdtS1V6U1V4bkE3WXF2V2RGZEg0TjFfRjFSbGRyeVdRcDRVYnVWUEhFc1prOTNlRS1TdVBuN1dDZmdjSGVuWmpQVkRBMmpZenlLejJHZ2JEZlRBa1o2SjdwVzYzTzNncGR3QmJkQS1pNGdva2FzdURRNEhVY0ZzOUp1SXY5Q2FMTE1laFYyOTQycTBYdGdOQy1Db3dKMDBYaHo0Z1kwUERSR056aGcxelY4ZFhrTnoyRk9JTlNBbno0SHlfOEJWZlN30gHfAkFVX3lxTE1fR0dqTjUzak9MU083ZjFqWmkteW1BT1oxQldnaks0d2V5Q2NaZHM4a1VUWUFLR3pfYjVCTldCMlhxWHV2ZlRyWnJZbDVEV09OaUNaR0IyVVJkeHQ3dHFwRFctQVhhSTR6NkNqRks3U25xVWl3RXEwMEI5LU52b1FFT2N0SlRackpQTVNkc1FPQUlzMFkweTd4akItQlQxVzRBVk00ZTRyMkVWZjlLZWtndzlvZVFzYmw3YWxBTkcyamNFZ0FKckl0emhHYW54UUpXUzI4SzY0aFU5VFBBdERfVndQTjI4allReEpSdHFFYjd4R2lFYmRubmZHNUVtLThTb1ZJZFloX1gzMDNvMFlDNWVwTDF3amE1Z0dzdm44aXVYQTh5SG0tQWtzd2NTancyek1jek5yWGNFN3dEdGpSY1o2aTEwdEhRVDlXMUdSU2Zjc01rbVQ1WHJCWkh2Zw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-15T03:13:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "428231521b47fb0c",
           "title": "Researchers: hackers used a Microsoft .NET flaw to target 80+ federal, state, and municipal government agencies in recent days, including NASA, DOE, and USPTO (Maggie Miller/Politico)",
@@ -1828,17 +1839,6 @@
           "url": "https://bsky.app/profile/techcrunch.com/post/3n4obet2oze2f",
           "source": "bluesky-ai",
           "published_at": "2026-12-15T01:11:12.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "13931ff7ee1577d8",
-          "title": "Microsoft Calls for Limiting Fully Autonomous AI Agents in Cloud Operations",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVWVuRWl1YlFPQUhZNTNNWXllY1FBQTFtR1g1WnVwYkU4NzBoS3NOSldLODFIQUVLWE5TS0RtU1IwRUo0anVPVXZ0QmVfSWFiQlR4eUdEaVFxSjM5UnlQV3pETlpEa2JIVERvZV9oS0pNUlF4ZnJFZXNMNHdpaVpFcFhQYXh5Wld6ZjA4TjZVMnVaa1l2dUJ6cE0yVGx4VDQ1OXFjYVVBSTBseWRNV1gxWDlwSGhTSExTcElMakFKQWliYTFza2JuY3NNTFhYZ1ZlcW9VaFBQV3MtdnM?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-15T00:37:48.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
