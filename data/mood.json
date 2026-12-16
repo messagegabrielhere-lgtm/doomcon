@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-16T05:35:29.267Z",
-  "news_generated_at": "2026-12-16T05:35:29.267Z",
+  "generated_at": "2026-12-16T06:13:44.680Z",
+  "news_generated_at": "2026-12-16T06:13:44.680Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,35 +18,35 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 180,
+    "headlines_naming_a_company": 176,
     "companies_on_roster": 10,
     "companies_with_headlines": 9,
-    "negative_pair_share": 0.094
+    "negative_pair_share": 0.097
   },
   "glance": {
     "leading": {
-      "id": "google",
-      "name": "Google",
-      "index": 3.8
+      "id": "meta",
+      "name": "Meta",
+      "index": 4.6
     },
     "trailing": {
-      "id": "apple",
-      "name": "Apple",
-      "index": -5.7
+      "id": "openai",
+      "name": "OpenAI",
+      "index": -3.6
     },
     "most_discussed": {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 55
+      "headlines": 53
     }
   },
   "companies": [
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 7,
-      "index": -5.7,
-      "mean_headline": -0.7,
+      "headlines": 5,
+      "index": -1.6,
+      "mean_headline": -0.2,
       "sample": [
         {
           "id": "b528526cf7411077",
@@ -106,13 +106,57 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "headlines": 42,
+      "index": -3.6,
+      "mean_headline": -0.5,
+      "sample": [
+        {
+          "id": "fd27e6341780095d",
+          "title": "AI models need more data about biology, and OpenAI is paying to create it",
+          "url": "https://bsky.app/profile/technologyreview.com/post/3n4rcokkdkr2t",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-16T06:12:32.043Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
         },
         {
-          "id": "a0f0fb09b4205728",
-          "title": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMWhlUHBaZk5DT01YazlLR0pCWkMzbUxNX0FMaXNxdjltdGZtcGNDT1NSSFVtR3h1NWNuTlFsUHQ5bGNna2xtVXNRcG5ldTAwdmxZRnM1WGdUN1BMeURPMG1XRDdDOEM0ci1oQ2tLU25hZWUzQWlfZEZ6NmdySXdSdWxRbVlwRlFDLVNySDNuSmU5bnFhdWp6bm9SY0JpZWRaMEhvanllckhtNFhYUjRDNmFFWUYtVEozQ3FWV3hZVnk2ZTlza2toSXh6aHg1WHJXTFNUNG5B?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-14T22:09:33.000Z",
+          "id": "788d7e5d9b486549",
+          "title": "New OpenAI Tool Recognises Hidden Handwriting With Just Pen Strokes, Video Shocks Internet",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJZE95cFNUcS00MHJzdUduUTVQY3h5ekFsVlNEQ0pZTjdPeHRsNGMxQWl1bzZhSVp3eWRuM2ZycS1leUg3MjE5Vnl6aFhjbXJpV2Vv?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T06:05:51.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8e99bc5a4a02cacd",
+          "title": "OpenAI unveils voice tool hoping for its iPhone moment",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzNYYkk2OXRlc2hTVUtrb1VjTDVxWUNvYXN1X2xCM1AxQ3RTeHlGN3g2RzN5SDN6YUVOQVV2M0Izb2JGRkJ6WFh2XzQ4bVdYaXg1cUVILU1PS1ExNjU3QWNGZDU5NGNpQk4tOTFWNWYxMGZnWHFfRWpWVzJ4dmhVa0Z2RDRxamNJMjJGc2ExTlZjWi1Q?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T06:01:00.000Z",
+          "score": 3,
+          "positive": [
+            "unveils"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "13c38cc735b08688",
+          "title": "OpenAI status: Delays opening and sharing files in ChatGPT",
+          "url": "https://status.openai.com//incidents/01M9VE1PE09RNXST33PT0ZTXPT",
+          "source": "openai-status",
+          "published_at": "2026-12-16T05:50:02.946Z",
           "score": -4,
           "positive": [],
           "negative": [
@@ -121,25 +165,29 @@
           "clickbait": []
         },
         {
-          "id": "f20c65d37761f3a3",
-          "title": "Earlier this month, @josephcox.bsky.social tested the new always listening AI features on the Apple Watch which recorded and summarized conversations in a coffee shop without anyone knowing. Now, Appl",
-          "url": "https://bsky.app/profile/404media.co/post/3n4nwkhkntc26",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-14T21:57:30.631Z",
+          "id": "c6ea584505d1c9e9",
+          "title": "OpenAI Proposes New Federal Agency to Oversee Advanced AI Systems",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0wyd1NHS0hXeDZWOWhsV000anNId01sVWZDd2NEd0EzRm0xcFhjbUh4X2R2NGNEZnRLZERkUDNaaXpPZkNqeTZHTHM0UExjUTU1bVpnaEVJQS1pWGVOWW1HZENXRmlaa1luR201NDQ5LUQ0VzFtcmZOeno1dUd6R3pIZl9rUTZaMzJZNzgyTHI3WjM5NW0zb2pFQmttdXhT?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T05:46:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "openai",
-      "name": "OpenAI",
-      "headlines": 44,
-      "index": -2.2,
-      "mean_headline": -0.3,
-      "sample": [
+        },
+        {
+          "id": "7435cd3841b05cf6",
+          "title": "OpenAI Urges Congress to Act as Two AI Data Startups Move to Cut Off Chinese Clients",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ja0dsM2pRcGxsamEzd0pCeXhnUHpSR2tnYUtqem1CZUpXaU9fZjYzV29fNXZPdW1BbU5JSzZrM1h1VTJ0WXlkSmcySVhqaEdBVjlhSE1kNEk0ZUpaUENpTTF6Slk3YWZTNUVFSTQ0cjB1aWp3b2c?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T05:35:00.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "cut"
+          ],
+          "clickbait": []
+        },
         {
           "id": "0eb3f2577ba9fc70",
           "title": "‘Tone-deaf’: Aussie chart-toppers slam Albo for using their hit song in OpenAI promo",
@@ -161,82 +209,38 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "66eaa7c40cd8ada3",
-          "title": "Anthropic, OpenAI, Meta disrupt Russia-based AI-enabled network recruiting foreign nationals for Ukraine war",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMHkzYkU3UXZxVmcxUF82YlJwMlVRTDhwTk5CWnpHb2txRTVuQ0hFWklXWDFtcjhHUnItLXVSUzlzcV9lajVnaDFJVFJUdHRzUnZWSFdSalV5SHhDekY3dWpjbWRZbDVhLVpwaE03UTE4bS1FZ1RwcUcxVElqSFk3YzRIbnhfcjEwZ3JuaGRSRVJNUlJ4N0lwQXl6ZnFVQWJNcHZNNURWaExYRzI0anlCcGtxOGRpbUdPZ3UwZzFSeko0cW9SMThTZWtYMUhvby1oaTVDTVpPOUNfQVRWWWxkSll5MFZ6RWFBYW8xT3BwQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:57:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2f8f8460e455160e",
-          "title": "OpenAI’s Sam Altman Pushes for Federal AI Regulation and New Oversight Agency",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYkItcXpnMHJlNGdRdU1QVmRtcC1jWTZsZWhVQ1gweU84STBtUXd1aHh6MDdOMlhrVlJGWll0RmVnSUk2b3prU3k5bE1KV0czT05yOHpwVkJkSVJPUlpFZ2pha2VIYzVGNXNyY3pUNDV1dXdMTUZDV05BRDZDakpzSkJ3cXdFN21iR3FSazNtOFZ6VHFPOTU2ZW9nTkN5Umt3VGJTOXRKWjJjakxTWnNrbW05aUZ0VWVmbzF4ODBPZEhIVmxJSG1oSXBYakdxekpmMlpYcGUzMHBfSjR5b1FSc1VDNl94cFlLclFla2diNEVoVXM?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:37:07.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f41593fb645d50fc",
-          "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-16T04:35:24.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f698ba4ba84de045",
-          "title": "OpenAI says it has solved another million-dollar math problem",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYldrSDR4dGRLaWIxS0pZUjkwckFsaDhCYm1STGRNLXVQQnJya0diUFp4Wk81Vk5DMFNaVnBJTElGTmoySk1CRnZfTFJqM2h0NVEwcVZ2OXoxNFdrZ25ycGs5R2dxOS14RnZ4YVl5RUZzR2JNdWh0ZXZLMGx4SmtnQnYzRjUxOHVrdTk0TmxXakYxVnlKaExzVFFCblZoY081UU00OHIxa1hkZUhOblhiaHhHZDlac3Bj?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:30:57.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "9d867a477fa50491",
-          "title": "OpenAI: AI Dynamically Adapts Attack Code Mid-Execution, Achieving 100% Success Against NGINX Vulnerability",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ia0RaMjUxY1V3bDZuNXRaQ0xkVjB4MmZmU2Y2Q1FpZGVCM0cwSlNudC1VV0FEMUZENWgycEFqSXlwaGtraW8xb3F0bktPNXczeVE3dVNmdXA5NE5pTmdhN1p4Z09scWVpS25uNnFNbHlDWWkxb2c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:25:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "0baee431078b7dca",
-          "title": "Albanese’s video with OpenAI chief is deleted amid Temper Trap song dispute",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdGY1SV8zN3h1RHo3SmxQYWk4V0xHU0FNU0dielkyVDkyQXRrYVNrTjE4Vk11ZERXb2UtRlZrd0ZKVFVqeEYzOHh3YWg1WmFkN2VHUTBTM00xNlZDalBxM3VxbU9oalZqTXlmQmRoUnBQcmtEZEh3TjZVVkY5TDZKMUhiNlAyVC1KTmhPSzRkbEhMdjlnT3VsbEV4aXVqUGp4emI1YTZSNnpjeWd4MVE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:24:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 55,
-      "index": 0.3,
-      "mean_headline": 0,
+      "headlines": 53,
+      "index": -0.6,
+      "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "af98ad0ce3f00bff",
+          "title": "The key questions Lutnick could face over Nvidia scandal",
+          "url": "https://bbc.co.uk/news/articles/cm742kd8j9qyo",
+          "source": "bbc-tech",
+          "published_at": "2026-12-16T05:55:59.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5bbdce2f4f78741f",
+          "title": "US trade data: Malaysia led US exports of \"digital processing units\", including Nvidia AI servers, with 16.2% of the global total in the first 10 months of 2026 (Matthew Boesler/Bloomberg)",
+          "url": "https://techmeme.com/261216/p3",
+          "source": "techmeme",
+          "published_at": "2026-12-16T05:45:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "e43077c39227953c",
           "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
@@ -302,30 +306,6 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "aefacc5158cdfbec",
-          "title": "Nvidia stock halves from October’s record high",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51UEw2dUZETzdyVXlTWnpRVHJjMU5CcTl2WWtETWsyOU1EYVpnRm45SGNROFJEQkdPZkU0OFpsa3dxV2s0czZweFRiZ3hYZjQtQ2p2Y3lmdTFZUE9wMjFaREhhanJDMUZSejhmOWpvQTU?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-16T04:54:42.000Z",
-          "score": 3,
-          "positive": [
-            "record"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "11b4f9bf189e53ee",
-          "title": "Trump says Nvidia situation has hurt the economy",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15Y2NEdFFnZXhnS2FoeEhTT21ySzgtS29tRFo3ZkJpRmNsLWo1LXQ3b0dZZzEyc1FYQWRrblppdXF1cUc0cDRvWW5SdDJpa2lneTVHWTlEUHQ2VVNqNTNaLVpqQzV1WE0?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-16T04:43:40.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
@@ -336,6 +316,28 @@
       "index": 0.9,
       "mean_headline": 0.1,
       "sample": [
+        {
+          "id": "d30c04c390c53b2e",
+          "title": "AI Agent Teams: Anthropic Report Finds 32 Agents on One Microscope Saw Only 20% More Than Eight",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaGxwRUk0NWIxbThqVVBBeDQ3WEtXc0pRZWszak1rMS1SQjdYbnRlTjQzbXg2WE1ETzVvRkdvSENmVzZnY2dKT3lHTkJlckJkWklzV3J5eVpuQm5CVl9lMmRUb0F4V05xaVc3dkpxZldzVC1KdUJSTmpwbVl1QkhJVno5SjJ6WmN4Z0NHOUdBdkZ6bFlZZGI2SDNlRl95YVY1UUdzaTNsRURWbU9JenBwU2FldE5iZHYyNnVUU2FMWGI2aTZwQWtzVVJOT3V2NXZJcnhfMDRZSQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T06:05:42.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f2fa878253e7d0a2",
+          "title": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMy1hbDZUbTJpWXpwZUJWM3ppV2NBdnVtb1paakRCMzBTYTMwRHFRSXpEUDNZU0NMTTdObEtrRDVtTS1ZNk4wd3p3N3ExN3hSd2gxend5UVVGN1N6SWxBZy1UWVN5bnktN3JIX3JIWnF0cTRNNHdacncxUFI5SDZHaE44MUNWRDY5WkEzY2pZZTRZNDZ5b0dGcGVQWFhEVTdFOXB6MTJwcG1FOUI0SmVpQ0lB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T06:00:02.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "b6736af37450a763",
           "title": "Anthropic's 43,000 AI agents now outnumber its staff 8 to 1",
@@ -403,38 +405,40 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "5e1660ee5b70767b",
-          "title": "Why Are SpaceX, Anthropic, and Cloudflare Stocks Rising in Overnight Trading on December 15?",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTDFzMFdlMzVuY2F1RjZKWnN2bE9IYzlhY21Jb0tIMjk2TWx6aDJjQVpCTEU1OXhZX3ZVLWtTdHRnQXFSY1RqeGY4enhaN0JmUXZJaUc5eldYWnhRMENuX2hxRWYteTZFd21Xb2NSNTVEUjZLY3p6ZVd4RDJaR0ktcE5DQXZpb0JYbDRpV201azdvbUlEc1FFSUxVV21hSkthYnpNMncxM2VQZnEyd1U0Z1lxdXM3cEhkRmZn?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:20:53.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "11e65273602b4a87",
-          "title": "Anthropic model reportedly resisted being trained to lie, Kalshi says",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YVkRYTEVSTmVpemRfbkVQblRVLXp4d3ZGM2hpS3pXbEJ2djA1dEh6aXRqOVRrRmJydkJKT3MzdmExYzNoaDVOdDZwTnhvQWNGYTZXSUMxX1hfQ29iSmFUWEJJdjBjUERmbnJ3cXFNcnlEc2l4MVlZ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:17:23.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "meta",
       "name": "Meta",
-      "headlines": 12,
-      "index": 3.3,
-      "mean_headline": 0.4,
+      "headlines": 14,
+      "index": 4.6,
+      "mean_headline": 0.6,
       "sample": [
+        {
+          "id": "2ae04cb14e222d68",
+          "title": "Meta Launches Muse AI Agent In India: What It Does, How To Use It & What It Costs",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTkRKUmhLVDN6bHpUdGFRUDl2NWJmb2JjZC0zTEhNRUpDNlhpejBNV1ZHdWRveEpvU1MwTHBrazI3d2RsRXc1WDJ6eFREQ0RpZ0RZNmVnRFRCLVU3T0gtVGpMQ080UzNxekZ6X083MUNvdTR0b3dvcG5objlCUktNT0Q2dDhBVkRoZVJ3UHhSaHVfS2xGM1pBS2k2dEpYa1R2Yl9iYmQzVVVzQVEwaV8wVVdQUnPSAboBQVVfeXFMT1gta0Z1RnROUm9IYnF0dnRKMk93MGFVTkhzdkp4bnVwRFh1UzBRclZBcUZ1VHZqU3gwS1l3bGxZMnVXRmtaeVozT29qcFBtU0MxZ0x4cERpbkZvT3FHSmRMRVIwVGhnMWVoMS1MdFp6WUFKUDBBVDl5VHo0d3B1bFhZZ05FSFNBTjJvejVMTFVLWlpiaWdXX09MeTJpdVRQMmhJREt4clFIMG5lZ3VrWnJHeDhUWjcyOHh3?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T05:45:37.000Z",
+          "score": 3,
+          "positive": [
+            "launches"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "1a1f10b40adcdab7",
+          "title": "Meta’s Muse AI comes to India via app and WhatsApp",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVJKVk1GN0VJM0Y0NUFTMUdzcWEyM0YxOGFhX2xYN3pQOWhKdTdMdkY3YjRRZ0RIY2lxUThTUmZhcEN5WHp2VmhON2tpdVNObGZ0MHl5RlJHV1hlalVEc1FSOXhjSUJaeWo0OEdNQVgzdkFFQ3Z3ZHRaUExlSFZGZzlwOHZKYmxNYjhpUG40RmpvRnR3SEZqaWFHX2pvRnlDUGw0UXpyYnZ2UUFHNVhuR2RZZULSAbsBQVVfeXFMT3FpS1FmZk12M2MySFF0TGd3Z2VUbktYc1dkOTYtaTU3NjBrSTZxUHZmdUtud0FIQ21zek5Lc3ZMODFPSGw0Tl9UM1d3ellqcG5vYXpWQk15N3g2b19UNXdyVHhIWXNTR25fS1lvdDJ1dkt1NFZEaEpBa2U2cFZ6SkNsMDVsV2ZoTXB3ejBuLVMyMnJrRE14WlI0S1FtdUw5SE15amVXTHpuSnhmbEZTWmE3NkMwQmdIMW5NUQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T05:31:36.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "db4f32bec911bfd5",
           "title": "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India (TechCrunch)",
@@ -504,28 +508,6 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "1a9e0290be2ddcd5",
-          "title": "Meta promoted AI with dead 13-year-old-boy's photo six days after apology",
-          "url": "https://dailymail.com/news/article-16370259/Meta-promoted-AI-dead-boys-photo.html",
-          "source": "hn-ai",
-          "published_at": "2026-12-15T16:32:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "7ab84d706c107b3b",
-          "title": "Court Documents: Meta's Scheme to Scan and Destroy Books to Train AI",
-          "url": "https://commondreams.org/news/meta-scan-destroy-books",
-          "source": "hn-ai",
-          "published_at": "2026-12-15T15:47:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
@@ -540,8 +522,8 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 21,
-      "index": 3.8,
+      "headlines": 20,
+      "index": 4,
       "mean_headline": 0.5,
       "sample": [
         {
@@ -641,8 +623,8 @@
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 13,
-      "index": -1.2,
+      "headlines": 12,
+      "index": -1.3,
       "mean_headline": -0.2,
       "sample": [
         {
@@ -666,17 +648,6 @@
           "positive": [
             "launches"
           ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ae57cad1d481e2d1",
-          "title": "Finland’s President Predicts AI Cyber Catastrophe Within Six Months; Microsoft Says It Could Come In 60 Days",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSmpubGdKLW9pSnFJNndaZ0RDbURRdURyZ2NRaERxM3lNNUh4YmxxSzEtVXhhR2lwaC1qLWdVUl9UajNrNHQzNXB6YmhDeUNXc3VDbUdJbWpVeUR3R3hGR29SeEZyUmIwTFVOMHZtS2hrYWlHczNXYkdxMnBOVVNYbXlaNkdjX0xjOVBJZ0pROENYeGJsWDYwMVlZaXNGOXNBaDVDbzUtWFJhQzNnYTQzaFBxc0tLa0lmM3VnSWFDYnhGU0dvS3oxNQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:15:37.000Z",
-          "score": 0,
-          "positive": [],
           "negative": [],
           "clickbait": []
         },
@@ -732,6 +703,17 @@
           "url": "https://bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users",
           "source": "bloomberg-tech",
           "published_at": "2026-12-15T20:12:16.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "2abeabb4d6532a9a",
+          "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+          "url": "https://bsky.app/profile/theverge.com/post/3n4puwxwhac2i",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-15T16:30:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -846,22 +828,22 @@
       "mean_headline": -0.2,
       "sample": [
         {
-          "id": "b80ec63ace9c5cbb",
-          "title": "DeepSeek-V4.1-Flash-1214: Faster Tool Calling and Million-Token Context",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY25PeTRJcTlQTGpZcTJXWms1cjRKanBPMlBrdTBhVW1WYnFBRmlYa29EUHRaQ3RJU21kTGVfSUN6UFRmZDlFaWxwWlB5VmdXYTR0U1VsS1RRbm1Pc2RDWGdhOEVhRmFPRy1xbVpJLXJZa0M3ZVNXaUdXeXFadVJGdjhHbFdZQ3JyZVJTTG1YNXpTMms3RlVr?oc=5",
+          "id": "bb66037b6ac3c1e7",
+          "title": "DeepSeek vs. GPT-6.3 Astra benchmark results",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeVVUN2RUNXFuY3Rmc0RzaDQwLWZrLWVZdnJYajltRXQ0aU5ERWlpUzhXUzFoaDhlXzMwd0VrUTliMXN1cndjQ3JtSkRFTEdTNzR0MFpLaWNWYUZyYUhPODlQR2V1N2l3bTFySUtxVWJPX0hqZmt6NWIxOVk3UW1EMg?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-16T04:54:26.000Z",
+          "published_at": "2026-12-16T05:35:36.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "6c06b273aa728a81",
-          "title": "DeepSeek RTX 3090 local: reported speeds explained",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVWtDVy1FMmdsMGU5SENpZjl6UnBmUzVfdDhwQmx3RWJiRXlBdHV3T0VuVDd1OGxpTHlwSndWMW9jUGlGSW40bS1vcGhjLVEwTzFXd0diOTJFXzNOUW1XSUxobVhBMmFRYTJOYlVUT1N6Qzg0VjN4MjdJQVlfWVR3MzZSb0t0TU5zTDVNaUpxNWNhZEk?oc=5",
+          "id": "b80ec63ace9c5cbb",
+          "title": "DeepSeek-V4.1-Flash-1214: Faster Tool Calling and Million-Token Context",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY25PeTRJcTlQTGpZcTJXWms1cjRKanBPMlBrdTBhVW1WYnFBRmlYa29EUHRaQ3RJU21kTGVfSUN6UFRmZDlFaWxwWlB5VmdXYTR0U1VsS1RRbm1Pc2RDWGdhOEVhRmFPRy1xbVpJLXJZa0M3ZVNXaUdXeXFadVJGdjhHbFdZQ3JyZVJTTG1YNXpTMms3RlVr?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-16T04:13:33.000Z",
+          "published_at": "2026-12-16T04:54:26.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -920,10 +902,113 @@
   ],
   "ranked": [
     {
+      "id": "meta",
+      "name": "Meta",
+      "headlines": 14,
+      "index": 4.6,
+      "mean_headline": 0.6,
+      "sample": [
+        {
+          "id": "2ae04cb14e222d68",
+          "title": "Meta Launches Muse AI Agent In India: What It Does, How To Use It & What It Costs",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTkRKUmhLVDN6bHpUdGFRUDl2NWJmb2JjZC0zTEhNRUpDNlhpejBNV1ZHdWRveEpvU1MwTHBrazI3d2RsRXc1WDJ6eFREQ0RpZ0RZNmVnRFRCLVU3T0gtVGpMQ080UzNxekZ6X083MUNvdTR0b3dvcG5objlCUktNT0Q2dDhBVkRoZVJ3UHhSaHVfS2xGM1pBS2k2dEpYa1R2Yl9iYmQzVVVzQVEwaV8wVVdQUnPSAboBQVVfeXFMT1gta0Z1RnROUm9IYnF0dnRKMk93MGFVTkhzdkp4bnVwRFh1UzBRclZBcUZ1VHZqU3gwS1l3bGxZMnVXRmtaeVozT29qcFBtU0MxZ0x4cERpbkZvT3FHSmRMRVIwVGhnMWVoMS1MdFp6WUFKUDBBVDl5VHo0d3B1bFhZZ05FSFNBTjJvejVMTFVLWlpiaWdXX09MeTJpdVRQMmhJREt4clFIMG5lZ3VrWnJHeDhUWjcyOHh3?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T05:45:37.000Z",
+          "score": 3,
+          "positive": [
+            "launches"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "1a1f10b40adcdab7",
+          "title": "Meta’s Muse AI comes to India via app and WhatsApp",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVJKVk1GN0VJM0Y0NUFTMUdzcWEyM0YxOGFhX2xYN3pQOWhKdTdMdkY3YjRRZ0RIY2lxUThTUmZhcEN5WHp2VmhON2tpdVNObGZ0MHl5RlJHV1hlalVEc1FSOXhjSUJaeWo0OEdNQVgzdkFFQ3Z3ZHRaUExlSFZGZzlwOHZKYmxNYjhpUG40RmpvRnR3SEZqaWFHX2pvRnlDUGw0UXpyYnZ2UUFHNVhuR2RZZULSAbsBQVVfeXFMT3FpS1FmZk12M2MySFF0TGd3Z2VUbktYc1dkOTYtaTU3NjBrSTZxUHZmdUtud0FIQ21zek5Lc3ZMODFPSGw0Tl9UM1d3ellqcG5vYXpWQk15N3g2b19UNXdyVHhIWXNTR25fS1lvdDJ1dkt1NFZEaEpBa2U2cFZ6SkNsMDVsV2ZoTXB3ejBuLVMyMnJrRE14WlI0S1FtdUw5SE15amVXTHpuSnhmbEZTWmE3NkMwQmdIMW5NUQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T05:31:36.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "db4f32bec911bfd5",
+          "title": "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India (TechCrunch)",
+          "url": "https://techmeme.com/261216/p2",
+          "source": "techmeme",
+          "published_at": "2026-12-16T05:20:35.000Z",
+          "score": 3,
+          "positive": [
+            "launches"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "66eaa7c40cd8ada3",
+          "title": "Anthropic, OpenAI, Meta disrupt Russia-based AI-enabled network recruiting foreign nationals for Ukraine war",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMHkzYkU3UXZxVmcxUF82YlJwMlVRTDhwTk5CWnpHb2txRTVuQ0hFWklXWDFtcjhHUnItLXVSUzlzcV9lajVnaDFJVFJUdHRzUnZWSFdSalV5SHhDekY3dWpjbWRZbDVhLVpwaE03UTE4bS1FZ1RwcUcxVElqSFk3YzRIbnhfcjEwZ3JuaGRSRVJNUlJ4N0lwQXl6ZnFVQWJNcHZNNURWaExYRzI0anlCcGtxOGRpbUdPZ3UwZzFSeko0cW9SMThTZWtYMUhvby1oaTVDTVpPOUNfQVRWWWxkSll5MFZ6RWFBYW8xT3BwQQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T04:57:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "b2e7c0fd8e29a874",
+          "title": "Anthropic, OpenAI, and Meta say Russian firm used AI to lure foreign men to fight in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQalRQTzRMNklWaEF6UHZyMGNRSEJ5b0Nma0g4ZHEzaTVTNkJGdEU1MzZMZTZ3Tkg4WkFxY2JRM0t3QXc4aklrVUtVOHRSRHJObDNjMmgyWUlMOGN1WEJSYXZ4SmRfbi1VS3VlVXRHZnkxMm1mWTJIaGJ1eHpPV0U5Sy1ucGw4cU1YbS1sWnNrQVJpRG9RQjJCZ25jSm1aUHdqWGFrZmlobEpJQVV2R0d6ZUV2am1tMEtfcnNfeUowX3VtbFozb2JzZEFvT25ZUU90NThVa21VbXFlbG1hdHFrNDM2NDFjOExhM3Nv0gHyAUFVX3lxTE9WMTlQNVBQaGg4amJTcEUxa05veE1JS3h3dUVoazFTMHhXbXdfdnhJanpLQkdiZUdUMUM3TjdxM1k4TEstSXg3ckpJZ2FHcFRWaHFrUklNdC1Pbkltazl6YnYzZ3hoYlFqeE1KeXFncTVac3dEWlFqSWd4VTNPSDhQTzZXT1JIRXI0Y2J2aFVIN3AzNE1HY1NSZXFEbVE1MmdiSDRodS1WRUFIVlJ1RnB6NWxraVc4U0Y2N2NRbGVrM2JvdVYxYmxlQWNXejI5VzcxNVBndDgyVDdpZ19salRJbW4ycmRlTVUtel9JMU1xR2hB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T04:23:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5d88a7249303c6ae",
+          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+          "source": "techcrunch-ai",
+          "published_at": "2026-12-16T03:42:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "70158038f213b002",
+          "title": "SemiAnalysis: OpenAI's Jalapeño chip beats Nvidia's Vera Rubin NVL72 on performance per watt running Meta's Muse Spark Open in an agentic inference benchmark (@semianalysis_)",
+          "url": "https://techmeme.com/261215/p45",
+          "source": "techmeme",
+          "published_at": "2026-12-15T23:05:10.000Z",
+          "score": 3,
+          "positive": [
+            "beats"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "70955dc9521c17c2",
+          "title": "Anthropic, OpenAI, and Meta jointly detail a Russian recruitment drive that used AI tools to trick young men in Africa and elsewhere into fighting in Ukraine (New York Times)",
+          "url": "https://techmeme.com/261215/p35",
+          "source": "techmeme",
+          "published_at": "2026-12-15T17:50:04.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
       "id": "google",
       "name": "Google",
-      "headlines": 21,
-      "index": 3.8,
+      "headlines": 20,
+      "index": 4,
       "mean_headline": 0.5,
       "sample": [
         {
@@ -1021,113 +1106,34 @@
       ]
     },
     {
-      "id": "meta",
-      "name": "Meta",
-      "headlines": 12,
-      "index": 3.3,
-      "mean_headline": 0.4,
-      "sample": [
-        {
-          "id": "db4f32bec911bfd5",
-          "title": "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India (TechCrunch)",
-          "url": "https://techmeme.com/261216/p2",
-          "source": "techmeme",
-          "published_at": "2026-12-16T05:20:35.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "66eaa7c40cd8ada3",
-          "title": "Anthropic, OpenAI, Meta disrupt Russia-based AI-enabled network recruiting foreign nationals for Ukraine war",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMHkzYkU3UXZxVmcxUF82YlJwMlVRTDhwTk5CWnpHb2txRTVuQ0hFWklXWDFtcjhHUnItLXVSUzlzcV9lajVnaDFJVFJUdHRzUnZWSFdSalV5SHhDekY3dWpjbWRZbDVhLVpwaE03UTE4bS1FZ1RwcUcxVElqSFk3YzRIbnhfcjEwZ3JuaGRSRVJNUlJ4N0lwQXl6ZnFVQWJNcHZNNURWaExYRzI0anlCcGtxOGRpbUdPZ3UwZzFSeko0cW9SMThTZWtYMUhvby1oaTVDTVpPOUNfQVRWWWxkSll5MFZ6RWFBYW8xT3BwQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:57:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b2e7c0fd8e29a874",
-          "title": "Anthropic, OpenAI, and Meta say Russian firm used AI to lure foreign men to fight in Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQalRQTzRMNklWaEF6UHZyMGNRSEJ5b0Nma0g4ZHEzaTVTNkJGdEU1MzZMZTZ3Tkg4WkFxY2JRM0t3QXc4aklrVUtVOHRSRHJObDNjMmgyWUlMOGN1WEJSYXZ4SmRfbi1VS3VlVXRHZnkxMm1mWTJIaGJ1eHpPV0U5Sy1ucGw4cU1YbS1sWnNrQVJpRG9RQjJCZ25jSm1aUHdqWGFrZmlobEpJQVV2R0d6ZUV2am1tMEtfcnNfeUowX3VtbFozb2JzZEFvT25ZUU90NThVa21VbXFlbG1hdHFrNDM2NDFjOExhM3Nv0gHyAUFVX3lxTE9WMTlQNVBQaGg4amJTcEUxa05veE1JS3h3dUVoazFTMHhXbXdfdnhJanpLQkdiZUdUMUM3TjdxM1k4TEstSXg3ckpJZ2FHcFRWaHFrUklNdC1Pbkltazl6YnYzZ3hoYlFqeE1KeXFncTVac3dEWlFqSWd4VTNPSDhQTzZXT1JIRXI0Y2J2aFVIN3AzNE1HY1NSZXFEbVE1MmdiSDRodS1WRUFIVlJ1RnB6NWxraVc4U0Y2N2NRbGVrM2JvdVYxYmxlQWNXejI5VzcxNVBndDgyVDdpZ19salRJbW4ycmRlTVUtel9JMU1xR2hB?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:23:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5d88a7249303c6ae",
-          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
-          "source": "techcrunch-ai",
-          "published_at": "2026-12-16T03:42:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "70158038f213b002",
-          "title": "SemiAnalysis: OpenAI's Jalapeño chip beats Nvidia's Vera Rubin NVL72 on performance per watt running Meta's Muse Spark Open in an agentic inference benchmark (@semianalysis_)",
-          "url": "https://techmeme.com/261215/p45",
-          "source": "techmeme",
-          "published_at": "2026-12-15T23:05:10.000Z",
-          "score": 3,
-          "positive": [
-            "beats"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "70955dc9521c17c2",
-          "title": "Anthropic, OpenAI, and Meta jointly detail a Russian recruitment drive that used AI tools to trick young men in Africa and elsewhere into fighting in Ukraine (New York Times)",
-          "url": "https://techmeme.com/261215/p35",
-          "source": "techmeme",
-          "published_at": "2026-12-15T17:50:04.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "1a9e0290be2ddcd5",
-          "title": "Meta promoted AI with dead 13-year-old-boy's photo six days after apology",
-          "url": "https://dailymail.com/news/article-16370259/Meta-promoted-AI-dead-boys-photo.html",
-          "source": "hn-ai",
-          "published_at": "2026-12-15T16:32:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "7ab84d706c107b3b",
-          "title": "Court Documents: Meta's Scheme to Scan and Destroy Books to Train AI",
-          "url": "https://commondreams.org/news/meta-scan-destroy-books",
-          "source": "hn-ai",
-          "published_at": "2026-12-15T15:47:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
       "id": "anthropic",
       "name": "Anthropic",
       "headlines": 27,
       "index": 0.9,
       "mean_headline": 0.1,
       "sample": [
+        {
+          "id": "d30c04c390c53b2e",
+          "title": "AI Agent Teams: Anthropic Report Finds 32 Agents on One Microscope Saw Only 20% More Than Eight",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaGxwRUk0NWIxbThqVVBBeDQ3WEtXc0pRZWszak1rMS1SQjdYbnRlTjQzbXg2WE1ETzVvRkdvSENmVzZnY2dKT3lHTkJlckJkWklzV3J5eVpuQm5CVl9lMmRUb0F4V05xaVc3dkpxZldzVC1KdUJSTmpwbVl1QkhJVno5SjJ6WmN4Z0NHOUdBdkZ6bFlZZGI2SDNlRl95YVY1UUdzaTNsRURWbU9JenBwU2FldE5iZHYyNnVUU2FMWGI2aTZwQWtzVVJOT3V2NXZJcnhfMDRZSQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T06:05:42.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f2fa878253e7d0a2",
+          "title": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMy1hbDZUbTJpWXpwZUJWM3ppV2NBdnVtb1paakRCMzBTYTMwRHFRSXpEUDNZU0NMTTdObEtrRDVtTS1ZNk4wd3p3N3ExN3hSd2gxend5UVVGN1N6SWxBZy1UWVN5bnktN3JIX3JIWnF0cTRNNHdacncxUFI5SDZHaE44MUNWRDY5WkEzY2pZZTRZNDZ5b0dGcGVQWFhEVTdFOXB6MTJwcG1FOUI0SmVpQ0lB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T06:00:02.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "b6736af37450a763",
           "title": "Anthropic's 43,000 AI agents now outnumber its staff 8 to 1",
@@ -1191,28 +1197,6 @@
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQalRQTzRMNklWaEF6UHZyMGNRSEJ5b0Nma0g4ZHEzaTVTNkJGdEU1MzZMZTZ3Tkg4WkFxY2JRM0t3QXc4aklrVUtVOHRSRHJObDNjMmgyWUlMOGN1WEJSYXZ4SmRfbi1VS3VlVXRHZnkxMm1mWTJIaGJ1eHpPV0U5Sy1ucGw4cU1YbS1sWnNrQVJpRG9RQjJCZ25jSm1aUHdqWGFrZmlobEpJQVV2R0d6ZUV2am1tMEtfcnNfeUowX3VtbFozb2JzZEFvT25ZUU90NThVa21VbXFlbG1hdHFrNDM2NDFjOExhM3Nv0gHyAUFVX3lxTE9WMTlQNVBQaGg4amJTcEUxa05veE1JS3h3dUVoazFTMHhXbXdfdnhJanpLQkdiZUdUMUM3TjdxM1k4TEstSXg3ckpJZ2FHcFRWaHFrUklNdC1Pbkltazl6YnYzZ3hoYlFqeE1KeXFncTVac3dEWlFqSWd4VTNPSDhQTzZXT1JIRXI0Y2J2aFVIN3AzNE1HY1NSZXFEbVE1MmdiSDRodS1WRUFIVlJ1RnB6NWxraVc4U0Y2N2NRbGVrM2JvdVYxYmxlQWNXejI5VzcxNVBndDgyVDdpZ19salRJbW4ycmRlTVUtel9JMU1xR2hB?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-16T04:23:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5e1660ee5b70767b",
-          "title": "Why Are SpaceX, Anthropic, and Cloudflare Stocks Rising in Overnight Trading on December 15?",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTDFzMFdlMzVuY2F1RjZKWnN2bE9IYzlhY21Jb0tIMjk2TWx6aDJjQVpCTEU1OXhZX3ZVLWtTdHRnQXFSY1RqeGY4enhaN0JmUXZJaUc5eldYWnhRMENuX2hxRWYteTZFd21Xb2NSNTVEUjZLY3p6ZVd4RDJaR0ktcE5DQXZpb0JYbDRpV201azdvbUlEc1FFSUxVV21hSkthYnpNMncxM2VQZnEyd1U0Z1lxdXM3cEhkRmZn?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:20:53.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "11e65273602b4a87",
-          "title": "Anthropic model reportedly resisted being trained to lie, Kalshi says",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YVkRYTEVSTmVpemRfbkVQblRVLXp4d3ZGM2hpS3pXbEJ2djA1dEh6aXRqOVRrRmJydkJKT3MzdmExYzNoaDVOdDZwTnhvQWNGYTZXSUMxX1hfQ29iSmFUWEJJdjBjUERmbnJ3cXFNcnlEc2l4MVlZ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:17:23.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1322,10 +1306,32 @@
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 55,
-      "index": 0.3,
-      "mean_headline": 0,
+      "headlines": 53,
+      "index": -0.6,
+      "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "af98ad0ce3f00bff",
+          "title": "The key questions Lutnick could face over Nvidia scandal",
+          "url": "https://bbc.co.uk/news/articles/cm742kd8j9qyo",
+          "source": "bbc-tech",
+          "published_at": "2026-12-16T05:55:59.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5bbdce2f4f78741f",
+          "title": "US trade data: Malaysia led US exports of \"digital processing units\", including Nvidia AI servers, with 16.2% of the global total in the first 10 months of 2026 (Matthew Boesler/Bloomberg)",
+          "url": "https://techmeme.com/261216/p3",
+          "source": "techmeme",
+          "published_at": "2026-12-16T05:45:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "e43077c39227953c",
           "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
@@ -1391,26 +1397,81 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
+        }
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "headlines": 6,
+      "index": -1.3,
+      "mean_headline": -0.2,
+      "sample": [
         {
-          "id": "aefacc5158cdfbec",
-          "title": "Nvidia stock halves from October’s record high",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51UEw2dUZETzdyVXlTWnpRVHJjMU5CcTl2WWtETWsyOU1EYVpnRm45SGNROFJEQkdPZkU0OFpsa3dxV2s0czZweFRiZ3hYZjQtQ2p2Y3lmdTFZUE9wMjFaREhhanJDMUZSejhmOWpvQTU?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-16T04:54:42.000Z",
-          "score": 3,
-          "positive": [
-            "record"
-          ],
+          "id": "bb66037b6ac3c1e7",
+          "title": "DeepSeek vs. GPT-6.3 Astra benchmark results",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeVVUN2RUNXFuY3Rmc0RzaDQwLWZrLWVZdnJYajltRXQ0aU5ERWlpUzhXUzFoaDhlXzMwd0VrUTliMXN1cndjQ3JtSkRFTEdTNzR0MFpLaWNWYUZyYUhPODlQR2V1N2l3bTFySUtxVWJPX0hqZmt6NWIxOVk3UW1EMg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T05:35:36.000Z",
+          "score": 0,
+          "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "11b4f9bf189e53ee",
-          "title": "Trump says Nvidia situation has hurt the economy",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15Y2NEdFFnZXhnS2FoeEhTT21ySzgtS29tRFo3ZkJpRmNsLWo1LXQ3b0dZZzEyc1FYQWRrblppdXF1cUc0cDRvWW5SdDJpa2lneTVHWTlEUHQ2VVNqNTNaLVpqQzV1WE0?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-16T04:43:40.000Z",
+          "id": "b80ec63ace9c5cbb",
+          "title": "DeepSeek-V4.1-Flash-1214: Faster Tool Calling and Million-Token Context",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY25PeTRJcTlQTGpZcTJXWms1cjRKanBPMlBrdTBhVW1WYnFBRmlYa29EUHRaQ3RJU21kTGVfSUN6UFRmZDlFaWxwWlB5VmdXYTR0U1VsS1RRbm1Pc2RDWGdhOEVhRmFPRy1xbVpJLXJZa0M3ZVNXaUdXeXFadVJGdjhHbFdZQ3JyZVJTTG1YNXpTMms3RlVr?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T04:54:26.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ba0d306c4a993c55",
+          "title": "DeepSeek hits Artificial Analysis context limits, score impacted",
+          "url": "https://twitter.com/ArtificialAnlys/status/2132946751778955542",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-16T02:39:19.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "466c526c585d8a83",
+          "title": "DeepSeek-v4.1-Flash-1214: How to Run Locally",
+          "url": "https://unsloth.ai/docs/models/deepseek-v4.1-flash",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-15T20:59:14.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "29b8e9413da11665",
+          "title": "Deepseek's newest model beat rivals on hacking performance and price",
+          "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price",
+          "source": "the-decoder",
+          "published_at": "2026-12-15T18:47:30.000Z",
+          "score": -1,
+          "positive": [
+            "beat"
+          ],
+          "negative": [
+            "hacking"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "2034e17f9f4e6ffc",
+          "title": "DeepSeek v4.1 flash 1214: 41 points in Artificial Analysis index",
+          "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-15T17:22:13.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1421,8 +1482,8 @@
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 13,
-      "index": -1.2,
+      "headlines": 12,
+      "index": -1.3,
       "mean_headline": -0.2,
       "sample": [
         {
@@ -1446,17 +1507,6 @@
           "positive": [
             "launches"
           ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ae57cad1d481e2d1",
-          "title": "Finland’s President Predicts AI Cyber Catastrophe Within Six Months; Microsoft Says It Could Come In 60 Days",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSmpubGdKLW9pSnFJNndaZ0RDbURRdURyZ2NRaERxM3lNNUh4YmxxSzEtVXhhR2lwaC1qLWdVUl9UajNrNHQzNXB6YmhDeUNXc3VDbUdJbWpVeUR3R3hGR29SeEZyUmIwTFVOMHZtS2hrYWlHczNXYkdxMnBOVVNYbXlaNkdjX0xjOVBJZ0pROENYeGJsWDYwMVlZaXNGOXNBaDVDbzUtWFJhQzNnYTQzaFBxc0tLa0lmM3VnSWFDYnhGU0dvS3oxNQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:15:37.000Z",
-          "score": 0,
-          "positive": [],
           "negative": [],
           "clickbait": []
         },
@@ -1516,178 +1566,13 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "deepseek",
-      "name": "DeepSeek",
-      "headlines": 6,
-      "index": -1.3,
-      "mean_headline": -0.2,
-      "sample": [
-        {
-          "id": "b80ec63ace9c5cbb",
-          "title": "DeepSeek-V4.1-Flash-1214: Faster Tool Calling and Million-Token Context",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY25PeTRJcTlQTGpZcTJXWms1cjRKanBPMlBrdTBhVW1WYnFBRmlYa29EUHRaQ3RJU21kTGVfSUN6UFRmZDlFaWxwWlB5VmdXYTR0U1VsS1RRbm1Pc2RDWGdhOEVhRmFPRy1xbVpJLXJZa0M3ZVNXaUdXeXFadVJGdjhHbFdZQ3JyZVJTTG1YNXpTMms3RlVr?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:54:26.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         },
         {
-          "id": "6c06b273aa728a81",
-          "title": "DeepSeek RTX 3090 local: reported speeds explained",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVWtDVy1FMmdsMGU5SENpZjl6UnBmUzVfdDhwQmx3RWJiRXlBdHV3T0VuVDd1OGxpTHlwSndWMW9jUGlGSW40bS1vcGhjLVEwTzFXd0diOTJFXzNOUW1XSUxobVhBMmFRYTJOYlVUT1N6Qzg0VjN4MjdJQVlfWVR3MzZSb0t0TU5zTDVNaUpxNWNhZEk?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:13:33.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ba0d306c4a993c55",
-          "title": "DeepSeek hits Artificial Analysis context limits, score impacted",
-          "url": "https://twitter.com/ArtificialAnlys/status/2132946751778955542",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-16T02:39:19.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "466c526c585d8a83",
-          "title": "DeepSeek-v4.1-Flash-1214: How to Run Locally",
-          "url": "https://unsloth.ai/docs/models/deepseek-v4.1-flash",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-15T20:59:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "29b8e9413da11665",
-          "title": "Deepseek's newest model beat rivals on hacking performance and price",
-          "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price",
-          "source": "the-decoder",
-          "published_at": "2026-12-15T18:47:30.000Z",
-          "score": -1,
-          "positive": [
-            "beat"
-          ],
-          "negative": [
-            "hacking"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "2034e17f9f4e6ffc",
-          "title": "DeepSeek v4.1 flash 1214: 41 points in Artificial Analysis index",
-          "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-15T17:22:13.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "openai",
-      "name": "OpenAI",
-      "headlines": 44,
-      "index": -2.2,
-      "mean_headline": -0.3,
-      "sample": [
-        {
-          "id": "0eb3f2577ba9fc70",
-          "title": "‘Tone-deaf’: Aussie chart-toppers slam Albo for using their hit song in OpenAI promo",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNeE5vWTc1MUZNQm9RUmkxanFOU1hlcjRabXU0Y1N1VnQ2VUxzamotdmM2bDNBeWMyVHA5Wjd4Z1hQczBzZzV1OWVWTjVNSVdudlR5aFZQWlRydm1rMm42R1JTRDEtVGViNEYtSGZMbEU4OVdwc0tsbXFyVEtfQmN5M2wzaTFyQVFmME9maGtMOHdBTWJNZm9WN3AyRHZVbFVmcjVlVmhOVFVaRG0zdmZZOEs2NG9yYXFYb2dBYjR2ZEtkUjg5OEpJZTJjc0JyX0ExM1FXcTlya1dVTTJocGU2WXN2SlprX2tFejlRUDdzMHZyUktITkN1cjRaR29IMHRYTzVpZFRuc3RRQW9LLXpFN3ZXaXF2RFNR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T05:20:53.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b528526cf7411077",
-          "title": "Did OpenAI just eat Apple’s lunch?",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LNVliTUYza1p1S2h4N09BRTBQRlowaS1HQktfZzU0SUc5cG1sRGcyYWJ2TkxnaHU3dlhqdnpuQXBTWHh5MXlxemxXR3JzRFd2YWVrbUhzZTNRUlhDclUxTC05UHRIa1h2ay16VHNtY0piQUlUTEZoU2lR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T05:01:50.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "66eaa7c40cd8ada3",
-          "title": "Anthropic, OpenAI, Meta disrupt Russia-based AI-enabled network recruiting foreign nationals for Ukraine war",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMHkzYkU3UXZxVmcxUF82YlJwMlVRTDhwTk5CWnpHb2txRTVuQ0hFWklXWDFtcjhHUnItLXVSUzlzcV9lajVnaDFJVFJUdHRzUnZWSFdSalV5SHhDekY3dWpjbWRZbDVhLVpwaE03UTE4bS1FZ1RwcUcxVElqSFk3YzRIbnhfcjEwZ3JuaGRSRVJNUlJ4N0lwQXl6ZnFVQWJNcHZNNURWaExYRzI0anlCcGtxOGRpbUdPZ3UwZzFSeko0cW9SMThTZWtYMUhvby1oaTVDTVpPOUNfQVRWWWxkSll5MFZ6RWFBYW8xT3BwQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:57:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2f8f8460e455160e",
-          "title": "OpenAI’s Sam Altman Pushes for Federal AI Regulation and New Oversight Agency",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYkItcXpnMHJlNGdRdU1QVmRtcC1jWTZsZWhVQ1gweU84STBtUXd1aHh6MDdOMlhrVlJGWll0RmVnSUk2b3prU3k5bE1KV0czT05yOHpwVkJkSVJPUlpFZ2pha2VIYzVGNXNyY3pUNDV1dXdMTUZDV05BRDZDakpzSkJ3cXdFN21iR3FSazNtOFZ6VHFPOTU2ZW9nTkN5Umt3VGJTOXRKWjJjakxTWnNrbW05aUZ0VWVmbzF4ODBPZEhIVmxJSG1oSXBYakdxekpmMlpYcGUzMHBfSjR5b1FSc1VDNl94cFlLclFla2diNEVoVXM?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:37:07.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f41593fb645d50fc",
-          "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-16T04:35:24.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f698ba4ba84de045",
-          "title": "OpenAI says it has solved another million-dollar math problem",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYldrSDR4dGRLaWIxS0pZUjkwckFsaDhCYm1STGRNLXVQQnJya0diUFp4Wk81Vk5DMFNaVnBJTElGTmoySk1CRnZfTFJqM2h0NVEwcVZ2OXoxNFdrZ25ycGs5R2dxOS14RnZ4YVl5RUZzR2JNdWh0ZXZLMGx4SmtnQnYzRjUxOHVrdTk0TmxXakYxVnlKaExzVFFCblZoY081UU00OHIxa1hkZUhOblhiaHhHZDlac3Bj?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:30:57.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "9d867a477fa50491",
-          "title": "OpenAI: AI Dynamically Adapts Attack Code Mid-Execution, Achieving 100% Success Against NGINX Vulnerability",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ia0RaMjUxY1V3bDZuNXRaQ0xkVjB4MmZmU2Y2Q1FpZGVCM0cwSlNudC1VV0FEMUZENWgycEFqSXlwaGtraW8xb3F0bktPNXczeVE3dVNmdXA5NE5pTmdhN1p4Z09scWVpS25uNnFNbHlDWWkxb2c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:25:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "0baee431078b7dca",
-          "title": "Albanese’s video with OpenAI chief is deleted amid Temper Trap song dispute",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdGY1SV8zN3h1RHo3SmxQYWk4V0xHU0FNU0dielkyVDkyQXRrYVNrTjE4Vk11ZERXb2UtRlZrd0ZKVFVqeEYzOHh3YWg1WmFkN2VHUTBTM00xNlZDalBxM3VxbU9oalZqTXlmQmRoUnBQcmtEZEh3TjZVVkY5TDZKMUhiNlAyVC1KTmhPSzRkbEhMdjlnT3VsbEV4aXVqUGp4emI1YTZSNnpjeWd4MVE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T04:24:00.000Z",
+          "id": "2abeabb4d6532a9a",
+          "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+          "url": "https://bsky.app/profile/theverge.com/post/3n4puwxwhac2i",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-15T16:30:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1698,9 +1583,9 @@
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 7,
-      "index": -5.7,
-      "mean_headline": -0.7,
+      "headlines": 5,
+      "index": -1.6,
+      "mean_headline": -0.2,
       "sample": [
         {
           "id": "b528526cf7411077",
@@ -1760,13 +1645,57 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "headlines": 42,
+      "index": -3.6,
+      "mean_headline": -0.5,
+      "sample": [
+        {
+          "id": "fd27e6341780095d",
+          "title": "AI models need more data about biology, and OpenAI is paying to create it",
+          "url": "https://bsky.app/profile/technologyreview.com/post/3n4rcokkdkr2t",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-16T06:12:32.043Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
         },
         {
-          "id": "a0f0fb09b4205728",
-          "title": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMWhlUHBaZk5DT01YazlLR0pCWkMzbUxNX0FMaXNxdjltdGZtcGNDT1NSSFVtR3h1NWNuTlFsUHQ5bGNna2xtVXNRcG5ldTAwdmxZRnM1WGdUN1BMeURPMG1XRDdDOEM0ci1oQ2tLU25hZWUzQWlfZEZ6NmdySXdSdWxRbVlwRlFDLVNySDNuSmU5bnFhdWp6bm9SY0JpZWRaMEhvanllckhtNFhYUjRDNmFFWUYtVEozQ3FWV3hZVnk2ZTlza2toSXh6aHg1WHJXTFNUNG5B?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-14T22:09:33.000Z",
+          "id": "788d7e5d9b486549",
+          "title": "New OpenAI Tool Recognises Hidden Handwriting With Just Pen Strokes, Video Shocks Internet",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJZE95cFNUcS00MHJzdUduUTVQY3h5ekFsVlNEQ0pZTjdPeHRsNGMxQWl1bzZhSVp3eWRuM2ZycS1leUg3MjE5Vnl6aFhjbXJpV2Vv?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T06:05:51.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8e99bc5a4a02cacd",
+          "title": "OpenAI unveils voice tool hoping for its iPhone moment",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzNYYkk2OXRlc2hTVUtrb1VjTDVxWUNvYXN1X2xCM1AxQ3RTeHlGN3g2RzN5SDN6YUVOQVV2M0Izb2JGRkJ6WFh2XzQ4bVdYaXg1cUVILU1PS1ExNjU3QWNGZDU5NGNpQk4tOTFWNWYxMGZnWHFfRWpWVzJ4dmhVa0Z2RDRxamNJMjJGc2ExTlZjWi1Q?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T06:01:00.000Z",
+          "score": 3,
+          "positive": [
+            "unveils"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "13c38cc735b08688",
+          "title": "OpenAI status: Delays opening and sharing files in ChatGPT",
+          "url": "https://status.openai.com//incidents/01M9VE1PE09RNXST33PT0ZTXPT",
+          "source": "openai-status",
+          "published_at": "2026-12-16T05:50:02.946Z",
           "score": -4,
           "positive": [],
           "negative": [
@@ -1775,11 +1704,46 @@
           "clickbait": []
         },
         {
-          "id": "f20c65d37761f3a3",
-          "title": "Earlier this month, @josephcox.bsky.social tested the new always listening AI features on the Apple Watch which recorded and summarized conversations in a coffee shop without anyone knowing. Now, Appl",
-          "url": "https://bsky.app/profile/404media.co/post/3n4nwkhkntc26",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-14T21:57:30.631Z",
+          "id": "c6ea584505d1c9e9",
+          "title": "OpenAI Proposes New Federal Agency to Oversee Advanced AI Systems",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0wyd1NHS0hXeDZWOWhsV000anNId01sVWZDd2NEd0EzRm0xcFhjbUh4X2R2NGNEZnRLZERkUDNaaXpPZkNqeTZHTHM0UExjUTU1bVpnaEVJQS1pWGVOWW1HZENXRmlaa1luR201NDQ5LUQ0VzFtcmZOeno1dUd6R3pIZl9rUTZaMzJZNzgyTHI3WjM5NW0zb2pFQmttdXhT?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T05:46:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "7435cd3841b05cf6",
+          "title": "OpenAI Urges Congress to Act as Two AI Data Startups Move to Cut Off Chinese Clients",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ja0dsM2pRcGxsamEzd0pCeXhnUHpSR2tnYUtqem1CZUpXaU9fZjYzV29fNXZPdW1BbU5JSzZrM1h1VTJ0WXlkSmcySVhqaEdBVjlhSE1kNEk0ZUpaUENpTTF6Slk3YWZTNUVFSTQ0cjB1aWp3b2c?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T05:35:00.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "cut"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "0eb3f2577ba9fc70",
+          "title": "‘Tone-deaf’: Aussie chart-toppers slam Albo for using their hit song in OpenAI promo",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNeE5vWTc1MUZNQm9RUmkxanFOU1hlcjRabXU0Y1N1VnQ2VUxzamotdmM2bDNBeWMyVHA5Wjd4Z1hQczBzZzV1OWVWTjVNSVdudlR5aFZQWlRydm1rMm42R1JTRDEtVGViNEYtSGZMbEU4OVdwc0tsbXFyVEtfQmN5M2wzaTFyQVFmME9maGtMOHdBTWJNZm9WN3AyRHZVbFVmcjVlVmhOVFVaRG0zdmZZOEs2NG9yYXFYb2dBYjR2ZEtkUjg5OEpJZTJjc0JyX0ExM1FXcTlya1dVTTJocGU2WXN2SlprX2tFejlRUDdzMHZyUktITkN1cjRaR29IMHRYTzVpZFRuc3RRQW9LLXpFN3ZXaXF2RFNR?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T05:20:53.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "b528526cf7411077",
+          "title": "Did OpenAI just eat Apple’s lunch?",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LNVliTUYza1p1S2h4N09BRTBQRlowaS1HQktfZzU0SUc5cG1sRGcyYWJ2TkxnaHU3dlhqdnpuQXBTWHh5MXlxemxXR3JzRFd2YWVrbUhzZTNRUlhDclUxTC05UHRIa1h2ay16VHNtY0piQUlUTEZoU2lR?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T05:01:50.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
