@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-16T12:32:30.851Z",
-  "news_generated_at": "2026-12-16T12:32:30.851Z",
+  "generated_at": "2026-12-16T13:17:00.076Z",
+  "news_generated_at": "2026-12-16T13:17:00.076Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,10 +18,10 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 194,
+    "headlines_naming_a_company": 190,
     "companies_on_roster": 10,
     "companies_with_headlines": 9,
-    "negative_pair_share": 0.109
+    "negative_pair_share": 0.132
   },
   "glance": {
     "leading": {
@@ -32,7 +32,7 @@
     "trailing": {
       "id": "apple",
       "name": "Apple",
-      "index": -8
+      "index": -6.7
     },
     "most_discussed": {
       "id": "nvidia",
@@ -44,21 +44,32 @@
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 5,
-      "index": -8,
-      "mean_headline": -1,
+      "headlines": 6,
+      "index": -6.7,
+      "mean_headline": -0.8,
       "sample": [
         {
           "id": "91e2e30be3481424",
           "title": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTmJqcTFOdGlGSXVWbW9hdEtMTEtfb3BXNktFVjdsOUFQcm8zelFNb0VSOTI5RHRJQjhPMG9iUC1NbDU1WVRpbkVnbFJBMExXMUY0VDg0eDRVbEZtMDhJZzJNelVDNk9zZmgzVW15SV8zR3JLWVpGQUl3eDFyNXdkM2Y1MDV0R21qS1Rxd2tvRUluaDBab1FHbklIQzRsVjMycS11UTdNdGRhX2lVQ0x4NWdsSQ?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-16T10:10:15.000Z",
+          "published_at": "2026-12-16T13:10:16.000Z",
           "score": -4,
           "positive": [],
           "negative": [
             "delays"
           ],
+          "clickbait": []
+        },
+        {
+          "id": "838328787a571909",
+          "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd0xXRlctbU5CYURfSDNERzBsalBETU5tSS0wOGw0d0xGVHI3NnhYM2dKRUxqdm50dXk5RTY4NDFFblQxZ095UDlXQmg2UHJLbnRsdjgtSVlwNUx2SEI5Yk85SF9ZdVh4LU13cGJEZll0alk4OWFDWkpmT01qd3V3enZSMHdDRlhCak5uT1hhRW5OSXMxQTFGYVVDNGNTeEdObkpuZFRsQkdSXzNlc0dxcUt6eWp2bUhxSks5RUI4Q1lnR2tyeEE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:04:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
           "clickbait": []
         },
         {
@@ -114,10 +125,84 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 48,
-      "index": -3.3,
-      "mean_headline": -0.4,
+      "headlines": 49,
+      "index": -2.3,
+      "mean_headline": -0.3,
       "sample": [
+        {
+          "id": "673213dfd7da11de",
+          "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:13:14.000Z",
+          "score": 3,
+          "positive": [
+            "launched"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "99de592e15544380",
+          "title": "Anthropic, OpenAI among AI giants sued by five US state AGs: 'No company above law'",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdnpMOHdpV0tYejFjQzZxcS1zZUh6MElnMWJ6VUd2S21ManIzVm5Dc0VLQXNZbjQxQTZhTE1Zek9hQjhrbG1ldmI4cWZHdHdSVXI4aGRYR0R2VVpULXVqNzdhMURTZEZKeWxnU2xuR2RwaHA0WFZINmNDMjNOZkp2X0Vnb3Nmbk8xQmFOZ3lzRFhrYURrdi12YW02dVQzQ29UNDVHN0lpb3JSdnBjLTJkQmtMRlhlT0ZaR0E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:12:26.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "sued"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "012cc10773a67003",
+          "title": "OpenAI says it has solved another million-dollar math problem - Tech - Business",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NaW1DREdYdDN1V3FtR0k1Vm5FRUVBUlkwTDNwRzJ5cUZtRmoxRHpoN0prb3lZczBLcExqSTZrWVctYTVaMHFLclJEcDhfNG5TLTk3R2ktaGU?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:07:09.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "417509bc2ee94e18",
+          "title": "OpenAI, the G20, Trump & Xi: How Fast Should AI Advance?",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeW9Pbld4Z0xaU0h1NVpNNHdUZGZfOGR6NmJjdlBIV2UxTXJWVXh1dE14NmpuSzEzUGQ0bVY1UlFaNVN1bWEwbTJBTFFlOG1pdENGSjV4aGdxOW5PUWRrY3pPYmZEbG91SGJOR2FZVWRNQkpucGU4ZVhVeVFfUWdCM2paano4VE1ZRXVTdm1RSDdGbHh0RzFuY25fTDZvRHR2VWY2cGFrUHhuck9nQlE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:03:53.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8d4c144c59b96a8e",
+          "title": "OpenAI Advances Voice UX Computing With Debut of Skydive",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSnVuZVpXSFBhaHcxazdEaHRhczZHdkVycGZDNzBEWndwX0RLZXhGemh6QUlib2hybldUcE1fbHhLS3RjeWlxMzhtTzR5aktpaG9VZkNOai1UYWU0NWpVV0JIRzRwVDNOc21QQVpRWWdvSmZaVXE4ejNLWWtoZW9rc1BRX3NWYlVSZ2x5YnhZZGJ3UG9TUUZkeVlUdUZ5OUYzSUtSU3lVZw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:01:31.000Z",
+          "score": 3,
+          "positive": [
+            "debut"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "1a356ce715487ecc",
+          "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:00:03.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "risks"
+          ],
+          "clickbait": []
+        },
         {
           "id": "e11c84b3f8e71d28",
           "title": "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over \"ultrahazardous activity\", seeking to halt new advanced AI models (Cecilia Kang/New York Times)",
@@ -139,74 +224,6 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "da815b5ec161c664",
-          "title": "OpenAI claims another breakthrough in million-dollar maths challenge",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTJyN0pzVmV5V0psWjZ5V0g2ZHY5aFBXNkhQbF81N1E1ektlUm5JdzNiclB6eFpvN3VUaHYtVEZGX251OElERUJTdEFpX1UyZ2haZUpYUDFLM2swd1RnNjBSOUN1cGUwLWRzZFVQVEVjeTNEcEgwcS1oR19oZExYZFJfOTVEVEhZZWYzbnVyQ1ROY3lEczlyLWtzb1o3NUE4WmRMalJpSQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T12:03:38.000Z",
-          "score": 3,
-          "positive": [
-            "breakthrough"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "4ee0ff8e466636cd",
-          "title": "OpenAI Skydive: What IT Leaders Need to Know Before Rollout",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd20zZGlkMEFMWXcwOUJVQ2JvV2p2Rm05b3AxZ0JyLW1OVXJFbVUzWm1WQ3FNYzJUdUlaWWVDNnFDMHhnM2x2WUY2RFF1eXZPTV9FZ0kxVVhWcWd0cFM3c1R4d0NoR1VPeG42c1A3bDNKWTJZcEtGcXk4c1dsM2hfQmRPQ2w?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T12:03:32.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "925a0ec154c67353",
-          "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T12:01:46.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "411ec96621b7412e",
-          "title": "OpenAI's Skydive lets you run your computer just by talking",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSWtXWWItSEpjSkI4M0VkRGdKZnlsWjRDNHlqRGc5QjRTUVhiRHd1RVZCMlpUR00wSy1wTDVIbGlTc2s2M2pfNGctaG1xVXlPM1JQNV93UjZOVjBmVGQwZXFzYi1IaThHelNWTFpHVHZ4enpTZkFFdnB1SGhLNllHUFEyMHB3N0E?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T12:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b844683c15d5fbba",
-          "title": "Can AI cure diseases? OpenAI’s nonprofit is betting on it : Machine Gods",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSzdGNGEwWGJFeTRUWG5wY1ZiOHQ5bWc3M29XWjF4R09vMXN6ZXptZDU4OWdETy0zaTNFZExNbU5odG05bURvRno3VU92dWl5Rk5CQkJtcnlVNFBrcy12ODFiVkR5OG93Yk96aHVqYk1DMDlTTTVXWFNkU21jbjFHQlJZR0l2dUItcWszZXJFWU84ZTJpb0VOSkd5ZDgxMlk3NUE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T12:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "8321ccb99aa53c33",
-          "title": "OpenAI claims AI model has solved another major maths problem",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xTXViVV9ad2ZLbGxDX0FZOUlsM0VCQ1A3REVocUFHRExFRGQyZWJid3VBMzBYUE9SaVBnZ253SFBiSnd6bnFUYVg1M0NCeWJqUGFiekZNMVA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T11:48:42.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
@@ -214,9 +231,46 @@
       "id": "nvidia",
       "name": "NVIDIA",
       "headlines": 60,
-      "index": -1.5,
-      "mean_headline": -0.2,
+      "index": -2.5,
+      "mean_headline": -0.3,
       "sample": [
+        {
+          "id": "2015f3702fd9554d",
+          "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
+          "url": "https://bsky.app/profile/washingtonpost.com/post/3n4rzhqckro23",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-16T13:00:19.309Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "banned"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "587a31b0f7834cb1",
+          "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+          "url": "https://nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+          "source": "nyt-tech",
+          "published_at": "2026-12-16T12:57:15.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "cut"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "0bb96b597654ae5e",
+          "title": "California law enforcement recovers $200M of stolen Nvidia chips from two tractor-trailers, describing the heist as sophisticated, and arrests two suspects (Yan Zhuang/New York Times)",
+          "url": "https://techmeme.com/261216/p26",
+          "source": "techmeme",
+          "published_at": "2026-12-16T12:55:04.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "2f846e6996ca8b20",
           "title": "EU Court Annuls Decision to Probe Nvidia’s Run:ai Takeover",
@@ -275,49 +329,64 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "4796a4d5d4c708a4",
-          "title": "How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaGNnVGkyNllMc2owdmFnSkd4THJCd1NUYUliQnNlcGFiMDdOVVg2eXlzOENqT1pFVVBlZHA2aUJhaTM2Y19YNm1JTmhpYlFpQ2ZhMVl0U1Y5ZElpWHJPT25DVGxkUlVSUG1fdGt0dmRBRE9hc3Y0dHBTVGk5YVZlVDJ0UjkyNkhhb2EwaTZ1cXhRcHh3TUIyVGhHRkd1RWg0dGtMMXB0Q0wteC1neTVsRkxB?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-16T11:14:57.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "41f6b960a855faa2",
-          "title": "Berlin Startup’s Self-Driving AI Model Outshines Nvidia",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMS05aWlEcm5QdTN5YUIzd1ZpY29GTjNtQnNoTmlJVl8zdlNEY1Y2VXptUWhubjdmeUY3Uk0tUEJxUkVMdjRWLWVheFNVNHJaQXQwOEgwZFRKVnctSFRtY3FJN1NWMThSNGx1R2k4dndpYUNoMkI4ZjIxcXRnSnlCNGZQUnpjdDVQZlVxSVpMZVNfMUVPcUpZZmkzQXBtWVU?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T11:06:39.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "9f7fcaed46a15e34",
-          "title": "Nvidia and RAMageddon: Why Gamers Are Beefing With AI",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2pRU09HbHJQa0JLYWQyeDlVd2YxYTdYeWxobjNDQ19ONVBHUmlnLUtlZ3FLVmlZS3lpZEhGUlFqQ0VYNTBuOGtNM3NLaXhsWkl2aDJ1cFJyZWRZcnJtSE1uSkR4eEtkX280RTJ0b3ZCdnRrQkd2S1pEQW9pM1Q1MVIyUk12Zm1FM0h5eVBSbVdKRFRt?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T11:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 35,
-      "index": 1.1,
-      "mean_headline": 0.1,
+      "headlines": 36,
+      "index": -0.7,
+      "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "99de592e15544380",
+          "title": "Anthropic, OpenAI among AI giants sued by five US state AGs: 'No company above law'",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdnpMOHdpV0tYejFjQzZxcS1zZUh6MElnMWJ6VUd2S21ManIzVm5Dc0VLQXNZbjQxQTZhTE1Zek9hQjhrbG1ldmI4cWZHdHdSVXI4aGRYR0R2VVpULXVqNzdhMURTZEZKeWxnU2xuR2RwaHA0WFZINmNDMjNOZkp2X0Vnb3Nmbk8xQmFOZ3lzRFhrYURrdi12YW02dVQzQ29UNDVHN0lpb3JSdnBjLTJkQmtMRlhlT0ZaR0E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:12:26.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "sued"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "98551844c530bdfd",
+          "title": "Anthropic now has 8x more AI agents than employees | Agents rose from 30,000 in Aug to 43,000 in Oct | Inshorts",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmtzVVVVbjUtYWlPc2FsaVZHbFMxTVRjd2YzemRaMVhHZnhQak52YnhJQXpMcVJReGNvQ2NqZm5nZ01mVTdWWFNxRlNmQmV1RVR3Zl9VWElJaDFRcWtJNHRBemdhdVV3OE1Zd2VFeXF2Tm1uYk5BV2RzVktZZVZxTTVWUEdqSGZzN0Y4d0dRRGptSkh6Unh3ZtIBngFBVV95cUxNcHJwM3dSaGJqZXFNRTRZSWxPdFBVQmpqZ3FHNjh4bGJmMWdDR0N2djVSSVdwV0VvZE1MSDNtcVhJb2h6NkFMMFVWRk5rWmthakJvOGpzWTdHV3VkRzJkQmJOSTA5ZUJNNDZocmdCbTB6RU1BaWVFbllfWmctVzFyWVdRaUdHRkVoZTdhR2daVXBON0dLa04xSTNsZ25ldw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:01:44.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "1a356ce715487ecc",
+          "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:00:03.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "risks"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "d6323dc9bf0d867e",
+          "title": "Anthropic Stock Jumps Nearly 4% on ‘Fable Next’ Rumors",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONTUtYm9VUG9sUHF6eVZTYmxYQkN0a0d5cjRiN05GbUdKSlNmOGRjLXlJUkZiVVU2UVY5OWVJckpPa19NWERjM1RZR3B0NFY0WHJEWURVS29pT2RhXzc5aVVxZmF4LUh3M3pZV3BZdV9OWkI2STl1YnhOSVo5RVlWUEFmVnFwcklGYWhWelMwTmZUWTNzdVRMTkhB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T12:57:07.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "e11c84b3f8e71d28",
           "title": "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over \"ultrahazardous activity\", seeking to halt new advanced AI models (Cecilia Kang/New York Times)",
@@ -363,50 +432,6 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "8aac3b4c3e2892cc",
-          "title": "Anthropic faces MP grilling over missing safety report",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOam4xS1pkYnBmMjJIenpiSTNUcmRxbU1aUFRHUENkRzFRdU5GUVIyeFBSQ2FMN0tSc3ZfMFp0eGRvcEUzNEZ4czV1ZnBMaW05WjkwR1BfUUhDM0M0TUJSQkF0Y0dPM3Zoal9XZUNjYm01MlFTYWhFMl9ERVJHZ01qVWtvUFlWdnBLSFFoc2x3YkJEM3RYUWg1WlJHczVvNEhVV0kxY0diaF81dHdJTXRXbXh3UQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T12:15:35.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5c74f63de8040eae",
-          "title": "Howard Lutnick hints at Anthropic behind Jensen Huang media attack",
-          "url": "https://twitter.com/howardlutnick/status/2133042053911130466",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-16T12:01:54.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "925a0ec154c67353",
-          "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T12:01:46.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "8e4f9a287ceab4c4",
-          "title": "Anthropic Stock Cleared a Big Hurdle and There’s No Stopping It",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80QXk0eUU4V2Z0Q1JRVkIyZkxBc3RUaUNRQjMzZHhzMUFrZTZZT1RVTWZxcDB6dHNmRDdmSk90cTQ0M3lDT1NOMkx1XzQxc0lVejJtVmdwT3hHUGhyN0dOTGF5by13eUdMc1B4QVV5RlcydW1P?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T12:01:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
@@ -414,9 +439,22 @@
       "id": "meta",
       "name": "Meta",
       "headlines": 15,
-      "index": 4.8,
-      "mean_headline": 0.6,
+      "index": 2.7,
+      "mean_headline": 0.3,
       "sample": [
+        {
+          "id": "1a356ce715487ecc",
+          "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:00:03.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "risks"
+          ],
+          "clickbait": []
+        },
         {
           "id": "e11c84b3f8e71d28",
           "title": "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over \"ultrahazardous activity\", seeking to halt new advanced AI models (Cecilia Kang/New York Times)",
@@ -473,17 +511,6 @@
           "clickbait": []
         },
         {
-          "id": "dd4a57ffa048e57a",
-          "title": "Nasdaq futures jump over 1% amid recovery in AI shares; Anthropic, Meta rise up to 3%",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeG1jeW1tQUMwOFdOX3lQX1d1TWpCSWgwNDVHV1RSd2t2NmRtM0tscE9KWWRRVlU4YnZkalpOTmdDV1FKU0trVEFRS29SMTZQSnRVTU5RRkRsVnZhc0dTSklLMklVZVM5ZXNvVGdNTEtUeWN5dTFUQWRqalRBMVdYS2JRZlhMZjIwNVpFSThIdkVjOUt1VmotdHdMVVh2TWFFSlBDeW9yV2YzZlYyQzh4THJSbVNNWkVvbTcyYW5IVTUtejl3QzhDaVF2bkRRUnliS2o5akpPSHFqblg5?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T11:01:24.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "b566615e1df2f89b",
           "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYzEzdnY2WUVxQjBhTEtYTkFKNnJhZHRYVWpkT1JqcmRodkt2OHJ2dkQwVWFPdHlWTGVLTldoNkZWRlhNeW42XzZ3MC04TmtkbXlzWEFkTzNOZi04SE9IMExEanB6Qk9VbDBET2lRR21YQmJrRzh3ZjZoRmdfcHJXclVYeUZZRHlEQmZfQmQ5QWdpMkJfVEFDNy1HVUxiaVdYaTEzZU05aFZncVp1OUR3?oc=5",
@@ -527,6 +554,17 @@
       "mean_headline": 0.8,
       "sample": [
         {
+          "id": "838328787a571909",
+          "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd0xXRlctbU5CYURfSDNERzBsalBETU5tSS0wOGw0d0xGVHI3NnhYM2dKRUxqdm50dXk5RTY4NDFFblQxZ095UDlXQmg2UHJLbnRsdjgtSVlwNUx2SEI5Yk85SF9ZdVh4LU13cGJEZll0alk4OWFDWkpmT01qd3V3enZSMHdDRlhCak5uT1hhRW5OSXMxQTFGYVVDNGNTeEdObkpuZFRsQkdSXzNlc0dxcUt6eWp2bUhxSks5RUI4Q1lnR2tyeEE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:04:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
           "id": "e11c84b3f8e71d28",
           "title": "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over \"ultrahazardous activity\", seeking to halt new advanced AI models (Cecilia Kang/New York Times)",
           "url": "https://techmeme.com/261216/p24",
@@ -558,17 +596,6 @@
           "positive": [
             "leads"
           ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2d96b43f21b096ae",
-          "title": "Google Lyria 4 AI Music Model Announced: Here's What It Can Do With Your Songs",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbk0yME9vdWQyWjJYeUJBaGY5bmhBbjQtTlVyWDZCcEljcWZJdGNMTEMyR0xUbEhqWHJpSjh6ZUN5SUdZSnlaVTk2ODUtR25mSU82RmhKZkIzY3dOY2ZhOXZ1dENXcmk4dG5GeGV1MWtVOHdXMTJLUXJTVHFtN3Y4SlZBTVdpTHNrRHpIUmdsZXRlbXBBNE5TZ1o0aHdrWVpjOWMyajJ0NTZWYk1PQ3A0bDcxUjg0YUxJR2VJQ1ZkTlg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T11:28:17.000Z",
-          "score": 0,
-          "positive": [],
           "negative": [],
           "clickbait": []
         },
@@ -628,22 +655,22 @@
       "mean_headline": -0.4,
       "sample": [
         {
-          "id": "050859c88689c28c",
-          "title": "Wall Street's Top S&P 500 Stocks For 2027: Microsoft, Amazon And Broadcom Lead Picks As Rebound Bets Grow",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sb1dnNXd1d01SMXJxVW1EQVlTdHNGTXFfOFV4MVdDY3ZWSFBIMnE3NE9BdU1BSzF3bGZXSXJCS3psR2RaSmFxNzVWOVFpYW5TamhvZjgwZGxTTzk0ZnF5R3VaVi1BTWJYTThZTV91bkk3WFc0TTc1TUVmUERrODA?oc=5",
+          "id": "838328787a571909",
+          "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd0xXRlctbU5CYURfSDNERzBsalBETU5tSS0wOGw0d0xGVHI3NnhYM2dKRUxqdm50dXk5RTY4NDFFblQxZ095UDlXQmg2UHJLbnRsdjgtSVlwNUx2SEI5Yk85SF9ZdVh4LU13cGJEZll0alk4OWFDWkpmT01qd3V3enZSMHdDRlhCak5uT1hhRW5OSXMxQTFGYVVDNGNTeEdObkpuZFRsQkdSXzNlc0dxcUt6eWp2bUhxSks5RUI4Q1lnR2tyeEE?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-16T12:06:14.000Z",
+          "published_at": "2026-12-16T13:04:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "0255cdc550920825",
-          "title": "8x8 at 2nd annual year end chalk talk: AI, Microsoft drive growth",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVUpDTGgyMXpYc3dXcHNUNURwQ0VEc0xycFBEN0xFNDZmaGl2eTlwZDh0UUo3TTZkLXV3c3UteDBfY3JSYWtONG5RX1hMU0hmcm1MRGJlRURIN05BRVhXRmp5R19nbHlEX3h3LXlhS2NKUkRKWXRrYU1oeDNZa3hVcWRhZGltX2kzM2gtNXZLWnQ3Y0UtMGF2U0YteG9lN3R2YllON3gtUExNUVNyQW5zVHBDMlVxVXdUVC1F?oc=5",
+          "id": "050859c88689c28c",
+          "title": "Wall Street's Top S&P 500 Stocks For 2027: Microsoft, Amazon And Broadcom Lead Picks As Rebound Bets Grow",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sb1dnNXd1d01SMXJxVW1EQVlTdHNGTXFfOFV4MVdDY3ZWSFBIMnE3NE9BdU1BSzF3bGZXSXJCS3psR2RaSmFxNzVWOVFpYW5TamhvZjgwZGxTTzk0ZnF5R3VaVi1BTWJYTThZTV91bkk3WFc0TTc1TUVmUERrODA?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-16T11:23:13.000Z",
+          "published_at": "2026-12-16T12:06:14.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -722,9 +749,9 @@
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 21,
-      "index": 2.7,
-      "mean_headline": 0.3,
+      "headlines": 18,
+      "index": 1.8,
+      "mean_headline": 0.2,
       "sample": [
         {
           "id": "050859c88689c28c",
@@ -732,28 +759,6 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sb1dnNXd1d01SMXJxVW1EQVlTdHNGTXFfOFV4MVdDY3ZWSFBIMnE3NE9BdU1BSzF3bGZXSXJCS3psR2RaSmFxNzVWOVFpYW5TamhvZjgwZGxTTzk0ZnF5R3VaVi1BTWJYTThZTV91bkk3WFc0TTc1TUVmUERrODA?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-16T12:06:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "8402f009339745be",
-          "title": "Amazon To Build 100MW AI Data Center In Singapore",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQU9TMlcxR29scnltSWItdEdnbEVRXzJQWnVtZU5Xb29nbGtGcmNyaG52WjhtY1Y4NmF2bVlfVzJCQVQ1NjJLMTZDd3NIWGlHb0JOYVJmZ1pId0V2bHhlYmpiR3g2YVFkV2tvM01OcU5YSkJSOVljY3VWTmtwX1BxRGRqdTNyaS15RUQwSzJyOTBuNnVQQkZQRjJXSl9sTDFpdzdINFhyM2c0Mi03SW9ZWWxR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T11:32:43.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ac2205534d90bc80",
-          "title": "AWS re:Invent 2026 Highlighted How the Tech Giant’s Customers Are Using Agentic AI",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVVl3RE11UTB0N25oYXJzTTlEb0tjWXNfSkEwRDE2RnVkWUxvOWJqTXRoSGsxS3FoRUhXZ2xJLXRkVkdCWFA1ZUp6XzFfdnREUDVNLWhsMkREUE9YSE9kMUVSaHZmSGFOWGhsYTllRTM3V2MwLUwxeTI3NFlvNGU5MEJTOHZjZzFpU1hZM1lBelJQTnZqZWFiMXllZ0NxdXlUVnBnTWpWeFh5QlZrYmxmNF9Kd0Y2YXZPNEh2bmNTY3pzOTJFQkE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T11:04:23.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -817,14 +822,38 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        },
+        {
+          "id": "90a6e61d9c1204ba",
+          "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
+          "source": "aws-ml",
+          "published_at": "2026-12-15T19:38:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "79b33e67bbc5ff9c",
+          "title": "Amazon owes weight-loss brand $27.8 million in trademark lawsuit, US jury says",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN2xybFhsWmo2SEx0bHNBRUlMX3NkOVRNcHh1OHc2V1JOVG9kdjJEM0c0UmFnVEZSZUFyc1lDMUZlRzNhWllrbE50WkMtZ3p2ZnZBSzI1UmhqWDdMd056d2lVUm1VUFR4X1JpQW9HME5sZVVxb0V0SEdRcFpfU0ZoTVlSblVJSmQ3eXFZYjZkYlhCbDlsRjhxcmhSYVFnNU9KMlo2ZFNSSDBpOWxnU3MzdVBfYWk0T1JYZGY1UWI4QQ?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-15T18:21:01.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "lawsuit"
+          ],
+          "clickbait": []
         }
       ]
     },
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "headlines": 6,
-      "index": -1.3,
+      "headlines": 5,
+      "index": -1.6,
       "mean_headline": -0.2,
       "sample": [
         {
@@ -833,17 +862,6 @@
           "url": "https://techmeme.com/261216/p24",
           "source": "techmeme",
           "published_at": "2026-12-16T12:30:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "976ebcea882b96df",
-          "title": "DeepSeek Upgrades Its AI Model | The Wall Street Journal - newspaper",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS0Y1OVZoMllNVkh3ZW9jbkkxWVRRTHR3TmZ1TzJVcjZFMXJYRVVaVUEweGhOUTZObWlMWHNJSnhrNF9oMk1kU1FsOXlYN09feGw1UjRhRFJnZ3NNV1BlT19mR0hSRHFkNnVHZ2YxLS1ia3RmM3pBQzRSVEU5d2lIX3N6X2IzXzk0WWxKWXFKbE5kQkR6QURIQWxEOF8?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T10:51:59.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -909,6 +927,17 @@
       "mean_headline": 0.8,
       "sample": [
         {
+          "id": "838328787a571909",
+          "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd0xXRlctbU5CYURfSDNERzBsalBETU5tSS0wOGw0d0xGVHI3NnhYM2dKRUxqdm50dXk5RTY4NDFFblQxZ095UDlXQmg2UHJLbnRsdjgtSVlwNUx2SEI5Yk85SF9ZdVh4LU13cGJEZll0alk4OWFDWkpmT01qd3V3enZSMHdDRlhCak5uT1hhRW5OSXMxQTFGYVVDNGNTeEdObkpuZFRsQkdSXzNlc0dxcUt6eWp2bUhxSks5RUI4Q1lnR2tyeEE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:04:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
           "id": "e11c84b3f8e71d28",
           "title": "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over \"ultrahazardous activity\", seeking to halt new advanced AI models (Cecilia Kang/New York Times)",
           "url": "https://techmeme.com/261216/p24",
@@ -940,17 +969,6 @@
           "positive": [
             "leads"
           ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2d96b43f21b096ae",
-          "title": "Google Lyria 4 AI Music Model Announced: Here's What It Can Do With Your Songs",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbk0yME9vdWQyWjJYeUJBaGY5bmhBbjQtTlVyWDZCcEljcWZJdGNMTEMyR0xUbEhqWHJpSjh6ZUN5SUdZSnlaVTk2ODUtR25mSU82RmhKZkIzY3dOY2ZhOXZ1dENXcmk4dG5GeGV1MWtVOHdXMTJLUXJTVHFtN3Y4SlZBTVdpTHNrRHpIUmdsZXRlbXBBNE5TZ1o0aHdrWVpjOWMyajJ0NTZWYk1PQ3A0bDcxUjg0YUxJR2VJQ1ZkTlg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T11:28:17.000Z",
-          "score": 0,
-          "positive": [],
           "negative": [],
           "clickbait": []
         },
@@ -1006,9 +1024,22 @@
       "id": "meta",
       "name": "Meta",
       "headlines": 15,
-      "index": 4.8,
-      "mean_headline": 0.6,
+      "index": 2.7,
+      "mean_headline": 0.3,
       "sample": [
+        {
+          "id": "1a356ce715487ecc",
+          "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:00:03.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "risks"
+          ],
+          "clickbait": []
+        },
         {
           "id": "e11c84b3f8e71d28",
           "title": "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over \"ultrahazardous activity\", seeking to halt new advanced AI models (Cecilia Kang/New York Times)",
@@ -1065,17 +1096,6 @@
           "clickbait": []
         },
         {
-          "id": "dd4a57ffa048e57a",
-          "title": "Nasdaq futures jump over 1% amid recovery in AI shares; Anthropic, Meta rise up to 3%",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeG1jeW1tQUMwOFdOX3lQX1d1TWpCSWgwNDVHV1RSd2t2NmRtM0tscE9KWWRRVlU4YnZkalpOTmdDV1FKU0trVEFRS29SMTZQSnRVTU5RRkRsVnZhc0dTSklLMklVZVM5ZXNvVGdNTEtUeWN5dTFUQWRqalRBMVdYS2JRZlhMZjIwNVpFSThIdkVjOUt1VmotdHdMVVh2TWFFSlBDeW9yV2YzZlYyQzh4THJSbVNNWkVvbTcyYW5IVTUtejl3QzhDaVF2bkRRUnliS2o5akpPSHFqblg5?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T11:01:24.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "b566615e1df2f89b",
           "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYzEzdnY2WUVxQjBhTEtYTkFKNnJhZHRYVWpkT1JqcmRodkt2OHJ2dkQwVWFPdHlWTGVLTldoNkZWRlhNeW42XzZ3MC04TmtkbXlzWEFkTzNOZi04SE9IMExEanB6Qk9VbDBET2lRR21YQmJrRzh3ZjZoRmdfcHJXclVYeUZZRHlEQmZfQmQ5QWdpMkJfVEFDNy1HVUxiaVdYaTEzZU05aFZncVp1OUR3?oc=5",
@@ -1106,9 +1126,9 @@
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 21,
-      "index": 2.7,
-      "mean_headline": 0.3,
+      "headlines": 18,
+      "index": 1.8,
+      "mean_headline": 0.2,
       "sample": [
         {
           "id": "050859c88689c28c",
@@ -1116,28 +1136,6 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sb1dnNXd1d01SMXJxVW1EQVlTdHNGTXFfOFV4MVdDY3ZWSFBIMnE3NE9BdU1BSzF3bGZXSXJCS3psR2RaSmFxNzVWOVFpYW5TamhvZjgwZGxTTzk0ZnF5R3VaVi1BTWJYTThZTV91bkk3WFc0TTc1TUVmUERrODA?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-16T12:06:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "8402f009339745be",
-          "title": "Amazon To Build 100MW AI Data Center In Singapore",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQU9TMlcxR29scnltSWItdEdnbEVRXzJQWnVtZU5Xb29nbGtGcmNyaG52WjhtY1Y4NmF2bVlfVzJCQVQ1NjJLMTZDd3NIWGlHb0JOYVJmZ1pId0V2bHhlYmpiR3g2YVFkV2tvM01OcU5YSkJSOVljY3VWTmtwX1BxRGRqdTNyaS15RUQwSzJyOTBuNnVQQkZQRjJXSl9sTDFpdzdINFhyM2c0Mi03SW9ZWWxR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T11:32:43.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ac2205534d90bc80",
-          "title": "AWS re:Invent 2026 Highlighted How the Tech Giant’s Customers Are Using Agentic AI",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVVl3RE11UTB0N25oYXJzTTlEb0tjWXNfSkEwRDE2RnVkWUxvOWJqTXRoSGsxS3FoRUhXZ2xJLXRkVkdCWFA1ZUp6XzFfdnREUDVNLWhsMkREUE9YSE9kMUVSaHZmSGFOWGhsYTllRTM3V2MwLUwxeTI3NFlvNGU5MEJTOHZjZzFpU1hZM1lBelJQTnZqZWFiMXllZ0NxdXlUVnBnTWpWeFh5QlZrYmxmNF9Kd0Y2YXZPNEh2bmNTY3pzOTJFQkE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T11:04:23.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1201,16 +1199,88 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        },
+        {
+          "id": "90a6e61d9c1204ba",
+          "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
+          "source": "aws-ml",
+          "published_at": "2026-12-15T19:38:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "79b33e67bbc5ff9c",
+          "title": "Amazon owes weight-loss brand $27.8 million in trademark lawsuit, US jury says",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN2xybFhsWmo2SEx0bHNBRUlMX3NkOVRNcHh1OHc2V1JOVG9kdjJEM0c0UmFnVEZSZUFyc1lDMUZlRzNhWllrbE50WkMtZ3p2ZnZBSzI1UmhqWDdMd056d2lVUm1VUFR4X1JpQW9HME5sZVVxb0V0SEdRcFpfU0ZoTVlSblVJSmQ3eXFZYjZkYlhCbDlsRjhxcmhSYVFnNU9KMlo2ZFNSSDBpOWxnU3MzdVBfYWk0T1JYZGY1UWI4QQ?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-15T18:21:01.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "lawsuit"
+          ],
+          "clickbait": []
         }
       ]
     },
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 35,
-      "index": 1.1,
-      "mean_headline": 0.1,
+      "headlines": 36,
+      "index": -0.7,
+      "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "99de592e15544380",
+          "title": "Anthropic, OpenAI among AI giants sued by five US state AGs: 'No company above law'",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdnpMOHdpV0tYejFjQzZxcS1zZUh6MElnMWJ6VUd2S21ManIzVm5Dc0VLQXNZbjQxQTZhTE1Zek9hQjhrbG1ldmI4cWZHdHdSVXI4aGRYR0R2VVpULXVqNzdhMURTZEZKeWxnU2xuR2RwaHA0WFZINmNDMjNOZkp2X0Vnb3Nmbk8xQmFOZ3lzRFhrYURrdi12YW02dVQzQ29UNDVHN0lpb3JSdnBjLTJkQmtMRlhlT0ZaR0E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:12:26.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "sued"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "98551844c530bdfd",
+          "title": "Anthropic now has 8x more AI agents than employees | Agents rose from 30,000 in Aug to 43,000 in Oct | Inshorts",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmtzVVVVbjUtYWlPc2FsaVZHbFMxTVRjd2YzemRaMVhHZnhQak52YnhJQXpMcVJReGNvQ2NqZm5nZ01mVTdWWFNxRlNmQmV1RVR3Zl9VWElJaDFRcWtJNHRBemdhdVV3OE1Zd2VFeXF2Tm1uYk5BV2RzVktZZVZxTTVWUEdqSGZzN0Y4d0dRRGptSkh6Unh3ZtIBngFBVV95cUxNcHJwM3dSaGJqZXFNRTRZSWxPdFBVQmpqZ3FHNjh4bGJmMWdDR0N2djVSSVdwV0VvZE1MSDNtcVhJb2h6NkFMMFVWRk5rWmthakJvOGpzWTdHV3VkRzJkQmJOSTA5ZUJNNDZocmdCbTB6RU1BaWVFbllfWmctVzFyWVdRaUdHRkVoZTdhR2daVXBON0dLa04xSTNsZ25ldw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:01:44.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "1a356ce715487ecc",
+          "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:00:03.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "risks"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "d6323dc9bf0d867e",
+          "title": "Anthropic Stock Jumps Nearly 4% on ‘Fable Next’ Rumors",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONTUtYm9VUG9sUHF6eVZTYmxYQkN0a0d5cjRiN05GbUdKSlNmOGRjLXlJUkZiVVU2UVY5OWVJckpPa19NWERjM1RZR3B0NFY0WHJEWURVS29pT2RhXzc5aVVxZmF4LUh3M3pZV3BZdV9OWkI2STl1YnhOSVo5RVlWUEFmVnFwcklGYWhWelMwTmZUWTNzdVRMTkhB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T12:57:07.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "e11c84b3f8e71d28",
           "title": "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over \"ultrahazardous activity\", seeking to halt new advanced AI models (Cecilia Kang/New York Times)",
@@ -1256,58 +1326,14 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "8aac3b4c3e2892cc",
-          "title": "Anthropic faces MP grilling over missing safety report",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOam4xS1pkYnBmMjJIenpiSTNUcmRxbU1aUFRHUENkRzFRdU5GUVIyeFBSQ2FMN0tSc3ZfMFp0eGRvcEUzNEZ4czV1ZnBMaW05WjkwR1BfUUhDM0M0TUJSQkF0Y0dPM3Zoal9XZUNjYm01MlFTYWhFMl9ERVJHZ01qVWtvUFlWdnBLSFFoc2x3YkJEM3RYUWg1WlJHczVvNEhVV0kxY0diaF81dHdJTXRXbXh3UQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T12:15:35.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5c74f63de8040eae",
-          "title": "Howard Lutnick hints at Anthropic behind Jensen Huang media attack",
-          "url": "https://twitter.com/howardlutnick/status/2133042053911130466",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-16T12:01:54.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "925a0ec154c67353",
-          "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T12:01:46.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "8e4f9a287ceab4c4",
-          "title": "Anthropic Stock Cleared a Big Hurdle and There’s No Stopping It",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80QXk0eUU4V2Z0Q1JRVkIyZkxBc3RUaUNRQjMzZHhzMUFrZTZZT1RVTWZxcDB6dHNmRDdmSk90cTQ0M3lDT1NOMkx1XzQxc0lVejJtVmdwT3hHUGhyN0dOTGF5by13eUdMc1B4QVV5RlcydW1P?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T12:01:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "headlines": 6,
-      "index": -1.3,
+      "headlines": 5,
+      "index": -1.6,
       "mean_headline": -0.2,
       "sample": [
         {
@@ -1316,17 +1342,6 @@
           "url": "https://techmeme.com/261216/p24",
           "source": "techmeme",
           "published_at": "2026-12-16T12:30:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "976ebcea882b96df",
-          "title": "DeepSeek Upgrades Its AI Model | The Wall Street Journal - newspaper",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS0Y1OVZoMllNVkh3ZW9jbkkxWVRRTHR3TmZ1TzJVcjZFMXJYRVVaVUEweGhOUTZObWlMWHNJSnhrNF9oMk1kU1FsOXlYN09feGw1UjRhRFJnZ3NNV1BlT19mR0hSRHFkNnVHZ2YxLS1ia3RmM3pBQzRSVEU5d2lIX3N6X2IzXzk0WWxKWXFKbE5kQkR6QURIQWxEOF8?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T10:51:59.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1383,12 +1398,154 @@
       ]
     },
     {
+      "id": "openai",
+      "name": "OpenAI",
+      "headlines": 49,
+      "index": -2.3,
+      "mean_headline": -0.3,
+      "sample": [
+        {
+          "id": "673213dfd7da11de",
+          "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:13:14.000Z",
+          "score": 3,
+          "positive": [
+            "launched"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "99de592e15544380",
+          "title": "Anthropic, OpenAI among AI giants sued by five US state AGs: 'No company above law'",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdnpMOHdpV0tYejFjQzZxcS1zZUh6MElnMWJ6VUd2S21ManIzVm5Dc0VLQXNZbjQxQTZhTE1Zek9hQjhrbG1ldmI4cWZHdHdSVXI4aGRYR0R2VVpULXVqNzdhMURTZEZKeWxnU2xuR2RwaHA0WFZINmNDMjNOZkp2X0Vnb3Nmbk8xQmFOZ3lzRFhrYURrdi12YW02dVQzQ29UNDVHN0lpb3JSdnBjLTJkQmtMRlhlT0ZaR0E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:12:26.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "sued"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "012cc10773a67003",
+          "title": "OpenAI says it has solved another million-dollar math problem - Tech - Business",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NaW1DREdYdDN1V3FtR0k1Vm5FRUVBUlkwTDNwRzJ5cUZtRmoxRHpoN0prb3lZczBLcExqSTZrWVctYTVaMHFLclJEcDhfNG5TLTk3R2ktaGU?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:07:09.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "417509bc2ee94e18",
+          "title": "OpenAI, the G20, Trump & Xi: How Fast Should AI Advance?",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeW9Pbld4Z0xaU0h1NVpNNHdUZGZfOGR6NmJjdlBIV2UxTXJWVXh1dE14NmpuSzEzUGQ0bVY1UlFaNVN1bWEwbTJBTFFlOG1pdENGSjV4aGdxOW5PUWRrY3pPYmZEbG91SGJOR2FZVWRNQkpucGU4ZVhVeVFfUWdCM2paano4VE1ZRXVTdm1RSDdGbHh0RzFuY25fTDZvRHR2VWY2cGFrUHhuck9nQlE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:03:53.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8d4c144c59b96a8e",
+          "title": "OpenAI Advances Voice UX Computing With Debut of Skydive",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSnVuZVpXSFBhaHcxazdEaHRhczZHdkVycGZDNzBEWndwX0RLZXhGemh6QUlib2hybldUcE1fbHhLS3RjeWlxMzhtTzR5aktpaG9VZkNOai1UYWU0NWpVV0JIRzRwVDNOc21QQVpRWWdvSmZaVXE4ejNLWWtoZW9rc1BRX3NWYlVSZ2x5YnhZZGJ3UG9TUUZkeVlUdUZ5OUYzSUtSU3lVZw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:01:31.000Z",
+          "score": 3,
+          "positive": [
+            "debut"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "1a356ce715487ecc",
+          "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:00:03.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "risks"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "e11c84b3f8e71d28",
+          "title": "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over \"ultrahazardous activity\", seeking to halt new advanced AI models (Cecilia Kang/New York Times)",
+          "url": "https://techmeme.com/261216/p24",
+          "source": "techmeme",
+          "published_at": "2026-12-16T12:30:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "c2133e85147e8641",
+          "title": "Four US states sue OpenAI, Anthropic, Google, and others to halt AI training: report (ANT)",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHhqaVNVeUFyNzBIVmo0YVB4NzlxZ000VFJRQkZQNFdNTlFyMHNKQzh6RVZZdVR1UWUxUEFhR0tKMjBHRkdfQ1NpYV9tZnZEaGRCeDJTeThVeEdpMUJ6Zm9rM0FPbHM4eHZpcy1Fc0puNS1DWVBibEZNTURjT1NJVTUwOWNZdzBBNHdtUkZDWmNLTGdld1JKcWhCeEVkbXloSExTdURESWhubWJCT1BOeFZYQW1hVVV2NlE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T12:19:22.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
       "id": "nvidia",
       "name": "NVIDIA",
       "headlines": 60,
-      "index": -1.5,
-      "mean_headline": -0.2,
+      "index": -2.5,
+      "mean_headline": -0.3,
       "sample": [
+        {
+          "id": "2015f3702fd9554d",
+          "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
+          "url": "https://bsky.app/profile/washingtonpost.com/post/3n4rzhqckro23",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-16T13:00:19.309Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "banned"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "587a31b0f7834cb1",
+          "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+          "url": "https://nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+          "source": "nyt-tech",
+          "published_at": "2026-12-16T12:57:15.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "cut"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "0bb96b597654ae5e",
+          "title": "California law enforcement recovers $200M of stolen Nvidia chips from two tractor-trailers, describing the heist as sophisticated, and arrests two suspects (Yan Zhuang/New York Times)",
+          "url": "https://techmeme.com/261216/p26",
+          "source": "techmeme",
+          "published_at": "2026-12-16T12:55:04.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "2f846e6996ca8b20",
           "title": "EU Court Annuls Decision to Probe Nvidia’s Run:ai Takeover",
@@ -1447,39 +1604,6 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "4796a4d5d4c708a4",
-          "title": "How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaGNnVGkyNllMc2owdmFnSkd4THJCd1NUYUliQnNlcGFiMDdOVVg2eXlzOENqT1pFVVBlZHA2aUJhaTM2Y19YNm1JTmhpYlFpQ2ZhMVl0U1Y5ZElpWHJPT25DVGxkUlVSUG1fdGt0dmRBRE9hc3Y0dHBTVGk5YVZlVDJ0UjkyNkhhb2EwaTZ1cXhRcHh3TUIyVGhHRkd1RWg0dGtMMXB0Q0wteC1neTVsRkxB?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-16T11:14:57.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "41f6b960a855faa2",
-          "title": "Berlin Startup’s Self-Driving AI Model Outshines Nvidia",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMS05aWlEcm5QdTN5YUIzd1ZpY29GTjNtQnNoTmlJVl8zdlNEY1Y2VXptUWhubjdmeUY3Uk0tUEJxUkVMdjRWLWVheFNVNHJaQXQwOEgwZFRKVnctSFRtY3FJN1NWMThSNGx1R2k4dndpYUNoMkI4ZjIxcXRnSnlCNGZQUnpjdDVQZlVxSVpMZVNfMUVPcUpZZmkzQXBtWVU?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T11:06:39.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "9f7fcaed46a15e34",
-          "title": "Nvidia and RAMageddon: Why Gamers Are Beefing With AI",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2pRU09HbHJQa0JLYWQyeDlVd2YxYTdYeWxobjNDQ19ONVBHUmlnLUtlZ3FLVmlZS3lpZEhGUlFqQ0VYNTBuOGtNM3NLaXhsWkl2aDJ1cFJyZWRZcnJtSE1uSkR4eEtkX280RTJ0b3ZCdnRrQkd2S1pEQW9pM1Q1MVIyUk12Zm1FM0h5eVBSbVdKRFRt?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T11:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
@@ -1491,22 +1615,22 @@
       "mean_headline": -0.4,
       "sample": [
         {
-          "id": "050859c88689c28c",
-          "title": "Wall Street's Top S&P 500 Stocks For 2027: Microsoft, Amazon And Broadcom Lead Picks As Rebound Bets Grow",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sb1dnNXd1d01SMXJxVW1EQVlTdHNGTXFfOFV4MVdDY3ZWSFBIMnE3NE9BdU1BSzF3bGZXSXJCS3psR2RaSmFxNzVWOVFpYW5TamhvZjgwZGxTTzk0ZnF5R3VaVi1BTWJYTThZTV91bkk3WFc0TTc1TUVmUERrODA?oc=5",
+          "id": "838328787a571909",
+          "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd0xXRlctbU5CYURfSDNERzBsalBETU5tSS0wOGw0d0xGVHI3NnhYM2dKRUxqdm50dXk5RTY4NDFFblQxZ095UDlXQmg2UHJLbnRsdjgtSVlwNUx2SEI5Yk85SF9ZdVh4LU13cGJEZll0alk4OWFDWkpmT01qd3V3enZSMHdDRlhCak5uT1hhRW5OSXMxQTFGYVVDNGNTeEdObkpuZFRsQkdSXzNlc0dxcUt6eWp2bUhxSks5RUI4Q1lnR2tyeEE?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-16T12:06:14.000Z",
+          "published_at": "2026-12-16T13:04:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "0255cdc550920825",
-          "title": "8x8 at 2nd annual year end chalk talk: AI, Microsoft drive growth",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVUpDTGgyMXpYc3dXcHNUNURwQ0VEc0xycFBEN0xFNDZmaGl2eTlwZDh0UUo3TTZkLXV3c3UteDBfY3JSYWtONG5RX1hMU0hmcm1MRGJlRURIN05BRVhXRmp5R19nbHlEX3h3LXlhS2NKUkRKWXRrYU1oeDNZa3hVcWRhZGltX2kzM2gtNXZLWnQ3Y0UtMGF2U0YteG9lN3R2YllON3gtUExNUVNyQW5zVHBDMlVxVXdUVC1F?oc=5",
+          "id": "050859c88689c28c",
+          "title": "Wall Street's Top S&P 500 Stocks For 2027: Microsoft, Amazon And Broadcom Lead Picks As Rebound Bets Grow",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sb1dnNXd1d01SMXJxVW1EQVlTdHNGTXFfOFV4MVdDY3ZWSFBIMnE3NE9BdU1BSzF3bGZXSXJCS3psR2RaSmFxNzVWOVFpYW5TamhvZjgwZGxTTzk0ZnF5R3VaVi1BTWJYTThZTV91bkk3WFc0TTc1TUVmUERrODA?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-16T11:23:13.000Z",
+          "published_at": "2026-12-16T12:06:14.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1583,122 +1707,34 @@
       ]
     },
     {
-      "id": "openai",
-      "name": "OpenAI",
-      "headlines": 48,
-      "index": -3.3,
-      "mean_headline": -0.4,
-      "sample": [
-        {
-          "id": "e11c84b3f8e71d28",
-          "title": "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over \"ultrahazardous activity\", seeking to halt new advanced AI models (Cecilia Kang/New York Times)",
-          "url": "https://techmeme.com/261216/p24",
-          "source": "techmeme",
-          "published_at": "2026-12-16T12:30:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "c2133e85147e8641",
-          "title": "Four US states sue OpenAI, Anthropic, Google, and others to halt AI training: report (ANT)",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHhqaVNVeUFyNzBIVmo0YVB4NzlxZ000VFJRQkZQNFdNTlFyMHNKQzh6RVZZdVR1UWUxUEFhR0tKMjBHRkdfQ1NpYV9tZnZEaGRCeDJTeThVeEdpMUJ6Zm9rM0FPbHM4eHZpcy1Fc0puNS1DWVBibEZNTURjT1NJVTUwOWNZdzBBNHdtUkZDWmNLTGdld1JKcWhCeEVkbXloSExTdURESWhubWJCT1BOeFZYQW1hVVV2NlE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T12:19:22.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "da815b5ec161c664",
-          "title": "OpenAI claims another breakthrough in million-dollar maths challenge",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTJyN0pzVmV5V0psWjZ5V0g2ZHY5aFBXNkhQbF81N1E1ektlUm5JdzNiclB6eFpvN3VUaHYtVEZGX251OElERUJTdEFpX1UyZ2haZUpYUDFLM2swd1RnNjBSOUN1cGUwLWRzZFVQVEVjeTNEcEgwcS1oR19oZExYZFJfOTVEVEhZZWYzbnVyQ1ROY3lEczlyLWtzb1o3NUE4WmRMalJpSQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T12:03:38.000Z",
-          "score": 3,
-          "positive": [
-            "breakthrough"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "4ee0ff8e466636cd",
-          "title": "OpenAI Skydive: What IT Leaders Need to Know Before Rollout",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd20zZGlkMEFMWXcwOUJVQ2JvV2p2Rm05b3AxZ0JyLW1OVXJFbVUzWm1WQ3FNYzJUdUlaWWVDNnFDMHhnM2x2WUY2RFF1eXZPTV9FZ0kxVVhWcWd0cFM3c1R4d0NoR1VPeG42c1A3bDNKWTJZcEtGcXk4c1dsM2hfQmRPQ2w?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T12:03:32.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "925a0ec154c67353",
-          "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T12:01:46.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "411ec96621b7412e",
-          "title": "OpenAI's Skydive lets you run your computer just by talking",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSWtXWWItSEpjSkI4M0VkRGdKZnlsWjRDNHlqRGc5QjRTUVhiRHd1RVZCMlpUR00wSy1wTDVIbGlTc2s2M2pfNGctaG1xVXlPM1JQNV93UjZOVjBmVGQwZXFzYi1IaThHelNWTFpHVHZ4enpTZkFFdnB1SGhLNllHUFEyMHB3N0E?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T12:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b844683c15d5fbba",
-          "title": "Can AI cure diseases? OpenAI’s nonprofit is betting on it : Machine Gods",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSzdGNGEwWGJFeTRUWG5wY1ZiOHQ5bWc3M29XWjF4R09vMXN6ZXptZDU4OWdETy0zaTNFZExNbU5odG05bURvRno3VU92dWl5Rk5CQkJtcnlVNFBrcy12ODFiVkR5OG93Yk96aHVqYk1DMDlTTTVXWFNkU21jbjFHQlJZR0l2dUItcWszZXJFWU84ZTJpb0VOSkd5ZDgxMlk3NUE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T12:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "8321ccb99aa53c33",
-          "title": "OpenAI claims AI model has solved another major maths problem",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xTXViVV9ad2ZLbGxDX0FZOUlsM0VCQ1A3REVocUFHRExFRGQyZWJid3VBMzBYUE9SaVBnZ253SFBiSnd6bnFUYVg1M0NCeWJqUGFiekZNMVA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-16T11:48:42.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
       "id": "apple",
       "name": "Apple",
-      "headlines": 5,
-      "index": -8,
-      "mean_headline": -1,
+      "headlines": 6,
+      "index": -6.7,
+      "mean_headline": -0.8,
       "sample": [
         {
           "id": "91e2e30be3481424",
           "title": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTmJqcTFOdGlGSXVWbW9hdEtMTEtfb3BXNktFVjdsOUFQcm8zelFNb0VSOTI5RHRJQjhPMG9iUC1NbDU1WVRpbkVnbFJBMExXMUY0VDg0eDRVbEZtMDhJZzJNelVDNk9zZmgzVW15SV8zR3JLWVpGQUl3eDFyNXdkM2Y1MDV0R21qS1Rxd2tvRUluaDBab1FHbklIQzRsVjMycS11UTdNdGRhX2lVQ0x4NWdsSQ?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-16T10:10:15.000Z",
+          "published_at": "2026-12-16T13:10:16.000Z",
           "score": -4,
           "positive": [],
           "negative": [
             "delays"
           ],
+          "clickbait": []
+        },
+        {
+          "id": "838328787a571909",
+          "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd0xXRlctbU5CYURfSDNERzBsalBETU5tSS0wOGw0d0xGVHI3NnhYM2dKRUxqdm50dXk5RTY4NDFFblQxZ095UDlXQmg2UHJLbnRsdjgtSVlwNUx2SEI5Yk85SF9ZdVh4LU13cGJEZll0alk4OWFDWkpmT01qd3V3enZSMHdDRlhCak5uT1hhRW5OSXMxQTFGYVVDNGNTeEdObkpuZFRsQkdSXzNlc0dxcUt6eWp2bUhxSks5RUI4Q1lnR2tyeEE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-16T13:04:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
           "clickbait": []
         },
         {
