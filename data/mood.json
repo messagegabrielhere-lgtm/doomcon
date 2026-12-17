@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-17T07:16:01.982Z",
-  "news_generated_at": "2026-12-17T07:16:01.982Z",
+  "generated_at": "2026-12-17T08:01:07.581Z",
+  "news_generated_at": "2026-12-17T08:01:07.581Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -21,7 +21,7 @@
     "headlines_naming_a_company": 206,
     "companies_on_roster": 10,
     "companies_with_headlines": 9,
-    "negative_pair_share": 0.081
+    "negative_pair_share": 0.096
   },
   "glance": {
     "leading": {
@@ -32,12 +32,12 @@
     "trailing": {
       "id": "microsoft",
       "name": "Microsoft",
-      "index": -5.7
+      "index": -8.7
     },
     "most_discussed": {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 57
+      "headlines": 61
     }
   },
   "companies": [
@@ -128,9 +128,57 @@
       "id": "openai",
       "name": "OpenAI",
       "headlines": 41,
-      "index": -1.6,
+      "index": -1.8,
       "mean_headline": -0.2,
       "sample": [
+        {
+          "id": "4fd6306ecb37f775",
+          "title": "A fired OpenAI researcher is calling for a decades long pause on training superintelligence",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1FQWFNXZTRIWjZWeHk0b2lFSzhPT2tDbUtqRFpqZC1XUmFIYlhFV2FQcWNxbzgzWmd3UW5oVUlaeUQyNWw4c1hyNUhJaDFwQms3TTJzNXpINUlPVjB0LVFRTXVGTFRXdGtVTzFUQlJ2aDZ6UmFQakpwWXVUWTJlX3JVc2FVVkZzZm1QY184LVBMV2c0d1lTTUprVVdSWVY1SVVBSl8tSDBhSXBwNHNnOWNn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:59:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "032d01a4f20dfff3",
+          "title": "What is GPT-6.3 Astra? Inside OpenAI's viral AI model raising privacy and security concerns",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDNHVVB2VGMwMWpPcXRJc0FIZGhSZVAyMjR0NEhLRFByNDA0NnVyaV9pUnd5TXhLZVhhd3lyVHV0SEE0bTk5QVRVRXRwTnVFeVFMM0hOTFR6VkIwTVhIQU91SG5GSlJlNTdWNFQxcVRDSFhfYkJrekpwNDYwYXVRd3dkako3UFBVOHFWelhoai11UVdVWmFZWWl5XzRDaFFFSlFSSXRPbmd3WjQwVDR6M2N3?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:48:34.000Z",
+          "score": 3,
+          "positive": [
+            "raising"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "d37c4fb4dc916ceb",
+          "title": "Chinese Mathematician Proposes Method to Attack Bitcoin Security Foundation Using OpenAI Model",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KMWt0ZFB0ckNlTi1LY2JycjJFaDU5akFNdUMxbUFfNVY0WUNodmhpeFc2ZFJiVXRiVkc1S21iSFFuZ1RRZWVWdjZBN1FvMnJiT25pdTdHRHl1Y0x1RngydG1Jd2dmTE1lZkphdFNn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:27:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5e86c98f6caacd37",
+          "title": "In sworn statements in a lawsuit by four US state AGs, former OpenAI and Anthropic researchers accuse both companies of compromising safety to stay competitive (Rebecca Bellan/TechCrunch)",
+          "url": "https://techmeme.com/261217/p10",
+          "source": "techmeme",
+          "published_at": "2026-12-17T07:20:02.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "lawsuit"
+          ],
+          "clickbait": []
+        },
         {
           "id": "a262a27586399fb1",
           "title": "Why is SoftBank stock soaring 10% despite OpenAI’s funding troubles?",
@@ -176,60 +224,97 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "1bb95e5f4a08161a",
-          "title": "Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on D",
-          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNTThPZE1nZk91MlJtU1RER0drRDBwcG55Rk9neEI1ZHkxbVJ1MHZSakFUV3FjT204cHlCeGFKa2J1TFROVVk2aWxELTdBVXpwdVVJYUdYdHRyeGM4RnhWYnJob2V3bFp2SEFNZ2dUWHNVQ1VqWE12RDViVUdwNWVCdFhudzlKcXY4RFNkcmppWnZoN2xfY0ZFaDJabFNNemN3em1kVHFwNVhOZDktbTg1blVGOWw3NXhOdzEzWXNaR0ItZFdUNVVNVkFiWklBbl9DMElOZFVwdzRGeWtzeEQ0QlkyLUhBQzdwRE5KQXNjTWtxQ0h0bGx0LWtOMHprYWJaaVRkbjdydW50Zm9HQUtWVmVqRFlvcUdvcEtaQUVYQlM1djlURzhZdnZMUWZ1YTM5SVZ6SGlNRUhwWVBubU1z0gHEAkFVX3lxTFB0bzRsX29SMjJnQzB2bnk4SkhNbXhUM3dpa0xidjhuSjcwMkI1TnFqVk5wWnBFOE0xb1QyVnNCaE9ISHVkSDZfQWVQMVRxb29XUlY2UVA4RTJGQVJaZEcya3pDTW5EOGgyZnFCendPNUZwYURWU2pZY0lZempmMHpHTkhoT3ZiTm9hSFl5N2JmYzNEcW43bzhkWUc1akkxa2ViNjdyaUhkbzAySHRNUHBfTTcxY0FIRDFoOTNUV2pldEZEcFprbkVER19veUpvSHhMbnJoUDJseGNVMGVqbERoTEhJdll6YnFRNC1FcFNGYnk5VFhwWl9vTlR4X2ZBOHJkMFl2ck1oc2ptbzZMclVKZzJ1SlZ3dlUtQi1hRlVvWHB3R1NPZ2Z1b2dUY1o5X2dyQ3M2cE9RT3g1azdDQi11MmdUMg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:51:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "289bc603a6b26b0d",
-          "title": "OpenAI’s Skydive Is Made for Yappers",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1VIdXVRdkRPQmVCQjhzOHp0NnA2WEhVSFl3QjMwa1BYbDVVa2pHQjFKbEhiQ2lfMmRzbWpIZlNtdUZmSGN6MUNkeHRKSVA3V1ZFamR6UzhNMWFrUUZaQWwzSFg4ZlA0NHlWSUJhbUVYN1laWDhnN1VmTkxCaDYtdWRSV2VoT0lraTR4Ylg0VlB6VVBaM1d4ODgyaTM0N1pTUWJGNQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:10:51.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "849cd4b62b872afe",
-          "title": "Ex-safety staffers say in sworn statements OpenAI, Anthropic eased checks",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYV9wc1M2ZTdPUFRpNW95ckd1UDRuVDlyMWxpTWo3dVcwbjdfRlkwdzdmUG9mZjVHT3VHWUhRbHQ4ZlZUS2RWUkg4ZTdxQ0hTMTdYWXNLbi1NVndUbF9LdFVtLVJIanFoMWZMQ0dDdnhHcFVkNGFSeFQ2VVBrd1VSZ2pjMEZHVWI3TkpWbGpjeDFRZUJTVGt5Y1NCTjNyX2YzV3BJSVFwWkNZYzdvRXp5TFF5b3V3RFdH?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:03:45.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f34962552e4b0879",
-          "title": "OpenAI fires back at Anthropic with Skydive, its bold new tool",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcEMxUzliU1ZraC12T0dmZ1pCNTJGLWMxLXBOZmpLaHdrNmtWV1lFQ2hVQS1ndlRKUmk3UFNvUGwwOVQtb29YMzVYeUJEaDVRYm1TcUVqTE55VF9VSlJlZUVaQ1VoOUN2NG1vWEQ3ZzJXYWowWkpsdjdKT1B2SGJwdVNzUlVTMXBnUGNJdk9RMlJRaG10cW5iSEE3bGQweWxt?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:03:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 57,
-      "index": -0.1,
+      "headlines": 61,
+      "index": 0.3,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "b80389416ce298ef",
+          "title": "Why Anthropic’s $17 billion chip deal could be a game changer for Nvidia",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUEktNFg5aWU4ZWNyWERvVGU2RE50SnFJY2ZCRE1GLTlhbS1GNHg5ZlBJbEVER3FMam43YVZtX1k4akdDUWRhcjVveFQyRGt2SkNiM2pOd0FDOWRJbXhfSlg4cFIxTjIwVWkyTEpPTnJhNWlnRVdydXpDc2dMa3RwbEs0czFMbENHZGR1bmZrd1ZIZnZ5eDhjOEQ2dlQ0elFrVV90V05kYUJjX0JWWGJFVEtvVExfdw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:43:13.000Z",
+          "score": 3,
+          "positive": [
+            "deal"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "560397d5da277e0d",
+          "title": "Nvidia offers Amazon year-long payment window for AI chips",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX3RjOVliTnlfZk9YNzZwNjBzNHlIakxDZGxDN0FGRzhQNmNBdU5kOTVzWDZ5V1VtNllicEZlcmNtQmRQbm05RnFqbTRmWUtqdU1LUGdIT2xlbjhVSnpOQzZPSlJDWjZCVnZLX1dRQ09lSkI0eDNmSHFaSnNyMjJSUVdxQllWeUF3YVFVbUNaUG5BTWhFM0doa05UZ05ZQlBEUnJKSG1DbmlDN2JkQkoyelVLV1hOa3dDeHlhOEtlU2xKcHF3eHdZRTUydHM3a1hlV3BBYQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:36:10.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0e3fa02c249e7972",
+          "title": "Police Recover $200 Million in Stolen Nvidia Chips After Freeway Chase",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hOUg0TWYtcTdhMkhDUThHYkJzRTlxdjQ1TWJhUlljaGJSay1zeGFXaFFfQkstQWU3TnVOd21od3Z1ci03b3FOd1RZTVBPZFViM0VVcjJzSGVsUmx4SnNYd1FOcXBCajRsQmNnODFjWllvNWJSRThlblBnSUs3dw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:32:40.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ae5f177e5f82e30f",
+          "title": "Anthropic prepares giant loan to buy Nvidia chips",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWXZZaVhsSVl2MlZqdm9hbUIyY3J0RmhJc2dHYll1dG5tOTBGakdlZUFTWDVHMElZODlZUXRqc0xuT0E5SFJ0dE5QQnN6OFRvZ0VyUUdCVldoVUhUTFVha0hNX1lyRkNBbHZlZ2NHYzlrZFFsVmx5WlJLMjktd1hWNnNXdzJRaHkxYktwRERvVmY1c0YzVVFfVHZEeTY1VGhfVzg5cQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:32:39.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "9deac00777fa498e",
+          "title": "Neocloud and data center companies backed by Nvidia, including Nscale and Firmus, face setbacks, testing the AI chipmaker's support for the broader industry (Financial Times)",
+          "url": "https://techmeme.com/261217/p11",
+          "source": "techmeme",
+          "published_at": "2026-12-17T07:25:36.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "584857f2cc796893",
+          "title": "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNdG5JaWFhUkh0OXBpMFBTdVp6SzduYmhpSkE1NFAtV1VyQ2lUZ0o0Y01qSUxBMGFUeXhMVkRuZ1BwOGxJLVRuUWJReXVDbUs2eDgwcm5xU1o1aGF4UUpqb3p6SE1UaUp1R1B2OGlxRWVFR0xNNVhCNldQejFqRXJ2bDFSQ19IREVhanJLUnl5a2FSNnNwa3FqRWdhaEhIUWhKQXRjMUw3SFhWVE5aVUZxOTBXSkZMN3dtNk5ySWpJTkk2bVFXUnBTcDJyUlozTzBHZ29rNXpsaGg4U1BKVV9kXy02TUFSU0Z2bXJHTGFyR1dHWF9zUVdYZjl5aWZoY1dmMlFmbEt4RGVST0VZcDhwLV9oWXZsVzB1R0F0b296ZEg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:22:26.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "18813aa0dd07f5a5",
+          "title": "Watch Anthropic Seeks $17B Financing Deal for Nvidia Chips",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcUc1V3gtalRSN3FjY0RKbEZvYnkwemRyVnBhMEk0VEY0dzUtX28tcjRYTWdXeFAtSEdNTV9pcG5EakhBekwtX1I4bU5iR21leDB1SmIxUldNYWczSUJKNWg4akF5R0RXZjgwb09qeFdYT2RtMUlkcWNrVVVRRFl3TmFFZERGVW8?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-17T07:16:27.000Z",
+          "score": 3,
+          "positive": [
+            "deal"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "8c68caa586cee37a",
           "title": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
@@ -242,97 +327,101 @@
             "down"
           ],
           "clickbait": []
-        },
-        {
-          "id": "4d52be101b5de1e4",
-          "title": "AI chip thefts mount as police recover $200m in stolen Nvidia hardware",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMGtXaFlOU2FqeTlBRGJxWXQ2RlVlbWN5QW5lZHRMVnNpVjVwcDU3VmswdENhb0d4QkMyYTVXb1pONHRCdmI0NTZRcG8xczV4aklYM2J3UEZGbVhaRm1BcFp4Ri1lOEdudjl5VTlLNjFGbTB0ZlVESW9fVk1ybjU2ZkJBa3NDTWh6ZnVaeFdZWmNHWkJONlM5QkhIYm00ZzFBMGFQVDJfeEpRTjdTbmcyUHliTnUxRzJlN0hxZTJsVlRDZDROXzFXZWdIWQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T06:22:06.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "3447e65e586e9940",
-          "title": "China's military seeks restricted Nvidia chips as US lawmakers probe controls",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRmNGSC03b2FnWXkyamdUMzhGSXNCZTdRV2t3ME5lMTQwLXlMQ0FZOHBqckx4ajJpeGJYS0d0QXBreXd2LU9ReXM2cGZXeElaSVFIRWJWS0pwMTg1bTdqcUhnZHl0ZjlPTkNVNmhqOEN0ODBDOU4wZE9sNjd5ZlpJVVNUcklmX01E0gGcAUFVX3lxTE1VUV90MS1DeUs1QUVkeFVHNUZVcExiNnVJM1Q5SWdQN1FsT3l2eVBvVlJ4bFh6NVpzN2tLNFNJZzZNUDUxRWFGQkYxd2tyUE9wWDBHZVc5TmxGT3pPZWJqUFRGc3YzalF4QTYwY25CRERfaV82T2NjQnp6OGFNVkVhWElPM2x5WjlBUWRxdkhoSTF1NGU5MGNnZWEzeQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T06:12:00.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "probe"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "489f0e3c4dd2ac37",
-          "title": "Trump’s willingness to sell China more chips raises questions over paused Nvidia shipments",
-          "url": "https://scmp.com/tech/tech-war/article/3378428/trumps-willingness-sell-china-more-chips-raises-questions-over-paused-nvidia-shipments",
-          "source": "scmp-tech",
-          "published_at": "2026-12-17T06:02:26.000Z",
-          "score": 3,
-          "positive": [
-            "raises"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "0f694284dfd8115e",
-          "title": "Carrefour deploys Lumana AI video intelligence platform powered by NVIDIA across more than 80 stores",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVzF6eXY1eUNoMUdOOTNaMWg0bnVkTWFzS05sNmpZOFh5dHRmMlVtOXBIblM5cERtMG96VHJuNlBySHk2eW9kbXR5YTFjVmVwS1E0RVFSb3N1LXNkbE9Zdk00eFJLQzllMDNWNEtCeUZ2RkVNdXVWTkZMOGQ3cEtrMGg2Yy1RcTJGWDdZN0FwYWJHVGNHYzJHREZCcGpfVGtSbW95bEk1eWswMmQ3VkJDQmpwZGV2eS0wd2N5NElWMU1hWjItaEhEaXJfeXp6NXFfUTNqWDgtem9pZF9Zc3dZOE9HTWJJc3M?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:53:19.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b13d6b80d4a011d6",
-          "title": "Anthropic's $17B Nvidia Chip Financing: 3 Lenders Named",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWsySEdDV1lFWmlUX1B4MksyR0F1VTZxdllPOFc3bDRFb01ZNm5YUDNqa2J4b21qV05aTlBZYTJndE9laEc2MENiOUtaZTgyLWU1ZjMwb0ZQUFlpWGU3cXRpVGZTUW5BaHJCUXAxbEdGNW50SGZ6WE82TWtkdE14WFM1dU5XZ3ZXVFQtbGhaYWFxSEQyYmc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:21:49.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b0dd15d35a67435f",
-          "title": "Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONUJ4QXBDRXlxUWllXzBYX21FempTWmM5SkFPYXB2amFHTGhzVXhJdHN5eFVmRGlEV3RVVTl1UVowNUFZYjFlY21rOHBwOG10X0JjZVBoTTJaNWc5a2p2SUx5dEphSnc2NXFxX2tpUGhaV3p6S1ZuWjc5U0NHUVFhaUVyMF90djdDbVJTdGZNaDlNT2JVVW52VWVBZFNXZ1hjUU41TlotV2JjcVpMV05CdU9ZaXRuazdhR1F2eFRtdWJXOWtrMGpPRUJB?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-17T05:20:37.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "310e18ac27e4f890",
-          "title": "New investigations stir over NVIDIA's AI chip exports",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRUFZYlMtSjgza3VWYkNOMVEtaUJ5Z1Q1T2lvSkhDb1h5c01CVHc1RjI0YktfVFJGa1Z6YnRIa004SWVKOXZDQ1VuNEphUFZqbWFycXJuWmMwVjEzUVo0UndaUFNMX1V0YTlySzFmNzd4endSX1B1bVZROF9MZmtabDNfRDZJSklsQi1FUFQyc3U4bmp6aElwVWcyOXRYcGpSZW1ZeHIzNUNVamxSQld3QzB4LWFpZl9aRW5jZzhBc1JqTW5VcWFmdlpB?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:04:52.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 42,
-      "index": 6.7,
-      "mean_headline": 0.8,
+      "headlines": 45,
+      "index": 5.9,
+      "mean_headline": 0.7,
       "sample": [
+        {
+          "id": "b80389416ce298ef",
+          "title": "Why Anthropic’s $17 billion chip deal could be a game changer for Nvidia",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUEktNFg5aWU4ZWNyWERvVGU2RE50SnFJY2ZCRE1GLTlhbS1GNHg5ZlBJbEVER3FMam43YVZtX1k4akdDUWRhcjVveFQyRGt2SkNiM2pOd0FDOWRJbXhfSlg4cFIxTjIwVWkyTEpPTnJhNWlnRVdydXpDc2dMa3RwbEs0czFMbENHZGR1bmZrd1ZIZnZ5eDhjOEQ2dlQ0elFrVV90V05kYUJjX0JWWGJFVEtvVExfdw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:43:13.000Z",
+          "score": 3,
+          "positive": [
+            "deal"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ae5f177e5f82e30f",
+          "title": "Anthropic prepares giant loan to buy Nvidia chips",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWXZZaVhsSVl2MlZqdm9hbUIyY3J0RmhJc2dHYll1dG5tOTBGakdlZUFTWDVHMElZODlZUXRqc0xuT0E5SFJ0dE5QQnN6OFRvZ0VyUUdCVldoVUhUTFVha0hNX1lyRkNBbHZlZ2NHYzlrZFFsVmx5WlJLMjktd1hWNnNXdzJRaHkxYktwRERvVmY1c0YzVVFfVHZEeTY1VGhfVzg5cQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:32:39.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "584857f2cc796893",
+          "title": "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNdG5JaWFhUkh0OXBpMFBTdVp6SzduYmhpSkE1NFAtV1VyQ2lUZ0o0Y01qSUxBMGFUeXhMVkRuZ1BwOGxJLVRuUWJReXVDbUs2eDgwcm5xU1o1aGF4UUpqb3p6SE1UaUp1R1B2OGlxRWVFR0xNNVhCNldQejFqRXJ2bDFSQ19IREVhanJLUnl5a2FSNnNwa3FqRWdhaEhIUWhKQXRjMUw3SFhWVE5aVUZxOTBXSkZMN3dtNk5ySWpJTkk2bVFXUnBTcDJyUlozTzBHZ29rNXpsaGg4U1BKVV9kXy02TUFSU0Z2bXJHTGFyR1dHWF9zUVdYZjl5aWZoY1dmMlFmbEt4RGVST0VZcDhwLV9oWXZsVzB1R0F0b296ZEg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:22:26.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5e86c98f6caacd37",
+          "title": "In sworn statements in a lawsuit by four US state AGs, former OpenAI and Anthropic researchers accuse both companies of compromising safety to stay competitive (Rebecca Bellan/TechCrunch)",
+          "url": "https://techmeme.com/261217/p10",
+          "source": "techmeme",
+          "published_at": "2026-12-17T07:20:02.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "lawsuit"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "18813aa0dd07f5a5",
+          "title": "Watch Anthropic Seeks $17B Financing Deal for Nvidia Chips",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcUc1V3gtalRSN3FjY0RKbEZvYnkwemRyVnBhMEk0VEY0dzUtX28tcjRYTWdXeFAtSEdNTV9pcG5EakhBekwtX1I4bU5iR21leDB1SmIxUldNYWczSUJKNWg4akF5R0RXZjgwb09qeFdYT2RtMUlkcWNrVVVRRFl3TmFFZERGVW8?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-17T07:16:27.000Z",
+          "score": 3,
+          "positive": [
+            "deal"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "eab360b45098d418",
+          "title": "Anthropic PBC (ANT) Could Be 66% Overvalued As Policy Risks Come Into Focus",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV0MtWFRJbkVZN2dlOVItNVY4S0NKems2Vk1DMmJIOE9TRjdXTjNBSVRRTXhVNVNsY3BUcWI4UFYtLW13ZnRzYUtzaDBzbzBMa3IzMDhXLUNjUTJldnJhRS16QUlUbU9NSndSU3NjS3VTWWpRMzA4TThtRlR5OTZxRnVJdEVTSFg1Y2lwYlhvdm5RQVNm?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:10:00.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "risks"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "87cbf853efc81837",
+          "title": "Anthropic pauses work with AI startup Mercor following cyberattack | Mercor helps AI companies train their models | Inshorts",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWVUwWkkzbnJzLTlHVTU4dlFUaFVVZ2VDMklEQ0RCTW50eDctRENvQkVWWDdsLUduOWlFaFRaLVB0SnRQN1BpMTVaUnZfenJSMVJrVW95M2w1NGhqOG4teklmU01QcDRRdVYxT0t5NGFYWlIteS1KQko0Ql8waWJ4dnVmbnNmVUV6dUE2elZta1J6dkppUU9UWkVHLVVlM25wNDlxdHo0VVRkbUVfR3fSAbMBQVVfeXFMT0VSWHlESkJ1UU1OaUtISlRwalN0UHJXMVVNa0ZfeEJTZlkzNkxUWFVYcDdBNThseGFVTWtsbkZXLUNseWkwRUY5NnAwenR4dGdQZzdvb1hDMDdvcGFhVkk5NUVGNUJNZEZXbkI5aDZMTmhFR2Zsd2pYbmJVQkVfcGZPUzhEdlZSWVJiZ1pRblZjQ2REc3JiR0oyVkNHUE1paFR5Y0g2akZ1d0lTZ2NvNGJkd1U?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:09:30.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "e3c8884215a985d4",
           "title": "Anthropic, Arm pushing open sourced MHS for hardware agents",
@@ -344,87 +433,6 @@
             "open sourced",
             "open-sourced"
           ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "8dbbf62bce369331",
-          "title": "Macquarie Tech’s Anthropic Data Center Deal Looks Lucrative, Not Simple",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb3p3X3J5ZVhfY1BaR2hKR3pWcVhTZm9xT3JVTVhpS2NONTI4VlZzcDYtYjQtWWlzV0JKemZXeDJDSUpJQnh0TWd5Mm1XTTNES0xaMFhROWhCaWdpNzF0NWt0SUg0Q011UlVRcXAxY0pWQTVMOVd0SjBoZ1ZkbmsyNWxSSF9leURYWWw3UDNNSTZqNnoxVUQyeFlVcnRwd1E?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T06:16:53.000Z",
-          "score": 3,
-          "positive": [
-            "deal"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "c2362d5949b3a985",
-          "title": "Anthropic Makes Claude for Outlook Generally Available Across All Paid Plans, Completing the Four-App Microsoft 365 Lineup",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LbzJZclFuTDhYZElWY0lJek92N1JQZ2JydEdrak5KbFpONDVvYXBvaE04dTBvN2NMbEVnNklQSzRVZzFqcTZFYld5dTRMMC1aRjZxTndlSXJ5MHJZWWJudlRMZlF6eEJzY0kxX3JMZy1lV1lVTmc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:55:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "1bb95e5f4a08161a",
-          "title": "Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on D",
-          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNTThPZE1nZk91MlJtU1RER0drRDBwcG55Rk9neEI1ZHkxbVJ1MHZSakFUV3FjT204cHlCeGFKa2J1TFROVVk2aWxELTdBVXpwdVVJYUdYdHRyeGM4RnhWYnJob2V3bFp2SEFNZ2dUWHNVQ1VqWE12RDViVUdwNWVCdFhudzlKcXY4RFNkcmppWnZoN2xfY0ZFaDJabFNNemN3em1kVHFwNVhOZDktbTg1blVGOWw3NXhOdzEzWXNaR0ItZFdUNVVNVkFiWklBbl9DMElOZFVwdzRGeWtzeEQ0QlkyLUhBQzdwRE5KQXNjTWtxQ0h0bGx0LWtOMHprYWJaaVRkbjdydW50Zm9HQUtWVmVqRFlvcUdvcEtaQUVYQlM1djlURzhZdnZMUWZ1YTM5SVZ6SGlNRUhwWVBubU1z0gHEAkFVX3lxTFB0bzRsX29SMjJnQzB2bnk4SkhNbXhUM3dpa0xidjhuSjcwMkI1TnFqVk5wWnBFOE0xb1QyVnNCaE9ISHVkSDZfQWVQMVRxb29XUlY2UVA4RTJGQVJaZEcya3pDTW5EOGgyZnFCendPNUZwYURWU2pZY0lZempmMHpHTkhoT3ZiTm9hSFl5N2JmYzNEcW43bzhkWUc1akkxa2ViNjdyaUhkbzAySHRNUHBfTTcxY0FIRDFoOTNUV2pldEZEcFprbkVER19veUpvSHhMbnJoUDJseGNVMGVqbERoTEhJdll6YnFRNC1FcFNGYnk5VFhwWl9vTlR4X2ZBOHJkMFl2ck1oc2ptbzZMclVKZzJ1SlZ3dlUtQi1hRlVvWHB3R1NPZ2Z1b2dUY1o5X2dyQ3M2cE9RT3g1azdDQi11MmdUMg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:51:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "33d88141a2f37083",
-          "title": "Anthropic Accused of Weakening Claude Opus 4 Security Rules Just Eight Days Before Launch",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZWJ5NldWX2pBbF9hNWZuenR0Wm1JaDVTR1l3M1lWZnJieV9tQjJQRWkwSV9CS1VvRng2dlRkcnhjRllqaUdBSFczMG1vYUJiSHZ3TC16eU1UdmlNOFhaMHR0VHU4aDJfQ1F4SEZhUzU0TGJ5STBSWms3TERCMTVXcQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:42:00.000Z",
-          "score": 3,
-          "positive": [
-            "launch"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "fc0915e0159fa19b",
-          "title": "AI is stepping out of your screen as Arm and Anthropic join hands to let agents control real robots",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLXVUOHd5eThzWHlpU1BPNzdZeFIxSEdaZm4tNExreXRhOGVoVV9oUDZNeEQwMzg5VHR3NFNzVnhCemczWkxhYi1OUWRZcTB4Um14ZzNQM3ZKWnBSSDhIZmw3Z0I2eWRiVHFWbWxlSGNGTEJPV21OMDRRVDFlOENrSi04aEJ6emZ2ZFI1OU9zRTBkM0hWam01RjVTdW1FLW1uWGxiMktNTUp6QllBQjgyQXR2RHl5TW1abHRvX3JoOUJ3N2dYYjRRZ3lITFhyOTlhY05PaWczcUQweTQ0OXdRNXhDanhORk0ydlZLV1hNV3B6Zm1ZTXRPNWRB0gH_AUFVX3lxTFBDZGtkX0UyZWQxd0Rsb0JUc0ZscjdyczJuTDdDeGlPMVE5bkVjRnV6MC1nY3JTblVUODEtZGhGMVJEbEhOOFhxUDl6R3pqU3YzSWVrSGFOd2IxMlRUWFY2eTdsb0ZsQ2hkQWVGWThKQ2xwMHBjR3UtMXpMN0tCYmJrQWt2VG0wckJQVm9vTklpZkFvVnRnNkxKOHhWNktwRnhnbGJlT3VjYUZKUndRTmFydnJfN1lRbTk2TVFxUm1wVVdfOTJjREpTamFLUUFtNG5GQlE2SHl4Z25ReFozUGpMSEtFUmNoa0RXdHptTFY3QVd3LXJUcjNJQjdoaWdoRQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:38:02.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "cbfad37c2f03cdf6",
-          "title": "Anthropic and Arm Team Up on Software Standard to Let AI Agents Control Physical Equipment",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjQ1JlNXF5Zjd4NkpIbUZ6ejdjZW5PODR6VGJKWWJwMmNJSDJSOTN4dlVUOVpYUHFrbWp3aDZ2R1prWHVRUGxGMWcxLWhnQV9EZ0JIdDN3Rk80MDd6WDZmd1NOZlJERkJPWm04ckpVOUQyY2N4aWc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:35:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b13d6b80d4a011d6",
-          "title": "Anthropic's $17B Nvidia Chip Financing: 3 Lenders Named",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWsySEdDV1lFWmlUX1B4MksyR0F1VTZxdllPOFc3bDRFb01ZNm5YUDNqa2J4b21qV05aTlBZYTJndE9laEc2MENiOUtaZTgyLWU1ZjMwb0ZQUFlpWGU3cXRpVGZTUW5BaHJCUXAxbEdGNW50SGZ6WE82TWtkdE14WFM1dU5XZ3ZXVFQtbGhaYWFxSEQyYmc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:21:49.000Z",
-          "score": 0,
-          "positive": [],
           "negative": [],
           "clickbait": []
         }
@@ -538,10 +546,25 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 35,
-      "index": 5.9,
-      "mean_headline": 0.7,
+      "headlines": 33,
+      "index": 4.6,
+      "mean_headline": 0.6,
       "sample": [
+        {
+          "id": "d531a845feca4846",
+          "title": "Google to Pay Record $1 Billion Fine Over Gemini for Children",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xTnVnUWQ1UDZ5Z3dHQXdmODV6dW5RdVFOUXRpcVlyODhPY09CaFFaYWxFZXgyTkJyekNmQnY1aGEtZ1c2ZlpsVWdvM0RZQ3J4eFVRYXg0ZkRqeVh4MTZmUm03VzBLT0lKVU1jdWRlUGQtbTRsVlNPc3FrMFY?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:22:47.000Z",
+          "score": -1,
+          "positive": [
+            "record"
+          ],
+          "negative": [
+            "fine"
+          ],
+          "clickbait": []
+        },
         {
           "id": "cecbbd006999429c",
           "title": "From Feb. 1, Google will require third-party AI agents to use its MCP servers to access Workspace and cap \"Google Technical Information\" retention at 30 days (Aamir Siddiqui/Android Authority)",
@@ -613,26 +636,13 @@
           "clickbait": []
         },
         {
-          "id": "afb5d4beffe471e0",
-          "title": "Google rolls out Titanium, a new AI model built for advanced cyber defence",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFozZU5Gd01ScjU1MFdwWF92N20weGNKMUhQMnd5eVhYaUNZT3pkejFrc1hCRTFObWdyajB5OU11UDdkLXN1NTk2N2tBRnhIRTg1MlNxX0JvZ01uUkxxMGkzWWxEWmhBajNhRmRWSkEtb1JLV25zYUVxQ0VXYUJXRjNjSERZUEFPZTBXU2I1M1hMQ0NKQnVYRGRmdENUM2JjQzZiOXF4SQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:05:00.000Z",
+          "id": "cac1774701478b76",
+          "title": "Sergey Brin’s remaking of Google",
+          "url": "https://ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1",
+          "source": "ft-ai",
+          "published_at": "2026-12-17T05:00:09.000Z",
           "score": 0,
           "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b2607a9823994f11",
-          "title": "Google Launches Gemini Titanium To Take On GPT Astra And Claude: How The New AI Finds Software Bugs",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMTdjYWZnOGQtVkE1WHNLeW1kb0hUTUlKTm1jeHRXNE8wZU9jU0hud2pISWhNZ3ZqOUpEMjJHODBZdk9RSTRHcHVhTzd3WnJOYll4Y2xIdXYxcnpiXzJ0MEoxczBwVlNpbGxQdjhGSFJJVVN6VVdZMFc5Z2N5VGl6b0JZZUxhZXNMMlF0WlpZRk1CR0hjR1dFLXpjRWVhRzZ3bGxaZ2lDRkU4S1pURnN0dGswQXRvTzBVVUlHa3pnTnZKeENMaXJYVk5TbV9KbUt0dHNqR1ItRDVMS3dtTG1KZWRKaWdtTWpONDRIYjZNckxxZDVWWWFv0gH8AUFVX3lxTE10YzhCSlpDRFRvbXU2Tm01UDYtbWM4UEctVXVoX2tOcWp1ZmhuTDdCd2tmWVNkVExuN0VzYXVHTWRGbDMzV21udU54dVVCcGpwRzZsblE1ajZpSzFNZmExdkNzOE9RWk5mVW13TXZ0bmpaMTlIS0h4dlFmWG5wbi1JcFVJczZILUhsS3hmM1lqRlphZ18tVGJPNVlpd3pCT2dxUl9MT3lkTXN0ZW9aQXpmQjFYSTdzMmlyZXNIVWQzTlc5Z1FpdG1CVzNoREhwU1pwWHlSQllyVEFoNWFPUVhzSGpPYWZ1a2JuMkRCNjllWDhQQm1IcEpHTlpuRw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:02:50.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
           "negative": [],
           "clickbait": []
         }
@@ -641,10 +651,21 @@
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 14,
-      "index": -5.7,
-      "mean_headline": -0.7,
+      "headlines": 12,
+      "index": -8.7,
+      "mean_headline": -1.1,
       "sample": [
+        {
+          "id": "6b189e1477f599cf",
+          "title": "3 US AI Compliance Stocks Worth Watching After Microsoft and Amazon Back Trump Accord",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOek9PckdDeTRuc3AzbjNMOFgtbzdpWHlrbGpTWU4ybXVNVVNzYURhZ3A4OF82S2JzSmRsM1RKdVFraVd2aV9NZFI1M3J5ci1ZLWFWV1Bwc1FTS1BFNE5wMkYzSlcyd0hSdmhFblNwT0Q4em1RQ2ZyczdHWjE1ZGZUaE16NEp2NVJwcHdCSjl4Z0VCMVU?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:14:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "b984f5d0252fd20d",
           "title": "Microsoft, Amazon Join Trump AI Accord; Cyber Risk 10x",
@@ -692,28 +713,6 @@
           "clickbait": []
         },
         {
-          "id": "69bd2877e4c7b38f",
-          "title": "Trump allows Amazon, Microsoft to join White House AI pact: What the agreement demands",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1ZoTVc0dWZkeVpiUjZ1VWdCUUZsdzM4dVkyVU9oeFNOVElydHF4b2ZIaHNlOEEyQjc2UlFSYkxFR1NJVEpTaDhaUGVsSGlfNlJkdFJMUlRjRnFfWkNDQnRXVVBvRG1tdHdlRFpGTVpvZDNPZWhKWmlLV193ZG5nRm5YWDd3N0ZUT0tJM0kyU1pjSjUySkRDYzN6WHRBM29rWjczQXFsNldiY3o5RDZvZEhWdHJTTkNqVXlSMm5QNmtZNDA0QnZrQzY1NmZHQVRSTlNEZGxCVTN4S3pwSC15VzZZa01EVnNq0gHuAUFVX3lxTE0wNmVHenNqSkNzalRYS0lJb3VZMFRiRkFEbzR4VXlLMUpzNURNZXNyQlFxSG9ZSThzOFR0d3RiMDEzNmVRdnpRUTZrZ3NSdFpMa3UxUXNlUVlyOXItTWtLOTV0MUdHX3otb0R4SHZISnh3NWRfZ0RKeldiUWd2dXVFblYtY0FpSFNSYllBNHctbEhJUE00aUZmVmhESzFjSXFXc1p0N2xSSEw4WWh0ZVJoaVNvWjVfZG81a2VzWUZUUk1NMVdyMXVOSzdySU9KRzdqc21pOUZTRElxNjEzQTg5MVNOTTRwUXVnWVdRMmc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:04:16.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "1cb7afb40116f029",
-          "title": "AI Is Breaking Windows Faster Than Microsoft Can Fix It",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcDN3eW9zX3NmX2ctbmwtaHB2V0FXR0xEdUtBOUFxXzdET2NLc3gxS29VLTNOQ0xLbkFwVkVQRDk3M21BMzBuaDFyeU1GREd4MWI4NnNMUEY1SGx6X2FFMkc2Wjd2Vm83NmdKQl9TbTMyV3RkSFFEZGpaZ0NuY3V2UzZqTE1Xb2RwSjg1Ry1EbzFJTEpyclRlNVNZaTRSblVJVGowVWIxbEpnMzB2OXBocg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:00:39.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "0626c8c9b8781c6b",
           "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
           "url": "https://bbc.co.uk/news/articles/cq98xxl48wy6o",
@@ -739,16 +738,60 @@
             "exploited"
           ],
           "clickbait": []
+        },
+        {
+          "id": "ca7f863a23ef464b",
+          "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-17T01:15:02.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
         }
       ]
     },
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 19,
+      "headlines": 21,
       "index": 0.4,
-      "mean_headline": 0.1,
+      "mean_headline": 0,
       "sample": [
+        {
+          "id": "560397d5da277e0d",
+          "title": "Nvidia offers Amazon year-long payment window for AI chips",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX3RjOVliTnlfZk9YNzZwNjBzNHlIakxDZGxDN0FGRzhQNmNBdU5kOTVzWDZ5V1VtNllicEZlcmNtQmRQbm05RnFqbTRmWUtqdU1LUGdIT2xlbjhVSnpOQzZPSlJDWjZCVnZLX1dRQ09lSkI0eDNmSHFaSnNyMjJSUVdxQllWeUF3YVFVbUNaUG5BTWhFM0doa05UZ05ZQlBEUnJKSG1DbmlDN2JkQkoyelVLV1hOa3dDeHlhOEtlU2xKcHF3eHdZRTUydHM3a1hlV3BBYQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:36:10.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "6b189e1477f599cf",
+          "title": "3 US AI Compliance Stocks Worth Watching After Microsoft and Amazon Back Trump Accord",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOek9PckdDeTRuc3AzbjNMOFgtbzdpWHlrbGpTWU4ybXVNVVNzYURhZ3A4OF82S2JzSmRsM1RKdVFraVd2aV9NZFI1M3J5ci1ZLWFWV1Bwc1FTS1BFNE5wMkYzSlcyd0hSdmhFblNwT0Q4em1RQ2ZyczdHWjE1ZGZUaE16NEp2NVJwcHdCSjl4Z0VCMVU?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:14:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "6aaec177b6cea4a6",
+          "title": "Jassy Sees Two $1 Trillion Amazon Businesses as AI Rewrites Cloud Forecast",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52X2x3czdvQzNINXVUQWZxQVVxanlHOEx6ZUhWSy14WXhZVEFubkZqc3plZzY2SS1Pc1prWjhZbERKaVVRLXI3eU1RWHhucVd0R2Z3RWxYdUp2bXpzb3Vmb1E4U20xLVdHRWhnZHdlLXl5RVBoU0E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:06:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "b984f5d0252fd20d",
           "title": "Microsoft, Amazon Join Trump AI Accord; Cyber Risk 10x",
@@ -805,48 +848,15 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "6d06edd1b98d5991",
-          "title": "Show HN: Deployz – Deploy your SaaS in your customers' AWS accounts",
-          "url": "https://deployz.dev",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-17T05:57:23.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "1bb95e5f4a08161a",
-          "title": "Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on D",
-          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNTThPZE1nZk91MlJtU1RER0drRDBwcG55Rk9neEI1ZHkxbVJ1MHZSakFUV3FjT204cHlCeGFKa2J1TFROVVk2aWxELTdBVXpwdVVJYUdYdHRyeGM4RnhWYnJob2V3bFp2SEFNZ2dUWHNVQ1VqWE12RDViVUdwNWVCdFhudzlKcXY4RFNkcmppWnZoN2xfY0ZFaDJabFNNemN3em1kVHFwNVhOZDktbTg1blVGOWw3NXhOdzEzWXNaR0ItZFdUNVVNVkFiWklBbl9DMElOZFVwdzRGeWtzeEQ0QlkyLUhBQzdwRE5KQXNjTWtxQ0h0bGx0LWtOMHprYWJaaVRkbjdydW50Zm9HQUtWVmVqRFlvcUdvcEtaQUVYQlM1djlURzhZdnZMUWZ1YTM5SVZ6SGlNRUhwWVBubU1z0gHEAkFVX3lxTFB0bzRsX29SMjJnQzB2bnk4SkhNbXhUM3dpa0xidjhuSjcwMkI1TnFqVk5wWnBFOE0xb1QyVnNCaE9ISHVkSDZfQWVQMVRxb29XUlY2UVA4RTJGQVJaZEcya3pDTW5EOGgyZnFCendPNUZwYURWU2pZY0lZempmMHpHTkhoT3ZiTm9hSFl5N2JmYzNEcW43bzhkWUc1akkxa2ViNjdyaUhkbzAySHRNUHBfTTcxY0FIRDFoOTNUV2pldEZEcFprbkVER19veUpvSHhMbnJoUDJseGNVMGVqbERoTEhJdll6YnFRNC1FcFNGYnk5VFhwWl9vTlR4X2ZBOHJkMFl2ck1oc2ptbzZMclVKZzJ1SlZ3dlUtQi1hRlVvWHB3R1NPZ2Z1b2dUY1o5X2dyQ3M2cE9RT3g1azdDQi11MmdUMg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:51:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "69bd2877e4c7b38f",
-          "title": "Trump allows Amazon, Microsoft to join White House AI pact: What the agreement demands",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1ZoTVc0dWZkeVpiUjZ1VWdCUUZsdzM4dVkyVU9oeFNOVElydHF4b2ZIaHNlOEEyQjc2UlFSYkxFR1NJVEpTaDhaUGVsSGlfNlJkdFJMUlRjRnFfWkNDQnRXVVBvRG1tdHdlRFpGTVpvZDNPZWhKWmlLV193ZG5nRm5YWDd3N0ZUT0tJM0kyU1pjSjUySkRDYzN6WHRBM29rWjczQXFsNldiY3o5RDZvZEhWdHJTTkNqVXlSMm5QNmtZNDA0QnZrQzY1NmZHQVRSTlNEZGxCVTN4S3pwSC15VzZZa01EVnNq0gHuAUFVX3lxTE0wNmVHenNqSkNzalRYS0lJb3VZMFRiRkFEbzR4VXlLMUpzNURNZXNyQlFxSG9ZSThzOFR0d3RiMDEzNmVRdnpRUTZrZ3NSdFpMa3UxUXNlUVlyOXItTWtLOTV0MUdHX3otb0R4SHZISnh3NWRfZ0RKeldiUWd2dXVFblYtY0FpSFNSYllBNHctbEhJUE00aUZmVmhESzFjSXFXc1p0N2xSSEw4WWh0ZVJoaVNvWjVfZG81a2VzWUZUUk1NMVdyMXVOSzdySU9KRzdqc21pOUZTRElxNjEzQTg5MVNOTTRwUXVnWVdRMmc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:04:16.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "headlines": 5,
-      "index": 4.8,
-      "mean_headline": 0.6,
+      "headlines": 4,
+      "index": 6,
+      "mean_headline": 0.8,
       "sample": [
         {
           "id": "3b54c14d43eb2fa0",
@@ -854,17 +864,6 @@
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2hGMEMtTlpvMGFmc3phdzJRT09XX1RJLW0ybXlTOTN5SDRsZnFTd2dWMlU5TEVLTU16UGFJS2lDUUdTY1NFdnY4R1hHLVp4MGNEM3I0Qk1WUWFocmZfcEV1YWV3THA0b0cwZmhMa1VEUllyOGhBYXBPYURTTXNhc0g5ZWJxcFFJMEQ1TG5IWQ?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-17T06:25:40.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ea291d1fd7af810b",
-          "title": "DeepSeek & Tech Giants Rush to Develop Embodied Brains: Why Embodied AI Companies Face Urgent Market Pressure",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GdmZ2Q1ZSR3N5QXA3NUZpQTZWZWFmS1YwZVM2Rk5FUnlEcF9acF9WR1F4YU1rVWlsczBxZ3N3c3EzbkUtUkVhNU5fQy1fTm9WcEY0?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T04:42:52.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -993,12 +992,152 @@
       ]
     },
     {
-      "id": "anthropic",
-      "name": "Anthropic",
-      "headlines": 42,
-      "index": 6.7,
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "headlines": 4,
+      "index": 6,
       "mean_headline": 0.8,
       "sample": [
+        {
+          "id": "3b54c14d43eb2fa0",
+          "title": "DeepSeek invests in embodied AI startup Grid Robotics",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2hGMEMtTlpvMGFmc3phdzJRT09XX1RJLW0ybXlTOTN5SDRsZnFTd2dWMlU5TEVLTU16UGFJS2lDUUdTY1NFdnY4R1hHLVp4MGNEM3I0Qk1WUWFocmZfcEV1YWV3THA0b0cwZmhMa1VEUllyOGhBYXBPYURTTXNhc0g5ZWJxcFFJMEQ1TG5IWQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T06:25:40.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0f1f3859357e8044",
+          "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+          "url": "https://requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-16T16:53:55.000Z",
+          "score": 3,
+          "positive": [
+            "beats"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "e11c84b3f8e71d28",
+          "title": "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over \"ultrahazardous activity\", seeking to halt new advanced AI models (Cecilia Kang/New York Times)",
+          "url": "https://techmeme.com/261216/p24",
+          "source": "techmeme",
+          "published_at": "2026-12-16T12:19:22.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ba0d306c4a993c55",
+          "title": "DeepSeek hits Artificial Analysis context limits, score impacted",
+          "url": "https://twitter.com/ArtificialAnlys/status/2132946751778955542",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-16T02:39:19.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "headlines": 45,
+      "index": 5.9,
+      "mean_headline": 0.7,
+      "sample": [
+        {
+          "id": "b80389416ce298ef",
+          "title": "Why Anthropic’s $17 billion chip deal could be a game changer for Nvidia",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUEktNFg5aWU4ZWNyWERvVGU2RE50SnFJY2ZCRE1GLTlhbS1GNHg5ZlBJbEVER3FMam43YVZtX1k4akdDUWRhcjVveFQyRGt2SkNiM2pOd0FDOWRJbXhfSlg4cFIxTjIwVWkyTEpPTnJhNWlnRVdydXpDc2dMa3RwbEs0czFMbENHZGR1bmZrd1ZIZnZ5eDhjOEQ2dlQ0elFrVV90V05kYUJjX0JWWGJFVEtvVExfdw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:43:13.000Z",
+          "score": 3,
+          "positive": [
+            "deal"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ae5f177e5f82e30f",
+          "title": "Anthropic prepares giant loan to buy Nvidia chips",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWXZZaVhsSVl2MlZqdm9hbUIyY3J0RmhJc2dHYll1dG5tOTBGakdlZUFTWDVHMElZODlZUXRqc0xuT0E5SFJ0dE5QQnN6OFRvZ0VyUUdCVldoVUhUTFVha0hNX1lyRkNBbHZlZ2NHYzlrZFFsVmx5WlJLMjktd1hWNnNXdzJRaHkxYktwRERvVmY1c0YzVVFfVHZEeTY1VGhfVzg5cQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:32:39.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "584857f2cc796893",
+          "title": "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNdG5JaWFhUkh0OXBpMFBTdVp6SzduYmhpSkE1NFAtV1VyQ2lUZ0o0Y01qSUxBMGFUeXhMVkRuZ1BwOGxJLVRuUWJReXVDbUs2eDgwcm5xU1o1aGF4UUpqb3p6SE1UaUp1R1B2OGlxRWVFR0xNNVhCNldQejFqRXJ2bDFSQ19IREVhanJLUnl5a2FSNnNwa3FqRWdhaEhIUWhKQXRjMUw3SFhWVE5aVUZxOTBXSkZMN3dtNk5ySWpJTkk2bVFXUnBTcDJyUlozTzBHZ29rNXpsaGg4U1BKVV9kXy02TUFSU0Z2bXJHTGFyR1dHWF9zUVdYZjl5aWZoY1dmMlFmbEt4RGVST0VZcDhwLV9oWXZsVzB1R0F0b296ZEg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:22:26.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5e86c98f6caacd37",
+          "title": "In sworn statements in a lawsuit by four US state AGs, former OpenAI and Anthropic researchers accuse both companies of compromising safety to stay competitive (Rebecca Bellan/TechCrunch)",
+          "url": "https://techmeme.com/261217/p10",
+          "source": "techmeme",
+          "published_at": "2026-12-17T07:20:02.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "lawsuit"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "18813aa0dd07f5a5",
+          "title": "Watch Anthropic Seeks $17B Financing Deal for Nvidia Chips",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcUc1V3gtalRSN3FjY0RKbEZvYnkwemRyVnBhMEk0VEY0dzUtX28tcjRYTWdXeFAtSEdNTV9pcG5EakhBekwtX1I4bU5iR21leDB1SmIxUldNYWczSUJKNWg4akF5R0RXZjgwb09qeFdYT2RtMUlkcWNrVVVRRFl3TmFFZERGVW8?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-17T07:16:27.000Z",
+          "score": 3,
+          "positive": [
+            "deal"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "eab360b45098d418",
+          "title": "Anthropic PBC (ANT) Could Be 66% Overvalued As Policy Risks Come Into Focus",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV0MtWFRJbkVZN2dlOVItNVY4S0NKems2Vk1DMmJIOE9TRjdXTjNBSVRRTXhVNVNsY3BUcWI4UFYtLW13ZnRzYUtzaDBzbzBMa3IzMDhXLUNjUTJldnJhRS16QUlUbU9NSndSU3NjS3VTWWpRMzA4TThtRlR5OTZxRnVJdEVTSFg1Y2lwYlhvdm5RQVNm?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:10:00.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "risks"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "87cbf853efc81837",
+          "title": "Anthropic pauses work with AI startup Mercor following cyberattack | Mercor helps AI companies train their models | Inshorts",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWVUwWkkzbnJzLTlHVTU4dlFUaFVVZ2VDMklEQ0RCTW50eDctRENvQkVWWDdsLUduOWlFaFRaLVB0SnRQN1BpMTVaUnZfenJSMVJrVW95M2w1NGhqOG4teklmU01QcDRRdVYxT0t5NGFYWlIteS1KQko0Ql8waWJ4dnVmbnNmVUV6dUE2elZta1J6dkppUU9UWkVHLVVlM25wNDlxdHo0VVRkbUVfR3fSAbMBQVVfeXFMT0VSWHlESkJ1UU1OaUtISlRwalN0UHJXMVVNa0ZfeEJTZlkzNkxUWFVYcDdBNThseGFVTWtsbkZXLUNseWkwRUY5NnAwenR4dGdQZzdvb1hDMDdvcGFhVkk5NUVGNUJNZEZXbkI5aDZMTmhFR2Zsd2pYbmJVQkVfcGZPUzhEdlZSWVJiZ1pRblZjQ2REc3JiR0oyVkNHUE1paFR5Y0g2akZ1d0lTZ2NvNGJkd1U?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:09:30.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "e3c8884215a985d4",
           "title": "Anthropic, Arm pushing open sourced MHS for hardware agents",
@@ -1012,97 +1151,31 @@
           ],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "8dbbf62bce369331",
-          "title": "Macquarie Tech’s Anthropic Data Center Deal Looks Lucrative, Not Simple",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb3p3X3J5ZVhfY1BaR2hKR3pWcVhTZm9xT3JVTVhpS2NONTI4VlZzcDYtYjQtWWlzV0JKemZXeDJDSUpJQnh0TWd5Mm1XTTNES0xaMFhROWhCaWdpNzF0NWt0SUg0Q011UlVRcXAxY0pWQTVMOVd0SjBoZ1ZkbmsyNWxSSF9leURYWWw3UDNNSTZqNnoxVUQyeFlVcnRwd1E?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T06:16:53.000Z",
-          "score": 3,
-          "positive": [
-            "deal"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "c2362d5949b3a985",
-          "title": "Anthropic Makes Claude for Outlook Generally Available Across All Paid Plans, Completing the Four-App Microsoft 365 Lineup",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LbzJZclFuTDhYZElWY0lJek92N1JQZ2JydEdrak5KbFpONDVvYXBvaE04dTBvN2NMbEVnNklQSzRVZzFqcTZFYld5dTRMMC1aRjZxTndlSXJ5MHJZWWJudlRMZlF6eEJzY0kxX3JMZy1lV1lVTmc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:55:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "1bb95e5f4a08161a",
-          "title": "Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on D",
-          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNTThPZE1nZk91MlJtU1RER0drRDBwcG55Rk9neEI1ZHkxbVJ1MHZSakFUV3FjT204cHlCeGFKa2J1TFROVVk2aWxELTdBVXpwdVVJYUdYdHRyeGM4RnhWYnJob2V3bFp2SEFNZ2dUWHNVQ1VqWE12RDViVUdwNWVCdFhudzlKcXY4RFNkcmppWnZoN2xfY0ZFaDJabFNNemN3em1kVHFwNVhOZDktbTg1blVGOWw3NXhOdzEzWXNaR0ItZFdUNVVNVkFiWklBbl9DMElOZFVwdzRGeWtzeEQ0QlkyLUhBQzdwRE5KQXNjTWtxQ0h0bGx0LWtOMHprYWJaaVRkbjdydW50Zm9HQUtWVmVqRFlvcUdvcEtaQUVYQlM1djlURzhZdnZMUWZ1YTM5SVZ6SGlNRUhwWVBubU1z0gHEAkFVX3lxTFB0bzRsX29SMjJnQzB2bnk4SkhNbXhUM3dpa0xidjhuSjcwMkI1TnFqVk5wWnBFOE0xb1QyVnNCaE9ISHVkSDZfQWVQMVRxb29XUlY2UVA4RTJGQVJaZEcya3pDTW5EOGgyZnFCendPNUZwYURWU2pZY0lZempmMHpHTkhoT3ZiTm9hSFl5N2JmYzNEcW43bzhkWUc1akkxa2ViNjdyaUhkbzAySHRNUHBfTTcxY0FIRDFoOTNUV2pldEZEcFprbkVER19veUpvSHhMbnJoUDJseGNVMGVqbERoTEhJdll6YnFRNC1FcFNGYnk5VFhwWl9vTlR4X2ZBOHJkMFl2ck1oc2ptbzZMclVKZzJ1SlZ3dlUtQi1hRlVvWHB3R1NPZ2Z1b2dUY1o5X2dyQ3M2cE9RT3g1azdDQi11MmdUMg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:51:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "33d88141a2f37083",
-          "title": "Anthropic Accused of Weakening Claude Opus 4 Security Rules Just Eight Days Before Launch",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZWJ5NldWX2pBbF9hNWZuenR0Wm1JaDVTR1l3M1lWZnJieV9tQjJQRWkwSV9CS1VvRng2dlRkcnhjRllqaUdBSFczMG1vYUJiSHZ3TC16eU1UdmlNOFhaMHR0VHU4aDJfQ1F4SEZhUzU0TGJ5STBSWms3TERCMTVXcQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:42:00.000Z",
-          "score": 3,
-          "positive": [
-            "launch"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "fc0915e0159fa19b",
-          "title": "AI is stepping out of your screen as Arm and Anthropic join hands to let agents control real robots",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLXVUOHd5eThzWHlpU1BPNzdZeFIxSEdaZm4tNExreXRhOGVoVV9oUDZNeEQwMzg5VHR3NFNzVnhCemczWkxhYi1OUWRZcTB4Um14ZzNQM3ZKWnBSSDhIZmw3Z0I2eWRiVHFWbWxlSGNGTEJPV21OMDRRVDFlOENrSi04aEJ6emZ2ZFI1OU9zRTBkM0hWam01RjVTdW1FLW1uWGxiMktNTUp6QllBQjgyQXR2RHl5TW1abHRvX3JoOUJ3N2dYYjRRZ3lITFhyOTlhY05PaWczcUQweTQ0OXdRNXhDanhORk0ydlZLV1hNV3B6Zm1ZTXRPNWRB0gH_AUFVX3lxTFBDZGtkX0UyZWQxd0Rsb0JUc0ZscjdyczJuTDdDeGlPMVE5bkVjRnV6MC1nY3JTblVUODEtZGhGMVJEbEhOOFhxUDl6R3pqU3YzSWVrSGFOd2IxMlRUWFY2eTdsb0ZsQ2hkQWVGWThKQ2xwMHBjR3UtMXpMN0tCYmJrQWt2VG0wckJQVm9vTklpZkFvVnRnNkxKOHhWNktwRnhnbGJlT3VjYUZKUndRTmFydnJfN1lRbTk2TVFxUm1wVVdfOTJjREpTamFLUUFtNG5GQlE2SHl4Z25ReFozUGpMSEtFUmNoa0RXdHptTFY3QVd3LXJUcjNJQjdoaWdoRQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:38:02.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "cbfad37c2f03cdf6",
-          "title": "Anthropic and Arm Team Up on Software Standard to Let AI Agents Control Physical Equipment",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjQ1JlNXF5Zjd4NkpIbUZ6ejdjZW5PODR6VGJKWWJwMmNJSDJSOTN4dlVUOVpYUHFrbWp3aDZ2R1prWHVRUGxGMWcxLWhnQV9EZ0JIdDN3Rk80MDd6WDZmd1NOZlJERkJPWm04ckpVOUQyY2N4aWc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:35:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b13d6b80d4a011d6",
-          "title": "Anthropic's $17B Nvidia Chip Financing: 3 Lenders Named",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWsySEdDV1lFWmlUX1B4MksyR0F1VTZxdllPOFc3bDRFb01ZNm5YUDNqa2J4b21qV05aTlBZYTJndE9laEc2MENiOUtaZTgyLWU1ZjMwb0ZQUFlpWGU3cXRpVGZTUW5BaHJCUXAxbEdGNW50SGZ6WE82TWtkdE14WFM1dU5XZ3ZXVFQtbGhaYWFxSEQyYmc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:21:49.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "google",
       "name": "Google",
-      "headlines": 35,
-      "index": 5.9,
-      "mean_headline": 0.7,
+      "headlines": 33,
+      "index": 4.6,
+      "mean_headline": 0.6,
       "sample": [
+        {
+          "id": "d531a845feca4846",
+          "title": "Google to Pay Record $1 Billion Fine Over Gemini for Children",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xTnVnUWQ1UDZ5Z3dHQXdmODV6dW5RdVFOUXRpcVlyODhPY09CaFFaYWxFZXgyTkJyekNmQnY1aGEtZ1c2ZlpsVWdvM0RZQ3J4eFVRYXg0ZkRqeVh4MTZmUm03VzBLT0lKVU1jdWRlUGQtbTRsVlNPc3FrMFY?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:22:47.000Z",
+          "score": -1,
+          "positive": [
+            "record"
+          ],
+          "negative": [
+            "fine"
+          ],
+          "clickbait": []
+        },
         {
           "id": "cecbbd006999429c",
           "title": "From Feb. 1, Google will require third-party AI agents to use its MCP servers to access Workspace and cap \"Google Technical Information\" retention at 30 days (Aamir Siddiqui/Android Authority)",
@@ -1174,90 +1247,11 @@
           "clickbait": []
         },
         {
-          "id": "afb5d4beffe471e0",
-          "title": "Google rolls out Titanium, a new AI model built for advanced cyber defence",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFozZU5Gd01ScjU1MFdwWF92N20weGNKMUhQMnd5eVhYaUNZT3pkejFrc1hCRTFObWdyajB5OU11UDdkLXN1NTk2N2tBRnhIRTg1MlNxX0JvZ01uUkxxMGkzWWxEWmhBajNhRmRWSkEtb1JLV25zYUVxQ0VXYUJXRjNjSERZUEFPZTBXU2I1M1hMQ0NKQnVYRGRmdENUM2JjQzZiOXF4SQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:05:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b2607a9823994f11",
-          "title": "Google Launches Gemini Titanium To Take On GPT Astra And Claude: How The New AI Finds Software Bugs",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMTdjYWZnOGQtVkE1WHNLeW1kb0hUTUlKTm1jeHRXNE8wZU9jU0hud2pISWhNZ3ZqOUpEMjJHODBZdk9RSTRHcHVhTzd3WnJOYll4Y2xIdXYxcnpiXzJ0MEoxczBwVlNpbGxQdjhGSFJJVVN6VVdZMFc5Z2N5VGl6b0JZZUxhZXNMMlF0WlpZRk1CR0hjR1dFLXpjRWVhRzZ3bGxaZ2lDRkU4S1pURnN0dGswQXRvTzBVVUlHa3pnTnZKeENMaXJYVk5TbV9KbUt0dHNqR1ItRDVMS3dtTG1KZWRKaWdtTWpONDRIYjZNckxxZDVWWWFv0gH8AUFVX3lxTE10YzhCSlpDRFRvbXU2Tm01UDYtbWM4UEctVXVoX2tOcWp1ZmhuTDdCd2tmWVNkVExuN0VzYXVHTWRGbDMzV21udU54dVVCcGpwRzZsblE1ajZpSzFNZmExdkNzOE9RWk5mVW13TXZ0bmpaMTlIS0h4dlFmWG5wbi1JcFVJczZILUhsS3hmM1lqRlphZ18tVGJPNVlpd3pCT2dxUl9MT3lkTXN0ZW9aQXpmQjFYSTdzMmlyZXNIVWQzTlc5Z1FpdG1CVzNoREhwU1pwWHlSQllyVEFoNWFPUVhzSGpPYWZ1a2JuMkRCNjllWDhQQm1IcEpHTlpuRw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:02:50.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "deepseek",
-      "name": "DeepSeek",
-      "headlines": 5,
-      "index": 4.8,
-      "mean_headline": 0.6,
-      "sample": [
-        {
-          "id": "3b54c14d43eb2fa0",
-          "title": "DeepSeek invests in embodied AI startup Grid Robotics",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2hGMEMtTlpvMGFmc3phdzJRT09XX1RJLW0ybXlTOTN5SDRsZnFTd2dWMlU5TEVLTU16UGFJS2lDUUdTY1NFdnY4R1hHLVp4MGNEM3I0Qk1WUWFocmZfcEV1YWV3THA0b0cwZmhMa1VEUllyOGhBYXBPYURTTXNhc0g5ZWJxcFFJMEQ1TG5IWQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T06:25:40.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ea291d1fd7af810b",
-          "title": "DeepSeek & Tech Giants Rush to Develop Embodied Brains: Why Embodied AI Companies Face Urgent Market Pressure",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GdmZ2Q1ZSR3N5QXA3NUZpQTZWZWFmS1YwZVM2Rk5FUnlEcF9acF9WR1F4YU1rVWlsczBxZ3N3c3EzbkUtUkVhNU5fQy1fTm9WcEY0?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T04:42:52.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "0f1f3859357e8044",
-          "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-          "url": "https://requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-16T16:53:55.000Z",
-          "score": 3,
-          "positive": [
-            "beats"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "e11c84b3f8e71d28",
-          "title": "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over \"ultrahazardous activity\", seeking to halt new advanced AI models (Cecilia Kang/New York Times)",
-          "url": "https://techmeme.com/261216/p24",
-          "source": "techmeme",
-          "published_at": "2026-12-16T12:19:22.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ba0d306c4a993c55",
-          "title": "DeepSeek hits Artificial Analysis context limits, score impacted",
-          "url": "https://twitter.com/ArtificialAnlys/status/2132946751778955542",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-16T02:39:19.000Z",
+          "id": "cac1774701478b76",
+          "title": "Sergey Brin’s remaking of Google",
+          "url": "https://ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1",
+          "source": "ft-ai",
+          "published_at": "2026-12-17T05:00:09.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1365,10 +1359,43 @@
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 19,
+      "headlines": 21,
       "index": 0.4,
-      "mean_headline": 0.1,
+      "mean_headline": 0,
       "sample": [
+        {
+          "id": "560397d5da277e0d",
+          "title": "Nvidia offers Amazon year-long payment window for AI chips",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX3RjOVliTnlfZk9YNzZwNjBzNHlIakxDZGxDN0FGRzhQNmNBdU5kOTVzWDZ5V1VtNllicEZlcmNtQmRQbm05RnFqbTRmWUtqdU1LUGdIT2xlbjhVSnpOQzZPSlJDWjZCVnZLX1dRQ09lSkI0eDNmSHFaSnNyMjJSUVdxQllWeUF3YVFVbUNaUG5BTWhFM0doa05UZ05ZQlBEUnJKSG1DbmlDN2JkQkoyelVLV1hOa3dDeHlhOEtlU2xKcHF3eHdZRTUydHM3a1hlV3BBYQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:36:10.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "6b189e1477f599cf",
+          "title": "3 US AI Compliance Stocks Worth Watching After Microsoft and Amazon Back Trump Accord",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOek9PckdDeTRuc3AzbjNMOFgtbzdpWHlrbGpTWU4ybXVNVVNzYURhZ3A4OF82S2JzSmRsM1RKdVFraVd2aV9NZFI1M3J5ci1ZLWFWV1Bwc1FTS1BFNE5wMkYzSlcyd0hSdmhFblNwT0Q4em1RQ2ZyczdHWjE1ZGZUaE16NEp2NVJwcHdCSjl4Z0VCMVU?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:14:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "6aaec177b6cea4a6",
+          "title": "Jassy Sees Two $1 Trillion Amazon Businesses as AI Rewrites Cloud Forecast",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52X2x3czdvQzNINXVUQWZxQVVxanlHOEx6ZUhWSy14WXhZVEFubkZqc3plZzY2SS1Pc1prWjhZbERKaVVRLXI3eU1RWHhucVd0R2Z3RWxYdUp2bXpzb3Vmb1E4U20xLVdHRWhnZHdlLXl5RVBoU0E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:06:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "b984f5d0252fd20d",
           "title": "Microsoft, Amazon Join Trump AI Accord; Cyber Risk 10x",
@@ -1425,49 +1452,97 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "6d06edd1b98d5991",
-          "title": "Show HN: Deployz – Deploy your SaaS in your customers' AWS accounts",
-          "url": "https://deployz.dev",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-17T05:57:23.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "1bb95e5f4a08161a",
-          "title": "Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on D",
-          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNTThPZE1nZk91MlJtU1RER0drRDBwcG55Rk9neEI1ZHkxbVJ1MHZSakFUV3FjT204cHlCeGFKa2J1TFROVVk2aWxELTdBVXpwdVVJYUdYdHRyeGM4RnhWYnJob2V3bFp2SEFNZ2dUWHNVQ1VqWE12RDViVUdwNWVCdFhudzlKcXY4RFNkcmppWnZoN2xfY0ZFaDJabFNNemN3em1kVHFwNVhOZDktbTg1blVGOWw3NXhOdzEzWXNaR0ItZFdUNVVNVkFiWklBbl9DMElOZFVwdzRGeWtzeEQ0QlkyLUhBQzdwRE5KQXNjTWtxQ0h0bGx0LWtOMHprYWJaaVRkbjdydW50Zm9HQUtWVmVqRFlvcUdvcEtaQUVYQlM1djlURzhZdnZMUWZ1YTM5SVZ6SGlNRUhwWVBubU1z0gHEAkFVX3lxTFB0bzRsX29SMjJnQzB2bnk4SkhNbXhUM3dpa0xidjhuSjcwMkI1TnFqVk5wWnBFOE0xb1QyVnNCaE9ISHVkSDZfQWVQMVRxb29XUlY2UVA4RTJGQVJaZEcya3pDTW5EOGgyZnFCendPNUZwYURWU2pZY0lZempmMHpHTkhoT3ZiTm9hSFl5N2JmYzNEcW43bzhkWUc1akkxa2ViNjdyaUhkbzAySHRNUHBfTTcxY0FIRDFoOTNUV2pldEZEcFprbkVER19veUpvSHhMbnJoUDJseGNVMGVqbERoTEhJdll6YnFRNC1FcFNGYnk5VFhwWl9vTlR4X2ZBOHJkMFl2ck1oc2ptbzZMclVKZzJ1SlZ3dlUtQi1hRlVvWHB3R1NPZ2Z1b2dUY1o5X2dyQ3M2cE9RT3g1azdDQi11MmdUMg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:51:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "69bd2877e4c7b38f",
-          "title": "Trump allows Amazon, Microsoft to join White House AI pact: What the agreement demands",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1ZoTVc0dWZkeVpiUjZ1VWdCUUZsdzM4dVkyVU9oeFNOVElydHF4b2ZIaHNlOEEyQjc2UlFSYkxFR1NJVEpTaDhaUGVsSGlfNlJkdFJMUlRjRnFfWkNDQnRXVVBvRG1tdHdlRFpGTVpvZDNPZWhKWmlLV193ZG5nRm5YWDd3N0ZUT0tJM0kyU1pjSjUySkRDYzN6WHRBM29rWjczQXFsNldiY3o5RDZvZEhWdHJTTkNqVXlSMm5QNmtZNDA0QnZrQzY1NmZHQVRSTlNEZGxCVTN4S3pwSC15VzZZa01EVnNq0gHuAUFVX3lxTE0wNmVHenNqSkNzalRYS0lJb3VZMFRiRkFEbzR4VXlLMUpzNURNZXNyQlFxSG9ZSThzOFR0d3RiMDEzNmVRdnpRUTZrZ3NSdFpMa3UxUXNlUVlyOXItTWtLOTV0MUdHX3otb0R4SHZISnh3NWRfZ0RKeldiUWd2dXVFblYtY0FpSFNSYllBNHctbEhJUE00aUZmVmhESzFjSXFXc1p0N2xSSEw4WWh0ZVJoaVNvWjVfZG81a2VzWUZUUk1NMVdyMXVOSzdySU9KRzdqc21pOUZTRElxNjEzQTg5MVNOTTRwUXVnWVdRMmc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:04:16.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 57,
-      "index": -0.1,
+      "headlines": 61,
+      "index": 0.3,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "b80389416ce298ef",
+          "title": "Why Anthropic’s $17 billion chip deal could be a game changer for Nvidia",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUEktNFg5aWU4ZWNyWERvVGU2RE50SnFJY2ZCRE1GLTlhbS1GNHg5ZlBJbEVER3FMam43YVZtX1k4akdDUWRhcjVveFQyRGt2SkNiM2pOd0FDOWRJbXhfSlg4cFIxTjIwVWkyTEpPTnJhNWlnRVdydXpDc2dMa3RwbEs0czFMbENHZGR1bmZrd1ZIZnZ5eDhjOEQ2dlQ0elFrVV90V05kYUJjX0JWWGJFVEtvVExfdw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:43:13.000Z",
+          "score": 3,
+          "positive": [
+            "deal"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "560397d5da277e0d",
+          "title": "Nvidia offers Amazon year-long payment window for AI chips",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX3RjOVliTnlfZk9YNzZwNjBzNHlIakxDZGxDN0FGRzhQNmNBdU5kOTVzWDZ5V1VtNllicEZlcmNtQmRQbm05RnFqbTRmWUtqdU1LUGdIT2xlbjhVSnpOQzZPSlJDWjZCVnZLX1dRQ09lSkI0eDNmSHFaSnNyMjJSUVdxQllWeUF3YVFVbUNaUG5BTWhFM0doa05UZ05ZQlBEUnJKSG1DbmlDN2JkQkoyelVLV1hOa3dDeHlhOEtlU2xKcHF3eHdZRTUydHM3a1hlV3BBYQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:36:10.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0e3fa02c249e7972",
+          "title": "Police Recover $200 Million in Stolen Nvidia Chips After Freeway Chase",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hOUg0TWYtcTdhMkhDUThHYkJzRTlxdjQ1TWJhUlljaGJSay1zeGFXaFFfQkstQWU3TnVOd21od3Z1ci03b3FOd1RZTVBPZFViM0VVcjJzSGVsUmx4SnNYd1FOcXBCajRsQmNnODFjWllvNWJSRThlblBnSUs3dw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:32:40.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ae5f177e5f82e30f",
+          "title": "Anthropic prepares giant loan to buy Nvidia chips",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWXZZaVhsSVl2MlZqdm9hbUIyY3J0RmhJc2dHYll1dG5tOTBGakdlZUFTWDVHMElZODlZUXRqc0xuT0E5SFJ0dE5QQnN6OFRvZ0VyUUdCVldoVUhUTFVha0hNX1lyRkNBbHZlZ2NHYzlrZFFsVmx5WlJLMjktd1hWNnNXdzJRaHkxYktwRERvVmY1c0YzVVFfVHZEeTY1VGhfVzg5cQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:32:39.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "9deac00777fa498e",
+          "title": "Neocloud and data center companies backed by Nvidia, including Nscale and Firmus, face setbacks, testing the AI chipmaker's support for the broader industry (Financial Times)",
+          "url": "https://techmeme.com/261217/p11",
+          "source": "techmeme",
+          "published_at": "2026-12-17T07:25:36.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "584857f2cc796893",
+          "title": "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNdG5JaWFhUkh0OXBpMFBTdVp6SzduYmhpSkE1NFAtV1VyQ2lUZ0o0Y01qSUxBMGFUeXhMVkRuZ1BwOGxJLVRuUWJReXVDbUs2eDgwcm5xU1o1aGF4UUpqb3p6SE1UaUp1R1B2OGlxRWVFR0xNNVhCNldQejFqRXJ2bDFSQ19IREVhanJLUnl5a2FSNnNwa3FqRWdhaEhIUWhKQXRjMUw3SFhWVE5aVUZxOTBXSkZMN3dtNk5ySWpJTkk2bVFXUnBTcDJyUlozTzBHZ29rNXpsaGg4U1BKVV9kXy02TUFSU0Z2bXJHTGFyR1dHWF9zUVdYZjl5aWZoY1dmMlFmbEt4RGVST0VZcDhwLV9oWXZsVzB1R0F0b296ZEg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:22:26.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "18813aa0dd07f5a5",
+          "title": "Watch Anthropic Seeks $17B Financing Deal for Nvidia Chips",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcUc1V3gtalRSN3FjY0RKbEZvYnkwemRyVnBhMEk0VEY0dzUtX28tcjRYTWdXeFAtSEdNTV9pcG5EakhBekwtX1I4bU5iR21leDB1SmIxUldNYWczSUJKNWg4akF5R0RXZjgwb09qeFdYT2RtMUlkcWNrVVVRRFl3TmFFZERGVW8?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-17T07:16:27.000Z",
+          "score": 3,
+          "positive": [
+            "deal"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "8c68caa586cee37a",
           "title": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
@@ -1480,87 +1555,6 @@
             "down"
           ],
           "clickbait": []
-        },
-        {
-          "id": "4d52be101b5de1e4",
-          "title": "AI chip thefts mount as police recover $200m in stolen Nvidia hardware",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMGtXaFlOU2FqeTlBRGJxWXQ2RlVlbWN5QW5lZHRMVnNpVjVwcDU3VmswdENhb0d4QkMyYTVXb1pONHRCdmI0NTZRcG8xczV4aklYM2J3UEZGbVhaRm1BcFp4Ri1lOEdudjl5VTlLNjFGbTB0ZlVESW9fVk1ybjU2ZkJBa3NDTWh6ZnVaeFdZWmNHWkJONlM5QkhIYm00ZzFBMGFQVDJfeEpRTjdTbmcyUHliTnUxRzJlN0hxZTJsVlRDZDROXzFXZWdIWQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T06:22:06.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "3447e65e586e9940",
-          "title": "China's military seeks restricted Nvidia chips as US lawmakers probe controls",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRmNGSC03b2FnWXkyamdUMzhGSXNCZTdRV2t3ME5lMTQwLXlMQ0FZOHBqckx4ajJpeGJYS0d0QXBreXd2LU9ReXM2cGZXeElaSVFIRWJWS0pwMTg1bTdqcUhnZHl0ZjlPTkNVNmhqOEN0ODBDOU4wZE9sNjd5ZlpJVVNUcklmX01E0gGcAUFVX3lxTE1VUV90MS1DeUs1QUVkeFVHNUZVcExiNnVJM1Q5SWdQN1FsT3l2eVBvVlJ4bFh6NVpzN2tLNFNJZzZNUDUxRWFGQkYxd2tyUE9wWDBHZVc5TmxGT3pPZWJqUFRGc3YzalF4QTYwY25CRERfaV82T2NjQnp6OGFNVkVhWElPM2x5WjlBUWRxdkhoSTF1NGU5MGNnZWEzeQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T06:12:00.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "probe"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "489f0e3c4dd2ac37",
-          "title": "Trump’s willingness to sell China more chips raises questions over paused Nvidia shipments",
-          "url": "https://scmp.com/tech/tech-war/article/3378428/trumps-willingness-sell-china-more-chips-raises-questions-over-paused-nvidia-shipments",
-          "source": "scmp-tech",
-          "published_at": "2026-12-17T06:02:26.000Z",
-          "score": 3,
-          "positive": [
-            "raises"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "0f694284dfd8115e",
-          "title": "Carrefour deploys Lumana AI video intelligence platform powered by NVIDIA across more than 80 stores",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVzF6eXY1eUNoMUdOOTNaMWg0bnVkTWFzS05sNmpZOFh5dHRmMlVtOXBIblM5cERtMG96VHJuNlBySHk2eW9kbXR5YTFjVmVwS1E0RVFSb3N1LXNkbE9Zdk00eFJLQzllMDNWNEtCeUZ2RkVNdXVWTkZMOGQ3cEtrMGg2Yy1RcTJGWDdZN0FwYWJHVGNHYzJHREZCcGpfVGtSbW95bEk1eWswMmQ3VkJDQmpwZGV2eS0wd2N5NElWMU1hWjItaEhEaXJfeXp6NXFfUTNqWDgtem9pZF9Zc3dZOE9HTWJJc3M?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:53:19.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b13d6b80d4a011d6",
-          "title": "Anthropic's $17B Nvidia Chip Financing: 3 Lenders Named",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWsySEdDV1lFWmlUX1B4MksyR0F1VTZxdllPOFc3bDRFb01ZNm5YUDNqa2J4b21qV05aTlBZYTJndE9laEc2MENiOUtaZTgyLWU1ZjMwb0ZQUFlpWGU3cXRpVGZTUW5BaHJCUXAxbEdGNW50SGZ6WE82TWtkdE14WFM1dU5XZ3ZXVFQtbGhaYWFxSEQyYmc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:21:49.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b0dd15d35a67435f",
-          "title": "Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONUJ4QXBDRXlxUWllXzBYX21FempTWmM5SkFPYXB2amFHTGhzVXhJdHN5eFVmRGlEV3RVVTl1UVowNUFZYjFlY21rOHBwOG10X0JjZVBoTTJaNWc5a2p2SUx5dEphSnc2NXFxX2tpUGhaV3p6S1ZuWjc5U0NHUVFhaUVyMF90djdDbVJTdGZNaDlNT2JVVW52VWVBZFNXZ1hjUU41TlotV2JjcVpMV05CdU9ZaXRuazdhR1F2eFRtdWJXOWtrMGpPRUJB?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-17T05:20:37.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "310e18ac27e4f890",
-          "title": "New investigations stir over NVIDIA's AI chip exports",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRUFZYlMtSjgza3VWYkNOMVEtaUJ5Z1Q1T2lvSkhDb1h5c01CVHc1RjI0YktfVFJGa1Z6YnRIa004SWVKOXZDQ1VuNEphUFZqbWFycXJuWmMwVjEzUVo0UndaUFNMX1V0YTlySzFmNzd4endSX1B1bVZROF9MZmtabDNfRDZJSklsQi1FUFQyc3U4bmp6aElwVWcyOXRYcGpSZW1ZeHIzNUNVamxSQld3QzB4LWFpZl9aRW5jZzhBc1JqTW5VcWFmdlpB?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:04:52.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
@@ -1568,9 +1562,57 @@
       "id": "openai",
       "name": "OpenAI",
       "headlines": 41,
-      "index": -1.6,
+      "index": -1.8,
       "mean_headline": -0.2,
       "sample": [
+        {
+          "id": "4fd6306ecb37f775",
+          "title": "A fired OpenAI researcher is calling for a decades long pause on training superintelligence",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1FQWFNXZTRIWjZWeHk0b2lFSzhPT2tDbUtqRFpqZC1XUmFIYlhFV2FQcWNxbzgzWmd3UW5oVUlaeUQyNWw4c1hyNUhJaDFwQms3TTJzNXpINUlPVjB0LVFRTXVGTFRXdGtVTzFUQlJ2aDZ6UmFQakpwWXVUWTJlX3JVc2FVVkZzZm1QY184LVBMV2c0d1lTTUprVVdSWVY1SVVBSl8tSDBhSXBwNHNnOWNn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:59:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "032d01a4f20dfff3",
+          "title": "What is GPT-6.3 Astra? Inside OpenAI's viral AI model raising privacy and security concerns",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDNHVVB2VGMwMWpPcXRJc0FIZGhSZVAyMjR0NEhLRFByNDA0NnVyaV9pUnd5TXhLZVhhd3lyVHV0SEE0bTk5QVRVRXRwTnVFeVFMM0hOTFR6VkIwTVhIQU91SG5GSlJlNTdWNFQxcVRDSFhfYkJrekpwNDYwYXVRd3dkako3UFBVOHFWelhoai11UVdVWmFZWWl5XzRDaFFFSlFSSXRPbmd3WjQwVDR6M2N3?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:48:34.000Z",
+          "score": 3,
+          "positive": [
+            "raising"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "d37c4fb4dc916ceb",
+          "title": "Chinese Mathematician Proposes Method to Attack Bitcoin Security Foundation Using OpenAI Model",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KMWt0ZFB0ckNlTi1LY2JycjJFaDU5akFNdUMxbUFfNVY0WUNodmhpeFc2ZFJiVXRiVkc1S21iSFFuZ1RRZWVWdjZBN1FvMnJiT25pdTdHRHl1Y0x1RngydG1Jd2dmTE1lZkphdFNn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:27:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5e86c98f6caacd37",
+          "title": "In sworn statements in a lawsuit by four US state AGs, former OpenAI and Anthropic researchers accuse both companies of compromising safety to stay competitive (Rebecca Bellan/TechCrunch)",
+          "url": "https://techmeme.com/261217/p10",
+          "source": "techmeme",
+          "published_at": "2026-12-17T07:20:02.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "lawsuit"
+          ],
+          "clickbait": []
+        },
         {
           "id": "a262a27586399fb1",
           "title": "Why is SoftBank stock soaring 10% despite OpenAI’s funding troubles?",
@@ -1616,60 +1658,27 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "1bb95e5f4a08161a",
-          "title": "Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on D",
-          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNTThPZE1nZk91MlJtU1RER0drRDBwcG55Rk9neEI1ZHkxbVJ1MHZSakFUV3FjT204cHlCeGFKa2J1TFROVVk2aWxELTdBVXpwdVVJYUdYdHRyeGM4RnhWYnJob2V3bFp2SEFNZ2dUWHNVQ1VqWE12RDViVUdwNWVCdFhudzlKcXY4RFNkcmppWnZoN2xfY0ZFaDJabFNNemN3em1kVHFwNVhOZDktbTg1blVGOWw3NXhOdzEzWXNaR0ItZFdUNVVNVkFiWklBbl9DMElOZFVwdzRGeWtzeEQ0QlkyLUhBQzdwRE5KQXNjTWtxQ0h0bGx0LWtOMHprYWJaaVRkbjdydW50Zm9HQUtWVmVqRFlvcUdvcEtaQUVYQlM1djlURzhZdnZMUWZ1YTM5SVZ6SGlNRUhwWVBubU1z0gHEAkFVX3lxTFB0bzRsX29SMjJnQzB2bnk4SkhNbXhUM3dpa0xidjhuSjcwMkI1TnFqVk5wWnBFOE0xb1QyVnNCaE9ISHVkSDZfQWVQMVRxb29XUlY2UVA4RTJGQVJaZEcya3pDTW5EOGgyZnFCendPNUZwYURWU2pZY0lZempmMHpHTkhoT3ZiTm9hSFl5N2JmYzNEcW43bzhkWUc1akkxa2ViNjdyaUhkbzAySHRNUHBfTTcxY0FIRDFoOTNUV2pldEZEcFprbkVER19veUpvSHhMbnJoUDJseGNVMGVqbERoTEhJdll6YnFRNC1FcFNGYnk5VFhwWl9vTlR4X2ZBOHJkMFl2ck1oc2ptbzZMclVKZzJ1SlZ3dlUtQi1hRlVvWHB3R1NPZ2Z1b2dUY1o5X2dyQ3M2cE9RT3g1azdDQi11MmdUMg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:51:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "289bc603a6b26b0d",
-          "title": "OpenAI’s Skydive Is Made for Yappers",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1VIdXVRdkRPQmVCQjhzOHp0NnA2WEhVSFl3QjMwa1BYbDVVa2pHQjFKbEhiQ2lfMmRzbWpIZlNtdUZmSGN6MUNkeHRKSVA3V1ZFamR6UzhNMWFrUUZaQWwzSFg4ZlA0NHlWSUJhbUVYN1laWDhnN1VmTkxCaDYtdWRSV2VoT0lraTR4Ylg0VlB6VVBaM1d4ODgyaTM0N1pTUWJGNQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:10:51.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "849cd4b62b872afe",
-          "title": "Ex-safety staffers say in sworn statements OpenAI, Anthropic eased checks",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYV9wc1M2ZTdPUFRpNW95ckd1UDRuVDlyMWxpTWo3dVcwbjdfRlkwdzdmUG9mZjVHT3VHWUhRbHQ4ZlZUS2RWUkg4ZTdxQ0hTMTdYWXNLbi1NVndUbF9LdFVtLVJIanFoMWZMQ0dDdnhHcFVkNGFSeFQ2VVBrd1VSZ2pjMEZHVWI3TkpWbGpjeDFRZUJTVGt5Y1NCTjNyX2YzV3BJSVFwWkNZYzdvRXp5TFF5b3V3RFdH?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:03:45.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f34962552e4b0879",
-          "title": "OpenAI fires back at Anthropic with Skydive, its bold new tool",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcEMxUzliU1ZraC12T0dmZ1pCNTJGLWMxLXBOZmpLaHdrNmtWV1lFQ2hVQS1ndlRKUmk3UFNvUGwwOVQtb29YMzVYeUJEaDVRYm1TcUVqTE55VF9VSlJlZUVaQ1VoOUN2NG1vWEQ3ZzJXYWowWkpsdjdKT1B2SGJwdVNzUlVTMXBnUGNJdk9RMlJRaG10cW5iSEE3bGQweWxt?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:03:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 14,
-      "index": -5.7,
-      "mean_headline": -0.7,
+      "headlines": 12,
+      "index": -8.7,
+      "mean_headline": -1.1,
       "sample": [
+        {
+          "id": "6b189e1477f599cf",
+          "title": "3 US AI Compliance Stocks Worth Watching After Microsoft and Amazon Back Trump Accord",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOek9PckdDeTRuc3AzbjNMOFgtbzdpWHlrbGpTWU4ybXVNVVNzYURhZ3A4OF82S2JzSmRsM1RKdVFraVd2aV9NZFI1M3J5ci1ZLWFWV1Bwc1FTS1BFNE5wMkYzSlcyd0hSdmhFblNwT0Q4em1RQ2ZyczdHWjE1ZGZUaE16NEp2NVJwcHdCSjl4Z0VCMVU?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-17T07:14:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "b984f5d0252fd20d",
           "title": "Microsoft, Amazon Join Trump AI Accord; Cyber Risk 10x",
@@ -1717,28 +1726,6 @@
           "clickbait": []
         },
         {
-          "id": "69bd2877e4c7b38f",
-          "title": "Trump allows Amazon, Microsoft to join White House AI pact: What the agreement demands",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa1ZoTVc0dWZkeVpiUjZ1VWdCUUZsdzM4dVkyVU9oeFNOVElydHF4b2ZIaHNlOEEyQjc2UlFSYkxFR1NJVEpTaDhaUGVsSGlfNlJkdFJMUlRjRnFfWkNDQnRXVVBvRG1tdHdlRFpGTVpvZDNPZWhKWmlLV193ZG5nRm5YWDd3N0ZUT0tJM0kyU1pjSjUySkRDYzN6WHRBM29rWjczQXFsNldiY3o5RDZvZEhWdHJTTkNqVXlSMm5QNmtZNDA0QnZrQzY1NmZHQVRSTlNEZGxCVTN4S3pwSC15VzZZa01EVnNq0gHuAUFVX3lxTE0wNmVHenNqSkNzalRYS0lJb3VZMFRiRkFEbzR4VXlLMUpzNURNZXNyQlFxSG9ZSThzOFR0d3RiMDEzNmVRdnpRUTZrZ3NSdFpMa3UxUXNlUVlyOXItTWtLOTV0MUdHX3otb0R4SHZISnh3NWRfZ0RKeldiUWd2dXVFblYtY0FpSFNSYllBNHctbEhJUE00aUZmVmhESzFjSXFXc1p0N2xSSEw4WWh0ZVJoaVNvWjVfZG81a2VzWUZUUk1NMVdyMXVOSzdySU9KRzdqc21pOUZTRElxNjEzQTg5MVNOTTRwUXVnWVdRMmc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:04:16.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "1cb7afb40116f029",
-          "title": "AI Is Breaking Windows Faster Than Microsoft Can Fix It",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcDN3eW9zX3NmX2ctbmwtaHB2V0FXR0xEdUtBOUFxXzdET2NLc3gxS29VLTNOQ0xLbkFwVkVQRDk3M21BMzBuaDFyeU1GREd4MWI4NnNMUEY1SGx6X2FFMkc2Wjd2Vm83NmdKQl9TbTMyV3RkSFFEZGpaZ0NuY3V2UzZqTE1Xb2RwSjg1Ry1EbzFJTEpyclRlNVNZaTRSblVJVGowVWIxbEpnMzB2OXBocg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-17T05:00:39.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "0626c8c9b8781c6b",
           "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
           "url": "https://bbc.co.uk/news/articles/cq98xxl48wy6o",
@@ -1763,6 +1750,17 @@
             "breached",
             "exploited"
           ],
+          "clickbait": []
+        },
+        {
+          "id": "ca7f863a23ef464b",
+          "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-17T01:15:02.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
           "clickbait": []
         }
       ]
