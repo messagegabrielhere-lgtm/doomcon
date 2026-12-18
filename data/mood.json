@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-18T19:22:04.004Z",
-  "news_generated_at": "2026-12-18T19:22:04.004Z",
+  "generated_at": "2026-12-18T20:00:29.989Z",
+  "news_generated_at": "2026-12-18T20:00:29.989Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,10 +18,10 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 205,
+    "headlines_naming_a_company": 211,
     "companies_on_roster": 10,
     "companies_with_headlines": 9,
-    "negative_pair_share": 0.083
+    "negative_pair_share": 0.085
   },
   "glance": {
     "leading": {
@@ -37,7 +37,7 @@
     "most_discussed": {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 59
+      "headlines": 60
     }
   },
   "companies": [
@@ -77,10 +77,21 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 41,
+      "headlines": 42,
       "index": 0.8,
       "mean_headline": 0.1,
       "sample": [
+        {
+          "id": "b8314404ecd660b4",
+          "title": "OpenAI status: Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+          "url": "https://status.openai.com//incidents/01MA5BNV2RZZF6BR4WXDGV5ECD",
+          "source": "openai-status",
+          "published_at": "2026-12-18T19:57:15.735Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "29f03a2d3c582fd9",
           "title": "How Andrew Garfield says he prepared to play OpenAI CEO Sam Altman in new film",
@@ -161,27 +172,38 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "6d48cf686dd34283",
-          "title": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tcDNtRHBkQzZjZEUyS0ZycXl3YjhQMG9YbEh6VjlZUUhVaFE2UmJhNUtEMnhqXzVhRlp1eExLdkRKTkZ1cjBpbjIwS3Z5V3FVMzlwWVlfOXk?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-18T18:15:36.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 59,
-      "index": -1.9,
+      "headlines": 60,
+      "index": -1.3,
       "mean_headline": -0.2,
       "sample": [
+        {
+          "id": "6bedd5d4f9678eea",
+          "title": "During Thursday’s heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade repor",
+          "url": "https://bsky.app/profile/nytimes.com/post/3n4xr5grm4s2l",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-18T19:47:22.279Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ff1bffb4dbc876e3",
+          "title": "Nvidia Eyes New Cloud Business Model as Scrutiny Mounts",
+          "url": "https://bloomberg.com/news/videos/2026-12-18/bloomberg-tech-12-18-2026-video",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-18T19:11:25.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "7e3743497730c872",
           "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
@@ -249,28 +271,6 @@
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcEpxTWVfMTFfUFpmY2tKeDZxcjFNeHRtU08wT0FXSkZaQ3VJVWppdF9oWmJSZEdaSEo0bzBBZjEwUU9raW9wN3Q5blQ5RVZ2a3QxUHZfYnNGbENQRzJET3VtMjRTNmVZRHJIME0xMU5VY1FGMFE3aXhmbmp3SVNqVkZCaVpncFFYdjlxMTJrNy1waWtVX3ltOVpBcG5fX2tl?oc=5",
           "source": "wires-ai",
           "published_at": "2026-12-18T18:03:09.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b1138e2a98966929",
-          "title": "Lumana Brings NVIDIA Powered AI Video Agents to Retail",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa0RpaGxYN1dpdXljTUUzQWtzRHJySllkZkN3RGJOb3U4YXR5eHRoTDhqSUh4V3RLOGZNSGs4Mk5UWTBZbGFEN1pRaDNZZjFhM1M0Tl9ham5rVnJsOVZlczVqLUJ2ZzRmOXNRbHNEdG80NVVTTExKQms1dV84UVlhNkJqM0VJQ0w1c21wOUtaYkRPY0pHbWsxSjhNaXp6ZFVfWUVhUTNVWmI?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-18T17:46:49.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "165410673f443d24",
-          "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-          "url": "https://nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-          "source": "nyt-tech",
-          "published_at": "2026-12-18T17:43:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -485,10 +485,36 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 20,
-      "index": 3.6,
-      "mean_headline": 0.5,
+      "headlines": 23,
+      "index": 2.8,
+      "mean_headline": 0.3,
       "sample": [
+        {
+          "id": "c1ef5af3df27bc40",
+          "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+          "url": "https://theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+          "source": "guardian-ai",
+          "published_at": "2026-12-18T19:38:03.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0f6e124094b7028b",
+          "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+          "url": "https://theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+          "source": "guardian-ai",
+          "published_at": "2026-12-18T19:37:05.000Z",
+          "score": -1,
+          "positive": [
+            "leading"
+          ],
+          "negative": [
+            "warning"
+          ],
+          "clickbait": []
+        },
         {
           "id": "5533fb0098f2f479",
           "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
@@ -566,40 +592,29 @@
           ],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "5f999c825622c77c",
-          "title": "What is Gemini Helium? Google's faster AI model that replaces Hydrogen at the same price",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdlVlbHNCOGlvdFpPbmdCNWhiWlQ4VjBESUp6c1Bkay1Zc0Z6b01Mc0c5NWtWaWF5d3l4ZWdIUXFqNFM0OWM2Q182TzFTX0UzZm9BSjJHdmZqNkpxbjZtRlVpdmlic3Zua1hMSk9zVjY3b3VRNmZheVphZ2pibTM0blFkcElaQVQ2TDBWY0FtSUJWTXZVZnBj?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-18T17:01:50.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2010e43ce25c451b",
-          "title": "Google and Anthropic Back $84M Carbon Removal Deal",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfNGMyUG1RRGdiTzFmOXFfamZnVHc2a3d5VkJEVU9hSUI3cm9EbmtqUmlaUU1GV3lqTm5HZzdlajJ5bEZlemk5My1HTF9NejhyOXZzQ0hNbnliZ2RmUTY3Zk91dzE1OHZnbW53aTdBR2FZcDRCXzdLSk5GNA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-18T17:01:32.000Z",
-          "score": 3,
-          "positive": [
-            "deal"
-          ],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 11,
-      "index": -11.6,
-      "mean_headline": -1.5,
+      "headlines": 12,
+      "index": -13.3,
+      "mean_headline": -1.7,
       "sample": [
+        {
+          "id": "ca29de21c77d1be7",
+          "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+          "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks",
+          "source": "the-decoder",
+          "published_at": "2026-12-18T19:14:55.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "risks"
+          ],
+          "clickbait": []
+        },
         {
           "id": "aaea0c24f7a0e852",
           "title": "Not just AI holdouts: Why some of Microsoft’s true believers are taking the buyout",
@@ -684,17 +699,6 @@
             "hacking"
           ],
           "clickbait": []
-        },
-        {
-          "id": "5a212f04d86f2ad1",
-          "title": "Roundhill MSFT WeeklyPay ETF (MSFW.N) | Stock Price & Latest News",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55S2hBcjNTMVN1aGxyc25saS1SQ1Vwb1Q0MTV2S2N2WE12cnQ5TlZIeVJtRzNRTEpGNFpzSE03Q3JKczRTaDIzZERCNWp3SjgtVzd4NTJ5Vnd3THNYaUh3dzRBcmozS3FYbkow?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-18T15:22:51.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
@@ -718,7 +722,7 @@
         },
         {
           "id": "47d4d41be59bc367",
-          "title": "Amazon Taps Rival Zipline for Drone Deliveries Starting in 2027",
+          "title": "Amazon Taps Rival Zipline for Drone Deliveries in 2027",
           "url": "https://bloomberg.com/news/articles/2026-12-18/amazon-taps-rival-zipline-for-drone-deliveries-starting-in-2027",
           "source": "bloomberg-tech",
           "published_at": "2026-12-18T18:59:01.000Z",
@@ -950,117 +954,6 @@
       ]
     },
     {
-      "id": "google",
-      "name": "Google",
-      "headlines": 20,
-      "index": 3.6,
-      "mean_headline": 0.5,
-      "sample": [
-        {
-          "id": "5533fb0098f2f479",
-          "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-          "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
-          "source": "the-decoder",
-          "published_at": "2026-12-18T18:34:29.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "42ce47e0c5be76bc",
-          "title": "Google releases Gemini Helium AI model priced 25% below OpenAI and Anthropic rivals",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzNDNNdWVOYlF4U2dHSFpGVHlyOHV2dFhabTZJUUFzcHU1bFNUakdOZTBtREhVQVVzX2tad3lLTmNEVmtrYW9kTl85X1U4OXZJZGRrazFXMk1ady1GclBJZFlxMFhRRWs1YXBkMGJBZFJpMWNDYkRPWHByRVk?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-18T18:24:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f03693b824b1435e",
-          "title": "Google Launches Gemini Helium, Cutting Coding Costs by Up to 30%",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNanQtVndCdnpLZWIyeVQ5clhEbGpkaTJaU2ZhZ25lWXlDRjVxRmFNbGFCSFFYcEpRUlZPLTBkV1ZJZTI5VjFXck9Xc0M2NGo0YzdtOGZsXzlWNFFGb3ZtX2gzTnZfcjZpUk1rcmdzVWFHZk5MQUZTWHVQaVVsMV9BSUFqQlBKVjYzSHB3cmJXWkh6ZHR6UzhUNlhiZTRUemd1UFdpd2x0SDJYSFZTUUNBTU5zbzlRQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-18T17:51:38.000Z",
-          "score": -1,
-          "positive": [
-            "launches"
-          ],
-          "negative": [
-            "cutting"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "705f80a65c6027a9",
-          "title": "Google Unveils Gemini Helium AI Model That Makes Coding Cheaper By Upto 30%: How To Use?",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNempGcmlWV3NHMWlNVG5wcjI0U1N5Wld1T1VCMVBBZ3ZOQXlKakNMaTRCV0RvcnBhaThFdnp1cDhoTWg3RFZBakxpajFqR2xjbFo4Tjl3WDl3SHNSaFVEWTE1ajlVaENZSHpBZ3JuRUU3cWJsYktVaGdlZ19HZ2FPeHducV9PX0EzOElQWGxTUE5DanliSFVsd0pCYUwyN1FTLVZaUHlLNTBzT0FDdGt2eEtiMWUya05CNWhjVDVKQ0lPaHRuMTBOcE15Qmw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-18T17:36:58.000Z",
-          "score": 3,
-          "positive": [
-            "unveils"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "8ffda521f8dc1f77",
-          "title": "Google Launches Gemini Helium As A Lower-Cost AI Model Amid Pricing War With OpenAI, Anthropic",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZF9ocHJCU3FSTFREdHhSS3MwMmxPWEZLTnQ0VGFkZFlQMW4ycVJfdE1hR0hEOGcxNEE2Z1dmREhVVC1yaVVxYzZSYktha1RWNFlVaHR5MHVwVDBJbU5kODk2QzRqV0RUNjZrVjFYVXE2NWZaaF81NENQQV84OVI4LU05LWdtX0NQZ3AydTJxbUFFdEtjalVCNXhCVThkVmtfRG8wSmYxMDRkQzhnVGFGM3hqem9nd3hFV3pReVpqM3BuclN2OTBSYlpWNUttUlF6eUwyS3E4VURnVzFSbUxLUkRWSzFfdEI1WEE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-18T17:12:53.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "066a5d65b850ff92",
-          "title": "Google launches Gemini 4 Helium on Gemini apps and APIs",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0NrQkozR1o2VmpqQ0Y5WkJNVUk1YzRBVEhYaEZGbnhDOG8yN0l5RHFEVEJtdGQ0NklablhiaGZQaU5tNHgyem5waHhuVDB2MkRlc1lSdGJmVHBJMkk5YTVQanFIa2dpZFlzY0NuYThqd2p4TGJTTmJ1ck9HVkx4RWdvRDBOakphWllFWlptVk0?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-18T17:09:35.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5f999c825622c77c",
-          "title": "What is Gemini Helium? Google's faster AI model that replaces Hydrogen at the same price",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdlVlbHNCOGlvdFpPbmdCNWhiWlQ4VjBESUp6c1Bkay1Zc0Z6b01Mc0c5NWtWaWF5d3l4ZWdIUXFqNFM0OWM2Q182TzFTX0UzZm9BSjJHdmZqNkpxbjZtRlVpdmlic3Zua1hMSk9zVjY3b3VRNmZheVphZ2pibTM0blFkcElaQVQ2TDBWY0FtSUJWTXZVZnBj?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-18T17:01:50.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2010e43ce25c451b",
-          "title": "Google and Anthropic Back $84M Carbon Removal Deal",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfNGMyUG1RRGdiTzFmOXFfamZnVHc2a3d5VkJEVU9hSUI3cm9EbmtqUmlaUU1GV3lqTm5HZzdlajJ5bEZlemk5My1HTF9NejhyOXZzQ0hNbnliZ2RmUTY3Zk91dzE1OHZnbW53aTdBR2FZcDRCXzdLSk5GNA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-18T17:01:32.000Z",
-          "score": 3,
-          "positive": [
-            "deal"
-          ],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
       "id": "amazon",
       "name": "Amazon",
       "headlines": 24,
@@ -1080,7 +973,7 @@
         },
         {
           "id": "47d4d41be59bc367",
-          "title": "Amazon Taps Rival Zipline for Drone Deliveries Starting in 2027",
+          "title": "Amazon Taps Rival Zipline for Drone Deliveries in 2027",
           "url": "https://bloomberg.com/news/articles/2026-12-18/amazon-taps-rival-zipline-for-drone-deliveries-starting-in-2027",
           "source": "bloomberg-tech",
           "published_at": "2026-12-18T18:59:01.000Z",
@@ -1158,12 +1051,136 @@
       ]
     },
     {
+      "id": "google",
+      "name": "Google",
+      "headlines": 23,
+      "index": 2.8,
+      "mean_headline": 0.3,
+      "sample": [
+        {
+          "id": "c1ef5af3df27bc40",
+          "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+          "url": "https://theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+          "source": "guardian-ai",
+          "published_at": "2026-12-18T19:38:03.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0f6e124094b7028b",
+          "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+          "url": "https://theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+          "source": "guardian-ai",
+          "published_at": "2026-12-18T19:37:05.000Z",
+          "score": -1,
+          "positive": [
+            "leading"
+          ],
+          "negative": [
+            "warning"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "5533fb0098f2f479",
+          "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+          "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
+          "source": "the-decoder",
+          "published_at": "2026-12-18T18:34:29.000Z",
+          "score": 3,
+          "positive": [
+            "launches"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "42ce47e0c5be76bc",
+          "title": "Google releases Gemini Helium AI model priced 25% below OpenAI and Anthropic rivals",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzNDNNdWVOYlF4U2dHSFpGVHlyOHV2dFhabTZJUUFzcHU1bFNUakdOZTBtREhVQVVzX2tad3lLTmNEVmtrYW9kTl85X1U4OXZJZGRrazFXMk1ady1GclBJZFlxMFhRRWs1YXBkMGJBZFJpMWNDYkRPWHByRVk?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-18T18:24:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f03693b824b1435e",
+          "title": "Google Launches Gemini Helium, Cutting Coding Costs by Up to 30%",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNanQtVndCdnpLZWIyeVQ5clhEbGpkaTJaU2ZhZ25lWXlDRjVxRmFNbGFCSFFYcEpRUlZPLTBkV1ZJZTI5VjFXck9Xc0M2NGo0YzdtOGZsXzlWNFFGb3ZtX2gzTnZfcjZpUk1rcmdzVWFHZk5MQUZTWHVQaVVsMV9BSUFqQlBKVjYzSHB3cmJXWkh6ZHR6UzhUNlhiZTRUemd1UFdpd2x0SDJYSFZTUUNBTU5zbzlRQQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-18T17:51:38.000Z",
+          "score": -1,
+          "positive": [
+            "launches"
+          ],
+          "negative": [
+            "cutting"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "705f80a65c6027a9",
+          "title": "Google Unveils Gemini Helium AI Model That Makes Coding Cheaper By Upto 30%: How To Use?",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNempGcmlWV3NHMWlNVG5wcjI0U1N5Wld1T1VCMVBBZ3ZOQXlKakNMaTRCV0RvcnBhaThFdnp1cDhoTWg3RFZBakxpajFqR2xjbFo4Tjl3WDl3SHNSaFVEWTE1ajlVaENZSHpBZ3JuRUU3cWJsYktVaGdlZ19HZ2FPeHducV9PX0EzOElQWGxTUE5DanliSFVsd0pCYUwyN1FTLVZaUHlLNTBzT0FDdGt2eEtiMWUya05CNWhjVDVKQ0lPaHRuMTBOcE15Qmw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-18T17:36:58.000Z",
+          "score": 3,
+          "positive": [
+            "unveils"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8ffda521f8dc1f77",
+          "title": "Google Launches Gemini Helium As A Lower-Cost AI Model Amid Pricing War With OpenAI, Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZF9ocHJCU3FSTFREdHhSS3MwMmxPWEZLTnQ0VGFkZFlQMW4ycVJfdE1hR0hEOGcxNEE2Z1dmREhVVC1yaVVxYzZSYktha1RWNFlVaHR5MHVwVDBJbU5kODk2QzRqV0RUNjZrVjFYVXE2NWZaaF81NENQQV84OVI4LU05LWdtX0NQZ3AydTJxbUFFdEtjalVCNXhCVThkVmtfRG8wSmYxMDRkQzhnVGFGM3hqem9nd3hFV3pReVpqM3BuclN2OTBSYlpWNUttUlF6eUwyS3E4VURnVzFSbUxLUkRWSzFfdEI1WEE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-18T17:12:53.000Z",
+          "score": 3,
+          "positive": [
+            "launches"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "066a5d65b850ff92",
+          "title": "Google launches Gemini 4 Helium on Gemini apps and APIs",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0NrQkozR1o2VmpqQ0Y5WkJNVUk1YzRBVEhYaEZGbnhDOG8yN0l5RHFEVEJtdGQ0NklablhiaGZQaU5tNHgyem5waHhuVDB2MkRlc1lSdGJmVHBJMkk5YTVQanFIa2dpZFlzY0NuYThqd2p4TGJTTmJ1ck9HVkx4RWdvRDBOakphWllFWlptVk0?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-18T17:09:35.000Z",
+          "score": 3,
+          "positive": [
+            "launches"
+          ],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 41,
+      "headlines": 42,
       "index": 0.8,
       "mean_headline": 0.1,
       "sample": [
+        {
+          "id": "b8314404ecd660b4",
+          "title": "OpenAI status: Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+          "url": "https://status.openai.com//incidents/01MA5BNV2RZZF6BR4WXDGV5ECD",
+          "source": "openai-status",
+          "published_at": "2026-12-18T19:57:15.735Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "29f03a2d3c582fd9",
           "title": "How Andrew Garfield says he prepared to play OpenAI CEO Sam Altman in new film",
@@ -1240,17 +1257,6 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeURsZ0pBbTNnb1M5Um1JY0ZPNlZpMGluWEppWTRqdlhDSzZHV3BhMHVDNUJPOEN3dFQ5VEZTMWFiRzRpVmFWMmpCakFHUVJQaWdhbm9qd1RtZl9CekNmZVhuWjV6eVFzWUo0UkFMWEtnUFJjRkhYa201OUlsZkQ1Vk5teldEX25pUFNvcExCMEFaTGdYSGhZN21LYldfUVdSbEprQVd0ZGFQUQ?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-18T18:19:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "6d48cf686dd34283",
-          "title": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tcDNtRHBkQzZjZEUyS0ZycXl3YjhQMG9YbEh6VjlZUUhVaFE2UmJhNUtEMnhqXzVhRlp1eExLdkRKTkZ1cjBpbjIwS3Z5V3FVMzlwWVlfOXk?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-18T18:15:36.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1411,10 +1417,32 @@
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 59,
-      "index": -1.9,
+      "headlines": 60,
+      "index": -1.3,
       "mean_headline": -0.2,
       "sample": [
+        {
+          "id": "6bedd5d4f9678eea",
+          "title": "During Thursday’s heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade repor",
+          "url": "https://bsky.app/profile/nytimes.com/post/3n4xr5grm4s2l",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-18T19:47:22.279Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ff1bffb4dbc876e3",
+          "title": "Nvidia Eyes New Cloud Business Model as Scrutiny Mounts",
+          "url": "https://bloomberg.com/news/videos/2026-12-18/bloomberg-tech-12-18-2026-video",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-18T19:11:25.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "7e3743497730c872",
           "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
@@ -1486,38 +1514,29 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "b1138e2a98966929",
-          "title": "Lumana Brings NVIDIA Powered AI Video Agents to Retail",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa0RpaGxYN1dpdXljTUUzQWtzRHJySllkZkN3RGJOb3U4YXR5eHRoTDhqSUh4V3RLOGZNSGs4Mk5UWTBZbGFEN1pRaDNZZjFhM1M0Tl9ham5rVnJsOVZlczVqLUJ2ZzRmOXNRbHNEdG80NVVTTExKQms1dV84UVlhNkJqM0VJQ0w1c21wOUtaYkRPY0pHbWsxSjhNaXp6ZFVfWUVhUTNVWmI?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-18T17:46:49.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "165410673f443d24",
-          "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-          "url": "https://nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-          "source": "nyt-tech",
-          "published_at": "2026-12-18T17:43:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 11,
-      "index": -11.6,
-      "mean_headline": -1.5,
+      "headlines": 12,
+      "index": -13.3,
+      "mean_headline": -1.7,
       "sample": [
+        {
+          "id": "ca29de21c77d1be7",
+          "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+          "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks",
+          "source": "the-decoder",
+          "published_at": "2026-12-18T19:14:55.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "risks"
+          ],
+          "clickbait": []
+        },
         {
           "id": "aaea0c24f7a0e852",
           "title": "Not just AI holdouts: Why some of Microsoft’s true believers are taking the buyout",
@@ -1601,17 +1620,6 @@
           "negative": [
             "hacking"
           ],
-          "clickbait": []
-        },
-        {
-          "id": "5a212f04d86f2ad1",
-          "title": "Roundhill MSFT WeeklyPay ETF (MSFW.N) | Stock Price & Latest News",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55S2hBcjNTMVN1aGxyc25saS1SQ1Vwb1Q0MTV2S2N2WE12cnQ5TlZIeVJtRzNRTEpGNFpzSE03Q3JKczRTaDIzZERCNWp3SjgtVzd4NTJ5Vnd3THNYaUh3dzRBcmozS3FYbkow?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-18T15:22:51.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
           "clickbait": []
         }
       ]
