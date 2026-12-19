@@ -25,33 +25,33 @@ Also: [free tools](https://siren.watch/free-tools.html) · [verify a reading](ht
 
 ## Top 10 scored stories
 
-Newsroom window as of 2026-12-19 21:44 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
+Newsroom window as of 2026-12-19 22:26 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
 
-1. [OpenAI says its researchers often can't tell what their AI tools decided, even on key choices](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-18 21:13 UTC · score 80.7 · attention
-2. [Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking](https://news.google.com/rss/articles/CBMisAFBVV95cUxOZW1pTl9PcS1OTWJpNlowajdHTmFDM0dLbWV1VVBsQ0FYSGhFQWpucFVBRDQ4d09UME5hQWlpWWY3WXZkQlBERVpKNmJRdmwtR0lQa1dRLUp5RDZIVGh3Q1pWbnhiQ3dNOVIzSURzMUtxdGxnUjNiYXlzV3d0aFJYNW5RNHhFaTBNbWdYMFZFNnl4TGhJRjNqbXNsQ19mZS1IZEVpZzlpU01TUExmTHNueA?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-18 17:00 UTC · score 80.0 · attention
-3. [ChatGPT’s Skydive voice control is now on Windows](https://bsky.app/profile/theverge.com/post/3n4y4htw4662b) — Bluesky — AI posts from vetted newsrooms and reporters · 2026-12-18 23:04 UTC · score 79.1 · attention
-4. [AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal](https://news.google.com/rss/articles/CBMingFBVV95cUxOalJnWG52a3ZxM3NtdFp4ejNESUFKMUE4eDdUREN5UnNOU3pKSlJDbnZnbzhYNURYZ3FiX2FxRmMzc3JUTGsyeS0yQlpzRm5IMFBmemVuQTdMems0NDY2bzlUc2lfR2RDZ0planpXa2UtQlN5RnZiV09ULXlhYkpYOW5VZHFMRFpMeVBQU3lpZGprdWdxbGQyNVNKWUo5Zw?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-18 15:51 UTC · score 75.5 · attention
-5. [AI startup Mercor confirms second cyberattack this year after Anthropic pause](https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-17 22:05 UTC · score 75.4 · attention
-6. [Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-18 17:10 UTC · score 74.9 · attention
-7. [Robinhood users trading with Grok AI can opt out of human controls](https://news.google.com/rss/articles/CBMihAFBVV95cUxPYmtTYnBLYldUSmlDQXNSUGlwVXlwWjNLcy1UTGVjYzdxVExrSU1PYjlCTEtXaHotNUlqRWJPRjhmZzJFcTJ2N2lYeEs2N2tKRkd1M2NjWmM2cXFSLWxHRDBXZTRBMk1OdzF6cWRNdEtWemFKUW00MklpWjRZOVhsaUNfNE8?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-18 18:34 UTC · score 73.4 · attention
-8. [People are going viral turning GPT-6.3 Astra into a surveillance machine](https://bsky.app/profile/theverge.com/post/3n4v5sptaej2f) — Bluesky — AI posts from vetted newsrooms and reporters · 2026-12-17 18:53 UTC · score 71.5 · attention
-9. [Anthropic expands Claude safeguards on AI research](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-19 04:50 UTC · score 70.1 · attention
-10. [U.S. Bankers 'Rattled' by Wave of AI-Agent-Powered, Self-Directing Cyberattacks](https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089) — Hacker News AI stories (72h) · 2026-12-19 10:41 UTC · score 69.0 · attention
+1. [Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking](https://news.google.com/rss/articles/CBMisAFBVV95cUxOZW1pTl9PcS1OTWJpNlowajdHTmFDM0dLbWV1VVBsQ0FYSGhFQWpucFVBRDQ4d09UME5hQWlpWWY3WXZkQlBERVpKNmJRdmwtR0lQa1dRLUp5RDZIVGh3Q1pWbnhiQ3dNOVIzSURzMUtxdGxnUjNiYXlzV3d0aFJYNW5RNHhFaTBNbWdYMFZFNnl4TGhJRjNqbXNsQ19mZS1IZEVpZzlpU01TUExmTHNueA?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-18 17:00 UTC · score 79.8 · attention
+2. [ChatGPT’s Skydive voice control is now on Windows](https://bsky.app/profile/theverge.com/post/3n4y4htw4662b) — Bluesky — AI posts from vetted newsrooms and reporters · 2026-12-18 23:04 UTC · score 79.0 · attention
+3. [AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal](https://news.google.com/rss/articles/CBMingFBVV95cUxOalJnWG52a3ZxM3NtdFp4ejNESUFKMUE4eDdUREN5UnNOU3pKSlJDbnZnbzhYNURYZ3FiX2FxRmMzc3JUTGsyeS0yQlpzRm5IMFBmemVuQTdMems0NDY2bzlUc2lfR2RDZ0planpXa2UtQlN5RnZiV09ULXlhYkpYOW5VZHFMRFpMeVBQU3lpZGprdWdxbGQyNVNKWUo5Zw?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-18 15:51 UTC · score 75.4 · attention
+4. [AI startup Mercor confirms second cyberattack this year after Anthropic pause](https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-17 22:05 UTC · score 75.3 · attention
+5. [Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-18 17:10 UTC · score 74.8 · attention
+6. [Robinhood users trading with Grok AI can opt out of human controls](https://news.google.com/rss/articles/CBMihAFBVV95cUxPYmtTYnBLYldUSmlDQXNSUGlwVXlwWjNLcy1UTGVjYzdxVExrSU1PYjlCTEtXaHotNUlqRWJPRjhmZzJFcTJ2N2lYeEs2N2tKRkd1M2NjWmM2cXFSLWxHRDBXZTRBMk1OdzF6cWRNdEtWemFKUW00MklpWjRZOVhsaUNfNE8?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-18 18:34 UTC · score 73.2 · attention
+7. [People are going viral turning GPT-6.3 Astra into a surveillance machine](https://bsky.app/profile/theverge.com/post/3n4v5sptaej2f) — Bluesky — AI posts from vetted newsrooms and reporters · 2026-12-17 18:53 UTC · score 71.4 · attention
+8. [OpenAI says its researchers often can't tell what their AI tools decided, even on key choices](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-18 21:13 UTC · score 70.5 · attention
+9. [Anthropic expands Claude safeguards on AI research](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-19 04:50 UTC · score 69.9 · attention
+10. [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated) — TechCrunch — AI · 2026-12-19 20:43 UTC · score 69.4 · attention
 
 ## Leaders most covered this week
 
 Stories in the press naming each person over the last 7 days (Google News search). Coverage is not a statement by the person.
 
-- Sundar Pichai (Alphabet): 265+ stories
-- Sam Altman (OpenAI): 194 stories
-- Mark Zuckerberg (Meta): 185+ stories
-- Elon Musk (xAI): 169+ stories
+- Sundar Pichai (Alphabet): 265 stories
+- Sam Altman (OpenAI): 196 stories
+- Mark Zuckerberg (Meta): 184+ stories
+- Elon Musk (xAI): 168 stories
 - Jensen Huang (Nvidia): 148+ stories
 - Dario Amodei (Anthropic): 137+ stories
 - Greg Brockman (OpenAI): 136 stories
 - Alex Karp (Palantir): 95 stories
-- Mustafa Suleyman (Microsoft AI): 92 stories
-- Geoffrey Hinton (University of Toronto): 91 stories
+- Mustafa Suleyman (Microsoft AI): 90 stories
+- Geoffrey Hinton (University of Toronto): 90 stories
 
 ## Takeover Watch
 
