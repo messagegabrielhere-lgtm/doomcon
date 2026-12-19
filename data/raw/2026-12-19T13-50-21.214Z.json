@@ -1,0 +1,832 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-19T13:50:21.214Z",
+  "readings": [
+    {
+      "source": "arxiv",
+      "pillar": "capability",
+      "ok": true,
+      "value": 2067,
+      "unit": "papers/7d",
+      "observed_at": "2026-12-19T13:50:21.233Z",
+      "meta": {
+        "window_days": 7,
+        "window_from": "202612121350",
+        "window_to": "202612191350",
+        "categories": [
+          "cs.AI",
+          "cs.LG",
+          "cs.CL"
+        ]
+      }
+    },
+    {
+      "source": "github-releases",
+      "pillar": "capability",
+      "ok": true,
+      "value": 85,
+      "unit": "releases/30d",
+      "observed_at": "2026-12-19T13:50:21.237Z",
+      "meta": {
+        "window_days": 30,
+        "repos": 13,
+        "feed_cap": 10,
+        "truncated_repos": [
+          "openai/openai-python",
+          "openai/openai-agents-python",
+          "anthropics/anthropic-sdk-python",
+          "ollama/ollama",
+          "unslothai/unsloth",
+          "langchain-ai/langchain"
+        ],
+        "per_repo": {
+          "openai/openai-python": 10,
+          "openai/openai-agents-python": 10,
+          "anthropics/anthropic-sdk-python": 10,
+          "googleapis/python-genai": 7,
+          "vllm-project/vllm": 8,
+          "sgl-project/sglang": 2,
+          "ollama/ollama": 10,
+          "huggingface/transformers": 7,
+          "huggingface/diffusers": 0,
+          "unslothai/unsloth": 10,
+          "langchain-ai/langchain": 10,
+          "run-llama/llama_index": 0,
+          "modelcontextprotocol/python-sdk": 1
+        }
+      }
+    },
+    {
+      "source": "hf-datasets",
+      "pillar": "capability",
+      "ok": true,
+      "value": 1803,
+      "unit": "datasets/24h",
+      "observed_at": "2026-12-19T13:50:21.238Z",
+      "meta": {
+        "window_hours": 24,
+        "pages_fetched": 2,
+        "page_size": 1000,
+        "oldest_scanned": "2026-12-18T12:24:54.000Z"
+      }
+    },
+    {
+      "source": "huggingface",
+      "pillar": "capability",
+      "ok": true,
+      "value": 3978,
+      "unit": "models/24h",
+      "observed_at": "2026-12-19T13:50:21.239Z",
+      "meta": {
+        "window_hours": 24,
+        "pages_fetched": 4,
+        "page_size": 1000,
+        "oldest_scanned": "2026-12-18T13:44:28.000Z"
+      }
+    },
+    {
+      "source": "openrouter",
+      "pillar": "capability",
+      "ok": true,
+      "value": 43,
+      "unit": "models/30d",
+      "observed_at": "2026-12-19T13:50:21.239Z",
+      "meta": {
+        "window_days": 30,
+        "catalogue_size": 479,
+        "newest_listed_at": "2026-12-19T02:07:52.000Z"
+      }
+    },
+    {
+      "source": "datacrunch",
+      "pillar": "compute",
+      "ok": true,
+      "value": 2.051,
+      "unit": "usd/gpu/hour",
+      "observed_at": "2026-12-19T13:50:22.729Z",
+      "meta": {
+        "models": [
+          "H100",
+          "A100 80GB",
+          "L40S"
+        ],
+        "models_used": [
+          "A100 80GB",
+          "H100",
+          "L40S"
+        ],
+        "offers_used": 4,
+        "cheapest": 0.979,
+        "dearest": 2.81,
+        "direction": "higher = tighter GPU cloud market",
+        "source_note": "median of spot (else on-demand) $/hr for frozen single-GPU models; uncalibrated until forward reference"
+      }
+    },
+    {
+      "source": "sec-fts",
+      "pillar": "compute",
+      "ok": true,
+      "value": 3352,
+      "unit": "filings/30d",
+      "observed_at": "2026-12-19T13:50:21.239Z",
+      "meta": {
+        "query": "\"artificial intelligence\"",
+        "window_days": 30,
+        "startdt": "2026-11-19",
+        "enddt": "2026-12-19",
+        "relation": "eq",
+        "attempts": [
+          {
+            "round": 1,
+            "ua_index": 0,
+            "status": 200
+          }
+        ],
+        "source_note": "efts.sec.gov full-text search; total hit count, not a page of rows"
+      }
+    },
+    {
+      "source": "stockanalysis",
+      "pillar": "compute",
+      "ok": true,
+      "value": 1.1724999999999999,
+      "unit": "mean_abs_percent_change",
+      "observed_at": "2026-12-19T13:50:21.239Z",
+      "meta": {
+        "provider": "stockanalysis",
+        "basket": [
+          "NVDA",
+          "AMD",
+          "TSM",
+          "AVGO"
+        ],
+        "quotes": [
+          {
+            "ticker": "NVDA",
+            "cp": 2.5,
+            "price": 141.22,
+            "trade_date": "2026-12-18",
+            "market_state": "closed"
+          },
+          {
+            "ticker": "AMD",
+            "cp": 1.12,
+            "price": 512.84,
+            "trade_date": "2026-12-18",
+            "market_state": "closed"
+          },
+          {
+            "ticker": "TSM",
+            "cp": -0.56,
+            "price": 355.06,
+            "trade_date": "2026-12-18",
+            "market_state": "closed"
+          },
+          {
+            "ticker": "AVGO",
+            "cp": 0.51,
+            "price": 391.05,
+            "trade_date": "2026-12-18",
+            "market_state": "closed"
+          }
+        ],
+        "signed_mean_percent": 0.8925000000000001,
+        "direction": "higher = larger AI-equity repricing, in either direction",
+        "source_status": "UNOFFICIAL, Cloudflare-fronted, optional — index must never depend on it"
+      }
+    },
+    {
+      "source": "vastai",
+      "pillar": "compute",
+      "ok": true,
+      "value": 0.4037037037037037,
+      "unit": "usd/gpu/hour",
+      "observed_at": "2026-12-19T13:50:21.970Z",
+      "meta": {
+        "gpu_name": "RTX 4090",
+        "offers_returned": 64,
+        "offers_used": 64,
+        "cheapest": 0.06814814814814815,
+        "dearest": 0.47407407407407404,
+        "direction": "higher = tighter GPU spot market",
+        "source_note": "page is hard-capped at 64 offers, sorted cheapest-first; this is the market floor"
+      }
+    },
+    {
+      "source": "hn",
+      "pillar": "attention",
+      "ok": true,
+      "value": 1473,
+      "unit": "points/24h",
+      "observed_at": "2026-12-19T13:50:21.240Z",
+      "meta": {
+        "stories": 131,
+        "comments": 1316,
+        "exhaustive_count": true,
+        "window_seconds": 86400,
+        "window_start": "2026-12-18T13:50:21.000Z",
+        "window_end": "2026-12-19T13:50:21.240Z",
+        "query": "AI (title only, tags=story)"
+      }
+    },
+    {
+      "source": "intelligence-arena",
+      "pillar": "attention",
+      "ok": true,
+      "value": 148072,
+      "unit": "mentions",
+      "observed_at": "2026-12-19T13:50:28.073Z",
+      "meta": {
+        "endpoint": "https://www.intelligencearena.ai/api/arena/latest",
+        "models": 183,
+        "snapshot_newest": "2026-12-19T04:10:59.000Z",
+        "snapshot_oldest": "2026-12-19T04:10:59.000Z",
+        "snapshot_age_hours": 10,
+        "max_age_hours": 168,
+        "unparseable_dates": 0,
+        "regimes": {
+          "bull": 22,
+          "bear": 27,
+          "neutral": 134
+        },
+        "license": "CC BY 4.0 (methodology & aggregated rankings)",
+        "note": "Sum of IntelligenceArena f5_mention_count across their model catalogue. Attention amplitude from their multi-signal corpus, not a leaderboard position."
+      }
+    },
+    {
+      "source": "wikipedia",
+      "pillar": "attention",
+      "ok": true,
+      "value": 73490.85714285716,
+      "unit": "pageviews/day",
+      "observed_at": "2026-12-18T23:59:59.999Z",
+      "meta": {
+        "per_article_mean": {
+          "Artificial_intelligence": 13199.857142857143,
+          "Large_language_model": 3091.285714285714,
+          "Artificial_general_intelligence": 1675.2857142857142,
+          "OpenAI": 7799.857142857143,
+          "ChatGPT": 34627.57142857143,
+          "Anthropic": 10058.857142857143,
+          "Machine_learning": 1638.7142857142858,
+          "Google_DeepMind": 1122.7142857142858,
+          "Generative_artificial_intelligence": 276.7142857142857
+        },
+        "articles": 9,
+        "window_days": 7,
+        "window_start": "2026121200",
+        "window_end": "2026121800",
+        "fetched_at": "2026-12-19T13:50:21.240Z"
+      }
+    },
+    {
+      "source": "wikipedia-zh",
+      "pillar": "attention",
+      "ok": true,
+      "value": 321.3968253968254,
+      "unit": "pageviews/day",
+      "observed_at": "2026-12-19T13:50:21.878Z",
+      "meta": {
+        "project": "zh.wikipedia",
+        "articles": [
+          "人工智能",
+          "大型语言模型",
+          "通用人工智能",
+          "OpenAI",
+          "ChatGPT",
+          "Anthropic",
+          "机器学习",
+          "Google_DeepMind",
+          "生成式人工智能"
+        ],
+        "window_days": 7,
+        "window_from": "2026-12-12",
+        "window_to": "2026-12-18",
+        "direction": "higher = more Chinese-language public curiosity about AI",
+        "source_note": "uncalibrated; candidate for reference-addenda after 300 forward days"
+      }
+    },
+    {
+      "source": "federal-register",
+      "pillar": "governance",
+      "ok": true,
+      "value": 20,
+      "unit": "documents/30d",
+      "observed_at": "2026-12-19T13:50:21.241Z",
+      "meta": {
+        "window_days": 30,
+        "window_start": "2026-11-20",
+        "window_end": "2026-12-19",
+        "term": "artificial intelligence",
+        "api_description": "Documents matching 'artificial intelligence' and published from 11/20/2026 to 12/19/2026"
+      }
+    },
+    {
+      "source": "govuk",
+      "pillar": "governance",
+      "ok": true,
+      "value": 243,
+      "unit": "documents/30d",
+      "observed_at": "2026-12-19T13:50:21.241Z",
+      "meta": {
+        "window_days": 30,
+        "window_start": "2026-11-20",
+        "window_end": "2026-12-19",
+        "query": "\"artificial intelligence\""
+      }
+    },
+    {
+      "source": "kalshi",
+      "pillar": "markets",
+      "ok": true,
+      "value": 0.01576190037979958,
+      "unit": "prob_points/day",
+      "observed_at": "2026-12-19T13:50:31.574Z",
+      "meta": {
+        "endpoint": "trade-api/v2",
+        "series_probed": 30,
+        "series_ok": 30,
+        "series_failed": 0,
+        "series_failures": [],
+        "events_open": 39,
+        "markets_screened": 175,
+        "markets_in_basket": 151,
+        "rejected": {
+          "not_active": 21,
+          "no_24h_reference": 3
+        },
+        "rejected_off_topic": 0,
+        "text_gate_misses": 50,
+        "total_volume_contracts": 6361586.880000001,
+        "max_single_market_weight": 0.09046181885988798,
+        "legacy_integer_fields_seen": 0,
+        "unweighted_mean_yes_price": 0.37570860927152305,
+        "discovery": {
+          "ok": true,
+          "category": "Science and Technology",
+          "freeze_date": "2026-09-23",
+          "series_in_category": 464,
+          "ai_tagged_now": 220,
+          "basket_members_ai_tagged_here": 22,
+          "ai_tagged_not_in_basket": 198,
+          "ai_tagged_not_in_basket_updated_since_freeze": 198,
+          "ai_tagged_refreeze_candidates": [
+            "AIDEBATES",
+            "AILEGISLATION",
+            "AITURING",
+            "ALTMAN",
+            "APPLEAI",
+            "CHINALLM",
+            "CHINATOPLLM",
+            "GPT45",
+            "GPT4P5",
+            "GPT5",
+            "GPTPARAM",
+            "IMOAI"
+          ]
+        },
+        "top_contributors": [
+          {
+            "question": "Where will Waymo operate in 2026? — Denver, CO",
+            "ticker": "KXWAYMOCITY-26DEC-DEN",
+            "move": 0.1,
+            "volume": 362981.2
+          },
+          {
+            "question": "Which companies will have a top-ranked AI model this year? — OpenAI",
+            "ticker": "KXTOPAI-27-JAN01-OPEN",
+            "move": 0.040000000000000036,
+            "volume": 396101.52
+          },
+          {
+            "question": "When will OpenAI achieve AGI? — Before 2030",
+            "ticker": "OAIAGI-29",
+            "move": 0.04800000000000004,
+            "volume": 215150.14
+          },
+          {
+            "question": "Where will Waymo operate in 2026? — Las Vegas, NV",
+            "ticker": "KXWAYMOCITY-26DEC-LAS",
+            "move": 0.07999999999999999,
+            "volume": 89378.19
+          },
+          {
+            "question": "When will Anthropic release Opus 5.6+? — Before Jan 1, 2027",
+            "ticker": "KXCLAUDE-OPUS56-27JAN01",
+            "move": 0.18999999999999995,
+            "volume": 28015.54
+          },
+          {
+            "question": "When will Anthropic release Opus 5.6+? — Before Dec 25, 2026",
+            "ticker": "KXCLAUDE-OPUS56-26DEC25",
+            "move": 0.27,
+            "volume": 9565.82
+          },
+          {
+            "question": "When will OpenAI achieve AGI? — Before 2027",
+            "ticker": "OAIAGI-26",
+            "move": 0.006000000000000002,
+            "volume": 418952.19
+          },
+          {
+            "question": "Will an AI model using neuralese recurrence be first released to the public before 2027?",
+            "ticker": "KXAINEURALESE-27",
+            "move": 0.06000000000000005,
+            "volume": 38043.28
+          }
+        ],
+        "top_markets": [
+          {
+            "question": "Tesla Optimus released this year? — Before 2027",
+            "url": "https://kalshi.com/markets/kxteslaoptimus",
+            "probability": 0.01,
+            "volume": 575480.72,
+            "volume_unit": "contracts",
+            "close_time": "2026-12-31T04:59:00Z",
+            "source": "kalshi"
+          },
+          {
+            "question": "When will OpenAI achieve AGI? — Before 2027",
+            "url": "https://kalshi.com/markets/kxoaiagi",
+            "probability": 0.02,
+            "volume": 418952.19,
+            "volume_unit": "contracts",
+            "close_time": "2027-01-01T04:59:00Z",
+            "source": "kalshi"
+          },
+          {
+            "question": "Which companies will have a top-ranked AI model this year? — OpenAI",
+            "url": "https://kalshi.com/markets/kxtopai",
+            "probability": 0.95,
+            "volume": 396101.52,
+            "volume_unit": "contracts",
+            "close_time": "2027-01-01T15:00:00Z",
+            "source": "kalshi"
+          },
+          {
+            "question": "Will Anthropic announce a Millennium Prize solution? — Before Jan 1, 2027",
+            "url": "https://kalshi.com/markets/kxanthropicmillennium",
+            "probability": 0.03,
+            "volume": 392801.04,
+            "volume_unit": "contracts",
+            "close_time": "2027-01-01T04:59:00Z",
+            "source": "kalshi"
+          },
+          {
+            "question": "When will Anthropic release Mythos? — Before Jan 1, 2027",
+            "url": "https://kalshi.com/markets/kxclaude",
+            "probability": 0.01,
+            "volume": 387782.29,
+            "volume_unit": "contracts",
+            "close_time": "2027-01-01T04:59:00Z",
+            "source": "kalshi"
+          },
+          {
+            "question": "Where will Waymo operate in 2026? — Denver, CO",
+            "url": "https://kalshi.com/markets/kxwaymocity",
+            "probability": 0.22,
+            "volume": 362981.2,
+            "volume_unit": "contracts",
+            "close_time": "2026-12-31T15:00:00Z",
+            "source": "kalshi"
+          },
+          {
+            "question": "Will OpenAI increase the cost of ChatGPT? — Before 2027",
+            "url": "https://kalshi.com/markets/kxgptcost",
+            "probability": 0.01,
+            "volume": 302738.06,
+            "volume_unit": "contracts",
+            "close_time": "2027-01-01T15:00:00Z",
+            "source": "kalshi"
+          },
+          {
+            "question": "Will a Chinese AI model be #1 this year? — Before 2027",
+            "url": "https://kalshi.com/markets/kxbestllmchina",
+            "probability": 0.01,
+            "volume": 220900.77,
+            "volume_unit": "contracts",
+            "close_time": "2027-01-01T15:00:00Z",
+            "source": "kalshi"
+          }
+        ],
+        "direction": "higher = regulated real-money AI markets repricing harder",
+        "definition": "volume-weighted mean |24h YES price change| across live independent non-ladder binary AI markets on Kalshi, weights = lifetime contract volume"
+      }
+    },
+    {
+      "source": "manifold",
+      "pillar": "markets",
+      "ok": true,
+      "value": 66544.65537597843,
+      "unit": "mana/24h",
+      "observed_at": "2026-12-19T13:50:23.533Z",
+      "meta": {
+        "terms": [
+          "AGI",
+          "artificial general intelligence",
+          "superintelligence",
+          "AI capabilities",
+          "OpenAI",
+          "Anthropic"
+        ],
+        "markets_in_basket": 241,
+        "markets_screened": 300,
+        "rejected": {
+          "off_topic_excluded": 1,
+          "off_topic": 20
+        },
+        "rejected_off_topic": 21,
+        "match_rule": "matchAiQuestion v1: slug allow-list, then exclusions, then keyword score >= 2",
+        "total_volume_lifetime_mana": 5003059.130188477,
+        "mean_probability": 0.358644246394025,
+        "top_contributors": [
+          {
+            "question": "Will AI wipe out humanity by 2030? [resolves N/A in 2027]",
+            "slug": "will-ai-wipe-out-humanity-by-2030-r",
+            "volume_24h": 42123.170606251726
+          },
+          {
+            "question": "Will OpenAI change its name by the end of 2026?",
+            "slug": "will-openai-change-its-name-by-the",
+            "volume_24h": 6240.105086335643
+          },
+          {
+            "question": "Will Anthropic release a new Claude Opus or Fable model before December 21, 2026?",
+            "slug": "will-anthropic-release-a-new-claude-9t89yCc6qc",
+            "volume_24h": 5874.389727105255
+          },
+          {
+            "question": "Will we get AGI before 2027?",
+            "slug": "will-we-get-agi-before-2027-d7b5f2b00ace",
+            "volume_24h": 2000
+          },
+          {
+            "question": "Will Anthropic release a new Opus model by 12/20/26?",
+            "slug": "will-anthropic-release-a-new-opus-m",
+            "volume_24h": 1587.5626276745838
+          },
+          {
+            "question": "Will a new lab create a top-performing AI frontier model before 2028?",
+            "slug": "will-a-new-lab-create-a-topperformi",
+            "volume_24h": 1159.9903819188532
+          },
+          {
+            "question": "[ACX 2026] Will the U.S. enact an AI safety federal statute or executive order in 2026?",
+            "slug": "acx-2026-will-the-us-enact-an-ai-sa",
+            "volume_24h": 1000
+          },
+          {
+            "question": "Will one AI lab pull ahead before 2028?",
+            "slug": "will-one-ai-lab-pull-ahead-before-2",
+            "volume_24h": 650.1456483166311
+          }
+        ],
+        "top_markets": [
+          {
+            "question": "Will AI wipe out humanity by 2030? [resolves N/A in 2027]",
+            "url": "https://manifold.markets/EliezerYudkowsky/will-ai-wipe-out-humanity-by-2030-r",
+            "probability": 0.2,
+            "volume": 1488159.4805750507,
+            "volume_unit": "mana",
+            "close_time": "2027-01-02T07:59:00.000Z",
+            "source": "manifold"
+          },
+          {
+            "question": "Anthropic flips Apple before 2030?",
+            "url": "https://manifold.markets/Bayesian/anthropic-laps-apple-in-2030",
+            "probability": 0.39,
+            "volume": 534126.6688601954,
+            "volume_unit": "mana",
+            "close_time": "2030-12-31T23:59:00.000Z",
+            "source": "manifold"
+          },
+          {
+            "question": "Superhuman mathematical problem solving before 2030, assuming no AGI yet?",
+            "url": "https://manifold.markets/dreev/superhuman-mathematical-problem-sol",
+            "probability": 0.919,
+            "volume": 405296.77379261336,
+            "volume_unit": "mana",
+            "close_time": "2029-12-31T23:59:00.000Z",
+            "source": "manifold"
+          },
+          {
+            "question": "Will we get AGI before 2027?",
+            "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2027-d7b5f2b00ace",
+            "probability": 0.023,
+            "volume": 318848.98474847595,
+            "volume_unit": "mana",
+            "close_time": "2027-03-01T22:59:00.000Z",
+            "source": "manifold"
+          },
+          {
+            "question": "Will we get AGI before 2028?",
+            "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2028-ff560f9e9346",
+            "probability": 0.298,
+            "volume": 185802.00267417988,
+            "volume_unit": "mana",
+            "close_time": "2028-03-03T22:59:00.000Z",
+            "source": "manifold"
+          },
+          {
+            "question": "Will we get AGI before 2030?",
+            "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2030",
+            "probability": 0.587,
+            "volume": 145451.94620163887,
+            "volume_unit": "mana",
+            "close_time": "2030-03-01T22:59:00.000Z",
+            "source": "manifold"
+          },
+          {
+            "question": "Is Martin Shkreli’s claim of P=BQP from OpenAI legitimate?",
+            "url": "https://manifold.markets/Sketchy/is-martin-shkrelis-claim-of-pbqp-br",
+            "probability": 0.028,
+            "volume": 138742.30267245666,
+            "volume_unit": "mana",
+            "close_time": "2026-12-31T20:39:00.000Z",
+            "source": "manifold"
+          },
+          {
+            "question": "[ACX 2026] Will OpenAI file for an IPO during 2026?",
+            "url": "https://manifold.markets/DaftPunkRock/acx-2026-will-openai-file-for-an-ip",
+            "probability": 0.01,
+            "volume": 126944.04727371752,
+            "volume_unit": "mana",
+            "close_time": "2026-12-31T23:59:00.000Z",
+            "source": "manifold"
+          }
+        ],
+        "direction": "higher = more play-money volume on live AI questions",
+        "definition": "sum of 24h MANA volume across live binary AI markets matching fixed terms"
+      }
+    },
+    {
+      "source": "polymarket",
+      "pillar": "markets",
+      "ok": true,
+      "value": 0.02690475876485636,
+      "unit": "prob_points/day",
+      "observed_at": "2026-12-19T13:50:26.377Z",
+      "meta": {
+        "terms": [
+          "AGI",
+          "artificial general intelligence",
+          "superintelligence",
+          "AI model",
+          "AI safety",
+          "AI regulation",
+          "OpenAI",
+          "Anthropic",
+          "Google DeepMind",
+          "xAI",
+          "DeepSeek",
+          "ChatGPT"
+        ],
+        "markets_screened": 2545,
+        "markets_passing_screen": 343,
+        "markets_in_basket": 96,
+        "events_in_basket": 96,
+        "rejected": {
+          "no_1d_reference": 156,
+          "not_binary": 21,
+          "not_tradeable": 654,
+          "neg_risk": 1164,
+          "ladder_leg_collapsed": 247,
+          "off_topic": 204,
+          "never_traded": 3
+        },
+        "rejected_off_topic": 204,
+        "allow_listed": 38,
+        "match_rule": "matchAiQuestion v1: slug allow-list, then exclusions, then keyword score >= 2",
+        "total_volume_usd": 8712079.516408999,
+        "max_single_market_weight": 0.2426115611800819,
+        "unweighted_mean_yes_price": 0.32570312500000015,
+        "top_contributors": [
+          {
+            "question": "Will any AI model reach 1575 Math Arena Score by December 31, 2026?",
+            "slug": "will-any-ai-model-reach-1575-math-arena-score-by-december-31-2026",
+            "move": 0.815,
+            "volume": 84176.555369
+          },
+          {
+            "question": "Will Anthropic's valuation hit (HIGH) $3.0T by December 31?",
+            "slug": "will-anthropics-valuation-hit-high-3pt0t-by-december-31",
+            "move": 0.0305,
+            "volume": 2113651.212601
+          },
+          {
+            "question": "OpenAI IPO closing market cap above $1T?",
+            "slug": "openai-ipo-closing-market-cap-above-1t",
+            "move": 0.025,
+            "volume": 1075144.060181
+          },
+          {
+            "question": "Next Claude Opus (5.6+) released by December 31, 2026?",
+            "slug": "next-claude-opus-released-by-december-31-2026",
+            "move": 0.19,
+            "volume": 116564.266878
+          },
+          {
+            "question": "Will a Chinese company have one of the top 3 AI models by December 31?",
+            "slug": "will-a-chinese-company-have-one-of-the-top-3-ai-models-by-december-31",
+            "move": 0.063,
+            "volume": 112145.664144
+          },
+          {
+            "question": "Will any AI model reach a Chatbot Arena score of at least 1550 by December 31?",
+            "slug": "will-any-ai-model-reach-a-chatbot-arena-score-of-at-least-1550-by-december-31-144-471-117",
+            "move": 0.095,
+            "volume": 57270.93998
+          },
+          {
+            "question": "Will Anthropic announce bankruptcy by December 31, 2028?",
+            "slug": "will-anthropic-announce-bankruptcy-by-december-31-2028",
+            "move": 0.01,
+            "volume": 468266.634429
+          },
+          {
+            "question": "OpenAI's Broadcom chip serves a public model before 2028?",
+            "slug": "openais-broadcom-chip-serves-a-public-model-before-2028",
+            "move": 0.045,
+            "volume": 83982.563287
+          }
+        ],
+        "top_markets": [
+          {
+            "question": "Will Anthropic's valuation hit (HIGH) $3.0T by December 31?",
+            "url": "https://polymarket.com/event/will-anthropics-valuation-hit-by-december-31",
+            "probability": 0.044,
+            "volume": 2113651.212601,
+            "volume_unit": "usd",
+            "close_time": "2027-01-05T04:59:00Z",
+            "source": "polymarket"
+          },
+          {
+            "question": "Will OpenAI IPO by December 31 2026?",
+            "url": "https://polymarket.com/event/openai-ipo-by",
+            "probability": 0.003,
+            "volume": 1163639.779035,
+            "volume_unit": "usd",
+            "close_time": "2027-01-01T04:59:00Z",
+            "source": "polymarket"
+          },
+          {
+            "question": "OpenAI IPO closing market cap above $1T?",
+            "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-above",
+            "probability": 0.645,
+            "volume": 1075144.060181,
+            "volume_unit": "usd",
+            "close_time": "2028-01-01T04:59:00Z",
+            "source": "polymarket"
+          },
+          {
+            "question": "OpenAI IPO before 2027?",
+            "url": "https://polymarket.com/event/ipos-before-2027",
+            "probability": 0.003,
+            "volume": 678744.100454,
+            "volume_unit": "usd",
+            "close_time": "2027-01-01T04:59:00Z",
+            "source": "polymarket"
+          },
+          {
+            "question": "Will Anthropic announce bankruptcy by December 31, 2028?",
+            "url": "https://polymarket.com/event/anthropic-announces-bankruptcy-by",
+            "probability": 0.135,
+            "volume": 468266.634429,
+            "volume_unit": "usd",
+            "close_time": "2029-01-01T04:59:00Z",
+            "source": "polymarket"
+          },
+          {
+            "question": "OpenAI announces it has achieved AGI before 2027?",
+            "url": "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2027",
+            "probability": 0.027,
+            "volume": 452142.023635,
+            "volume_unit": "usd",
+            "close_time": "2027-01-01T04:59:00Z",
+            "source": "polymarket"
+          },
+          {
+            "question": "OpenAI $1t+ IPO before 2027?",
+            "url": "https://polymarket.com/event/openai-1t-ipo-before-2027",
+            "probability": 0.006,
+            "volume": 325896.066416,
+            "volume_unit": "usd",
+            "close_time": "2027-01-01T04:59:00Z",
+            "source": "polymarket"
+          },
+          {
+            "question": "U.S. enacts AI safety bill before 2027?",
+            "url": "https://polymarket.com/event/us-enacts-ai-safety-bill-before-2027",
+            "probability": 0.021,
+            "volume": 216061.174014,
+            "volume_unit": "usd",
+            "close_time": "2027-01-01T04:59:00Z",
+            "source": "polymarket"
+          }
+        ],
+        "direction": "higher = live-money AI markets repricing harder",
+        "definition": "volume-weighted mean |1-day YES price change| across live independent binary AI questions, one member per event (deepest-traded leg), negRisk excluded"
+      }
+    }
+  ]
+}
