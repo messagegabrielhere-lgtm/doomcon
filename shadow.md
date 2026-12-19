@@ -1,0 +1,35 @@
+SHADOW 2026-12-19T22:20Z open=47 closed=1408 (paper forward test of every scan row; 24h hold, delayed prices, win/avg net of est. cost; evidence only, changes no rule)
+COIN_DOWN: n=340 win24h 40% avg24h -1.1% avg4h -1.7% best +5.8% worst -5.0% EDGE-
+  btc_up: False n=257 win 40% avg -1.4% EDGE-; True n=83 win 40% avg -0.1%
+  btc_vs_mark: <-1% n=151 win 35% avg -2.4% EDGE-; >+1% n=44 win 36% avg +0.9%; flat n=145 win 46% avg -0.3%
+  day: -10..-5% n=272 win 39% avg -1.7% EDGE-; -15..-10% n=44 win 52% avg +3.9%; <-15% n=24 win 33% avg -3.6% (n<30)
+  regime: RISK-OFF n=324 win 41% avg -1.0% EDGE-; UNKNOWN n=16 win 12% avg -3.1% (n<30)
+COIN_LONG: n=373 win24h 27% avg24h -2.7% avg4h -2.3% best +4.7% worst -4.6% EDGE-
+  btc_up: False n=165 win 36% avg -2.4% EDGE-; True n=208 win 21% avg -3.0% EDGE-
+  btc_vs_mark: <-1% n=82 win 41% avg -2.2% EDGE-; >+1% n=113 win 19% avg -3.2% EDGE-; flat n=178 win 26% avg -2.7% EDGE-
+  day: 10%+ n=45 win 33% avg -2.1% EDGE-; 5-10% n=328 win 27% avg -2.8% EDGE-
+  regime: RISK-OFF n=338 win 26% avg -3.0% EDGE-; UNKNOWN n=35 win 40% avg -0.0%
+COIN_LONG_PASS: n=326 win24h 29% avg24h -2.2% avg4h -1.8% best +5.1% worst -4.2% EDGE-
+  btc_up: False n=137 win 38% avg -1.9% EDGE-; True n=189 win 22% avg -2.5% EDGE-
+  btc_vs_mark: <-1% n=69 win 49% avg -0.4%; >+1% n=106 win 19% avg -2.7% EDGE-; flat n=151 win 26% avg -2.8% EDGE-
+  day: 10%+ n=27 win 30% avg +0.4% (n<30); 5-10% n=299 win 29% avg -2.5% EDGE-
+  regime: RISK-OFF n=294 win 28% avg -2.5% EDGE-; UNKNOWN n=32 win 38% avg +0.2%
+DIP_LONG: n=11 win24h 55% avg24h -1.2% avg4h -0.9% best +2.4% worst -4.7% (n<30)
+  btc_up: False n=8 win 38% avg -2.6% (n<30); True n=3 win 100% avg +2.5% (n<30)
+  btc_vs_mark: <-1% n=7 win 57% avg -1.5% (n<30); >+1% n=1 win 100% avg +1.9% (n<30); flat n=3 win 33% avg -1.5% (n<30)
+STOCK_LONG: n=150 win24h 30% avg24h -0.9% avg4h -1.3% best +1.0% worst -2.7% EDGE-
+  btc_up: False n=98 win 30% avg -1.5% EDGE-; True n=52 win 31% avg +0.1%
+  btc_vs_mark: <-1% n=53 win 21% avg -0.9% EDGE-; >+1% n=25 win 20% avg -0.9% (n<30); flat n=72 win 40% avg -0.9% EDGE-
+  day: 5-10% n=29 win 24% avg -0.9% (n<30); <5% n=121 win 31% avg -0.9% EDGE-
+  regime: RISK-OFF n=143 win 31% avg -0.8% EDGE-; UNKNOWN n=7 win 14% avg -2.6% (n<30)
+  rsi: 50-70 n=136 win 29% avg -1.1% EDGE-; 70+ n=14 win 36% avg +0.3% (n<30)
+  trend: above20 n=9 win 44% avg -1.4% (n<30); above50 n=141 win 29% avg -0.9% EDGE-
+  volx: 1.5x+ n=61 win 31% avg -1.5% EDGE-; <1.5x n=89 win 29% avg -0.6% EDGE-
+STOCK_PUT: n=208 win24h 43% avg24h -4.3% avg4h -10.8% best +2.5% worst -12.3% EDGE-
+  btc_up: False n=155 win 45% avg -0.7% EDGE-; True n=53 win 38% avg -14.9% EDGE-
+  btc_vs_mark: <-1% n=86 win 44% avg -1.0% EDGE-; >+1% n=32 win 38% avg -25.5% EDGE-; flat n=90 win 43% avg +0.1%
+  day: 10%+ n=34 win 26% avg -29.5% EDGE-; 5-10% n=58 win 41% avg +0.9%; <5% n=116 win 48% avg +0.5%
+  regime: RISK-OFF n=188 win 42% avg -5.1% EDGE-; UNKNOWN n=20 win 50% avg +2.8% (n<30)
+  rsi: 30-50 n=165 win 46% avg +0.3%; <30 n=43 win 30% avg -22.0% EDGE-
+  trend: above50 n=4 win 50% avg +5.5% (n<30); below20 n=204 win 43% avg -4.5% EDGE-
+  volx: 1.5x+ n=59 win 36% avg -2.3% EDGE-; <1.5x n=149 win 46% avg -5.1%
