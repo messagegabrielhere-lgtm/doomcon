@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-20T20:08:41.737Z",
-  "news_generated_at": "2026-12-20T20:08:41.737Z",
+  "generated_at": "2026-12-20T20:59:04.569Z",
+  "news_generated_at": "2026-12-20T20:59:04.569Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,7 +18,7 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 240,
+    "headlines_naming_a_company": 238,
     "companies_on_roster": 10,
     "companies_with_headlines": 9,
     "negative_pair_share": 0.102
@@ -27,27 +27,40 @@
     "leading": {
       "id": "amazon",
       "name": "Amazon",
-      "index": 3.6
+      "index": 7.2
     },
     "trailing": {
-      "id": "microsoft",
-      "name": "Microsoft",
-      "index": -12
+      "id": "apple",
+      "name": "Apple",
+      "index": -16
     },
     "most_discussed": {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 67
+      "headlines": 68
     }
   },
   "companies": [
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 1,
-      "index": 0,
-      "mean_headline": 0,
+      "headlines": 2,
+      "index": -16,
+      "mean_headline": -2,
       "sample": [
+        {
+          "id": "9a0127f4e9dc4db8",
+          "title": "Apple Delaying AI Listening Features on Apple Watch After Backlash",
+          "url": "https://bsky.app/profile/404media.co/post/3n54tmvxyie2f",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-20T20:15:06.677Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "backlash"
+          ],
+          "clickbait": []
+        },
         {
           "id": "b88017fe9cbf957d",
           "title": "Anthropic status: Some users unable to sign in with Apple on the Claude iOS app",
@@ -163,10 +176,43 @@
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 67,
-      "index": 1.7,
+      "headlines": 68,
+      "index": 1.8,
       "mean_headline": 0.2,
       "sample": [
+        {
+          "id": "4eeebdc6fb9e6a72",
+          "title": "US lawmakers move to stop China getting advanced AI chips after Nvidia scandal",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2M1A4bmdwdHFJLWRGRGZyNU4zN3c2dHVkTDZ4c0Rla0xjQ19samh0bTJqdmZnMkFQZkVZeGZDejNWUXlMOWJfSlpib2xxVnI2WkFrdTF5QWYwWHpjWlI0M0t0WnpBZC04VHowRTJ6UjA5d3JFMklPSw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:27:28.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "728970ed204d7547",
+          "title": "AMD Powers America’s New AI Supercomputer: Can It Challenge Nvidia in 2027?",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSnJlTjB3Q2Q3RWx3eEVob3MwZF9qMGVYQm9URVJpYV9JQmg2MHNERHRWY1J2eWNFUXU0dHBPeHFFRXR2OHItWldGV0FZY2ZlNk5FRDNkdWRUR2pHcVBBMktiMkxfMjl5bzFndGhTbFk4Sld4NzlXZEM2NWV5WksyS2dUelR0ZGdDV25aNXRGSl9YMWlmNkpKd3dyS0czWFlHczBF?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:20:51.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "9abe5428dfbbe2df",
+          "title": "Bitcoin Mining vs. AI Mining: Can Nvidia GPUs Create a New Source of Crypto Income?",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeTJEWGllQ1FqQnR1OFBDVWkwQVNOR3g4ZE5IbU9RQXVxOEQxQUU3MzhzbG50UVc2OERJQTdxdDlQUWpYYm9JZmJ6Q2lldEtLRGNKeWI1dk5iLUNIcXlGdkNKdWV3TTNrV3p1bHU4c1A0TFM2Rk5BUzZZMHBfQUxGTGZNSGNxaS1yRkNNSjc2TzF5S0p6alk1ZVpqM0lxNFRkRzdVSmxkMjdPUmxGc0E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:10:51.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "d86fc4e039aea1f3",
           "title": "An analyst ranks Nvidia, Alphabet, Meta and Ama...",
@@ -221,55 +267,83 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "715543be6e5203c7",
-          "title": "Senate passes chip curbs targeting Nvidia at 11th hour",
-          "url": "https://politico.com/news/2026/12/20/senate-passes-chip-curbs-targeting-nvidia-at-11th-hour-01222266",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-20T19:18:11.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ec3cb05c3696a14c",
-          "title": "State Dept. cable revealed \"industrial-scale diversion\" of Nvidia chips to China",
-          "url": "https://cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-20T19:13:10.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2cd613c9327a08d1",
-          "title": "Nvidia wants to rent out AI GPUs for $5 per hour to curb chip smuggling to China",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd0NPTGY4WmVzMjFhWmxTU1hMR0IyUGpLVlZMUXdqNldsM2JvM191V2o3TnlwcTdJOUFTSzM3RWZ6LWNDanZvSDdzNXEzSkJXVGlLWXZoVGJ5NmR0bktZbG55ZmhmYUp5aEEyNmt2SXVYYXk4dFZ1SmkzSkpfN01WRUVKazY?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-20T19:12:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 63,
-      "index": -0.6,
-      "mean_headline": -0.1,
+      "headlines": 60,
+      "index": 0.7,
+      "mean_headline": 0.1,
       "sample": [
+        {
+          "id": "d75c98963fb11871",
+          "title": "Anthropic ANT Surges Ahead of Nasdaq-100 Debut as Amazon and Google Stakes Soar",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc2JzTGlkOEMzbDd0bEtQWnRiU3l4OWtYMnlnNmxRNkV5T0lKMmJFQU8yMGsyWEx6WTNKdmlHZVhNcG55VVFPMktvaHQ1cndIUnBuei1hZl9jZEc4SEZzOHZRR2pKTnM1VHFoRWpIbDY2NTZ2VXI0Um1GbU9hOHhtRUs5ODV1dzNnWFNTRTlGcnJWZUtqaEZ6VDNDcnFMbTRhd3hvMDhBcGZVWVE2c25EQ2hJMFFDUFZlY2JmbEh6cw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:46:27.000Z",
+          "score": 9,
+          "positive": [
+            "debut",
+            "soar",
+            "surges"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "e644cbd875b0b00e",
+          "title": "The MIT + NO CLAUDE license bans Anthropic from using the code, 11,000 stars already",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSG10VDlfQ21TUWU1TllDclN2S0wyOC1iTmNDNlBlaEhFRVB0c280a2hIWnBsOWdCcWxhZDh6eENIRVA2SmdLUFhXTHJENWRCaVN3WjQ2SkVZdnE5bUJOeU1kY3dCMWtUV0l0dV9IdXRZZy1SNFlpOWpBSWNKWXUxVm5udEQ5cm9mMGowcVhR?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:34:09.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "bans"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "0394ea0783e2f264",
+          "title": "Anthropic agrees to cover interest above 8.6% on TeraWulf’s proposed bonds",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcHdleENOb1NBU3BHVk1PNVE3VkdMSmdHc0drMXlPVEpfZUJVVmFWRFRKYUlWUV84cXMtbFdwLTk2TDlSamZDOXctY1NwanVSS1NTcC02cGl4SWpMeGJsZXJjeUhOQU9FUjhCUm1QS2p3WWNpcmdkNWRXaUZGSFlnVDJlSWlNOFdWQVBHMUd2WWlDcmM?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:17:02.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f4347c2d058468e4",
+          "title": "GitHub PR to delete Anthropic repo is not readable anymore",
+          "url": "https://github.com/anthropics/rattle/pull/27",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-20T20:12:55.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "18b0558743dd1cc2",
           "title": "Anthropic Blocks Claude From AI Model Training Use",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOemtmWGJ2dmtvbWhKbXhnZGpyWmxuVTZpYjR2YkRUVE1ybUk1ZnZBSHk5dWU3ZVJnSnZheFo5SFlfTWxKel8yZkNLZTZSYWdaaG5MME1SdEVhMzlxcTVWY19mR3o5aUhPX2V2bHNfeVpfMmJ1cXdYXzlrcGJwMU53ZWdFbW5QLXJjcGNj?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-20T20:01:41.000Z",
+          "published_at": "2026-12-20T20:11:13.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "d5752d4307528974",
+          "title": "Anthropic just agreed to pay part of its landlord's junk-bond interest",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaFZPR19JbUNBS1BrVHVPLVlLM3BtS0s0UEZHXzktREpiX3EzTHNLTW54VlBJSDVodzhUSGNjalY4ekdjTHA3RnhJRTZsSXNtTmlKMGg1THFzYlVRQlBxT0YwTHFVcllHbE5mVjk3U2d3M3hORlFLXzByQjJiTXd3SmJ2ZkF4VEZlY0ZJRDYyZ01TVFVUVEliamNGcEFPV0EyeWZUd25FZ1l2bjJKVEc5NjhYWS1jM1ozYjFIUXRkbUlPajVoNngwaA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:10:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -295,67 +369,6 @@
           "score": 0,
           "positive": [],
           "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "e9cb1fb2c3fb25e5",
-          "title": "Anthropic CEO warns AI could become difficult to control as early as 2027 | Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZTdwNmg3U3FyTldfMkFEY3BoSjRjU3pFY2pvR05ONm95cTdXaHJ1UWxYdVZYNEFjd0xNdEVweXRUQ2tSaHZYUkg4U1NnNVhYcVNaanprckxHQno1NlctS1Z6MDVNY3FqVnVEZGhuUXFIRUllMXRnRHoyS05ZMm4xOWdRT1NQUGxhcTNVWnF4NGJzTTU2YkpWQVVOY09KNDBORWVOcXV3WEoyU0psS2RNd0xYSFFfeGpxZGhlWkxhWXJOQmtMemhndV9nakxlNUwyXzh4TTJja01Wb05K0gHiAUFVX3lxTFAxXzdscWhjTUtfdm1GelhEOHVKUnRmemYyT3dLRU5Rd0ZpTVIxRHBUU3kxRDBwWUNFMUpHcENKWXFHUjJJdThHcDR0aDNwdDlqNTQ3Y3FMbEpmemlyMS12aXZxenpIek9RNmJzZDFfTHNHZHVjNlRKRWpaZjJrZjlOTmFkazdJNklYQUQtblhaWXhraWE4Z1hrMDB6YkU0a3VzYl9vemlfTEtZWkY1djJWSTVZLUtHeDV6SEVVRzhNSVEwMFpaTlA5ODZlaXZYRWF5d2c0bExmckhfZnMzd082Rnc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-20T19:29:16.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "warns"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "c9365a9b860c2b05",
-          "title": "Anthropic Launches $100M Biology Research Program",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53anR0aDRfUUllclhhczd2bWQ5TEhKaGhwSnd4NW54SWxEb1lMQkNPWkFSdlBvSHlSaFltS0FGTWwxSW5fblZGUWNlS1BuNC12VDdSZTY1Z0NlWnVrZk5JWVdR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-20T19:23:59.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "14862fc385d4b13d",
-          "title": "Anthropic is limiting Claude for research, and Nvidia and Elon Musk aren’t happy",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcUdWUjZpczUxMFE2T1ktZ2dORTlGQzkwMlNodE42WHYwdTBZemc4ZjM4S1N4X2tPWTFVZXVTa2lpaHlsVFlYdmp0WGNNUkdPZUtrcTgyUWdlUFE0VE53Y3NDeFM3ZDgzNl92S2RYSlAxY0hha3pjYWNTZ0dIS2dhcWdMenBuLVR5Z1o5YVV1NWx0LTNjcDJfLXZmMnEyeUNHRmJQaU5LYVludlJIdWRLOUFWSTlsNllMZ1RB?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-20T19:19:56.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2348f387b4211578",
-          "title": "Anthropic’s Nasdaq 100 Moment, Inflation Data, and More to Watch This Week",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTG54NEl2ZGxVVkRvOGpfeGZ0R1h5RlNfbVFTWUY3ZjhfN28yd00yUXY1RzdyaTAtOVNpaEpYUjhTYUtJSm9Tb19VeDAzRE5jV0VuSlpwMUxjc0FCb3BBTG9rZ3JILXZyZTBCSlQwT0F1QjZXQ1dzQWIxZVhLUE5hYU0zVVQ5NkJ1?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-20T19:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "06005921ae9257fc",
-          "title": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack)",
-          "url": "https://techmeme.com/261220/p16",
-          "source": "techmeme",
-          "published_at": "2026-12-20T18:55:01.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "cut"
-          ],
           "clickbait": []
         }
       ]
@@ -470,10 +483,39 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 18,
-      "index": -4.9,
-      "mean_headline": -0.6,
+      "headlines": 20,
+      "index": -4,
+      "mean_headline": -0.5,
       "sample": [
+        {
+          "id": "d75c98963fb11871",
+          "title": "Anthropic ANT Surges Ahead of Nasdaq-100 Debut as Amazon and Google Stakes Soar",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc2JzTGlkOEMzbDd0bEtQWnRiU3l4OWtYMnlnNmxRNkV5T0lKMmJFQU8yMGsyWEx6WTNKdmlHZVhNcG55VVFPMktvaHQ1cndIUnBuei1hZl9jZEc4SEZzOHZRR2pKTnM1VHFoRWpIbDY2NTZ2VXI0Um1GbU9hOHhtRUs5ODV1dzNnWFNTRTlGcnJWZUtqaEZ6VDNDcnFMbTRhd3hvMDhBcGZVWVE2c25EQ2hJMFFDUFZlY2JmbEh6cw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:46:27.000Z",
+          "score": 9,
+          "positive": [
+            "debut",
+            "soar",
+            "surges"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "422101e1ac56169d",
+          "title": "Artificial Intelligence Can Attack Power Grids: What Risks a Google Researcher Warned About",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMjZuY25oZElHODdRSElvTGNoRHJUMkxHNHkwcjE3c21MSHZVS0hHZDVJbDQ3ZmxEanhxQ0EtV0taNDl3aURWdlloRGtGclJMRmU0ZE8xSDJoaWxmdDFHb3RPdkdlb3N6VmV1RjNSV0tQeTRlSzJ6REVHVE1fel9FdUlUVjRiQ2R2SzlndF91WExBMTlEa1lfTTJKWlplanlwdmRxRmREUEk3SXJSUTBEM3U5bVlZV295NWw5cGNKTGRfc1RRcGF5a3VuenowQQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:30:00.000Z",
+          "score": -8,
+          "positive": [],
+          "negative": [
+            "risks",
+            "warned"
+          ],
+          "clickbait": []
+        },
         {
           "id": "d86fc4e039aea1f3",
           "title": "An analyst ranks Nvidia, Alphabet, Meta and Ama...",
@@ -541,30 +583,6 @@
             "down",
             "warns"
           ],
-          "clickbait": []
-        },
-        {
-          "id": "cf7ad457584481b0",
-          "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-          "url": "https://latent.space/p/ainews-gpt-live-1-2",
-          "source": "latent-space",
-          "published_at": "2026-12-19T06:17:33.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "4f5141162926b656",
-          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
-          "source": "techcrunch-ai",
-          "published_at": "2026-12-18T22:19:44.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
           "clickbait": []
         }
       ]
@@ -676,15 +694,30 @@
       "id": "amazon",
       "name": "Amazon",
       "headlines": 20,
-      "index": 3.6,
-      "mean_headline": 0.5,
+      "index": 7.2,
+      "mean_headline": 0.9,
       "sample": [
+        {
+          "id": "d75c98963fb11871",
+          "title": "Anthropic ANT Surges Ahead of Nasdaq-100 Debut as Amazon and Google Stakes Soar",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc2JzTGlkOEMzbDd0bEtQWnRiU3l4OWtYMnlnNmxRNkV5T0lKMmJFQU8yMGsyWEx6WTNKdmlHZVhNcG55VVFPMktvaHQ1cndIUnBuei1hZl9jZEc4SEZzOHZRR2pKTnM1VHFoRWpIbDY2NTZ2VXI0Um1GbU9hOHhtRUs5ODV1dzNnWFNTRTlGcnJWZUtqaEZ6VDNDcnFMbTRhd3hvMDhBcGZVWVE2c25EQ2hJMFFDUFZlY2JmbEh6cw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:46:27.000Z",
+          "score": 9,
+          "positive": [
+            "debut",
+            "soar",
+            "surges"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "d0982fe6833c4c41",
           "title": "Will These Glasses Help Amazon Deliver Your Packages Faster?",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSkprc0lDUHBOS0ZVT1ZHOW9Rc1lnU2xGMjlQMzcyTDY2N1FLcVh1VTJJMmNObDBKeEFjZno5N1pzOGhuUzJiQnduVTN0WUxGbFNIMThneDBSaXQ1bXVzb0RtX25zZEdJQjJmQTNDU1RqY1J3b0RVeVlKMUtMcjk5eTgzc1F1eERyWHc?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-20T19:00:54.000Z",
+          "published_at": "2026-12-20T19:45:27.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -755,40 +788,16 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "a25bc279e69ba82b",
-          "title": "Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its own Prime Air program (Annie Palmer/CNBC)",
-          "url": "https://techmeme.com/261218/p32",
-          "source": "techmeme",
-          "published_at": "2026-12-18T20:15:02.000Z",
-          "score": 3,
-          "positive": [
-            "deal"
-          ],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "headlines": 3,
+      "headlines": 2,
       "index": 0,
       "mean_headline": 0,
       "sample": [
-        {
-          "id": "2164b260e7e38cba",
-          "title": "AMD Runs DeepSeek’s 763B Model on One 192GB Ryzen Chip",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95R1l0QmtfMUpGQXMyNEVuSnM2c2swd3V4QmtIclg2TTE1U2F0MFROTTNyT1ZOR2E2THFCQmtOemtPTUJlY3B6SzcxbllMYk9lQXVuQTNCeTlWMDNQWU44ckdkdDVYUmZOOHExNWo1YnpkcWM?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-20T17:35:49.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
         {
           "id": "645af50809bccd5c",
           "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
@@ -819,15 +828,30 @@
       "id": "amazon",
       "name": "Amazon",
       "headlines": 20,
-      "index": 3.6,
-      "mean_headline": 0.5,
+      "index": 7.2,
+      "mean_headline": 0.9,
       "sample": [
+        {
+          "id": "d75c98963fb11871",
+          "title": "Anthropic ANT Surges Ahead of Nasdaq-100 Debut as Amazon and Google Stakes Soar",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc2JzTGlkOEMzbDd0bEtQWnRiU3l4OWtYMnlnNmxRNkV5T0lKMmJFQU8yMGsyWEx6WTNKdmlHZVhNcG55VVFPMktvaHQ1cndIUnBuei1hZl9jZEc4SEZzOHZRR2pKTnM1VHFoRWpIbDY2NTZ2VXI0Um1GbU9hOHhtRUs5ODV1dzNnWFNTRTlGcnJWZUtqaEZ6VDNDcnFMbTRhd3hvMDhBcGZVWVE2c25EQ2hJMFFDUFZlY2JmbEh6cw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:46:27.000Z",
+          "score": 9,
+          "positive": [
+            "debut",
+            "soar",
+            "surges"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "d0982fe6833c4c41",
           "title": "Will These Glasses Help Amazon Deliver Your Packages Faster?",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSkprc0lDUHBOS0ZVT1ZHOW9Rc1lnU2xGMjlQMzcyTDY2N1FLcVh1VTJJMmNObDBKeEFjZno5N1pzOGhuUzJiQnduVTN0WUxGbFNIMThneDBSaXQ1bXVzb0RtX25zZEdJQjJmQTNDU1RqY1J3b0RVeVlKMUtMcjk5eTgzc1F1eERyWHc?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-20T19:00:54.000Z",
+          "published_at": "2026-12-20T19:45:27.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -898,29 +922,49 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "a25bc279e69ba82b",
-          "title": "Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its own Prime Air program (Annie Palmer/CNBC)",
-          "url": "https://techmeme.com/261218/p32",
-          "source": "techmeme",
-          "published_at": "2026-12-18T20:15:02.000Z",
-          "score": 3,
-          "positive": [
-            "deal"
-          ],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 67,
-      "index": 1.7,
+      "headlines": 68,
+      "index": 1.8,
       "mean_headline": 0.2,
       "sample": [
+        {
+          "id": "4eeebdc6fb9e6a72",
+          "title": "US lawmakers move to stop China getting advanced AI chips after Nvidia scandal",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2M1A4bmdwdHFJLWRGRGZyNU4zN3c2dHVkTDZ4c0Rla0xjQ19samh0bTJqdmZnMkFQZkVZeGZDejNWUXlMOWJfSlpib2xxVnI2WkFrdTF5QWYwWHpjWlI0M0t0WnpBZC04VHowRTJ6UjA5d3JFMklPSw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:27:28.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "728970ed204d7547",
+          "title": "AMD Powers America’s New AI Supercomputer: Can It Challenge Nvidia in 2027?",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSnJlTjB3Q2Q3RWx3eEVob3MwZF9qMGVYQm9URVJpYV9JQmg2MHNERHRWY1J2eWNFUXU0dHBPeHFFRXR2OHItWldGV0FZY2ZlNk5FRDNkdWRUR2pHcVBBMktiMkxfMjl5bzFndGhTbFk4Sld4NzlXZEM2NWV5WksyS2dUelR0ZGdDV25aNXRGSl9YMWlmNkpKd3dyS0czWFlHczBF?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:20:51.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "9abe5428dfbbe2df",
+          "title": "Bitcoin Mining vs. AI Mining: Can Nvidia GPUs Create a New Source of Crypto Income?",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeTJEWGllQ1FqQnR1OFBDVWkwQVNOR3g4ZE5IbU9RQXVxOEQxQUU3MzhzbG50UVc2OERJQTdxdDlQUWpYYm9JZmJ6Q2lldEtLRGNKeWI1dk5iLUNIcXlGdkNKdWV3TTNrV3p1bHU4c1A0TFM2Rk5BUzZZMHBfQUxGTGZNSGNxaS1yRkNNSjc2TzF5S0p6alk1ZVpqM0lxNFRkRzdVSmxkMjdPUmxGc0E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:10:51.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "d86fc4e039aea1f3",
           "title": "An analyst ranks Nvidia, Alphabet, Meta and Ama...",
@@ -971,39 +1015,6 @@
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcUdWUjZpczUxMFE2T1ktZ2dORTlGQzkwMlNodE42WHYwdTBZemc4ZjM4S1N4X2tPWTFVZXVTa2lpaHlsVFlYdmp0WGNNUkdPZUtrcTgyUWdlUFE0VE53Y3NDeFM3ZDgzNl92S2RYSlAxY0hha3pjYWNTZ0dIS2dhcWdMenBuLVR5Z1o5YVV1NWx0LTNjcDJfLXZmMnEyeUNHRmJQaU5LYVludlJIdWRLOUFWSTlsNllMZ1RB?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-20T19:19:56.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "715543be6e5203c7",
-          "title": "Senate passes chip curbs targeting Nvidia at 11th hour",
-          "url": "https://politico.com/news/2026/12/20/senate-passes-chip-curbs-targeting-nvidia-at-11th-hour-01222266",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-20T19:18:11.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ec3cb05c3696a14c",
-          "title": "State Dept. cable revealed \"industrial-scale diversion\" of Nvidia chips to China",
-          "url": "https://cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-20T19:13:10.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2cd613c9327a08d1",
-          "title": "Nvidia wants to rent out AI GPUs for $5 per hour to curb chip smuggling to China",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd0NPTGY4WmVzMjFhWmxTU1hMR0IyUGpLVlZMUXdqNldsM2JvM191V2o3TnlwcTdJOUFTSzM3RWZ6LWNDanZvSDdzNXEzSkJXVGlLWXZoVGJ5NmR0bktZbG55ZmhmYUp5aEEyNmt2SXVYYXk4dFZ1SmkzSkpfN01WRUVKazY?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-20T19:12:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1111,80 +1122,79 @@
       ]
     },
     {
-      "id": "apple",
-      "name": "Apple",
-      "headlines": 1,
-      "index": 0,
-      "mean_headline": 0,
-      "sample": [
-        {
-          "id": "b88017fe9cbf957d",
-          "title": "Anthropic status: Some users unable to sign in with Apple on the Claude iOS app",
-          "url": "https://status.claude.com/incidents/km1ylh66ddcx",
-          "source": "anthropic-status",
-          "published_at": "2026-12-20T04:11:30.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "deepseek",
-      "name": "DeepSeek",
-      "headlines": 3,
-      "index": 0,
-      "mean_headline": 0,
-      "sample": [
-        {
-          "id": "2164b260e7e38cba",
-          "title": "AMD Runs DeepSeek’s 763B Model on One 192GB Ryzen Chip",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95R1l0QmtfMUpGQXMyNEVuSnM2c2swd3V4QmtIclg2TTE1U2F0MFROTTNyT1ZOR2E2THFCQmtOemtPTUJlY3B6SzcxbllMYk9lQXVuQTNCeTlWMDNQWU44ckdkdDVYUmZOOHExNWo1YnpkcWM?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-20T17:35:49.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "645af50809bccd5c",
-          "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-20T02:44:21.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "cc49ebe6693534e9",
-          "title": "Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist",
-          "url": "https://scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
-          "source": "scmp-tech",
-          "published_at": "2026-12-18T06:00:07.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 63,
-      "index": -0.6,
-      "mean_headline": -0.1,
+      "headlines": 60,
+      "index": 0.7,
+      "mean_headline": 0.1,
       "sample": [
+        {
+          "id": "d75c98963fb11871",
+          "title": "Anthropic ANT Surges Ahead of Nasdaq-100 Debut as Amazon and Google Stakes Soar",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc2JzTGlkOEMzbDd0bEtQWnRiU3l4OWtYMnlnNmxRNkV5T0lKMmJFQU8yMGsyWEx6WTNKdmlHZVhNcG55VVFPMktvaHQ1cndIUnBuei1hZl9jZEc4SEZzOHZRR2pKTnM1VHFoRWpIbDY2NTZ2VXI0Um1GbU9hOHhtRUs5ODV1dzNnWFNTRTlGcnJWZUtqaEZ6VDNDcnFMbTRhd3hvMDhBcGZVWVE2c25EQ2hJMFFDUFZlY2JmbEh6cw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:46:27.000Z",
+          "score": 9,
+          "positive": [
+            "debut",
+            "soar",
+            "surges"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "e644cbd875b0b00e",
+          "title": "The MIT + NO CLAUDE license bans Anthropic from using the code, 11,000 stars already",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSG10VDlfQ21TUWU1TllDclN2S0wyOC1iTmNDNlBlaEhFRVB0c280a2hIWnBsOWdCcWxhZDh6eENIRVA2SmdLUFhXTHJENWRCaVN3WjQ2SkVZdnE5bUJOeU1kY3dCMWtUV0l0dV9IdXRZZy1SNFlpOWpBSWNKWXUxVm5udEQ5cm9mMGowcVhR?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:34:09.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "bans"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "0394ea0783e2f264",
+          "title": "Anthropic agrees to cover interest above 8.6% on TeraWulf’s proposed bonds",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcHdleENOb1NBU3BHVk1PNVE3VkdMSmdHc0drMXlPVEpfZUJVVmFWRFRKYUlWUV84cXMtbFdwLTk2TDlSamZDOXctY1NwanVSS1NTcC02cGl4SWpMeGJsZXJjeUhOQU9FUjhCUm1QS2p3WWNpcmdkNWRXaUZGSFlnVDJlSWlNOFdWQVBHMUd2WWlDcmM?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:17:02.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f4347c2d058468e4",
+          "title": "GitHub PR to delete Anthropic repo is not readable anymore",
+          "url": "https://github.com/anthropics/rattle/pull/27",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-20T20:12:55.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "18b0558743dd1cc2",
           "title": "Anthropic Blocks Claude From AI Model Training Use",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOemtmWGJ2dmtvbWhKbXhnZGpyWmxuVTZpYjR2YkRUVE1ybUk1ZnZBSHk5dWU3ZVJnSnZheFo5SFlfTWxKel8yZkNLZTZSYWdaaG5MME1SdEVhMzlxcTVWY19mR3o5aUhPX2V2bHNfeVpfMmJ1cXdYXzlrcGJwMU53ZWdFbW5QLXJjcGNj?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-20T20:01:41.000Z",
+          "published_at": "2026-12-20T20:11:13.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "d5752d4307528974",
+          "title": "Anthropic just agreed to pay part of its landlord's junk-bond interest",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaFZPR19JbUNBS1BrVHVPLVlLM3BtS0s0UEZHXzktREpiX3EzTHNLTW54VlBJSDVodzhUSGNjalY4ekdjTHA3RnhJRTZsSXNtTmlKMGg1THFzYlVRQlBxT0YwTHFVcllHbE5mVjk3U2d3M3hORlFLXzByQjJiTXd3SmJ2ZkF4VEZlY0ZJRDYyZ01TVFVUVEliamNGcEFPV0EyeWZUd25FZ1l2bjJKVEc5NjhYWS1jM1ozYjFIUXRkbUlPajVoNngwaA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:10:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1211,66 +1221,36 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
+        }
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "headlines": 2,
+      "index": 0,
+      "mean_headline": 0,
+      "sample": [
         {
-          "id": "e9cb1fb2c3fb25e5",
-          "title": "Anthropic CEO warns AI could become difficult to control as early as 2027 | Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZTdwNmg3U3FyTldfMkFEY3BoSjRjU3pFY2pvR05ONm95cTdXaHJ1UWxYdVZYNEFjd0xNdEVweXRUQ2tSaHZYUkg4U1NnNVhYcVNaanprckxHQno1NlctS1Z6MDVNY3FqVnVEZGhuUXFIRUllMXRnRHoyS05ZMm4xOWdRT1NQUGxhcTNVWnF4NGJzTTU2YkpWQVVOY09KNDBORWVOcXV3WEoyU0psS2RNd0xYSFFfeGpxZGhlWkxhWXJOQmtMemhndV9nakxlNUwyXzh4TTJja01Wb05K0gHiAUFVX3lxTFAxXzdscWhjTUtfdm1GelhEOHVKUnRmemYyT3dLRU5Rd0ZpTVIxRHBUU3kxRDBwWUNFMUpHcENKWXFHUjJJdThHcDR0aDNwdDlqNTQ3Y3FMbEpmemlyMS12aXZxenpIek9RNmJzZDFfTHNHZHVjNlRKRWpaZjJrZjlOTmFkazdJNklYQUQtblhaWXhraWE4Z1hrMDB6YkU0a3VzYl9vemlfTEtZWkY1djJWSTVZLUtHeDV6SEVVRzhNSVEwMFpaTlA5ODZlaXZYRWF5d2c0bExmckhfZnMzd082Rnc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-20T19:29:16.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "warns"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "c9365a9b860c2b05",
-          "title": "Anthropic Launches $100M Biology Research Program",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53anR0aDRfUUllclhhczd2bWQ5TEhKaGhwSnd4NW54SWxEb1lMQkNPWkFSdlBvSHlSaFltS0FGTWwxSW5fblZGUWNlS1BuNC12VDdSZTY1Z0NlWnVrZk5JWVdR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-20T19:23:59.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "14862fc385d4b13d",
-          "title": "Anthropic is limiting Claude for research, and Nvidia and Elon Musk aren’t happy",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcUdWUjZpczUxMFE2T1ktZ2dORTlGQzkwMlNodE42WHYwdTBZemc4ZjM4S1N4X2tPWTFVZXVTa2lpaHlsVFlYdmp0WGNNUkdPZUtrcTgyUWdlUFE0VE53Y3NDeFM3ZDgzNl92S2RYSlAxY0hha3pjYWNTZ0dIS2dhcWdMenBuLVR5Z1o5YVV1NWx0LTNjcDJfLXZmMnEyeUNHRmJQaU5LYVludlJIdWRLOUFWSTlsNllMZ1RB?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-20T19:19:56.000Z",
+          "id": "645af50809bccd5c",
+          "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-20T02:44:21.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "2348f387b4211578",
-          "title": "Anthropic’s Nasdaq 100 Moment, Inflation Data, and More to Watch This Week",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTG54NEl2ZGxVVkRvOGpfeGZ0R1h5RlNfbVFTWUY3ZjhfN28yd00yUXY1RzdyaTAtOVNpaEpYUjhTYUtJSm9Tb19VeDAzRE5jV0VuSlpwMUxjc0FCb3BBTG9rZ3JILXZyZTBCSlQwT0F1QjZXQ1dzQWIxZVhLUE5hYU0zVVQ5NkJ1?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-20T19:00:00.000Z",
+          "id": "cc49ebe6693534e9",
+          "title": "Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist",
+          "url": "https://scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
+          "source": "scmp-tech",
+          "published_at": "2026-12-18T06:00:07.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "06005921ae9257fc",
-          "title": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack)",
-          "url": "https://techmeme.com/261220/p16",
-          "source": "techmeme",
-          "published_at": "2026-12-20T18:55:01.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "cut"
-          ],
           "clickbait": []
         }
       ]
@@ -1377,10 +1357,39 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 18,
-      "index": -4.9,
-      "mean_headline": -0.6,
+      "headlines": 20,
+      "index": -4,
+      "mean_headline": -0.5,
       "sample": [
+        {
+          "id": "d75c98963fb11871",
+          "title": "Anthropic ANT Surges Ahead of Nasdaq-100 Debut as Amazon and Google Stakes Soar",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc2JzTGlkOEMzbDd0bEtQWnRiU3l4OWtYMnlnNmxRNkV5T0lKMmJFQU8yMGsyWEx6WTNKdmlHZVhNcG55VVFPMktvaHQ1cndIUnBuei1hZl9jZEc4SEZzOHZRR2pKTnM1VHFoRWpIbDY2NTZ2VXI0Um1GbU9hOHhtRUs5ODV1dzNnWFNTRTlGcnJWZUtqaEZ6VDNDcnFMbTRhd3hvMDhBcGZVWVE2c25EQ2hJMFFDUFZlY2JmbEh6cw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:46:27.000Z",
+          "score": 9,
+          "positive": [
+            "debut",
+            "soar",
+            "surges"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "422101e1ac56169d",
+          "title": "Artificial Intelligence Can Attack Power Grids: What Risks a Google Researcher Warned About",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMjZuY25oZElHODdRSElvTGNoRHJUMkxHNHkwcjE3c21MSHZVS0hHZDVJbDQ3ZmxEanhxQ0EtV0taNDl3aURWdlloRGtGclJMRmU0ZE8xSDJoaWxmdDFHb3RPdkdlb3N6VmV1RjNSV0tQeTRlSzJ6REVHVE1fel9FdUlUVjRiQ2R2SzlndF91WExBMTlEa1lfTTJKWlplanlwdmRxRmREUEk3SXJSUTBEM3U5bVlZV295NWw5cGNKTGRfc1RRcGF5a3VuenowQQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-20T20:30:00.000Z",
+          "score": -8,
+          "positive": [],
+          "negative": [
+            "risks",
+            "warned"
+          ],
+          "clickbait": []
+        },
         {
           "id": "d86fc4e039aea1f3",
           "title": "An analyst ranks Nvidia, Alphabet, Meta and Ama...",
@@ -1448,30 +1457,6 @@
             "down",
             "warns"
           ],
-          "clickbait": []
-        },
-        {
-          "id": "cf7ad457584481b0",
-          "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-          "url": "https://latent.space/p/ainews-gpt-live-1-2",
-          "source": "latent-space",
-          "published_at": "2026-12-19T06:17:33.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "4f5141162926b656",
-          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
-          "source": "techcrunch-ai",
-          "published_at": "2026-12-18T22:19:44.000Z",
-          "score": 3,
-          "positive": [
-            "launches"
-          ],
-          "negative": [],
           "clickbait": []
         }
       ]
@@ -1572,6 +1557,39 @@
           "url": "https://bsky.app/profile/nytimes.com/post/3n52c23raz723",
           "source": "bluesky-ai",
           "published_at": "2026-12-19T19:55:02.979Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "headlines": 2,
+      "index": -16,
+      "mean_headline": -2,
+      "sample": [
+        {
+          "id": "9a0127f4e9dc4db8",
+          "title": "Apple Delaying AI Listening Features on Apple Watch After Backlash",
+          "url": "https://bsky.app/profile/404media.co/post/3n54tmvxyie2f",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-20T20:15:06.677Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "backlash"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "b88017fe9cbf957d",
+          "title": "Anthropic status: Some users unable to sign in with Apple on the Claude iOS app",
+          "url": "https://status.claude.com/incidents/km1ylh66ddcx",
+          "source": "anthropic-status",
+          "published_at": "2026-12-20T04:11:30.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
