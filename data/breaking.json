@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T15:48:27.029Z",
+  "generated_at": "2026-12-21T16:31:37.329Z",
   "rules": {
     "version": "1.1.0",
     "window_hours": 6,
@@ -48,7 +48,7 @@
     ]
   },
   "live": 10,
-  "fresh": "b4bfab57ff1ff",
+  "fresh": "bd7568077a845",
   "clusters": [
     {
       "id": "b4bfab57ff1ff",
@@ -58,30 +58,53 @@
       "outlet": "reuters.com",
       "outlets": [
         "geekwire.com",
-        "reuters.com"
+        "reuters.com",
+        "theverge.com"
       ],
       "tier1_outlets": [
-        "reuters.com"
+        "reuters.com",
+        "theverge.com"
       ],
-      "corroboration": 2,
+      "corroboration": 3,
       "sources": [
+        "bluesky-ai",
         "gnews-ai",
         "techmeme",
+        "verge-ai",
         "wires-ai"
       ],
       "rule": [
+        "two outlets within 20 min",
         "tier-one outlet plus one more"
       ],
-      "earliest_published_at": "2026-12-21T14:01:00.000Z",
-      "first_seen_at": "2026-12-21T14:55:39.246Z",
-      "latency_s": 3279,
+      "earliest_published_at": "2026-12-21T14:00:00.000Z",
+      "first_seen_at": "2026-12-21T14:00:35.042Z",
+      "latency_s": 35,
       "breaking_at": "2026-12-21T15:48:27.029Z",
       "item_ids": [
         "4961013ad4b92adb",
+        "7d25103e56d2bc97",
         "a5fd08dd34bd6908",
+        "ae585d3e2583aae4",
         "b0c04700e69e71dc"
       ],
       "sightings": [
+        {
+          "source": "verge-ai",
+          "outlet": "theverge.com",
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "url": "https://theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "published_at": "2026-12-21T14:00:00.000Z",
+          "tier1": true
+        },
+        {
+          "source": "bluesky-ai",
+          "outlet": "theverge.com",
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "url": "https://bsky.app/profile/theverge.com/post/3n56pqrxndu2h",
+          "published_at": "2026-12-21T14:00:35.042Z",
+          "tier1": true
+        },
         {
           "source": "techmeme",
           "outlet": "techmeme.com",
@@ -113,6 +136,14 @@
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRG91aUhRSUJ1VWN0dHhwR0lzU05YUkhOc0VyaFpiTWliRGFtS056d0FnVENLVW5zQi1wMFlGY1BRMzNEUkp2UnZtVzF1eGI5SU5sck5yaElaSFdhRF9SYzNrZDNSclZfZE9kdlhKTFU1V1NNcVlSajFMWlNQelNDVV90S2hqUFRDaHpNT0RQa0ZpYWNQLTVuR2Jmd1ljOXRIOFZOSUFpNHhKclFnM2Zsem8tbG8xOVE3Z0FPTWgyMDU?oc=5",
           "published_at": "2026-12-21T14:51:10.000Z",
           "tier1": true
+        },
+        {
+          "source": "techmeme",
+          "outlet": "techmeme.com",
+          "title": "Instinct will use Amazon's Shopping MCP for product recommendations; Amazon says sponsored product listings may appear in Instinct's recommendations (Jason Del Rey/The Aisle)",
+          "url": "https://techmeme.com/261221/p27",
+          "published_at": "2026-12-21T16:15:00.000Z",
+          "tier1": false
         }
       ],
       "live": true
@@ -510,7 +541,6 @@
       "source": "wires-ai",
       "outlet": "bloomberg.com",
       "outlets": [
-        "bloomberg.com",
         "fastcompany.com",
         "fnnews.com",
         "foxnews.com",
@@ -523,15 +553,15 @@
         "yahoo.com"
       ],
       "tier1_outlets": [
-        "bloomberg.com",
         "nytimes.com",
         "theguardian.com",
         "wsj.com"
       ],
-      "corroboration": 11,
+      "corroboration": 10,
       "sources": [
         "gnews-ai",
         "guardian-ai",
+        "hn-ai",
         "hn-fresh-ai",
         "nyt-tech",
         "wires-ai"
@@ -540,7 +570,7 @@
         "two outlets within 20 min",
         "tier-one outlet plus one more"
       ],
-      "earliest_published_at": "2026-12-21T10:27:51.000Z",
+      "earliest_published_at": "2026-12-21T12:20:00.000Z",
       "first_seen_at": "2026-12-19T11:49:47.592Z",
       "latency_s": 0,
       "clock_skew": true,
@@ -564,14 +594,6 @@
         "c95f8cb636a66bd6"
       ],
       "sightings": [
-        {
-          "source": "wires-ai",
-          "outlet": "bloomberg.com",
-          "title": "Stocks Rise on Optimism, OpenAI Halts Experimental AI, More",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT2FtRjdwdVNjSzg4ZzM5ZlE3d2Y2U1hOSWp2T0FaQ3VScUlzOXRsQ3FybjZsTWJkcE1CV2dTOTV6QzdVbkJFSmZOQTNsdUdEOUJRT2JfTW82OEVQZEthWl9LRURLNkRtUUFnZ3dfTW9Vb19XS1NEVEducVp2UVVYQXM0TWRLczBnc1NNemxhYVMzbzJRajR1WjdKMHR3VXFEbkVFc2tFYlA?oc=5",
-          "published_at": "2026-12-21T10:27:51.000Z",
-          "tier1": true
-        },
         {
           "source": "wires-ai",
           "outlet": "wsj.com",
@@ -603,6 +625,14 @@
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hcUxpY2NjTlpRUm9vbVo3cXFRWHBqRGtUcVVpdzd0S0xtRGt2Y1BiekJnMXhfRHdsa1JHTUVpWkt1ajdjRWZOVVZpakxfQXZ0bkxaVFF0M2hmbEFiR1BNVUt5YnZYenc?oc=5",
           "published_at": "2026-12-21T13:14:33.000Z",
           "tier1": false
+        },
+        {
+          "source": "hn-ai",
+          "outlet": "wsj.com",
+          "title": "OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'",
+          "url": "https://wsj.com/tech/ai/openai-model-pause-72e3149b",
+          "published_at": "2026-12-21T13:15:21.956Z",
+          "tier1": true
         },
         {
           "source": "hn-fresh-ai",
@@ -815,14 +845,13 @@
         "bloomberg.com",
         "cryptobriefing.com",
         "marketwatch.com",
-        "reuters.com",
-        "seekingalpha.com"
+        "reuters.com"
       ],
       "tier1_outlets": [
         "bloomberg.com",
         "reuters.com"
       ],
-      "corroboration": 6,
+      "corroboration": 5,
       "sources": [
         "bloomberg-tech",
         "bluesky-ai",
@@ -880,14 +909,6 @@
           "title": "Solana takes 40% of tokenized Anthropic stock trading since IPO, SolanaFloor says",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10WEE2LTJleWF3RlI1Z3VEZFEtdlNiN0pHS1VKREpyNUZtaXdBU0l2QTQ5VUotd0VzYUpZN1hVdndPbmJScFZETXdkSHY4T3dzZDJnc3dlY0RpdjV2ajdJQnJsNklRQ2lkWmJobmFJR3NsenpzRDRQY2NSTGc0UQ?oc=5",
           "published_at": "2026-12-21T14:14:36.000Z",
-          "tier1": false
-        },
-        {
-          "source": "gnews-ai",
-          "outlet": "seekingalpha.com",
-          "title": "Anthropic shares fall as stock joins Nasdaq-100 index (ANT)",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbVV1TUFTR1h6Q25KZGNQU3FJTGJTVjBZbk1zdy1lQnZQc1gyU0RveXBVTzYtZ2MtZWhRTjVodjZEUUxTSTYyaTEwMHhwOFpHUTdmWGRmSU5renVySkFTQmd0c2Z1MFNEaHU1Q1RxMHJKeVZIT2VLSWQtakc3RllpTXRSazZscGJOWm1yTDJXTDJrSkYyMEE?oc=5",
-          "published_at": "2026-12-21T14:58:33.000Z",
           "tier1": false
         },
         {
