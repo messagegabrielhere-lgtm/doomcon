@@ -1,32 +1,30 @@
-# Z-score backtest (2026-12-14): buy z20<-2.0, sell z>=0.0 or 20d, 0.10%/side
+# Z-score backtest (2026-12-21): buy z20<-2.0, sell z>=0.0 or 20d, 0.10%/side
 
 | sym | trades | win | avg | total | days held | buy&hold |
 |---|---|---|---|---|---|---|
-| SPY | 12 | 75% | +1.0% | +12% | ~72 | +17% |
-| QQQ | 9 | 67% | +1.1% | +10% | ~54 | +21% |
-| IWM | 11 | 73% | +0.7% | +7% | ~66 | +13% |
-| SQQQ | 6 | 50% | -4.8% | -30% | ~36 | -67% |
-| SOXS | 9 | 56% | -5.1% | -63% | ~54 | -99% |
-| MARA | 8 | 50% | +1.1% | -1% | ~48 | -80% |
-| RIOT | 7 | 57% | +7.9% | +59% | ~42 | +27% |
-| COIN | 10 | 30% | -3.2% | -36% | ~60 | -69% |
-| MSTR | 12 | 58% | -2.9% | -47% | ~72 | -85% |
-| NVDA | 11 | 82% | +2.7% | +27% | ~66 | -5% |
-| AMD | 8 | 62% | +3.9% | +34% | ~48 | +231% |
-| TSLA | 10 | 90% | +3.5% | +23% | ~60 | -20% |
-| AAPL | 9 | 67% | +1.3% | +12% | ~54 | +36% |
-| SOFI | 10 | 70% | +2.6% | +22% | ~60 | -22% |
-| NIO | 10 | 70% | +0.1% | -6% | ~60 | -42% |
-| F | 9 | 67% | +2.6% | +22% | ~54 | +12% |
-| RIVN | 6 | 83% | +8.8% | +59% | ~36 | -17% |
-| PLUG | 9 | 44% | -2.3% | -38% | ~54 | -56% |
-| NOK | 7 | 43% | -1.9% | -16% | ~42 | +67% |
-| T | 9 | 44% | -2.9% | -25% | ~54 | -5% |
-| INTC | 5 | 80% | +4.8% | +13% | ~30 | +169% |
-| RGTI | 7 | 57% | -4.1% | -30% | ~42 | +43% |
-| SNAP | 11 | 55% | +0.9% | +5% | ~66 | -52% |
-| AAL | 8 | 75% | +3.1% | +19% | ~48 | -24% |
-
-ALL: 213 trades, win 63%, avg +0.63% per trade after costs
+| SPY | err TimeoutError | | | | | |
+| QQQ | err TimeoutError | | | | | |
+| IWM | err TimeoutError | | | | | |
+| SQQQ | err TimeoutError | | | | | |
+| SOXS | err TimeoutError | | | | | |
+| MARA | err TimeoutError | | | | | |
+| RIOT | err TimeoutError | | | | | |
+| COIN | err TimeoutError | | | | | |
+| MSTR | err TimeoutError | | | | | |
+| NVDA | err TimeoutError | | | | | |
+| AMD | err TimeoutError | | | | | |
+| TSLA | err TimeoutError | | | | | |
+| AAPL | err TimeoutError | | | | | |
+| SOFI | err TimeoutError | | | | | |
+| NIO | err TimeoutError | | | | | |
+| F | err TimeoutError | | | | | |
+| RIVN | err TimeoutError | | | | | |
+| PLUG | err TimeoutError | | | | | |
+| NOK | err TimeoutError | | | | | |
+| T | err TimeoutError | | | | | |
+| INTC | err TimeoutError | | | | | |
+| RGTI | err TimeoutError | | | | | |
+| SNAP | err TimeoutError | | | | | |
+| AAL | err TimeoutError | | | | | |
 
 Read: an edge needs a positive average after costs across many trades AND to beat buy-and-hold per day invested. 'days held' is a rough estimate.
