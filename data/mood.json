@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-23T04:47:36.030Z",
-  "news_generated_at": "2026-12-23T04:47:36.030Z",
+  "generated_at": "2026-12-23T05:31:21.750Z",
+  "news_generated_at": "2026-12-23T05:31:21.750Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,7 +18,7 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 195,
+    "headlines_naming_a_company": 187,
     "companies_on_roster": 10,
     "companies_with_headlines": 10,
     "negative_pair_share": 0.103
@@ -32,19 +32,19 @@
     "trailing": {
       "id": "google",
       "name": "Google",
-      "index": -12
+      "index": -11.3
     },
     "most_discussed": {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 77
+      "headlines": 75
     }
   },
   "companies": [
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 2,
+      "headlines": 1,
       "index": 0,
       "mean_headline": 0,
       "sample": [
@@ -58,26 +58,15 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "b88017fe9cbf957d",
-          "title": "Anthropic status: Some users unable to sign in with Apple on the Claude iOS app",
-          "url": "https://status.claude.com/incidents/km1ylh66ddcx",
-          "source": "anthropic-status",
-          "published_at": "2026-12-21T16:37:47.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 36,
-      "index": 2.7,
-      "mean_headline": 0.3,
+      "headlines": 33,
+      "index": 1.5,
+      "mean_headline": 0.2,
       "sample": [
         {
           "id": "30fae37f61a4f7ab",
@@ -179,9 +168,33 @@
       "id": "nvidia",
       "name": "NVIDIA",
       "headlines": 38,
-      "index": -1.7,
-      "mean_headline": -0.2,
+      "index": -2.5,
+      "mean_headline": -0.3,
       "sample": [
+        {
+          "id": "a68339f6349894ae",
+          "title": "How Big Are the Legal Risks for Nvidia and Jensen Huang?",
+          "url": "https://bsky.app/profile/bloomberg.com/post/3n5ct6qqcqd2c",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-23T05:23:10.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "risks"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "3ce8dade3300e7f5",
+          "title": "Nvidia CEO Jensen Huang Scandal and the Legal Fallout: What to Know",
+          "url": "https://bloomberg.com/news/features/2026-12-23/nvidia-ceo-jensen-huang-scandal-and-the-legal-fallout-what-to-know",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-23T05:01:41.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "1c09e99bd7eb1fcf",
           "title": "How AI researcher Andrew Gritsevskiy stumbled upon public open-source files with disguised references to restricted Nvidia AI chips used by Alibaba inside China (Stu Woo/Wall Street Journal)",
@@ -251,40 +264,38 @@
           ],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "92ccabe6e700de21",
-          "title": "US markets today: Anthropic stock crashes 11% in two days; Nvidia, AMD and other AI shares tumble up to 8% | Here's why",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZWRvYUZPOFZuZHdzbTdidWQtS2hKNVlSdzlmTEUwNHc4NmwwNm5GS2tBc1V0Rk1HdlRZVHRIZVNWaTYwWVhOeS12bWtjYzVucjA4UDJMUUFWbVk2ZnY0c0o4V3V5VVRaV0ZycXFjdjE4WmlFRndKbWpDYkx6RFE5Ny1yZlM5VHRJQVloSWRNN3BLdG12R3RpNUpiQVh1UFNhamQtb2ZtTF8wMFdOSjJEOWFjZkFZbHVfSHpIaEhocE02WUFBTDJMYmdvMnBQRnd5OFRTSXR2M1hwc29vSG1PYk9KVmE1MGs1LWFmTFBQdWdZT250MGlzRnpIZEhKbHNVakowZlNNdTNYa0NOLXfSAZMCQVVfeXFMTy1pcXY1THBuNkwwYU8yMXJUdi1Zb1B5YzlvY3NjNTBPTUFRSm9sckxmN2c2VG5YZHlTTjc4NUxEa0xEaFVKcjNYSlZBX0JrcHRjTTNXTDkwSU5rSXlZcGNXVGVHalM2RHlkMUtEamhXeVdNUm5ieElKM0Q5bTVGTDI3TXZBUU92MFNXUV9PLTlxd205UnM5TlJFUFN3S0ZMLVpkZmp6dDJPVmZoN1RoMlBaUXR5NmRaV2JnTnN3cHJfc2daQzBiUUtuRE1BUDBOVXZmMFdZNTVhWEFBRzRDZElyQ0FaaTNZZ2xtSWw0UDk4cC1JTngwZ1lLaUVxbU5jOWRWWVZsNmIxcUtKMWg4SVJrQ3c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T02:33:41.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "crashes"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "b4abbaaba094f681",
-          "title": "Nvidia AI Chips Found in Iranian Drone Targeting U.S. Base; U.S. Congress Passes Sweeping Semiconductor Restrictions on China",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BYlJEcmpNRk9XYUFIRnlGX0hBSTlsajBybXNhX05YMmFzZUI4N3pySEhEQ3dVQWJGUERzWVlQeHlIQi1UT3VkU0RxMGs1djE4TW9ibkZONGhwU3h5SmN2LWo2MXI0QmRhY044Y2hOZk0zOHNnWEE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T02:26:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 77,
+      "headlines": 75,
       "index": 0.4,
       "mean_headline": 0.1,
       "sample": [
+        {
+          "id": "d4e197f33b0166fb",
+          "title": "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues (Anthropic)",
+          "url": "https://techmeme.com/261223/p1",
+          "source": "techmeme",
+          "published_at": "2026-12-23T05:10:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ae70f28329c8f999",
+          "title": "AI agents do most of Anthropic's work, talking more to each other than to humans",
+          "url": "https://twitter.com/saprmarks/status/2135505059924656192",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-23T04:47:25.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "30fae37f61a4f7ab",
           "title": "Mistral takes dig at OpenAI and Anthropic for gatekeeping tools, announces open discovery team",
@@ -348,28 +359,6 @@
           "url": "https://alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of",
           "source": "alignment-forum",
           "published_at": "2026-12-23T03:38:42.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "66da0ee921284f5c",
-          "title": "'As Hard as Brute Force': Anthropic's Claude Finds Bitcoin's Post-Quantum Key Upgrade Tough to Crack",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlRka3dYbVJEVHRTbWN0cEhFRXZDdmczTTVFQndmT21sYzBuTkpOZ1kwLWlGYTVRUmQ0R0Q0Wkoxa2R0aVFxaEQzUURYYjFhOGI4NWVaekRldHFkN184SFRvLVdORE5PWDVNbERMS1diWFNGMXJUbHNiaTNZOHJMMExIaEIxeG16cVlFWnptYTNUSnI0UE9MM05seGtfOE5SRWw1azJwekk3c0E0RmpkSHhSeDlWWVBseE42MG1LdVluYVh5SVBaU0VKLXIxams?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T03:38:36.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "9fbca812eaba4b84",
-          "title": "Anthropic Publishes Notes on Bitcoin’s Potential Cryptography Upgrade and Zcash Praise",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRGVnYzlYMkJmX1dyczNuTWNLSkk5cnBCYnRtRkdhVWw3VElsekdEaFoxN1hwSDhjVk5PS0hMR2pTcXI4Q1R3SGRBemdNbmZQaGZramZybk5ySkxES0V2eUJ5N3lwNHRkTWJQRS1IcExjSDFXejF1SmlBZUtRUkRxc0RqWHVSLTBiTTF6NjFIZTVmZzlyakgwVV9KYi12N29iQ0JoeTF5MkNaR1NNMXQ3V2xseEFIbWs?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T03:17:15.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -466,9 +455,9 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 14,
-      "index": -12,
-      "mean_headline": -1.5,
+      "headlines": 12,
+      "index": -11.3,
+      "mean_headline": -1.4,
       "sample": [
         {
           "id": "bac97b1f5c500494",
@@ -570,9 +559,9 @@
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 7,
-      "index": -9.1,
-      "mean_headline": -1.1,
+      "headlines": 6,
+      "index": -5.3,
+      "mean_headline": -0.7,
       "sample": [
         {
           "id": "224c1db40acda7d7",
@@ -641,26 +630,13 @@
             "warns"
           ],
           "clickbait": []
-        },
-        {
-          "id": "f6e7d5a5b7e84634",
-          "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnlFTlhEeV9kd3V5aWFqT1Nub2lRMEd4Yjh2SzBUTllMazVDM2RZY1UxZ29IYkw2YzNjUUxaS0hoMzRFV1NVVmhmSXJ0dGc1a19feXcwVC1VZFlUZVNHTEZXLTc4LWpPMU9nSS1DWFI4ZEo0bGloSUxQdHRXYlFxa3dRT0J4YkwtaEFYVjJCZV9qM1A2dnhONzVHQWltV0Fucnd1RTJDSQ?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-21T17:47:40.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "probes"
-          ],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 22,
+      "headlines": 21,
       "index": 0,
       "mean_headline": 0,
       "sample": [
@@ -860,9 +836,9 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 36,
-      "index": 2.7,
-      "mean_headline": 0.3,
+      "headlines": 33,
+      "index": 1.5,
+      "mean_headline": 0.2,
       "sample": [
         {
           "id": "30fae37f61a4f7ab",
@@ -963,10 +939,32 @@
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 77,
+      "headlines": 75,
       "index": 0.4,
       "mean_headline": 0.1,
       "sample": [
+        {
+          "id": "d4e197f33b0166fb",
+          "title": "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues (Anthropic)",
+          "url": "https://techmeme.com/261223/p1",
+          "source": "techmeme",
+          "published_at": "2026-12-23T05:10:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ae70f28329c8f999",
+          "title": "AI agents do most of Anthropic's work, talking more to each other than to humans",
+          "url": "https://twitter.com/saprmarks/status/2135505059924656192",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-23T04:47:25.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "30fae37f61a4f7ab",
           "title": "Mistral takes dig at OpenAI and Anthropic for gatekeeping tools, announces open discovery team",
@@ -1034,35 +1032,13 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "66da0ee921284f5c",
-          "title": "'As Hard as Brute Force': Anthropic's Claude Finds Bitcoin's Post-Quantum Key Upgrade Tough to Crack",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlRka3dYbVJEVHRTbWN0cEhFRXZDdmczTTVFQndmT21sYzBuTkpOZ1kwLWlGYTVRUmQ0R0Q0Wkoxa2R0aVFxaEQzUURYYjFhOGI4NWVaekRldHFkN184SFRvLVdORE5PWDVNbERMS1diWFNGMXJUbHNiaTNZOHJMMExIaEIxeG16cVlFWnptYTNUSnI0UE9MM05seGtfOE5SRWw1azJwekk3c0E0RmpkSHhSeDlWWVBseE42MG1LdVluYVh5SVBaU0VKLXIxams?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T03:38:36.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "9fbca812eaba4b84",
-          "title": "Anthropic Publishes Notes on Bitcoin’s Potential Cryptography Upgrade and Zcash Praise",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRGVnYzlYMkJmX1dyczNuTWNLSkk5cnBCYnRtRkdhVWw3VElsekdEaFoxN1hwSDhjVk5PS0hMR2pTcXI4Q1R3SGRBemdNbmZQaGZramZybk5ySkxES0V2eUJ5N3lwNHRkTWJQRS1IcExjSDFXejF1SmlBZUtRUkRxc0RqWHVSLTBiTTF6NjFIZTVmZzlyakgwVV9KYi12N29iQ0JoeTF5MkNaR1NNMXQ3V2xseEFIbWs?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T03:17:15.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 22,
+      "headlines": 21,
       "index": 0,
       "mean_headline": 0,
       "sample": [
@@ -1159,7 +1135,7 @@
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 2,
+      "headlines": 1,
       "index": 0,
       "mean_headline": 0,
       "sample": [
@@ -1169,17 +1145,6 @@
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kZVRoWjYxSllkSlNlcDBlSFJXSkZSVk5FN1E4MzVsUHNDdExIeUhYelQ5RHluZ0hyYlRwYUE2VTFaaVd0anlRMEJtRFRHOXVrcVUw?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-23T04:10:54.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b88017fe9cbf957d",
-          "title": "Anthropic status: Some users unable to sign in with Apple on the Claude iOS app",
-          "url": "https://status.claude.com/incidents/km1ylh66ddcx",
-          "source": "anthropic-status",
-          "published_at": "2026-12-21T16:37:47.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1211,9 +1176,33 @@
       "id": "nvidia",
       "name": "NVIDIA",
       "headlines": 38,
-      "index": -1.7,
-      "mean_headline": -0.2,
+      "index": -2.5,
+      "mean_headline": -0.3,
       "sample": [
+        {
+          "id": "a68339f6349894ae",
+          "title": "How Big Are the Legal Risks for Nvidia and Jensen Huang?",
+          "url": "https://bsky.app/profile/bloomberg.com/post/3n5ct6qqcqd2c",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-23T05:23:10.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "risks"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "3ce8dade3300e7f5",
+          "title": "Nvidia CEO Jensen Huang Scandal and the Legal Fallout: What to Know",
+          "url": "https://bloomberg.com/news/features/2026-12-23/nvidia-ceo-jensen-huang-scandal-and-the-legal-fallout-what-to-know",
+          "source": "bloomberg-tech",
+          "published_at": "2026-12-23T05:01:41.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "1c09e99bd7eb1fcf",
           "title": "How AI researcher Andrew Gritsevskiy stumbled upon public open-source files with disguised references to restricted Nvidia AI chips used by Alibaba inside China (Stu Woo/Wall Street Journal)",
@@ -1283,30 +1272,6 @@
           ],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "92ccabe6e700de21",
-          "title": "US markets today: Anthropic stock crashes 11% in two days; Nvidia, AMD and other AI shares tumble up to 8% | Here's why",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZWRvYUZPOFZuZHdzbTdidWQtS2hKNVlSdzlmTEUwNHc4NmwwNm5GS2tBc1V0Rk1HdlRZVHRIZVNWaTYwWVhOeS12bWtjYzVucjA4UDJMUUFWbVk2ZnY0c0o4V3V5VVRaV0ZycXFjdjE4WmlFRndKbWpDYkx6RFE5Ny1yZlM5VHRJQVloSWRNN3BLdG12R3RpNUpiQVh1UFNhamQtb2ZtTF8wMFdOSjJEOWFjZkFZbHVfSHpIaEhocE02WUFBTDJMYmdvMnBQRnd5OFRTSXR2M1hwc29vSG1PYk9KVmE1MGs1LWFmTFBQdWdZT250MGlzRnpIZEhKbHNVakowZlNNdTNYa0NOLXfSAZMCQVVfeXFMTy1pcXY1THBuNkwwYU8yMXJUdi1Zb1B5YzlvY3NjNTBPTUFRSm9sckxmN2c2VG5YZHlTTjc4NUxEa0xEaFVKcjNYSlZBX0JrcHRjTTNXTDkwSU5rSXlZcGNXVGVHalM2RHlkMUtEamhXeVdNUm5ieElKM0Q5bTVGTDI3TXZBUU92MFNXUV9PLTlxd205UnM5TlJFUFN3S0ZMLVpkZmp6dDJPVmZoN1RoMlBaUXR5NmRaV2JnTnN3cHJfc2daQzBiUUtuRE1BUDBOVXZmMFdZNTVhWEFBRzRDZElyQ0FaaTNZZ2xtSWw0UDk4cC1JTngwZ1lLaUVxbU5jOWRWWVZsNmIxcUtKMWg4SVJrQ3c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T02:33:41.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "crashes"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "b4abbaaba094f681",
-          "title": "Nvidia AI Chips Found in Iranian Drone Targeting U.S. Base; U.S. Congress Passes Sweeping Semiconductor Restrictions on China",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BYlJEcmpNRk9XYUFIRnlGX0hBSTlsajBybXNhX05YMmFzZUI4N3pySEhEQ3dVQWJGUERzWVlQeHlIQi1UT3VkU0RxMGs1djE4TW9ibkZONGhwU3h5SmN2LWo2MXI0QmRhY044Y2hOZk0zOHNnWEE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T02:26:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
@@ -1348,9 +1313,9 @@
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 7,
-      "index": -9.1,
-      "mean_headline": -1.1,
+      "headlines": 6,
+      "index": -5.3,
+      "mean_headline": -0.7,
       "sample": [
         {
           "id": "224c1db40acda7d7",
@@ -1419,28 +1384,15 @@
             "warns"
           ],
           "clickbait": []
-        },
-        {
-          "id": "f6e7d5a5b7e84634",
-          "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnlFTlhEeV9kd3V5aWFqT1Nub2lRMEd4Yjh2SzBUTllMazVDM2RZY1UxZ29IYkw2YzNjUUxaS0hoMzRFV1NVVmhmSXJ0dGc1a19feXcwVC1VZFlUZVNHTEZXLTc4LWpPMU9nSS1DWFI4ZEo0bGloSUxQdHRXYlFxa3dRT0J4YkwtaEFYVjJCZV9qM1A2dnhONzVHQWltV0Fucnd1RTJDSQ?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-21T17:47:40.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "probes"
-          ],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "google",
       "name": "Google",
-      "headlines": 14,
-      "index": -12,
-      "mean_headline": -1.5,
+      "headlines": 12,
+      "index": -11.3,
+      "mean_headline": -1.4,
       "sample": [
         {
           "id": "bac97b1f5c500494",
