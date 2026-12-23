@@ -1,15 +1,14 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T06:11:39.429Z",
-  "score": 46.6617,
+  "generated_at": "2026-12-23T07:00:18.213Z",
+  "score": 55.6911,
   "level": 4,
   "level_name": "ROUTINE",
   "previous_level": 3,
   "level_since": "2026-11-08T06:24:41.460Z",
-  "delta_from_previous": -8.6684,
+  "delta_from_previous": 0.1194,
   "degraded": true,
   "dark_pillars": [
-    "capability",
     "markets"
   ],
   "uncalibrated_pillars": [],
@@ -27,25 +26,24 @@
     "polymarket"
   ],
   "failed_sources": [
-    "arxiv",
     "intelligence-arena",
     "kalshi"
   ],
-  "post_suppressed": true,
+  "post_suppressed": false,
   "genesis_under_degradation": false,
   "rule_fired": "frozen_dark_pillar",
   "pillars": [
     {
       "id": "capability",
       "name": "Capability",
-      "score": null,
-      "percentile": null,
-      "sources_ok": 0,
+      "score": 66.5475,
+      "percentile": 0.91591,
+      "sources_ok": 1,
       "sources_total": 5,
-      "dark": true,
+      "dark": false,
       "uncalibrated": false,
-      "in_composite": false,
-      "weight_share": 0
+      "in_composite": true,
+      "weight_share": 0.475
     },
     {
       "id": "compute",
@@ -57,19 +55,19 @@
       "dark": false,
       "uncalibrated": false,
       "in_composite": true,
-      "weight_share": 0.533333
+      "weight_share": 0.175
     },
     {
       "id": "attention",
       "name": "Attention",
-      "score": 45.1952,
-      "percentile": 0.494751,
+      "score": 45.3495,
+      "percentile": 0.495317,
       "sources_ok": 2,
       "sources_total": 4,
       "dark": false,
       "uncalibrated": false,
       "in_composite": true,
-      "weight_share": 0.233333
+      "weight_share": 0.175
     },
     {
       "id": "governance",
@@ -81,7 +79,7 @@
       "dark": false,
       "uncalibrated": false,
       "in_composite": true,
-      "weight_share": 0.233333
+      "weight_share": 0.175
     },
     {
       "id": "markets",
@@ -101,16 +99,16 @@
       "id": "arxiv",
       "pillar": "capability",
       "label": null,
-      "ok": false,
+      "ok": true,
       "uncalibrated": false,
-      "error": "HTTP 429 Too Many Requests from https://export.arxiv.org/api/query?search_query=(cat:cs.AI+OR+cat:cs.LG+OR+cat:cs.CL)+AND+submittedDate:[202612160611+TO+202612230611]&start=0&max_results=1 — Rate exceeded.",
-      "value": null,
-      "unit": null,
-      "score": null,
-      "percentile": null,
-      "observed_at": null,
-      "age_seconds": null,
-      "last_ok": "2026-12-23T05:55:56.195Z"
+      "error": null,
+      "value": 2703,
+      "unit": "papers/7d",
+      "score": 66.5475,
+      "percentile": 0.91591,
+      "observed_at": "2026-12-23T07:00:18.232Z",
+      "age_seconds": 0,
+      "last_ok": "2026-12-23T07:00:18.232Z"
     },
     {
       "id": "github-releases",
@@ -123,7 +121,7 @@
       "unit": "releases/30d",
       "score": null,
       "percentile": null,
-      "observed_at": "2026-12-23T06:11:39.458Z",
+      "observed_at": "2026-12-23T07:00:18.237Z",
       "age_seconds": 0,
       "last_ok": null
     },
@@ -134,11 +132,11 @@
       "ok": false,
       "uncalibrated": true,
       "error": "uncalibrated: \"hf-datasets\" has no entry in data/reference.json yet, so it is collected and published but not scored",
-      "value": 2468,
+      "value": 2504,
       "unit": "datasets/24h",
       "score": null,
       "percentile": null,
-      "observed_at": "2026-12-23T06:11:39.459Z",
+      "observed_at": "2026-12-23T07:00:18.238Z",
       "age_seconds": 0,
       "last_ok": null
     },
@@ -149,11 +147,11 @@
       "ok": false,
       "uncalibrated": true,
       "error": "uncalibrated: \"huggingface\" has no entry in data/reference.json yet, so it is collected and published but not scored",
-      "value": 3849,
+      "value": 3852,
       "unit": "models/24h",
       "score": null,
       "percentile": null,
-      "observed_at": "2026-12-23T06:11:39.460Z",
+      "observed_at": "2026-12-23T07:00:18.238Z",
       "age_seconds": 0,
       "last_ok": null
     },
@@ -168,7 +166,7 @@
       "unit": "models/30d",
       "score": null,
       "percentile": null,
-      "observed_at": "2026-12-23T06:11:39.460Z",
+      "observed_at": "2026-12-23T07:00:18.238Z",
       "age_seconds": 0,
       "last_ok": null
     },
@@ -183,7 +181,7 @@
       "unit": "usd/gpu/hour",
       "score": null,
       "percentile": null,
-      "observed_at": "2026-12-23T06:11:40.410Z",
+      "observed_at": "2026-12-23T07:00:19.600Z",
       "age_seconds": 0,
       "last_ok": null
     },
@@ -198,9 +196,9 @@
       "unit": "filings/30d",
       "score": 48.6323,
       "percentile": 0.456436,
-      "observed_at": "2026-12-23T06:11:39.460Z",
+      "observed_at": "2026-12-23T07:00:18.238Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-23T06:11:39.460Z"
+      "last_ok": "2026-12-23T07:00:18.238Z"
     },
     {
       "id": "stockanalysis",
@@ -213,7 +211,7 @@
       "unit": "mean_abs_percent_change",
       "score": null,
       "percentile": null,
-      "observed_at": "2026-12-23T06:11:39.461Z",
+      "observed_at": "2026-12-23T07:00:18.239Z",
       "age_seconds": 0,
       "last_ok": null
     },
@@ -224,11 +222,11 @@
       "ok": false,
       "uncalibrated": true,
       "error": "uncalibrated: \"vastai\" has no entry in data/reference.json yet, so it is collected and published but not scored",
-      "value": 0.45002777777777786,
+      "value": 0.44092592592592594,
       "unit": "usd/gpu/hour",
       "score": null,
       "percentile": null,
-      "observed_at": "2026-12-23T06:11:40.142Z",
+      "observed_at": "2026-12-23T07:00:18.854Z",
       "age_seconds": 0,
       "last_ok": null
     },
@@ -239,13 +237,13 @@
       "ok": true,
       "uncalibrated": false,
       "error": null,
-      "value": 4642,
+      "value": 4760,
       "unit": "points/24h",
-      "score": 77.185,
-      "percentile": 0.989388,
-      "observed_at": "2026-12-23T06:11:39.461Z",
+      "score": 77.8052,
+      "percentile": 0.990521,
+      "observed_at": "2026-12-23T07:00:18.239Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-23T06:11:39.461Z"
+      "last_ok": "2026-12-23T07:00:18.239Z"
     },
     {
       "id": "intelligence-arena",
@@ -271,10 +269,10 @@
       "error": null,
       "value": 68070.57142857143,
       "unit": "pageviews/day",
-      "score": 13.2054,
+      "score": 12.8938,
       "percentile": 0.000113,
       "observed_at": "2026-12-22T23:59:59.999Z",
-      "age_seconds": 22299,
+      "age_seconds": 25218,
       "last_ok": "2026-12-22T23:59:59.999Z"
     },
     {
@@ -288,7 +286,7 @@
       "unit": "pageviews/day",
       "score": null,
       "percentile": null,
-      "observed_at": "2026-12-23T06:11:39.750Z",
+      "observed_at": "2026-12-23T07:00:18.562Z",
       "age_seconds": 0,
       "last_ok": null
     },
@@ -303,9 +301,9 @@
       "unit": "documents/30d",
       "score": 43.6241,
       "percentile": 0.305,
-      "observed_at": "2026-12-23T06:11:39.462Z",
+      "observed_at": "2026-12-23T07:00:18.240Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-23T06:11:39.462Z"
+      "last_ok": "2026-12-23T07:00:18.240Z"
     },
     {
       "id": "govuk",
@@ -318,7 +316,7 @@
       "unit": "documents/30d",
       "score": null,
       "percentile": null,
-      "observed_at": "2026-12-23T06:11:39.462Z",
+      "observed_at": "2026-12-23T07:00:18.240Z",
       "age_seconds": 0,
       "last_ok": null
     },
@@ -328,7 +326,7 @@
       "label": null,
       "ok": false,
       "uncalibrated": false,
-      "error": "kalshi: 7 of 30 series probes failed (7 rate-limited); basket is incomplete and the weighted mean would not be comparable to previous runs. First failure: KXCOMPANYACTIONANTH — HTTP 429 Too Many Requests from https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXCOMPANYACTIONANTH&status=open&with_nested_markets=true&limit=200 — {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
+      "error": "kalshi: 5 of 30 series probes failed (5 rate-limited); basket is incomplete and the weighted mean would not be comparable to previous runs. First failure: KXFTCAIBOOKS — HTTP 429 Too Many Requests from https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXFTCAIBOOKS&status=open&with_nested_markets=true&limit=200 — {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
       "value": null,
       "unit": null,
       "score": null,
@@ -344,11 +342,11 @@
       "ok": false,
       "uncalibrated": true,
       "error": "uncalibrated: \"manifold\" has no entry in data/reference.json yet, so it is collected and published but not scored",
-      "value": 27756.66845296821,
+      "value": 27837.055229836686,
       "unit": "mana/24h",
       "score": null,
       "percentile": null,
-      "observed_at": "2026-12-23T06:11:41.781Z",
+      "observed_at": "2026-12-23T07:00:23.797Z",
       "age_seconds": 0,
       "last_ok": null,
       "baseline_days": 91,
@@ -362,11 +360,11 @@
       "ok": false,
       "uncalibrated": true,
       "error": "uncalibrated: \"polymarket\" has no entry in data/reference.json yet, so it is collected and published but not scored",
-      "value": 0.01597991039178151,
+      "value": 0.01664058937020683,
       "unit": "prob_points/day",
       "score": null,
       "percentile": null,
-      "observed_at": "2026-12-23T06:11:44.721Z",
+      "observed_at": "2026-12-23T07:00:23.822Z",
       "age_seconds": 0,
       "last_ok": null,
       "baseline_days": 90,
@@ -375,16 +373,16 @@
     }
   ],
   "engine_version": "1.0.0",
-  "receipt_id": "2026-12-23T06-11-39Z",
-  "prev_receipt_hash": "sha256:890eb226e2fedbd7409c7284670b3239f61dffe0d36b4a70008ec1368c316654",
+  "receipt_id": "2026-12-23T07-00-18Z",
+  "prev_receipt_hash": "sha256:ada6373dcef7d7c7d5670bd56576b3e1f7c15aa6a73e8edfe439cd4c2133ed90",
   "health": {
-    "pillars_live": 3,
-    "pillars_dark": 2,
+    "pillars_live": 4,
+    "pillars_dark": 1,
     "pillars_uncalibrated": 0,
     "pillars_total": 5,
-    "sources_scored": 4,
-    "sources_reporting": 15,
-    "sources_failed": 3,
+    "sources_scored": 5,
+    "sources_reporting": 16,
+    "sources_failed": 2,
     "sources_total": 18,
     "schedule_cron": "7 * * * *",
     "typical_lag_minutes": 29.2,
@@ -399,15 +397,15 @@
     "addenda_sources": [
       "stockanalysis"
     ],
-    "score": 50.7616,
-    "level_estimate": 4,
-    "level_name_estimate": "ROUTINE",
-    "delta_vs_official": 4.0999,
+    "score": 57.0364,
+    "level_estimate": 3,
+    "level_name_estimate": "ELEVATED",
+    "delta_vs_official": 1.3453,
     "pillars": [
       {
         "id": "capability",
-        "score": null,
-        "dark": true,
+        "score": 66.5475,
+        "dark": false,
         "uncalibrated": false
       },
       {
@@ -418,7 +416,7 @@
       },
       {
         "id": "attention",
-        "score": 45.1952,
+        "score": 45.3495,
         "dark": false,
         "uncalibrated": false
       },
@@ -436,7 +434,6 @@
       }
     ],
     "dark_pillars": [
-      "capability",
       "markets"
     ],
     "uncalibrated_pillars": [],
@@ -451,6 +448,18 @@
     ],
     "note": "SHADOW. Scored against data/reference.json (v1, frozen) plus data/reference-addenda.json. Not the official index: no receipt, no level change, level is the band the shadow score falls in. See docs/REFERENCE-VERSIONING.md for the promotion rule.",
     "series": [
+      {
+        "t": "2026-12-23T07:00:18.213Z",
+        "sources": {
+          "stockanalysis": 64.0068
+        }
+      },
+      {
+        "t": "2026-12-23T06:45:00.597Z",
+        "sources": {
+          "stockanalysis": 64.0068
+        }
+      },
       {
         "t": "2026-12-23T06:11:39.429Z",
         "sources": {
@@ -510,20 +519,8 @@
         "sources": {
           "stockanalysis": 64.0068
         }
-      },
-      {
-        "t": "2026-12-23T02:56:27.924Z",
-        "sources": {
-          "stockanalysis": 64.0068
-        }
-      },
-      {
-        "t": "2026-12-23T02:41:42.652Z",
-        "sources": {
-          "stockanalysis": 64.0068
-        }
       }
     ]
   },
-  "receipt_hash": "sha256:b5912d0afab188cea13202ee6332de05ce7601ac72ec2ff0db5539973a77a514"
+  "receipt_hash": "sha256:96a6d2868fd1093271fc1b1c3188cecbe9e438985d6dd6bbaf03a19ed6bc26ca"
 }
