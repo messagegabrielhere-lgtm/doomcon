@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T20:50:35.702Z",
-  "news_generated_at": "2026-12-23T20:50:35.702Z",
+  "generated_at": "2026-12-23T21:32:24.778Z",
+  "news_generated_at": "2026-12-23T21:32:24.778Z",
   "matcher_version": "1.2.0",
   "window_days": 7,
-  "window_start": "2026-12-16T20:50:35.702Z",
+  "window_start": "2026-12-16T21:32:24.778Z",
   "rule": {
     "headline_only": true,
     "statement": "Only the headline is ever reproduced, exactly as the publication printed it. No quotation is generated, paraphrased, summarised or reconstructed anywhere in this file.",
@@ -142,26 +142,28 @@
     "max_items": 800,
     "window_binds": true,
     "oldest_item_at": "2026-12-22T00:00:00.000Z",
-    "newest_item_at": "2026-12-23T20:40:37.000Z",
-    "named_without_cue": 15
+    "newest_item_at": "2026-12-23T21:30:41.000Z",
+    "named_without_cue": 16
   },
   "cross_check": {
     "source": "data/race.json",
     "present": true,
-    "race_generated_at": "2026-12-23T20:50:53.445Z",
+    "race_generated_at": "2026-12-23T21:32:42.139Z",
     "players_matched": 8,
-    "wire_fills_gap": []
+    "wire_fills_gap": [
+      "altman"
+    ]
   },
   "totals": {
     "leaders": 23,
-    "on_record": 2,
-    "no_line": 21,
-    "lines": 4,
-    "distinct_items": 4,
-    "quiet": 17,
+    "on_record": 3,
+    "no_line": 20,
+    "lines": 7,
+    "distinct_items": 7,
+    "quiet": 16,
     "unreachable": 4,
     "no_sources": 3,
-    "press_lines": 3,
+    "press_lines": 6,
     "direct_lines": 1
   },
   "direct": {
@@ -186,14 +188,14 @@
     "source": "Google News search RSS (news.google.com/rss/search), one exact-phrase query per person",
     "is_statement": false,
     "means": "Stories in the press that mention the person, counted as distinct (title, outlet) pairs ever observed. Coverage is not a statement: it never puts anyone on the record, and only the outlet's own headline is shown.",
-    "generated_at": "2026-12-23T20:55:08.080Z",
+    "generated_at": "2026-12-23T21:37:05.871Z",
     "min_interval_minutes": 15,
     "days": 14,
     "ran": true,
     "polled": 23,
     "leaders_with_data": 23,
     "leaders_dark": 0,
-    "total_24h": 153,
+    "total_24h": 155,
     "total_7d": 1961,
     "trend_means": "Week over week: this 7 days against the 7 before. Shown only once a full previous week has been observed; flat inside ±10% or ±2 stories.",
     "profile_source": "Wikipedia REST summary (en.wikipedia.org/api/rest_v1/page/summary), CC BY-SA 4.0, refreshed at most daily",
@@ -212,11 +214,106 @@
         "Sam Altman",
         "Altman"
       ],
-      "state": "no_line",
-      "count": 0,
-      "sources": [],
-      "latest": null,
-      "lines": [],
+      "state": "on_record",
+      "count": 3,
+      "sources": [
+        "gnews-ai",
+        "techmeme"
+      ],
+      "latest": {
+        "item_id": "8d74d3517c57b4a0",
+        "headline": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)",
+        "source": "techmeme",
+        "kind": "press",
+        "url": "https://techmeme.com/261223/p31",
+        "published_at": "2026-12-23T21:30:01.000Z",
+        "score": 37.5,
+        "pillar": "attention",
+        "matched_alias": "Sam Altman",
+        "cue": "quoted text",
+        "cue_group": "core",
+        "cue_class": "quote",
+        "cue_text": "\"handful of companies\"",
+        "cues": [
+          "quoted text"
+        ],
+        "corroboration": 1,
+        "also_sources": [
+          "techmeme"
+        ],
+        "via": "press"
+      },
+      "lines": [
+        {
+          "item_id": "8d74d3517c57b4a0",
+          "headline": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)",
+          "source": "techmeme",
+          "kind": "press",
+          "url": "https://techmeme.com/261223/p31",
+          "published_at": "2026-12-23T21:30:01.000Z",
+          "score": 37.5,
+          "pillar": "attention",
+          "matched_alias": "Sam Altman",
+          "cue": "quoted text",
+          "cue_group": "core",
+          "cue_class": "quote",
+          "cue_text": "\"handful of companies\"",
+          "cues": [
+            "quoted text"
+          ],
+          "corroboration": 1,
+          "also_sources": [
+            "techmeme"
+          ],
+          "via": "press"
+        },
+        {
+          "item_id": "25a9f6f731c20581",
+          "headline": "Sam Altman says OpenAI’s AI safety commitment does not depend on regulation",
+          "source": "gnews-ai",
+          "kind": "press",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwanVmSkI3ZHpkNEYxWTVuMUJEX3Q5aXBaUkJBSkFiWUhVZ2xvZGswRC0tbXdSd0NIbkN0dHZUVzZUSmpPS0ZZTjdzcUVkbHlHdkJYRkFUZzhfa1RTZ3BsSnFFM3NEbmlaNG1DdVZDNXlmVFRq?oc=5",
+          "published_at": "2026-12-23T21:15:44.000Z",
+          "score": 36.7,
+          "pillar": "governance",
+          "matched_alias": "Sam Altman",
+          "cue": "says",
+          "cue_group": "core",
+          "cue_class": "verb",
+          "cue_text": "says",
+          "cues": [
+            "says"
+          ],
+          "corroboration": 1,
+          "also_sources": [
+            "gnews-ai"
+          ],
+          "via": "press"
+        },
+        {
+          "item_id": "e3b254cd815c7eb3",
+          "headline": "In \"Urgent Moment For AI\", Sam Altman Calls For Federal AI Agency That Would Cap How Smart AI Can Be Relative To People",
+          "source": "gnews-ai",
+          "kind": "press",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVEZ4VWhIeFQzT2sxdjhNZUctUDNPQTd1d2ZHaTVELVZ1WjZaUjhfRzhVTHppOXp4WVp0NktFODZKWENEbHZZdjVFaDE2Q2M1eVlNMTdYcXJrSjk5ODd2aFlpVzVaMmxZeE11eWFfc0Z5V1VaSzRjZlNEVFVsQUM3Z2N3Rl96NUxCVWhMbXZLRWRWNUtCRDh2cko5QzZDeFQ2OEdxV0lORHBJZU5TeFYzZFFlSUFZbkozZjhmdTVKckEwbDY1ZU5pZl8tQ0Jaa2dxeU5zN1JfTlZBQ0U?oc=5",
+          "published_at": "2026-12-23T21:14:00.000Z",
+          "score": 33.7,
+          "pillar": "attention",
+          "matched_alias": "Sam Altman",
+          "cue": "quoted text",
+          "cue_group": "core",
+          "cue_class": "quote",
+          "cue_text": "\"Urgent Moment For AI\"",
+          "cues": [
+            "quoted text"
+          ],
+          "corroboration": 1,
+          "also_sources": [
+            "gnews-ai"
+          ],
+          "via": "press"
+        }
+      ],
       "watch_floor": {
         "tracked": true,
         "player_id": "openai",
@@ -225,24 +322,27 @@
         "reason": null,
         "feed": "blog.samaltman.com",
         "posts_30d": 0,
-        "verdict": "both_quiet",
-        "note": "The watch floor reads dormant and no headline in this window named Sam Altman beside a speech cue. Two separate silences, neither imputed from the other."
+        "verdict": "wire_fills_gap",
+        "note": "The watch floor reads dormant for Sam Altman and that reading stands: it is about feeds we can fetch. All 3 lines on the wire came from the press instead — gnews-ai, techmeme — each linked to the publication that printed it."
       },
-      "group": "quiet",
-      "reason": "quiet",
-      "press_count": 0,
+      "group": "on_record",
+      "reason": null,
+      "press_count": 3,
       "direct_count": 0,
-      "press_sources": [],
-      "last_statement_at": "2026-12-19T15:45:01.000Z",
+      "press_sources": [
+        "gnews-ai",
+        "techmeme"
+      ],
+      "last_statement_at": "2026-12-23T21:30:01.000Z",
       "last_statement": {
-        "headline": "The New York Times. . In the upcoming movie “Artificial,” Andrew Garfield plays Sam Altman, the chief executive of OpenAI, the company behind ChatGPT. Offscreen, Garfield has cultivated a warm and authentic public persona, going viral in 2021 when he talked to Stephen Colbert about his grief after…",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbjRKaEp4UzlqYnhlLTRBTF9EdldDQ0ZIajY0QXRFaWRqVnJzVHFYLUJuWjRka1E3eWtOYTd0WFd4TGNoTW5CaExVaWN6X2J5czJGRDhBaVh2azNkMkQ2Qzh5OVhhVEF2aU82TFpwQ0gySWV5Nm8tS3NraENpZnkwMi0zVnAxUzdfaXhqeTlWNU50WFM5RnhwQU0tNzMwVG5KTXM3ZTFrcmVqdVBwYmE5WkliUTB4T2g1RllmVWxvNW9Zbm8tZmZzUURUN3ZzVy1pN2Iw?oc=5",
-        "source": "gnews-ai",
-        "published_at": "2026-12-19T15:45:01.000Z",
+        "headline": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)",
+        "url": "https://techmeme.com/261223/p31",
+        "source": "techmeme",
+        "published_at": "2026-12-23T21:30:01.000Z",
         "via": "press",
-        "remembered": true
+        "remembered": false
       },
-      "days_silent": 4,
+      "days_silent": 0,
       "sources_checked": 4,
       "sources_ok": 4,
       "direct_sources": [
@@ -257,7 +357,7 @@
           "ok": true,
           "error": null,
           "entries": 30,
-          "fetched_at": "2026-12-23T20:55:08.080Z",
+          "fetched_at": "2026-12-23T21:37:05.871Z",
           "attributed": 20,
           "newest_attributed_at": "2026-04-10T22:55:13.000Z"
         },
@@ -272,7 +372,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-23T20:55:08.562Z",
+          "fetched_at": "2026-12-23T21:37:06.334Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -287,7 +387,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-23T20:55:09.101Z",
+          "fetched_at": "2026-12-23T21:37:06.801Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -309,8 +409,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Sam Altman\"",
         "url": "https://news.google.com/rss/search?q=%22Sam%20Altman%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:08.086Z",
-        "fetched_at": "2026-12-23T20:55:08.086Z",
+        "attempted_at": "2026-12-23T21:37:05.878Z",
+        "fetched_at": "2026-12-23T21:37:05.878Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -363,9 +463,9 @@
             "published_at": "2026-12-23T16:42:24.000Z"
           }
         ],
-        "count_24h": 26,
-        "count_7d": 240,
-        "count_prev_7d": 278,
+        "count_24h": 27,
+        "count_7d": 241,
+        "count_prev_7d": 277,
         "daily": [
           {
             "day": "2026-12-10",
@@ -417,17 +517,17 @@
           },
           {
             "day": "2026-12-22",
-            "n": 70
+            "n": 71
           },
           {
             "day": "2026-12-23",
-            "n": 21
+            "n": 22
           }
         ],
         "trend": {
           "dir": "down",
-          "delta": -38,
-          "pct": -14,
+          "delta": -36,
+          "pct": -13,
           "baseline_complete": true
         },
         "saturated": false,
@@ -490,7 +590,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-23T20:55:09.119Z",
+          "fetched_at": "2026-12-23T21:37:06.813Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -512,8 +612,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Dario Amodei\"",
         "url": "https://news.google.com/rss/search?q=%22Dario%20Amodei%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:08.087Z",
-        "fetched_at": "2026-12-23T20:55:08.087Z",
+        "attempted_at": "2026-12-23T21:37:05.878Z",
+        "fetched_at": "2026-12-23T21:37:05.878Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -568,7 +668,7 @@
         ],
         "count_24h": 17,
         "count_7d": 134,
-        "count_prev_7d": 534,
+        "count_prev_7d": 531,
         "daily": [
           {
             "day": "2026-12-10",
@@ -629,7 +729,7 @@
         ],
         "trend": {
           "dir": "down",
-          "delta": -400,
+          "delta": -397,
           "pct": -75,
           "baseline_complete": true
         },
@@ -693,7 +793,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-23T20:55:08.649Z",
+          "fetched_at": "2026-12-23T21:37:06.433Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -708,7 +808,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-23T20:55:08.676Z",
+          "fetched_at": "2026-12-23T21:37:06.506Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -723,7 +823,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-23T20:55:08.966Z",
+          "fetched_at": "2026-12-23T21:37:06.631Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -738,7 +838,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-23T20:55:09.136Z",
+          "fetched_at": "2026-12-23T21:37:06.824Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -760,8 +860,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Demis Hassabis\"",
         "url": "https://news.google.com/rss/search?q=%22Demis%20Hassabis%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:08.087Z",
-        "fetched_at": "2026-12-23T20:55:08.087Z",
+        "attempted_at": "2026-12-23T21:37:05.878Z",
+        "fetched_at": "2026-12-23T21:37:05.878Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -941,7 +1041,7 @@
           "ok": true,
           "error": null,
           "entries": 1,
-          "fetched_at": "2026-12-23T20:55:09.272Z",
+          "fetched_at": "2026-12-23T21:37:06.864Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -956,7 +1056,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-23T20:55:09.275Z",
+          "fetched_at": "2026-12-23T21:37:06.891Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -978,8 +1078,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Elon Musk\"",
         "url": "https://news.google.com/rss/search?q=%22Elon%20Musk%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:08.087Z",
-        "fetched_at": "2026-12-23T20:55:08.087Z",
+        "attempted_at": "2026-12-23T21:37:05.878Z",
+        "fetched_at": "2026-12-23T21:37:05.878Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -1032,9 +1132,9 @@
             "published_at": "2026-12-23T12:20:00.000Z"
           }
         ],
-        "count_24h": 19,
-        "count_7d": 220,
-        "count_prev_7d": 176,
+        "count_24h": 15,
+        "count_7d": 219,
+        "count_prev_7d": 177,
         "daily": [
           {
             "day": "2026-12-10",
@@ -1095,8 +1195,8 @@
         ],
         "trend": {
           "dir": "up",
-          "delta": 44,
-          "pct": 25,
+          "delta": 42,
+          "pct": 24,
           "baseline_complete": true
         },
         "saturated": true,
@@ -1160,7 +1260,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-23T20:55:09.027Z",
+          "fetched_at": "2026-12-23T21:37:06.730Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1175,7 +1275,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-23T20:55:09.212Z",
+          "fetched_at": "2026-12-23T21:37:06.857Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -1197,8 +1297,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Mark Zuckerberg\"",
         "url": "https://news.google.com/rss/search?q=%22Mark%20Zuckerberg%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:08.613Z",
-        "fetched_at": "2026-12-23T20:55:08.613Z",
+        "attempted_at": "2026-12-23T21:37:06.344Z",
+        "fetched_at": "2026-12-23T21:37:06.344Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -1346,7 +1446,7 @@
         "kind": "press",
         "url": "https://techmeme.com/261222/p33",
         "published_at": "2026-12-22T17:50:02.000Z",
-        "score": 32.4,
+        "score": 32.2,
         "pillar": "attention",
         "matched_alias": "Jensen Huang",
         "cue": "interview",
@@ -1370,7 +1470,7 @@
           "kind": "press",
           "url": "https://techmeme.com/261222/p33",
           "published_at": "2026-12-22T17:50:02.000Z",
-          "score": 32.4,
+          "score": 32.2,
           "pillar": "attention",
           "matched_alias": "Jensen Huang",
           "cue": "interview",
@@ -1393,7 +1493,7 @@
           "kind": "press",
           "url": "https://techmeme.com/261222/p30",
           "published_at": "2026-12-22T15:35:57.000Z",
-          "score": 71.9,
+          "score": 71.7,
           "pillar": "attention",
           "matched_alias": "Jensen Huang",
           "cue": "podcast",
@@ -1420,7 +1520,7 @@
           "kind": "press",
           "url": "https://scmp.com/tech/article/3378951/nvidias-jensen-huang-stresses-us-national-security-importance-letter-staff",
           "published_at": "2026-12-22T06:00:21.000Z",
-          "score": 27.5,
+          "score": 27.3,
           "pillar": "attention",
           "matched_alias": "Jensen Huang",
           "cue": "letter",
@@ -1479,7 +1579,7 @@
           "ok": true,
           "error": null,
           "entries": 18,
-          "fetched_at": "2026-12-23T20:55:09.014Z",
+          "fetched_at": "2026-12-23T21:37:06.643Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1494,7 +1594,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-23T20:55:09.193Z",
+          "fetched_at": "2026-12-23T21:37:06.849Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -1516,11 +1616,23 @@
         "source": "Google News search (RSS)",
         "query": "\"Jensen Huang\"",
         "url": "https://news.google.com/rss/search?q=%22Jensen%20Huang%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:08.646Z",
-        "fetched_at": "2026-12-23T20:55:08.646Z",
+        "attempted_at": "2026-12-23T21:37:06.418Z",
+        "fetched_at": "2026-12-23T21:37:06.418Z",
         "error": null,
         "state": "ok",
         "headlines": [
+          {
+            "title": "Neal Milner: How To Avoid Honey Traps – And Jensen Huang Missteps",
+            "outlet": "Honolulu Civil Beat",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN0NXUzlnTVVoZG1sNVNRRFl2VGxueVVnTWZza09EMDVTUU5LZ3ZYcllEdElSSkstVWNyMkt1SlFTNFRJU1ZnX19pQkFFU3lPWGlzOVVxTUlmeUV0RGRRTk5CbjZDbFFIUnM1bzB6V0YzS3BWUmp2MmVUanN2Q0pMNVhRY0pXaUx4TExhOVhmM2VPZHBQcTVGQ2lCTDZ3QQ?oc=5",
+            "published_at": "2026-12-23T21:30:00.000Z"
+          },
+          {
+            "title": "See How Jensen Huang’s Affair Magnified the U.S.-China Battle for Nvidia’s A.I. Chips",
+            "outlet": "The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHdDdDNUTGdKYnBuWVdzYlF6MUlvN05pZHZ4TGJtb2JEcVIxM1Y5elZ0U1hFMGdTMnp0SnMzZEFvVVk1R2lkYkJWY3hwLW4waFg0NXZSc1BGZFRfWWk4M2kyOWJKMXo2NTVtazA3b1FSZ2JsRG9VeUFUOW1HSjNXSlpxdmxxMVV6T3JjQThPTURFenk2ZTlydXBVbWZTUQ?oc=5",
+            "published_at": "2026-12-23T20:02:29.000Z"
+          },
           {
             "title": "PwC boss downed whiskey with Jensen Huang, appeared to slur speech at 'fireside chat': report",
             "outlet": "New York Post",
@@ -1556,23 +1668,11 @@
             "outlet": "ABC News - Breaking News, Latest News and Videos",
             "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGdCVXFUbVFHRGZpeE1wVjZ1ekhMRHh0aVZmSG5sZTl6Q1dSeUVwTFBsQ09iTlVHNURTT3M4b2ttTGRqU0xWQTlUcld5dG55Zlh6ay11NFY2VGQ0djc2NWliS1RSYnVqYWRyajRUZ0YtWWtVaDRxcHNJcjlCUGw3bGFFWDgyT2J5M2d3aGNtYldaZXpDTWdJdm9aTDPSAaIBQVVfeXFMT0Z3cEdFWWhNemxyYVlQWFJEQm8tYllLbm1MTzFZektNR0RKczg3b2U1NXNfVkYxWklzQUR6bHVqQ1IyaU9KWnZER3VLUlRITnFaU3VhRTR6alp4dUhOeXFKM3BUZG1XeTQ5WFBRUGtBYlBRY3F6dzhYSkZNX3RuUFZKS2RHN1Z5MlNsTjdKelk5Q2RmT1hwT2hqU1h5LS1kQzh3?oc=5",
             "published_at": "2026-12-23T14:15:26.000Z"
-          },
-          {
-            "title": "Former FBI agent on Jensen Huang and countering China",
-            "outlet": "Semafor",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaUN6VE1RaWtKVVFfellwdktJaE9lUjdqVDVMTzdzaEZFZDBkVDZlZUNTc1haNGFVME54ckIxcUtybGtSV1d1azQyd1k5SGRhOHZsZUdubXZfMFR6REV4NTNJMDNJSk41Q0RqY2hxUDZkZGZfLWZxd3lfZmh0S2lNWGN4T2djb2pMaFBpTDk4T0k1Rmp2amVlUjJOaHg?oc=5",
-            "published_at": "2026-12-23T14:00:00.000Z"
-          },
-          {
-            "title": "PwC says boss who drank with Jensen Huang 'was not intoxicated'",
-            "outlet": "The Next Web",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15OFFjOUNrUFdYWGppc1pxemllWEFXUHNBZ2JVOGVNSV9feU1JQ1NSOVZMMG84eTFmZTM0OC05cUtjVHIzRjdiYS1kMVRsbkc3bmxvQmQ2czNQanVheHI0VVlYcDVLcTlFVFpVc2dONXdpSU1Va1VZVHpVMUZSbUE?oc=5",
-            "published_at": "2026-12-23T13:31:17.000Z"
           }
         ],
-        "count_24h": 14,
+        "count_24h": 16,
         "count_7d": 129,
-        "count_prev_7d": 243,
+        "count_prev_7d": 245,
         "daily": [
           {
             "day": "2026-12-10",
@@ -1628,12 +1728,12 @@
           },
           {
             "day": "2026-12-23",
-            "n": 12
+            "n": 14
           }
         ],
         "trend": {
           "dir": "down",
-          "delta": -114,
+          "delta": -116,
           "pct": -47,
           "baseline_complete": true
         },
@@ -1696,7 +1796,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-23T20:55:08.836Z",
+          "fetched_at": "2026-12-23T21:37:06.530Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1711,7 +1811,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-23T20:55:08.914Z",
+          "fetched_at": "2026-12-23T21:37:06.558Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1726,7 +1826,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-23T20:55:09.173Z",
+          "fetched_at": "2026-12-23T21:37:06.839Z",
           "attributed": 2,
           "newest_attributed_at": "2026-11-18T03:03:23.000Z"
         }
@@ -1748,8 +1848,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Satya Nadella\"",
         "url": "https://news.google.com/rss/search?q=%22Satya%20Nadella%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:08.741Z",
-        "fetched_at": "2026-12-23T20:55:08.741Z",
+        "attempted_at": "2026-12-23T21:37:06.455Z",
+        "fetched_at": "2026-12-23T21:37:06.455Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -1804,7 +1904,7 @@
         ],
         "count_24h": 6,
         "count_7d": 287,
-        "count_prev_7d": 97,
+        "count_prev_7d": 96,
         "daily": [
           {
             "day": "2026-12-10",
@@ -1865,8 +1965,8 @@
         ],
         "trend": {
           "dir": "up",
-          "delta": 190,
-          "pct": 196,
+          "delta": 191,
+          "pct": 199,
           "baseline_complete": true
         },
         "saturated": true,
@@ -1928,7 +2028,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-23T20:55:08.676Z",
+          "fetched_at": "2026-12-23T21:37:06.506Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1943,7 +2043,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-23T20:55:08.833Z",
+          "fetched_at": "2026-12-23T21:37:06.516Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1958,7 +2058,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-23T20:55:08.966Z",
+          "fetched_at": "2026-12-23T21:37:06.631Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1973,7 +2073,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-23T20:55:09.155Z",
+          "fetched_at": "2026-12-23T21:37:06.832Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -1995,8 +2095,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Sundar Pichai\"",
         "url": "https://news.google.com/rss/search?q=%22Sundar%20Pichai%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:08.759Z",
-        "fetched_at": "2026-12-23T20:55:08.759Z",
+        "attempted_at": "2026-12-23T21:37:06.482Z",
+        "fetched_at": "2026-12-23T21:37:06.482Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -2175,7 +2275,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-23T20:55:08.836Z",
+          "fetched_at": "2026-12-23T21:37:06.530Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2190,7 +2290,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-23T20:55:08.914Z",
+          "fetched_at": "2026-12-23T21:37:06.558Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2205,7 +2305,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-23T20:55:09.173Z",
+          "fetched_at": "2026-12-23T21:37:06.839Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -2227,8 +2327,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Mustafa Suleyman\" AI",
         "url": "https://news.google.com/rss/search?q=%22Mustafa%20Suleyman%22%20AI%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:09.065Z",
-        "fetched_at": "2026-12-23T20:55:09.065Z",
+        "attempted_at": "2026-12-23T21:37:06.772Z",
+        "fetched_at": "2026-12-23T21:37:06.772Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -2454,7 +2554,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-23T20:55:08.649Z",
+          "fetched_at": "2026-12-23T21:37:06.433Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2469,7 +2569,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-23T20:55:08.676Z",
+          "fetched_at": "2026-12-23T21:37:06.506Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2484,7 +2584,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-23T20:55:08.966Z",
+          "fetched_at": "2026-12-23T21:37:06.631Z",
           "attributed": 1,
           "newest_attributed_at": "2026-12-18T16:00:00.000Z"
         },
@@ -2499,7 +2599,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-23T20:55:09.136Z",
+          "fetched_at": "2026-12-23T21:37:06.824Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -2511,8 +2611,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Koray Kavukcuoglu\"",
         "url": "https://news.google.com/rss/search?q=%22Koray%20Kavukcuoglu%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:09.077Z",
-        "fetched_at": "2026-12-23T20:55:09.077Z",
+        "attempted_at": "2026-12-23T21:37:06.810Z",
+        "fetched_at": "2026-12-23T21:37:06.810Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -2699,8 +2799,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Yann LeCun\"",
         "url": "https://news.google.com/rss/search?q=%22Yann%20LeCun%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:09.092Z",
-        "fetched_at": "2026-12-23T20:55:09.092Z",
+        "attempted_at": "2026-12-23T21:37:06.819Z",
+        "fetched_at": "2026-12-23T21:37:06.819Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -2754,8 +2854,8 @@
           }
         ],
         "count_24h": 6,
-        "count_7d": 58,
-        "count_prev_7d": 39,
+        "count_7d": 57,
+        "count_prev_7d": 40,
         "daily": [
           {
             "day": "2026-12-10",
@@ -2816,8 +2916,8 @@
         ],
         "trend": {
           "dir": "up",
-          "delta": 19,
-          "pct": 49,
+          "delta": 17,
+          "pct": 43,
           "baseline_complete": true
         },
         "saturated": false,
@@ -2880,7 +2980,7 @@
           "ok": false,
           "error": "HTTP 403 Forbidden from https://vectorinstitute.ai/feed/ — <!DOCTYPE html> <html> <head> <title>Just a moment...</title> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initi",
           "entries": null,
-          "fetched_at": "2026-12-23T20:55:09.437Z",
+          "fetched_at": "2026-12-23T21:37:07.027Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -2902,8 +3002,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Geoffrey Hinton\"",
         "url": "https://news.google.com/rss/search?q=%22Geoffrey%20Hinton%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:09.132Z",
-        "fetched_at": "2026-12-23T20:55:09.132Z",
+        "attempted_at": "2026-12-23T21:37:06.931Z",
+        "fetched_at": "2026-12-23T21:37:06.931Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -2957,8 +3057,8 @@
           }
         ],
         "count_24h": 14,
-        "count_7d": 88,
-        "count_prev_7d": 75,
+        "count_7d": 87,
+        "count_prev_7d": 76,
         "daily": [
           {
             "day": "2026-12-10",
@@ -3019,8 +3119,8 @@
         ],
         "trend": {
           "dir": "up",
-          "delta": 13,
-          "pct": 17,
+          "delta": 11,
+          "pct": 14,
           "baseline_complete": true
         },
         "saturated": false,
@@ -3082,7 +3182,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-23T20:55:08.085Z",
+          "fetched_at": "2026-12-23T21:37:05.876Z",
           "attributed": 10,
           "newest_attributed_at": "2026-12-09T18:55:31.000Z"
         },
@@ -3097,7 +3197,7 @@
           "ok": false,
           "error": "https://mila.quebec/en/feed/: served content-type \"text/html; charset=utf-8\" — this is an HTML page, not a feed (first 120 chars: <!DOCTYPE html> <html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/n",
           "entries": null,
-          "fetched_at": "2026-12-23T20:55:09.514Z",
+          "fetched_at": "2026-12-23T21:37:07.037Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -3119,8 +3219,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Yoshua Bengio\"",
         "url": "https://news.google.com/rss/search?q=%22Yoshua%20Bengio%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:09.315Z",
-        "fetched_at": "2026-12-23T20:55:09.315Z",
+        "attempted_at": "2026-12-23T21:37:06.975Z",
+        "fetched_at": "2026-12-23T21:37:06.975Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -3293,7 +3393,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-23T20:55:09.032Z",
+          "fetched_at": "2026-12-23T21:37:06.761Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -3315,8 +3415,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Arthur Mensch\" Mistral",
         "url": "https://news.google.com/rss/search?q=%22Arthur%20Mensch%22%20Mistral%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:09.363Z",
-        "fetched_at": "2026-12-23T20:55:09.363Z",
+        "attempted_at": "2026-12-23T21:37:07.008Z",
+        "fetched_at": "2026-12-23T21:37:07.008Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -3495,8 +3595,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Liang Wenfeng\"",
         "url": "https://news.google.com/rss/search?q=%22Liang%20Wenfeng%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:09.389Z",
-        "fetched_at": "2026-12-23T20:55:09.389Z",
+        "attempted_at": "2026-12-23T21:37:07.102Z",
+        "fetched_at": "2026-12-23T21:37:07.102Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -3681,8 +3781,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Ilya Sutskever\"",
         "url": "https://news.google.com/rss/search?q=%22Ilya%20Sutskever%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:09.453Z",
-        "fetched_at": "2026-12-23T20:55:09.453Z",
+        "attempted_at": "2026-12-23T21:37:07.166Z",
+        "fetched_at": "2026-12-23T21:37:07.166Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -3705,10 +3805,16 @@
             "published_at": "2026-12-23T18:59:42.000Z"
           },
           {
+            "title": "Movie Review: ‘Artificial’ is a tragicomic portrait of progress, betrayal and the birth of OpenAI",
+            "outlet": "yoursun.com",
+            "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORHZaR0VjWDUyOTdUTFBQaGVDWUVaRU5VLWdGdXdJay1QREVhQWROTFNnWk5oYS1lbk93bFFxWnBiQlBZX2hYd1V2SWJ4anVhMWpFcTg3T0hYaGFheGFNc3BIZGFfbUdvY00yQlFhdjhMMW1UYTZEQWxaYnkwLTBERFBvV2oyUmR5WDNFMmdoVWFUTGpmcVB6T1lnWG1NZllWM2x1UGJyVk5zS1hFcGVIQ3N6S2hzQWs2X2RWa2lVZEczQUtyUnV0T3dMTEV1Zl9PUDB4bTBxTDh5MXhxYXVyZ1NKZENVRzZaUTBOSlNTLURqNExIcUZIM19OVnZKcmJIdC1uMXRHekZvUFk?oc=5",
+            "published_at": "2026-12-23T18:59:00.000Z"
+          },
+          {
             "title": "Artificial review: Luca Guadagnino's AI cautionary tale would be hilarious if it weren't also terrifying",
             "outlet": "Roger Ebert",
             "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcC1Wdm40VWV4NUd4dVJWYXlUNVdYdzZESEE5VVBWdm5ZYllSdmpQandqekpvMFc2MTZNV01KTGJmRVV0YkxRSld3RmdSNjJzZjhxM1c4WEFpWVJQa0NwbE00Si1UaU1uVm5TQVdIVC0tdndSTVhtenlzNzJXS00yRENLM05OaVUxYWUwdTEyblBPZ3VqQjlDV2ZhQVltTXFqNndQM0ZUdTVHUlJmbkl4a2lldw?oc=5",
-            "published_at": "2026-12-23T17:19:40.000Z"
+            "published_at": "2026-12-23T17:19:06.000Z"
           },
           {
             "title": "Yura Borisov on ‘Artificial’: ‘I didn’t want people to feel destroyed’",
@@ -3727,16 +3833,10 @@
             "outlet": "Roger Ebert",
             "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN29iY1pJVEYzNWtkMVRwZjlLLU9Md0dpOXFHT2hFNlFjNnNyRWdxWGlvNnRMVEUxNDNFbEM5cDBBQ0xfa3hjdjA4RDM4a1RyTGpnaVVXeUotRnBhUjZyMl9FZFYyMk1ZTE1EMzJXdjhoazVRQnVZcUNyQVlibTJETnQzQjRLdUw1MUFueGtwZUg?oc=5",
             "published_at": "2026-12-23T14:00:00.000Z"
-          },
-          {
-            "title": "The AI Pandora’s Box Is Wide Open—It’s Why Artificial Is a Must-Watch",
-            "outlet": "AOL.com",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSUVQQldnb0czc3FLUDM4dndKWHhUZXVDZ2luUlRDVWJXWFM1V3dVekVWUmxFMzlZd2g5b2IzbkpmRmxkMmR1TUctTzZMM1pOWk40UEpXNVJaY1NzQWVYRzFWMXgzcHd0UlphQUlNak9pdTR4MUpv?oc=5",
-            "published_at": "2026-12-23T13:00:00.000Z"
           }
         ],
-        "count_24h": 18,
-        "count_7d": 58,
+        "count_24h": 19,
+        "count_7d": 59,
         "count_prev_7d": 26,
         "daily": [
           {
@@ -3793,13 +3893,13 @@
           },
           {
             "day": "2026-12-23",
-            "n": 10
+            "n": 11
           }
         ],
         "trend": {
           "dir": "up",
-          "delta": 32,
-          "pct": 123,
+          "delta": 33,
+          "pct": 127,
           "baseline_complete": true
         },
         "saturated": false,
@@ -3854,7 +3954,7 @@
           "ok": false,
           "error": "HTTP 404 Not Found from https://thinkingmachines.ai/blog/index.xml — <!DOCTYPE html><html lang=\"en\" class=\"no-js\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width, initial",
           "entries": null,
-          "fetched_at": "2026-12-23T20:55:09.087Z",
+          "fetched_at": "2026-12-23T21:37:06.776Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -3876,8 +3976,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Mira Murati\"",
         "url": "https://news.google.com/rss/search?q=%22Mira%20Murati%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:09.510Z",
-        "fetched_at": "2026-12-23T20:55:09.510Z",
+        "attempted_at": "2026-12-23T21:37:07.183Z",
+        "fetched_at": "2026-12-23T21:37:07.183Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -3885,7 +3985,7 @@
             "title": "Artificial review: Luca Guadagnino's AI cautionary tale would be hilarious if it weren't also terrifying",
             "outlet": "Roger Ebert",
             "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcC1Wdm40VWV4NUd4dVJWYXlUNVdYdzZESEE5VVBWdm5ZYllSdmpQandqekpvMFc2MTZNV01KTGJmRVV0YkxRSld3RmdSNjJzZjhxM1c4WEFpWVJQa0NwbE00Si1UaU1uVm5TQVdIVC0tdndSTVhtenlzNzJXS00yRENLM05OaVUxYWUwdTEyblBPZ3VqQjlDV2ZhQVltTXFqNndQM0ZUdTVHUlJmbkl4a2lldw?oc=5",
-            "published_at": "2026-12-23T17:19:40.000Z"
+            "published_at": "2026-12-23T17:19:06.000Z"
           },
           {
             "title": "Monica Barbaro on Playing Mira Murati in ‘Artificial’",
@@ -4056,7 +4156,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-23T20:55:08.086Z",
+          "fetched_at": "2026-12-23T21:37:05.877Z",
           "attributed": 10,
           "newest_attributed_at": "2026-10-31T17:00:00.000Z"
         },
@@ -4071,7 +4171,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-23T20:55:08.086Z",
+          "fetched_at": "2026-12-23T21:37:05.877Z",
           "attributed": 10,
           "newest_attributed_at": "2026-02-12T07:00:00.000Z"
         },
@@ -4086,7 +4186,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-23T20:55:08.302Z",
+          "fetched_at": "2026-12-23T21:37:06.134Z",
           "attributed": 15,
           "newest_attributed_at": "2025-02-27T22:29:56.000Z"
         }
@@ -4108,8 +4208,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Andrej Karpathy\"",
         "url": "https://news.google.com/rss/search?q=%22Andrej%20Karpathy%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:09.576Z",
-        "fetched_at": "2026-12-23T20:55:09.576Z",
+        "attempted_at": "2026-12-23T21:37:07.222Z",
+        "fetched_at": "2026-12-23T21:37:07.222Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -4144,8 +4244,8 @@
             "published_at": "2026-12-21T10:43:50.000Z"
           }
         ],
-        "count_24h": 2,
-        "count_7d": 5,
+        "count_24h": 1,
+        "count_7d": 4,
         "count_prev_7d": 10,
         "daily": [
           {
@@ -4207,8 +4307,8 @@
         ],
         "trend": {
           "dir": "down",
-          "delta": -5,
-          "pct": -50,
+          "delta": -6,
+          "pct": -60,
           "baseline_complete": true
         },
         "saturated": false,
@@ -4271,7 +4371,7 @@
           "ok": false,
           "error": "HTTP 404 Not Found from https://blog.gregbrockman.com/posts.atom — <!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <title>404 - Not found</title> <script>(function(d) {var config = {kit",
           "entries": null,
-          "fetched_at": "2026-12-23T20:55:08.400Z",
+          "fetched_at": "2026-12-23T21:37:06.151Z",
           "attributed": null,
           "newest_attributed_at": null
         },
@@ -4286,7 +4386,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-23T20:55:08.562Z",
+          "fetched_at": "2026-12-23T21:37:06.334Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -4301,7 +4401,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-23T20:55:09.101Z",
+          "fetched_at": "2026-12-23T21:37:06.801Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -4323,8 +4423,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Greg Brockman\"",
         "url": "https://news.google.com/rss/search?q=%22Greg%20Brockman%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:09.611Z",
-        "fetched_at": "2026-12-23T20:55:09.611Z",
+        "attempted_at": "2026-12-23T21:37:07.269Z",
+        "fetched_at": "2026-12-23T21:37:07.269Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -4504,7 +4604,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-23T20:55:08.492Z",
+          "fetched_at": "2026-12-23T21:37:06.191Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -4526,8 +4626,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Alex Karp\"",
         "url": "https://news.google.com/rss/search?q=%22Alex%20Karp%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:09.759Z",
-        "fetched_at": "2026-12-23T20:55:09.759Z",
+        "attempted_at": "2026-12-23T21:37:07.372Z",
+        "fetched_at": "2026-12-23T21:37:07.372Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -4707,7 +4807,7 @@
           "ok": false,
           "error": "https://hai.stanford.edu/news/rss.xml: served content-type \"text/html; charset=utf-8\" — this is an HTML page, not a feed (first 120 chars: <!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><",
           "entries": null,
-          "fetched_at": "2026-12-23T20:55:09.282Z",
+          "fetched_at": "2026-12-23T21:37:06.899Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -4729,8 +4829,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Fei-Fei Li\" AI",
         "url": "https://news.google.com/rss/search?q=%22Fei-Fei%20Li%22%20AI%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:09.798Z",
-        "fetched_at": "2026-12-23T20:55:09.798Z",
+        "attempted_at": "2026-12-23T21:37:07.404Z",
+        "fetched_at": "2026-12-23T21:37:07.404Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -4785,7 +4885,7 @@
         ],
         "count_24h": 4,
         "count_7d": 31,
-        "count_prev_7d": 27,
+        "count_prev_7d": 26,
         "daily": [
           {
             "day": "2026-12-10",
@@ -4846,8 +4946,8 @@
         ],
         "trend": {
           "dir": "up",
-          "delta": 4,
-          "pct": 15,
+          "delta": 5,
+          "pct": 19,
           "baseline_complete": true
         },
         "saturated": false,
@@ -4908,7 +5008,7 @@
           "ok": false,
           "error": "https://cohere.com/blog/rss.xml: served content-type \"text/html; charset=utf-8\" — this is an HTML page, not a feed (first 120 chars: <!DOCTYPE html><html lang=\"en-US\" dir=\"ltr\"><head><meta charSet=\"ut",
           "entries": null,
-          "fetched_at": "2026-12-23T20:55:09.345Z",
+          "fetched_at": "2026-12-23T21:37:06.911Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -4930,11 +5030,29 @@
         "source": "Google News search (RSS)",
         "query": "\"Aidan Gomez\" Cohere",
         "url": "https://news.google.com/rss/search?q=%22Aidan%20Gomez%22%20Cohere%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:09.809Z",
-        "fetched_at": "2026-12-23T20:55:09.809Z",
+        "attempted_at": "2026-12-23T21:37:07.445Z",
+        "fetched_at": "2026-12-23T21:37:07.445Z",
         "error": null,
         "state": "ok",
         "headlines": [
+          {
+            "title": "Cohere completes merger with Germany's Aleph Alpha to grow sovereign AI capacity",
+            "outlet": "Castanet",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjk1Sl9BSTNDWkJ6RFN2ZmZFbnl1UkIwWlFNUXpQQUF5Rk9XckZrUjJiRDgtN2xQZkU5WXNKYlZJWEFBQ2RQSHZSaWoxaExmNURhRWpVVnF0Yl9pY1JiUGJFWUdaX0YwRzR0ZE9qdDItR1JLcFc4aWUzeVo1MUFOUXdGVTdBdHNkM25sQ2xxWGZFS0xNNFNaa2pZbFBBNTVTRFR3MEU0c1E1YWItWG1WekIzS1JFMU5uMmhvV1lLWkxITDg?oc=5",
+            "published_at": "2026-12-23T21:35:47.000Z"
+          },
+          {
+            "title": "Cohere closes Aleph Alpha merger, forms $35.7B sovereign AI group",
+            "outlet": "Dealroom",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaUZrVFpQa2FHUm0yNjIxOXhySk9walVrQm5mV0VCTU5QV0N2VUVNZjdIYU5FdS1ra21mbm5CUFNIZVZCcVVTeFlabDE2Sl8zQlVBUUp5OWVfdnhySlQtNVF4ZTh0VXlPNVUzVkNpdmtNdUVNOTA5YVRFcWxiOXQyVHRPVG9hbVhMR3J4ZG9ycEtVRnhlWUhwY3FKc2NGdw?oc=5",
+            "published_at": "2026-12-23T21:32:44.000Z"
+          },
+          {
+            "title": "Cohere completes merger with Germany’s Aleph Alpha to grow sovereign AI capacity",
+            "outlet": "The Spec",
+            "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOGJFNDg5QU54TWtMZHlIa2R0Z2lBNklHdXlzTUtjQlp1YzhLaEwzeXE5Wm9hVVdWMzNabGlfemRadUhscEozNzg1UmVGRVBNanpIeUpUbl9uZWUySTNIZXVrdGhwTmRmRHM5VVJXd1ZNdmtFMkcwbnVqd3hId01BamFXSXBMdlJnTGNnd2NMNlpnYS16TExTSFlWLTdKNWI0LUZUektDNjhlRHZLbEVtSTJ3d2xaaDJHME1FRWxLMjZkVjVZaWJVNHoxVjM3R2FHQTNlaDRrSk95N0Rob2tHLTVYUnhvMEozeHp0d3BhbW1IZzhkUVE?oc=5",
+            "published_at": "2026-12-23T20:56:12.000Z"
+          },
           {
             "title": "Cohere completes merger with Germany’s Aleph Alpha, establishing foothold in Europe",
             "outlet": "The Globe and Mail",
@@ -4958,17 +5076,11 @@
             "outlet": "The Globe and Mail",
             "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTG82X2wyVDA4YlY2ZmZ3S1BuRjE3TmVRMFJJMXJET21kSllEdngzZ0xNdWlJLXcyNW1fdjQ5UDJQUnlnUUNTc2ZndVpyLWo4V3prVkVRMjhmcW16Z0dwS1VEUmJrSHIyWmZGT3R0aGFUMVE0cVZmSWdNdGJzTnpOV2RUdnpsOThzcFdYMXozNGlXeEFOeXpjRkstZXB3MU5XbS1uazFPcjdMYVZCSHJ6MExNckRRdGVVcERGLU5Fdkpmdw?oc=5",
             "published_at": "2026-12-17T14:00:00.000Z"
-          },
-          {
-            "title": "Cohere’s Parse 5.1 pitch: 1,000 pages for $1",
-            "outlet": "Digg",
-            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1HaDZvdG84TXB2Q3MwUXd2MmFWZlh1QTVKVmZvV0J1MkF6VDhXeGptWDBwQkhRU1pZODlONmVQMzlUZw?oc=5",
-            "published_at": "2026-12-16T21:01:16.000Z"
           }
         ],
-        "count_24h": 2,
-        "count_7d": 5,
-        "count_prev_7d": 9,
+        "count_24h": 5,
+        "count_7d": 7,
+        "count_prev_7d": 10,
         "daily": [
           {
             "day": "2026-12-10",
@@ -5024,13 +5136,13 @@
           },
           {
             "day": "2026-12-23",
-            "n": 2
+            "n": 5
           }
         ],
         "trend": {
           "dir": "down",
-          "delta": -4,
-          "pct": -44,
+          "delta": -3,
+          "pct": -30,
           "baseline_complete": true
         },
         "saturated": false,
@@ -5093,7 +5205,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-23T20:55:09.369Z",
+          "fetched_at": "2026-12-23T21:37:07.014Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -5115,8 +5227,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Clem Delangue\"",
         "url": "https://news.google.com/rss/search?q=%22Clem%20Delangue%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-23T20:55:09.912Z",
-        "fetched_at": "2026-12-23T20:55:09.912Z",
+        "attempted_at": "2026-12-23T21:37:07.543Z",
+        "fetched_at": "2026-12-23T21:37:07.543Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -5241,5 +5353,5 @@
       }
     }
   ],
-  "fingerprint": "f90841e8762822ef"
+  "fingerprint": "c291c7f99148aa3d"
 }
