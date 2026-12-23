@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-23T22:58:09.459Z",
-  "news_generated_at": "2026-12-23T22:58:09.459Z",
+  "generated_at": "2026-12-23T23:33:19.066Z",
+  "news_generated_at": "2026-12-23T23:33:19.066Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,16 +18,16 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 181,
+    "headlines_naming_a_company": 179,
     "companies_on_roster": 10,
     "companies_with_headlines": 10,
-    "negative_pair_share": 0.063
+    "negative_pair_share": 0.074
   },
   "glance": {
     "leading": {
-      "id": "openai",
-      "name": "OpenAI",
-      "index": 0.5
+      "id": "anthropic",
+      "name": "Anthropic",
+      "index": 0.2
     },
     "trailing": {
       "id": "meta",
@@ -37,7 +37,7 @@
     "most_discussed": {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 69
+      "headlines": 67
     }
   },
   "companies": [
@@ -64,16 +64,51 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 32,
-      "index": 0.5,
-      "mean_headline": 0.1,
+      "headlines": 30,
+      "index": -0.5,
+      "mean_headline": -0.1,
       "sample": [
         {
-          "id": "65c5a7319b5dfc2a",
-          "title": "OpenAI CEO proposes federal agency to limit AI progress",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUHV2T19RUV9MY1h3R3dTanVxNDdhRkhlTG1WU3gwbEhnQ2VrQnNkT0pQcS1yRnhuRmJTWU9tcHpjdEtjV2pDdnlxcGxHdncyX04tMFlNNG1hYVpYaW1waWRnRElPRmJ2ZlhTeERuYmpyd3V6djBUVkcxODJiNWFqaVNseTdxanpUbkUxYm16cGtDdk1lM052ODUtX3BoS29aTC1wZkU0N2R0dGJDVG9vcmJqdnRQbm1WWFJFSjgzalhtTjNZVVFRMGZqMHAzNnZq?oc=5",
+          "id": "b5a48d299a7783f3",
+          "title": "\"Urgent moment for AI\": OpenAI CEO Altman proposes a federal agency to place \"limits on how smart AI can be\" relative to humans",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOM19sQU41ZF9wRGo3ZGY4NGJteUdCRkpxTm9RSjBCMW9USzFHa3JTRDgzajV0TnhlWVpncXhNdTU3WllhR3RGYWhRdE5JVEpCV3pQeXptZWpZTHZHbUZfUTkyY3Z6Y2UwQmUyZFc1ZFZJdHhRV1BBOEEzNS1QZ3lFak1hSjM4TU8tUXZtTGtjLU1hSkVzX0s1N0lPVzN2ZjZwSm1ua0plSXhvbzNlR0k0RGpOWWtnMkRIM1N6V0RJNlQzbFZDcXRKZ3JfVWwzYVRRTEhmQlY1MGtKTVRLbzFsb3dPRXpTXzg3dm1RZWlDVlhyNGtiTHY4Q1BfU2xiMGRYSkJIdVB3WDc?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-23T22:48:04.000Z",
+          "published_at": "2026-12-23T23:27:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "9928ae54b652dd45",
+          "title": "‘Ensure people stay in control’: OpenAI boss issues chilling warning over AI’s future",
+          "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPOXVET1c5WC1wcVoyeVEyN2FHaGhkUHdLUkFvSG9ZZ1dWdFMtdUx3RjJEUjVSLU85OVFTZWdSVjJOSUtiRGVPTHJ2OU1OMDA1eWdabGFVejU5cFl6NF9fXy05QTBEMC1ZNHNjd09vdGsyZEY2OXBxOHBwTFBJVTdlUjlpMHdJTC1kMUduWjdVSDFmUG1GR2dNRXVockl3UmZqazE5WjdWaV9iMzRfcG1qOGN2OFRVT2ZmX3Yxck11ZkZmSGl4MWRUNjVrMWFjaTMtUzlnQjU3eE85U0tmaGlFNXl5VzBJbTBsN1FUR0EtWEhxLTIwMHdaTnNNN1dzdW1fTk81UnNCNmNHeEdnXzJjU2tHR0JwZUdmU05FOVRydUpOZEtzYUtJWkVQN0RscWJZMXNlWldGenZNcUE0VjhoeHpaZWZqZ9IBywJBVV95cUxNTjhWTm9JT08zcU9WMXd1UEFEMVBaamtkYUE4YzBIc0lFaXhRUklmemN0dEVKWXEwVEtxUTh4bUxzelFqVXp4dEZfMnF2dUFSWkd6Q1A3ZjZGeXNsMnFXQlNoVWhBTmJLU3hsRFFYWE0wNG4yX0pzVWszT2s2YndHeFR1eDgxNFFTMzhjc1ctUmxJVG8wUVNVN3dsZDVid19iX1dDMDVsLVFJYnJFdnhCUzJidDhfeHlTcWZCSlZxendYeGl0THBLeDRBRzJxMV9oRXBySW9zaU1QNS1hcmpyMEhSTEFCWTZRZFV0LV9vZ2pzTU1heFFmaVdZY3M1WE5JRzMxRzI3Y2x6Y0hZWjVYdzR5SmVKdDVTRnNFcVFhRGdtZE53S2pSYkNJTWFIVUN5S1ljS2E2dk1LR3ZmeVZaNm9pMmxOYVNTdlVF?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:24:41.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warning"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "21e7ab36157100fd",
+          "title": "The Information: OpenAI Faces $90B+ 2027 Compute Bill and $120B-$160B in 2028, Fueling First-Half IPO Push",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdko4MHdaTVh1ZmhLcFFuaGp4OU5EbmJxLTEyQ2piSEJ1X2dPcDN6TFhaUjFyUDhQOWdBcUFhaXAwMUYwZlo2UjdUT0RpSnFBYV9DWHI5Zlhkak51VXFwRTdUNXNpb2tMRnpSbk44QmExcHRfNjNZQ05pTmNzZE1PakZxTGowLUJlN0dfZEdxa0NCX2JPN2F1Sm5oVG94R0Qy?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:59:16.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "da8ed0cd2b51474b",
+          "title": "OpenAI's Shared Usage Limits Are Driving Developers Away",
+          "url": "https://medium.com/@bpmorgan90/openai-you-were-supposed-to-democratize-intelligence-db7c1f8d60b4",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-23T22:50:28.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -122,39 +157,6 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "2ec1811ee0126209",
-          "title": "OpenAI Seeks Toronto Office Space of More Than 8,000 Square Feet",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWlh5S0t6alVnaHhmMmhGSUFGbkgyaEp5UHRucE9rNmtrb0lyVE9nbHpNQzY4MTJnYmUxZXdmdmZUSk1BQTcwNVNybHhzZF9IaUtuaEFLdWk3SzZNbFZhZ0F6TXdub0dtOWYtUVc4bXNuSUFsazRyWkxCVDNyOEhTenBDbndIdVhtcHktLXBEUVAzLUMteWRsR2VpRDVQb3B1clNIanlObWlsb19KbnFTcy1fRVdkQQ?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-23T21:40:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "1a0766ea72f5f3e7",
-          "title": "OpenAI Voyager Opens GPT Ada",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3QWlGcDcya2RZM1g1RFdianR1TVdlLXVDSHdhSXY0S1BjdnFhdi1xMUhoU2w2aHFxNWIxVFp1SlhEM0RZS2dBUmRmZUcwVEJzdnFjMWhRYmx0djRMVXVkWWFaUTJ3RTd6cl9DLXZ1QQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T21:30:05.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ba73606caca74845",
-          "title": "Altman: OpenAI's focus on safety doesn't rely on govt rules",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUHdFSDhjSGs4Vk5Zd0ZIU0k2TUg0N05nUU10ZU1EZFh2Z2lJLWk1WHlTTDNSWk1zUjFNNENtYk5uMVgzT2FRWGJFZk1TYjZzTXRCOFlhVWw0OUNQQXZUWTNNazMyaE95cndJa1BrWDRSazJFMHE4VWZ5a09ZTDhraEtYQWhTNktLOS16Tmt3X19BN2FpQ2I3bVJLUF82aTBlZmVWeFBmMA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T21:27:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
@@ -165,6 +167,28 @@
       "index": -0.4,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "5ff4c6f45746a2a7",
+          "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:54:06.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "360da6a1cda86c71",
+          "title": "Wall Street Rebounds on Tech Strength... Nvidia Up 4%, Anthropic Up 11%",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UcjlsRlFibDhHdVZmb2VFNnJRcWhlRGoyVk81ZUo3Nmo3T1F2cmFXdGREaVJfNlBjWWFCd2p1a2praUIza2ZLU055ZHlKMDRHc1JzQ0dUQUlFb3ZZMWZmcDE3VngxMWtyZXRkQUlB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:50:57.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "0b4a0e58bd1e6099",
           "title": "Micron vs. AMD vs. Nvidia: Which AI Stock Delivered the Best Returns in 2026?",
@@ -232,40 +256,60 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "5a30347513a86cd6",
-          "title": "Nvidia Says Dory2.0 4B Beats 35B Models in Math With Loops",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JUWE0Yzd5Z1RBa01NZGNEVmtveTVQMnFMWFZUY2stUmJCMEx6TmpoRnBJeTUzdzVPZUc0VkdVTlNTdVQ0SnozNHdRZHNpZ1F3bEFDTl9UZlVtbXJqT29qUG4wSlhSY2c3ZVRkSkdjSQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T21:45:00.000Z",
-          "score": 3,
-          "positive": [
-            "beats"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "1d95b296a2b88a46",
-          "title": "Taiwan stocks plunge nearly 1,400 points as Nvidia downgrade hits AI shares",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QWFdrRlhsQzJ3dGlIV1ZLSmhibUpoS2FTUkdqblZIRUVKYnA4UGhYRDFMZ1RWY0ZXTUU1NWJuSXBlZTZaUzhSU3o4T0RSTVk1Y0ZzMHg3d2Uzb1FSWkNMdFdYUi1Sd2pQelRV?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T21:18:06.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 69,
+      "headlines": 67,
       "index": 0.2,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "7ba1a0e26c0b1785",
+          "title": "Anthropic is increasingly run by an army of AI agents – leaving human workers scrambling to keep up: report",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc0g1Mk10UUotaHk5T2xWcVpWX1liMnJaRGxlUC1vWXRDMk5aeVNVUUFEYlA5X2RpS1JnVm1CSnRSeEoyRkFTTERhUGdDb19yVGJDdVBRVXRrZTJSaWd6T3d2bXRWQjZaSTdmSmpwRmZmY3hlaU1vRGtJU244WVRIc1dxOUE2ZUdMakpXRE9LaXRSNkg0WlFVc3Uyc052a0J2Y05CVFlmMzZGV3pTZWZpdkxNbzItczJZd0NLUFczcjVxa3phdnJ1Q0RSNWo4eF9oT2I5cEwwLXpkMWp0?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:15:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "08f6fb15ecefee9d",
+          "title": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:11:54.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "132836376094e47d",
+          "title": "Bitcoin jumps to $49K after Anthropic’s quantum report as House letter tells banks to catch up",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ySGJILVpGVGlQX3gzSm1pY1lFQnBTV2l4Q2k0ODNJZF9fSmpOT2hHU003Nk02VGloSVNoZmJGWnJSbnQ3UENoXzB6LVoyaFlSYnNieFZCU0k?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:54:40.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "360da6a1cda86c71",
+          "title": "Wall Street Rebounds on Tech Strength... Nvidia Up 4%, Anthropic Up 11%",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UcjlsRlFibDhHdVZmb2VFNnJRcWhlRGoyVk81ZUo3Nmo3T1F2cmFXdGREaVJfNlBjWWFCd2p1a2praUIza2ZLU055ZHlKMDRHc1JzQ0dUQUlFb3ZZMWZmcDE3VngxMWtyZXRkQUlB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:50:57.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "90ed1e9ffda0f8c1",
           "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
@@ -309,50 +353,6 @@
           "positive": [
             "surged"
           ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "96c15e1f484c00a4",
-          "title": "These 9 Words From Anthropic Just Made Zcash Fly 18% in 1 Hour. Should You Buy It Right Now?",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSE5tR3RCQ3hwbGtjX3lJRVM0cnlOblZwUzR4Z3V5THNwMWRFYTRQSFFpcUlTTzlDSVo0LTcxMzhHS2pTMFhtS0M1TFYtT2E3V1ZleU5xcU9iVnVJRHRpOVdydUZ5Qlk5NkkwNE9nUnhMaTItYk5kTFczeW9zYWNOT3dwTDJlQ3QxalBKTTJqSS16bVF1U1NmVXVwbEhvNTFDdU56a2RReGtOQnh3MzdSZGpERVcxYW1PVEJ0VkppNW11TmhLQVdYNmh3WWZLTzZuX2NXMjJ4Z1duUjQxaGpkRF9QVWp3NzJtVTJRaUx5aHlZX0tOT29Hbm5Id0c0SmhFZzh3Nw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:11:17.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "d741c2bcbf3cd221",
-          "title": "Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYjk2cFBVRmNYOWNlXy1wQ3BxZFE5dnFPcTJSa2dLQlZaS3A2bU5lUV9KdDhFazVGTXk4MkFZM1NnQ005Y3hubU9iTGlfR3dXSWlwc2RmWl9CZ0NtVDVZUzQ4VnBmRnlJSG9ETE4zdTBoRHcwU05UcHlQbW5VZklLYzVsRmgyWVp3U3kwZGIwVW5EdUFFVUVWbVBJem5xeWdCRGlrY0J1RFVLc2NXM19lNnUzaVZrTFHSAbwBQVVfeXFMTWhJR29Fd2FjajVyNnRxampMU01uT2VWa2dMcXRvYjBDVU4yZlVpNnhNeFVCMTdlM05VQVQ2VTRaRURlbkRrU1dwcHRzZzNQUjQxZS1TMGwxWDQ0Zm9QSzNlQVR5cmR3X3hlNkNPZWJLQlJnU2E5cE5SZU1CUlFXLTMxbERQUjJ1bXotX3ZhVUpxTlF6c2FuZ3JlRTdrc2pmRkUtZlNvYXhqcHUxNU4zVURLQ1ZEMEpGaVk4Slc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:09:24.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "496e59e418aaf503",
-          "title": "Anthropic gave Claude a new rule: Don’t kill all humans. Feel better now?",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUNVSUxITnFVcTM4YkhOeThCV1lDaVJ1VDJNRnhhVnR3RS14VzF5MVJaalJjeTZEYThUaEV0a3NiSVlFQlRrel92VTlRY2NhU0lDVGh2YkMtdE5fY1NxZ25OQ2QzbnFEMW95QjVaYlZNTkltUzZzZ2xlbFNsWmpHVXJ5NEFMWkNvV0E?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:09:06.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "32f23a146185288a",
-          "title": "Dow Jones Futures: Stocks Rally On China Trade Truce, Anthropic, SpaceX, Nvidia Lead",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0wzbDZmVjAyQkkycF9JWXNDcl84eXdxclkxaGVhaG9GZ3F5SGFrVFlUZ2EzM2RZd2ZUV1NCM2wwTk1sb1d3eW5sQmZJOXlmOVJSMGxmRW96Q0hjRWFZYjRfRllIQTJTb1p0WXJJckxHaldwaEdpNC0wMEVKNzNwQ2NFMUpYQnc0ZFozeXgtZ2h4aXRvVzc2T29WNHZtdGF0dFozaXVLMkJpUWY1OU9xQnVXT2txM3Y2M0tOdWF3?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:09:00.000Z",
-          "score": 0,
-          "positive": [],
           "negative": [],
           "clickbait": []
         }
@@ -482,10 +482,23 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 10,
-      "index": -1.6,
-      "mean_headline": -0.2,
+      "headlines": 11,
+      "index": -4.4,
+      "mean_headline": -0.5,
       "sample": [
+        {
+          "id": "36327e00a9112b42",
+          "title": "Google DeepMind Executive Warns Against \"Overdoing\" Personal AI Agents, Fearing Life Turns Into Work",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xWWUteHBqWkx2VjJtdXhCNUFDZE83eHpDa2hjSE5JMTRlemdiZmRxYW0wWFZWS3h6Qk9VMU9Ub0pOcUFTX3dJSG9SenR6aVBFMEhQTVNLNDRtMHhvRVZZV0pNNm5pWFJGLXJ4UFlZS29abUZZQnc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:05:00.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warns"
+          ],
+          "clickbait": []
+        },
         {
           "id": "646314aaa93ca20a",
           "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.",
@@ -569,27 +582,27 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "c16f306e1b6235b2",
-          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-          "url": "https://bsky.app/profile/theverge.com/post/3n5b5zxqvur2j",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-22T13:27:18.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 1,
+      "headlines": 2,
       "index": 0,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "29d6a9a143cbeb65",
+          "title": "Microsoft Details AI Attack Framework 'CyberStrikeAI': Credentials Stolen in 7 Minutes, Lateral Spread to 3 Servers in 13 Minutes",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QYVlsS1dmZmh6ampkWWE1UHdaZUZMaHFuTXZ1N2UxTjBweHVTMUlia0NESlNMZU1oUk5rVWM5N0hNaFA5cXBxbDg3U1lMTV9SbjlzMFVfRS1ZaHhURmZoX2NKZG51OE1WdkZUSFR0WTNYRldyckE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:55:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "b9858b8fa3905fe7",
           "title": "Microsoft's 1.4B Buildings",
@@ -703,8 +716,8 @@
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "headlines": 6,
-      "index": -1.3,
+      "headlines": 5,
+      "index": -1.6,
       "mean_headline": -0.2,
       "sample": [
         {
@@ -713,17 +726,6 @@
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVDZQYkZCbnpPRlZwWnNkYWRLUUVoeXh5amRoMVhtaUJESkN5NjBQQXJQVTA4c1ZqLXVDYlo0ZEtJSzZ6d2g5TnhKTEE5MS1QZTRaQXpHRldKZDRXeFdjREkyMkJNSDZBSG1rYjFwWHVudUVEQjBZZUk5RldjR0k3QmNpempoQWV6T3ZZUllmT0lYVGplQnFfOUhXYlVYal9WbDBDYWRMNEJuc2trR0ZhNURXLTN2dw?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-23T22:12:16.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "649fc4134063fbff",
-          "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: API Access",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEOFI5S1dWcmNmSk9mVkFzaThyQkFvelBNaXVmLWFnRzBlZzhDbEVYdVpMeUdQQ2RKRUVZV0FWWHNLUG5fT0lQd1BhTXhYS0p0cXpYbFBoa0owNVlRTVB4R1dlWmFTeHQ2SkdRUnNCX201WGt2?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T20:52:43.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -782,109 +784,56 @@
   ],
   "ranked": [
     {
-      "id": "openai",
-      "name": "OpenAI",
-      "headlines": 32,
-      "index": 0.5,
-      "mean_headline": 0.1,
-      "sample": [
-        {
-          "id": "65c5a7319b5dfc2a",
-          "title": "OpenAI CEO proposes federal agency to limit AI progress",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUHV2T19RUV9MY1h3R3dTanVxNDdhRkhlTG1WU3gwbEhnQ2VrQnNkT0pQcS1yRnhuRmJTWU9tcHpjdEtjV2pDdnlxcGxHdncyX04tMFlNNG1hYVpYaW1waWRnRElPRmJ2ZlhTeERuYmpyd3V6djBUVkcxODJiNWFqaVNseTdxanpUbkUxYm16cGtDdk1lM052ODUtX3BoS29aTC1wZkU0N2R0dGJDVG9vcmJqdnRQbm1WWFJFSjgzalhtTjNZVVFRMGZqMHAzNnZq?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:48:04.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "3fa3ed1c68e92fe5",
-          "title": "OpenAI seeks Toronto office space to expand Canadian presence - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORElZb2tGd3Y5YWFsbUVTS0ZNeTFweVJabmFoQzFwLTlnWmZmLXZ6bkNld0o1UG9wY1pybk42b3VEZFREU3FyTnRYdnFiek5NZ1o2Ymd4RjhKZnNEdHFkRGRPUU82NUhXWE90MllHVU1MbXlWWDMwY2FHUnRNaGtQRl9UaEhkSTNPeEZ2eEV1LVlxYl9ZTjZsMVV5S00wY0NVcXBUNUlsaU04Y3hRSzhTbDJPZ0V3QWRpeEJNU0hfdUFuSVY0QmZTdTJyemJYUEU?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:30:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "69e92fbcdf1b52cd",
-          "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTUFnVXlPMFZNWDY3T19DMWJ3MzN1RmUyOWRfZ2FNWC1wQ1dHRmFsa0MxUHN6Z2lTdHUtaDY4eDJaQXpSV3RDRHRQYzQyMkxRaE1fMy03WjVDSEFISVhoWlRNTFlYR1JlZWdVU0tjR2swaXhza003N3QyREpGN0dLYkdkUlFaM0xqYkdYMGZvSndCS1cweWl0ckp6c21md25MaE9B?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:26:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "24501e2d0d98b547",
-          "title": "OpenAI CEO Sam Altman to visit Israel in January, meet high-tech executives",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XbUUxSG5OMlpvTTgtaUV0dHFnQ2ctcmRjbnFFeVlZV2lHLXRfZVFuRDRzbklNeng2YW9YTkR1UXRfM051MXk0bms2LVVreWpCbDZRZWgxZXdzRld3?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:07:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "47047819c2cbbe65",
-          "title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information)",
-          "url": "https://techmeme.com/261223/p32",
-          "source": "techmeme",
-          "published_at": "2026-12-23T21:55:02.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2ec1811ee0126209",
-          "title": "OpenAI Seeks Toronto Office Space of More Than 8,000 Square Feet",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWlh5S0t6alVnaHhmMmhGSUFGbkgyaEp5UHRucE9rNmtrb0lyVE9nbHpNQzY4MTJnYmUxZXdmdmZUSk1BQTcwNVNybHhzZF9IaUtuaEFLdWk3SzZNbFZhZ0F6TXdub0dtOWYtUVc4bXNuSUFsazRyWkxCVDNyOEhTenBDbndIdVhtcHktLXBEUVAzLUMteWRsR2VpRDVQb3B1clNIanlObWlsb19KbnFTcy1fRVdkQQ?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-23T21:40:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "1a0766ea72f5f3e7",
-          "title": "OpenAI Voyager Opens GPT Ada",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3QWlGcDcya2RZM1g1RFdianR1TVdlLXVDSHdhSXY0S1BjdnFhdi1xMUhoU2w2aHFxNWIxVFp1SlhEM0RZS2dBUmRmZUcwVEJzdnFjMWhRYmx0djRMVXVkWWFaUTJ3RTd6cl9DLXZ1QQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T21:30:05.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ba73606caca74845",
-          "title": "Altman: OpenAI's focus on safety doesn't rely on govt rules",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUHdFSDhjSGs4Vk5Zd0ZIU0k2TUg0N05nUU10ZU1EZFh2Z2lJLWk1WHlTTDNSWk1zUjFNNENtYk5uMVgzT2FRWGJFZk1TYjZzTXRCOFlhVWw0OUNQQXZUWTNNazMyaE95cndJa1BrWDRSazJFMHE4VWZ5a09ZTDhraEtYQWhTNktLOS16Tmt3X19BN2FpQ2I3bVJLUF82aTBlZmVWeFBmMA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T21:27:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 69,
+      "headlines": 67,
       "index": 0.2,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "7ba1a0e26c0b1785",
+          "title": "Anthropic is increasingly run by an army of AI agents – leaving human workers scrambling to keep up: report",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc0g1Mk10UUotaHk5T2xWcVpWX1liMnJaRGxlUC1vWXRDMk5aeVNVUUFEYlA5X2RpS1JnVm1CSnRSeEoyRkFTTERhUGdDb19yVGJDdVBRVXRrZTJSaWd6T3d2bXRWQjZaSTdmSmpwRmZmY3hlaU1vRGtJU244WVRIc1dxOUE2ZUdMakpXRE9LaXRSNkg0WlFVc3Uyc052a0J2Y05CVFlmMzZGV3pTZWZpdkxNbzItczJZd0NLUFczcjVxa3phdnJ1Q0RSNWo4eF9oT2I5cEwwLXpkMWp0?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:15:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "08f6fb15ecefee9d",
+          "title": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:11:54.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "132836376094e47d",
+          "title": "Bitcoin jumps to $49K after Anthropic’s quantum report as House letter tells banks to catch up",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ySGJILVpGVGlQX3gzSm1pY1lFQnBTV2l4Q2k0ODNJZF9fSmpOT2hHU003Nk02VGloSVNoZmJGWnJSbnQ3UENoXzB6LVoyaFlSYnNieFZCU0k?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:54:40.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "360da6a1cda86c71",
+          "title": "Wall Street Rebounds on Tech Strength... Nvidia Up 4%, Anthropic Up 11%",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UcjlsRlFibDhHdVZmb2VFNnJRcWhlRGoyVk81ZUo3Nmo3T1F2cmFXdGREaVJfNlBjWWFCd2p1a2praUIza2ZLU055ZHlKMDRHc1JzQ0dUQUlFb3ZZMWZmcDE3VngxMWtyZXRkQUlB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:50:57.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "90ed1e9ffda0f8c1",
           "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
@@ -928,50 +877,6 @@
           "positive": [
             "surged"
           ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "96c15e1f484c00a4",
-          "title": "These 9 Words From Anthropic Just Made Zcash Fly 18% in 1 Hour. Should You Buy It Right Now?",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSE5tR3RCQ3hwbGtjX3lJRVM0cnlOblZwUzR4Z3V5THNwMWRFYTRQSFFpcUlTTzlDSVo0LTcxMzhHS2pTMFhtS0M1TFYtT2E3V1ZleU5xcU9iVnVJRHRpOVdydUZ5Qlk5NkkwNE9nUnhMaTItYk5kTFczeW9zYWNOT3dwTDJlQ3QxalBKTTJqSS16bVF1U1NmVXVwbEhvNTFDdU56a2RReGtOQnh3MzdSZGpERVcxYW1PVEJ0VkppNW11TmhLQVdYNmh3WWZLTzZuX2NXMjJ4Z1duUjQxaGpkRF9QVWp3NzJtVTJRaUx5aHlZX0tOT29Hbm5Id0c0SmhFZzh3Nw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:11:17.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "d741c2bcbf3cd221",
-          "title": "Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYjk2cFBVRmNYOWNlXy1wQ3BxZFE5dnFPcTJSa2dLQlZaS3A2bU5lUV9KdDhFazVGTXk4MkFZM1NnQ005Y3hubU9iTGlfR3dXSWlwc2RmWl9CZ0NtVDVZUzQ4VnBmRnlJSG9ETE4zdTBoRHcwU05UcHlQbW5VZklLYzVsRmgyWVp3U3kwZGIwVW5EdUFFVUVWbVBJem5xeWdCRGlrY0J1RFVLc2NXM19lNnUzaVZrTFHSAbwBQVVfeXFMTWhJR29Fd2FjajVyNnRxampMU01uT2VWa2dMcXRvYjBDVU4yZlVpNnhNeFVCMTdlM05VQVQ2VTRaRURlbkRrU1dwcHRzZzNQUjQxZS1TMGwxWDQ0Zm9QSzNlQVR5cmR3X3hlNkNPZWJLQlJnU2E5cE5SZU1CUlFXLTMxbERQUjJ1bXotX3ZhVUpxTlF6c2FuZ3JlRTdrc2pmRkUtZlNvYXhqcHUxNU4zVURLQ1ZEMEpGaVk4Slc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:09:24.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "496e59e418aaf503",
-          "title": "Anthropic gave Claude a new rule: Don’t kill all humans. Feel better now?",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUNVSUxITnFVcTM4YkhOeThCV1lDaVJ1VDJNRnhhVnR3RS14VzF5MVJaalJjeTZEYThUaEV0a3NiSVlFQlRrel92VTlRY2NhU0lDVGh2YkMtdE5fY1NxZ25OQ2QzbnFEMW95QjVaYlZNTkltUzZzZ2xlbFNsWmpHVXJ5NEFMWkNvV0E?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:09:06.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "32f23a146185288a",
-          "title": "Dow Jones Futures: Stocks Rally On China Trade Truce, Anthropic, SpaceX, Nvidia Lead",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0wzbDZmVjAyQkkycF9JWXNDcl84eXdxclkxaGVhaG9GZ3F5SGFrVFlUZ2EzM2RZd2ZUV1NCM2wwTk1sb1d3eW5sQmZJOXlmOVJSMGxmRW96Q0hjRWFZYjRfRllIQTJTb1p0WXJJckxHaldwaEdpNC0wMEVKNzNwQ2NFMUpYQnc0ZFozeXgtZ2h4aXRvVzc2T29WNHZtdGF0dFozaXVLMkJpUWY1OU9xQnVXT2txM3Y2M0tOdWF3?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:09:00.000Z",
-          "score": 0,
-          "positive": [],
           "negative": [],
           "clickbait": []
         }
@@ -1097,10 +1002,21 @@
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 1,
+      "headlines": 2,
       "index": 0,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "29d6a9a143cbeb65",
+          "title": "Microsoft Details AI Attack Framework 'CyberStrikeAI': Credentials Stolen in 7 Minutes, Lateral Spread to 3 Servers in 13 Minutes",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QYVlsS1dmZmh6ampkWWE1UHdaZUZMaHFuTXZ1N2UxTjBweHVTMUlia0NESlNMZU1oUk5rVWM5N0hNaFA5cXBxbDg3U1lMTV9SbjlzMFVfRS1ZaHhURmZoX2NKZG51OE1WdkZUSFR0WTNYRldyckE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:55:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "b9858b8fa3905fe7",
           "title": "Microsoft's 1.4B Buildings",
@@ -1141,6 +1057,28 @@
       "index": -0.4,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "5ff4c6f45746a2a7",
+          "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:54:06.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "360da6a1cda86c71",
+          "title": "Wall Street Rebounds on Tech Strength... Nvidia Up 4%, Anthropic Up 11%",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UcjlsRlFibDhHdVZmb2VFNnJRcWhlRGoyVk81ZUo3Nmo3T1F2cmFXdGREaVJfNlBjWWFCd2p1a2praUIza2ZLU055ZHlKMDRHc1JzQ0dUQUlFb3ZZMWZmcDE3VngxMWtyZXRkQUlB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:50:57.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "0b4a0e58bd1e6099",
           "title": "Micron vs. AMD vs. Nvidia: Which AI Stock Delivered the Best Returns in 2026?",
@@ -1208,26 +1146,101 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
+        }
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "headlines": 30,
+      "index": -0.5,
+      "mean_headline": -0.1,
+      "sample": [
         {
-          "id": "5a30347513a86cd6",
-          "title": "Nvidia Says Dory2.0 4B Beats 35B Models in Math With Loops",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JUWE0Yzd5Z1RBa01NZGNEVmtveTVQMnFMWFZUY2stUmJCMEx6TmpoRnBJeTUzdzVPZUc0VkdVTlNTdVQ0SnozNHdRZHNpZ1F3bEFDTl9UZlVtbXJqT29qUG4wSlhSY2c3ZVRkSkdjSQ?oc=5",
+          "id": "b5a48d299a7783f3",
+          "title": "\"Urgent moment for AI\": OpenAI CEO Altman proposes a federal agency to place \"limits on how smart AI can be\" relative to humans",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOM19sQU41ZF9wRGo3ZGY4NGJteUdCRkpxTm9RSjBCMW9USzFHa3JTRDgzajV0TnhlWVpncXhNdTU3WllhR3RGYWhRdE5JVEpCV3pQeXptZWpZTHZHbUZfUTkyY3Z6Y2UwQmUyZFc1ZFZJdHhRV1BBOEEzNS1QZ3lFak1hSjM4TU8tUXZtTGtjLU1hSkVzX0s1N0lPVzN2ZjZwSm1ua0plSXhvbzNlR0k0RGpOWWtnMkRIM1N6V0RJNlQzbFZDcXRKZ3JfVWwzYVRRTEhmQlY1MGtKTVRLbzFsb3dPRXpTXzg3dm1RZWlDVlhyNGtiTHY4Q1BfU2xiMGRYSkJIdVB3WDc?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-23T21:45:00.000Z",
-          "score": 3,
-          "positive": [
-            "beats"
-          ],
+          "published_at": "2026-12-23T23:27:00.000Z",
+          "score": 0,
+          "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "1d95b296a2b88a46",
-          "title": "Taiwan stocks plunge nearly 1,400 points as Nvidia downgrade hits AI shares",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QWFdrRlhsQzJ3dGlIV1ZLSmhibUpoS2FTUkdqblZIRUVKYnA4UGhYRDFMZ1RWY0ZXTUU1NWJuSXBlZTZaUzhSU3o4T0RSTVk1Y0ZzMHg3d2Uzb1FSWkNMdFdYUi1Sd2pQelRV?oc=5",
+          "id": "9928ae54b652dd45",
+          "title": "‘Ensure people stay in control’: OpenAI boss issues chilling warning over AI’s future",
+          "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPOXVET1c5WC1wcVoyeVEyN2FHaGhkUHdLUkFvSG9ZZ1dWdFMtdUx3RjJEUjVSLU85OVFTZWdSVjJOSUtiRGVPTHJ2OU1OMDA1eWdabGFVejU5cFl6NF9fXy05QTBEMC1ZNHNjd09vdGsyZEY2OXBxOHBwTFBJVTdlUjlpMHdJTC1kMUduWjdVSDFmUG1GR2dNRXVockl3UmZqazE5WjdWaV9iMzRfcG1qOGN2OFRVT2ZmX3Yxck11ZkZmSGl4MWRUNjVrMWFjaTMtUzlnQjU3eE85U0tmaGlFNXl5VzBJbTBsN1FUR0EtWEhxLTIwMHdaTnNNN1dzdW1fTk81UnNCNmNHeEdnXzJjU2tHR0JwZUdmU05FOVRydUpOZEtzYUtJWkVQN0RscWJZMXNlWldGenZNcUE0VjhoeHpaZWZqZ9IBywJBVV95cUxNTjhWTm9JT08zcU9WMXd1UEFEMVBaamtkYUE4YzBIc0lFaXhRUklmemN0dEVKWXEwVEtxUTh4bUxzelFqVXp4dEZfMnF2dUFSWkd6Q1A3ZjZGeXNsMnFXQlNoVWhBTmJLU3hsRFFYWE0wNG4yX0pzVWszT2s2YndHeFR1eDgxNFFTMzhjc1ctUmxJVG8wUVNVN3dsZDVid19iX1dDMDVsLVFJYnJFdnhCUzJidDhfeHlTcWZCSlZxendYeGl0THBLeDRBRzJxMV9oRXBySW9zaU1QNS1hcmpyMEhSTEFCWTZRZFV0LV9vZ2pzTU1heFFmaVdZY3M1WE5JRzMxRzI3Y2x6Y0hZWjVYdzR5SmVKdDVTRnNFcVFhRGdtZE53S2pSYkNJTWFIVUN5S1ljS2E2dk1LR3ZmeVZaNm9pMmxOYVNTdlVF?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-23T21:18:06.000Z",
+          "published_at": "2026-12-23T23:24:41.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warning"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "21e7ab36157100fd",
+          "title": "The Information: OpenAI Faces $90B+ 2027 Compute Bill and $120B-$160B in 2028, Fueling First-Half IPO Push",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdko4MHdaTVh1ZmhLcFFuaGp4OU5EbmJxLTEyQ2piSEJ1X2dPcDN6TFhaUjFyUDhQOWdBcUFhaXAwMUYwZlo2UjdUT0RpSnFBYV9DWHI5Zlhkak51VXFwRTdUNXNpb2tMRnpSbk44QmExcHRfNjNZQ05pTmNzZE1PakZxTGowLUJlN0dfZEdxa0NCX2JPN2F1Sm5oVG94R0Qy?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:59:16.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "da8ed0cd2b51474b",
+          "title": "OpenAI's Shared Usage Limits Are Driving Developers Away",
+          "url": "https://medium.com/@bpmorgan90/openai-you-were-supposed-to-democratize-intelligence-db7c1f8d60b4",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-23T22:50:28.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "3fa3ed1c68e92fe5",
+          "title": "OpenAI seeks Toronto office space to expand Canadian presence - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORElZb2tGd3Y5YWFsbUVTS0ZNeTFweVJabmFoQzFwLTlnWmZmLXZ6bkNld0o1UG9wY1pybk42b3VEZFREU3FyTnRYdnFiek5NZ1o2Ymd4RjhKZnNEdHFkRGRPUU82NUhXWE90MllHVU1MbXlWWDMwY2FHUnRNaGtQRl9UaEhkSTNPeEZ2eEV1LVlxYl9ZTjZsMVV5S00wY0NVcXBUNUlsaU04Y3hRSzhTbDJPZ0V3QWRpeEJNU0hfdUFuSVY0QmZTdTJyemJYUEU?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:30:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "69e92fbcdf1b52cd",
+          "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTUFnVXlPMFZNWDY3T19DMWJ3MzN1RmUyOWRfZ2FNWC1wQ1dHRmFsa0MxUHN6Z2lTdHUtaDY4eDJaQXpSV3RDRHRQYzQyMkxRaE1fMy03WjVDSEFISVhoWlRNTFlYR1JlZWdVU0tjR2swaXhza003N3QyREpGN0dLYkdkUlFaM0xqYkdYMGZvSndCS1cweWl0ckp6c21md25MaE9B?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:26:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "24501e2d0d98b547",
+          "title": "OpenAI CEO Sam Altman to visit Israel in January, meet high-tech executives",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XbUUxSG5OMlpvTTgtaUV0dHFnQ2ctcmRjbnFFeVlZV2lHLXRfZVFuRDRzbklNeng2YW9YTkR1UXRfM051MXk0bms2LVVreWpCbDZRZWgxZXdzRld3?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:07:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "47047819c2cbbe65",
+          "title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information)",
+          "url": "https://techmeme.com/261223/p32",
+          "source": "techmeme",
+          "published_at": "2026-12-23T21:55:02.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1238,8 +1251,8 @@
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "headlines": 6,
-      "index": -1.3,
+      "headlines": 5,
+      "index": -1.6,
       "mean_headline": -0.2,
       "sample": [
         {
@@ -1248,17 +1261,6 @@
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVDZQYkZCbnpPRlZwWnNkYWRLUUVoeXh5amRoMVhtaUJESkN5NjBQQXJQVTA4c1ZqLXVDYlo0ZEtJSzZ6d2g5TnhKTEE5MS1QZTRaQXpHRldKZDRXeFdjREkyMkJNSDZBSG1rYjFwWHVudUVEQjBZZUk5RldjR0k3QmNpempoQWV6T3ZZUllmT0lYVGplQnFfOUhXYlVYal9WbDBDYWRMNEJuc2trR0ZhNURXLTN2dw?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-23T22:12:16.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "649fc4134063fbff",
-          "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: API Access",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEOFI5S1dWcmNmSk9mVkFzaThyQkFvelBNaXVmLWFnRzBlZzhDbEVYdVpMeUdQQ2RKRUVZV0FWWHNLUG5fT0lQd1BhTXhYS0p0cXpYbFBoa0owNVlRTVB4R1dlWmFTeHQ2SkdRUnNCX201WGt2?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T20:52:43.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1317,10 +1319,23 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 10,
-      "index": -1.6,
-      "mean_headline": -0.2,
+      "headlines": 11,
+      "index": -4.4,
+      "mean_headline": -0.5,
       "sample": [
+        {
+          "id": "36327e00a9112b42",
+          "title": "Google DeepMind Executive Warns Against \"Overdoing\" Personal AI Agents, Fearing Life Turns Into Work",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xWWUteHBqWkx2VjJtdXhCNUFDZE83eHpDa2hjSE5JMTRlemdiZmRxYW0wWFZWS3h6Qk9VMU9Ub0pOcUFTX3dJSG9SenR6aVBFMEhQTVNLNDRtMHhvRVZZV0pNNm5pWFJGLXJ4UFlZS29abUZZQnc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:05:00.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warns"
+          ],
+          "clickbait": []
+        },
         {
           "id": "646314aaa93ca20a",
           "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.",
@@ -1400,17 +1415,6 @@
           "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping",
           "source": "google-research",
           "published_at": "2026-12-22T15:57:40.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "c16f306e1b6235b2",
-          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-          "url": "https://bsky.app/profile/theverge.com/post/3n5b5zxqvur2j",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-22T13:27:18.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
