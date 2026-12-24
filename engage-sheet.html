@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- INTERNAL CONSOLE. Do NOT add to sitemap.xml, nav, or robots Disallow. -->
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engage console — SIREN</title>
+<style>
+:root{--bg:#07080a;--panel:#0d1117;--panel2:#11161d;--rule:#21262d;--ink:#e6edf3;--dim:#8b949e;--faint:#6e7681;--ok:#2ea043;--warn:#d29922;--bad:#f85149;--accent:#2f81f7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 ui-sans-serif,system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.wrap{max-width:920px;margin:0 auto;padding:24px 16px 96px}
+header.top{display:flex;flex-wrap:wrap;gap:16px;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--rule);padding-bottom:16px;margin-bottom:8px}
+h1{font-size:22px;letter-spacing:3px;margin:0;font-weight:800}
+.sub{color:var(--dim);font-size:13px}
+.banner{border:1px solid var(--warn);background:rgba(210,153,34,.10);color:var(--warn);border-radius:8px;padding:10px 14px;margin:16px 0;font-size:13px;line-height:1.55}
+.banner.bad{border-color:var(--bad);background:rgba(248,81,73,.10);color:var(--bad)}
+.progress{display:flex;align-items:center;gap:12px;margin:18px 0 26px;font-size:13px;color:var(--dim)}
+.bar{flex:1;height:6px;background:var(--panel2);border-radius:3px;overflow:hidden}
+.bar span{display:block;height:100%;background:var(--ok);width:0;transition:width .2s}
+.card{border:1px solid var(--rule);border-radius:12px;background:var(--panel);margin:0 0 14px;overflow:hidden}
+.card.done{opacity:.55}
+.card.done .chead{background:rgba(46,160,67,.10)}
+.chead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:11px 14px;border-bottom:1px solid var(--rule);background:var(--panel2)}
+.rank{font-weight:800;font-size:13px;color:var(--faint);min-width:22px}
+.handle{font-weight:700}
+.pill{font-size:11px;letter-spacing:1px;font-weight:700;border-radius:999px;padding:3px 9px;background:var(--rule);color:var(--dim)}
+.pill.off{color:#79c0ff;background:rgba(47,129,247,.15)}
+.spacer{flex:1}
+label.tick{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--dim);cursor:pointer;user-select:none}
+label.tick input{width:18px;height:18px;accent-color:var(--ok);cursor:pointer}
+.body{padding:14px 16px 16px}
+.text{margin:0 0 10px;white-space:pre-wrap;color:var(--ink);font-size:14px;line-height:1.55}
+.why{margin:0 0 12px;font-size:12px;color:var(--faint)}
+.meta{margin:0 0 12px;font-size:12px;color:var(--dim)}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+a.btn,button{font:600 13px/1 inherit;padding:10px 14px;border-radius:8px;border:1px solid var(--rule);background:var(--panel2);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+a.btn:hover,button:hover{border-color:var(--faint)}
+a.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+a.btn.ghost,button.ghost{background:transparent;color:var(--dim)}
+footer{margin-top:40px;border-top:1px solid var(--rule);padding-top:16px;color:var(--faint);font-size:12px;line-height:1.8}
+.empty{border:1px dashed var(--rule);border-radius:12px;padding:40px;text-align:center;color:var(--dim)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div>
+    <h1>SIREN ENGAGE CONSOLE</h1>
+    <div class="sub mono">SIREN 4 · 55.1 of 100 · 06:45 UTC | THU 24 DEC 2026</div>
+  </div>
+  <div class="sub">Internal. Not linked, not indexed.<br>Use from your <b>human</b> X account — never @SIRENutf6.</div>
+</header>
+
+<div class="banner bad">
+  <b>Policy hard stop.</b> Automated likes and reposts are prohibited for @SIRENutf6
+  (X Developer Policy + the binding use-case text in POSTING.md §6). This sheet
+  only opens X <code>intent</code> URLs so <b>you</b> confirm each action while
+  signed in as the managing human account. Stay in sync with what siren.watch
+  already published — do not invent engagement outside this list.
+</div>
+
+<div class="banner">
+  Source mix: 14 from the X wire,
+  8 newsroom status URLs,
+  showing 18. Tick liked / reposted after you confirm in X.
+</div>
+
+<div class="progress">
+  <span id="pcount" class="mono">0 of 0 fully synced</span>
+  <span class="bar"><span id="pbar"></span></span>
+  <button class="ghost" id="reset" type="button">Reset</button>
+</div>
+
+
+<article class="card" data-id="0826d98c23ab7fc7">
+  <div class="chead">
+    <span class="rank">1</span>
+    <span class="handle mono">@sama</span>
+    <span class="pill off">official</span>
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI’s commitment to safety does not depend o…</p>
+    <p class="why">Cited by Hacker News (19 points) and Techmeme</p>
+    <p class="meta mono">rank 73.2 · 21:03 UTC | WED 23 DEC 2026 · <a href="https://x.com/sama/status/2135841878721589325" target="_blank" rel="noopener">open post</a> · <a href="/item/sam-altman-calls-for-federal-ai-agency-as-models-surpass-human-i-761ba763c8e53a52.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135841878721589325" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135841878721589325" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/sama/status/2135841878721589325" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="969a5d1c8c16ddd6">
+  <div class="chead">
+    <span class="rank">2</span>
+    <span class="handle mono">@OpenAIDevs</span>
+    <span class="pill off">official</span>
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">We’ve improved sound generation in ChatGPT and Codex. Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds. Headphones on 🔊 pic.twitter.com/DJYlEAp…</p>
+    <p class="why">Cited by Hacker News (3 points)</p>
+    <p class="meta mono">rank 72.1 · 00:21 UTC | THU 24 DEC 2026 · <a href="https://x.com/OpenAIDevs/status/2135893530501685493" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135893530501685493" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135893530501685493" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/OpenAIDevs/status/2135893530501685493" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="bd17512ddc672d19">
+  <div class="chead">
+    <span class="rank">3</span>
+    <span class="handle mono">@NaithanJones</span>
+    
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">Let me decode Sam speak for you “I believe our models have now reached a capability of incurring liabilities so massive we will be uninsurable. One singular event involving our models could send OpenAI to zero Feds, please create a framewo…</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 32.5 · 01:28 UTC | THU 24 DEC 2026 · <a href="https://x.com/NaithanJones/status/2135910553868554376" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135910553868554376" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135910553868554376" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/NaithanJones/status/2135910553868554376" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="2a6d3b31d601acf6">
+  <div class="chead">
+    <span class="rank">4</span>
+    <span class="handle mono">@erikphoel</span>
+    
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">Again, much clearer and far more sensible and ethical framework (even if it&#39;s mostly just talk so far) coming out of OpenAI. https://t.co/ZemxjGw65P</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 31.6 · 22:35 UTC | WED 23 DEC 2026 · <a href="https://x.com/erikphoel/status/2135866825091301571" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135866825091301571" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135866825091301571" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/erikphoel/status/2135866825091301571" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="c4a5c53e1526d898">
+  <div class="chead">
+    <span class="rank">5</span>
+    <span class="handle mono">@BasedTorba</span>
+    
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">Amazing how these guys kissed Trump’s ass for two years and the second Dems got back into power the mask came right off. Who could have predicted this? It’s almost as if when you get political power you should immediately deploy it to dest…</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 31.6 · 22:23 UTC | WED 23 DEC 2026 · <a href="https://x.com/BasedTorba/status/2135863915674320897" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135863915674320897" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135863915674320897" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/BasedTorba/status/2135863915674320897" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="ed76a465565ee57e">
+  <div class="chead">
+    <span class="rank">6</span>
+    <span class="handle mono">@AndrewCurran_</span>
+    
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">As I have said multiple times since September, Anthropic and OpenAI are both intentionally slowing capabilities advancement, and have been for months, because they are both standing at the launch pad and they don&#39;t know what will happen if…</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 31.5 · 22:10 UTC | WED 23 DEC 2026 · <a href="https://x.com/AndrewCurran_/status/2135860616409796933" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135860616409796933" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135860616409796933" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/AndrewCurran_/status/2135860616409796933" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="c958b753d2e2a7b5">
+  <div class="chead">
+    <span class="rank">7</span>
+    <span class="handle mono">@__tinygrad__</span>
+    
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">This is not the way. I&#39;m sure if there were real safety concerns you, Dario, and Sergey could sit down and discuss them. But instead, you are summoning the government in hopes they give you a moat. I can&#39;t wait until I can download a super…</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 31.4 · 21:37 UTC | WED 23 DEC 2026 · <a href="https://x.com/__tinygrad__/status/2135852407456448755" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135852407456448755" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135852407456448755" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/__tinygrad__/status/2135852407456448755" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="d506d10b0f55557c">
+  <div class="chead">
+    <span class="rank">8</span>
+    <span class="handle mono">@mehdirhasan</span>
+    
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">Yeah, sorry, you don’t get to decide how you’re regulated and now do you get any credit for (allegedly) slowing down because no one was ok with you guys speeding up this AI development in the first place. https://t.co/v8kTNV0lNf</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 31.3 · 21:28 UTC | WED 23 DEC 2026 · <a href="https://x.com/mehdirhasan/status/2135850136374747546" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135850136374747546" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135850136374747546" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/mehdirhasan/status/2135850136374747546" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="91daf206b6849fb5">
+  <div class="chead">
+    <span class="rank">9</span>
+    <span class="handle mono">@PeteKoski0417</span>
+    
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">So, in other words Anthropic has evolved into a politician? Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says https://t.co/7WOc2xw31M</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 31.3 · 21:26 UTC | WED 23 DEC 2026 · <a href="https://x.com/PeteKoski0417/status/2135849478724673978" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135849478724673978" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135849478724673978" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/PeteKoski0417/status/2135849478724673978" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="296463f9a8e6dd8a">
+  <div class="chead">
+    <span class="rank">10</span>
+    <span class="handle mono">@jonfavs</span>
+    
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">Extremely unfortunate that some of the only people left opposed to AI regulation are the venture capitalists/podcast hosts who&#39;ve wormed their way in to the President&#39;s inner circle. https://t.co/K9W17dec2o</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 31.3 · 21:19 UTC | WED 23 DEC 2026 · <a href="https://x.com/jonfavs/status/2135847761862148508" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135847761862148508" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135847761862148508" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/jonfavs/status/2135847761862148508" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="45c7b3f15f5bef79">
+  <div class="chead">
+    <span class="rank">11</span>
+    <span class="handle mono">@levie</span>
+    
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">We’ve crossed the rubicon in AI model capability where it’s inevitable there will be regulation of the frontier. Agents will be involved in most financial decisions, running every major industrial system in the world, be used in all of cyb…</p>
+    <p class="why">Cited by Techmeme</p>
+    <p class="meta mono">rank 31.3 · 21:18 UTC | WED 23 DEC 2026 · <a href="https://x.com/levie/status/2135847534958682299" target="_blank" rel="noopener">open post</a> · <a href="/live-x.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135847534958682299" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135847534958682299" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/levie/status/2135847534958682299" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="ae9248842a4ddb97">
+  <div class="chead">
+    <span class="rank">12</span>
+    <span class="handle mono">@bgurley</span>
+    
+    <span class="pill">news</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">If you are a life-science company paying Anthropic, this should be a &quot;red alert.&quot; You need an alternative. https://t.co/rZhBIiZotN</p>
+    <p class="why">Newsroom attention · score 38.4</p>
+    <p class="meta mono">rank 31.1 · 20:41 UTC | WED 23 DEC 2026 · <a href="https://x.com/bgurley/status/2135557879604343046" target="_blank" rel="noopener">open post</a> · <a href="/item/bill-gurley-life-science-company-paying-anthropic-this-should-be-caaef32f369c6a20.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135557879604343046" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135557879604343046" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/bgurley/status/2135557879604343046" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="209492dd57f5c841">
+  <div class="chead">
+    <span class="rank">13</span>
+    <span class="handle mono">@BasedTorba</span>
+    
+    <span class="pill">news</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">The most unhinged parts of Anthropic&#39;s new constitution</p>
+    <p class="why">Newsroom attention · score 37.7</p>
+    <p class="meta mono">rank 30.9 · 03:15 UTC | THU 24 DEC 2026 · <a href="https://x.com/BasedTorba/status/2135163822889685259" target="_blank" rel="noopener">open post</a> · <a href="/item/the-most-unhinged-parts-of-anthropic-s-new-constitution-1e293dff40a81bfe.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135163822889685259" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135163822889685259" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/BasedTorba/status/2135163822889685259" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="0176e8d589b2e0bc">
+  <div class="chead">
+    <span class="rank">14</span>
+    <span class="handle mono">@SeanTrende</span>
+    
+    <span class="pill">news</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">I know this is a broken record, and maybe it&#39;s condescending, but the people who benefit most from AI are mid/late-career people who built up a tremendous amount of intellectual capital doing stuff by hand. For us, the efficiencies generat…</p>
+    <p class="why">Newsroom attention · score 39.5</p>
+    <p class="meta mono">rank 29.4 · 14:19 UTC | WED 23 DEC 2026 · <a href="https://x.com/SeanTrende/status/2135517769538101625" target="_blank" rel="noopener">open post</a> · <a href="/item/people-who-benefit-most-from-ai-are-mid-late-career-who-built-st-dc6b92157ac70d79.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135517769538101625" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135517769538101625" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/SeanTrende/status/2135517769538101625" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="d93e78a80085f6a3">
+  <div class="chead">
+    <span class="rank">15</span>
+    <span class="handle mono">@bcherny</span>
+    
+    <span class="pill">news</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">Boris Cherny: How I use Claude Code today</p>
+    <p class="why">Newsroom attention · score 35.4</p>
+    <p class="meta mono">rank 29.1 · 20:33 UTC | WED 23 DEC 2026 · <a href="https://x.com/bcherny/status/2135821781680509089" target="_blank" rel="noopener">open post</a> · <a href="/item/boris-cherny-how-i-use-claude-code-today-f7d5988fa8a79760.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135821781680509089" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135821781680509089" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/bcherny/status/2135821781680509089" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="1ea6fdefbcef0789">
+  <div class="chead">
+    <span class="rank">16</span>
+    <span class="handle mono">@nitarshan</span>
+    
+    <span class="pill">news</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">Opus 5.6 detects Chinese nuclear test blast in 58-year-old Apollo 8 imagery</p>
+    <p class="why">Newsroom compute · score 34.7</p>
+    <p class="meta mono">rank 29 · 20:21 UTC | WED 23 DEC 2026 · <a href="https://x.com/nitarshan/status/2135440252584055211" target="_blank" rel="noopener">open post</a> · <a href="/item/opus-5-6-detects-chinese-nuclear-test-blast-in-58-year-old-apoll-2e9d2cae2f4cd5f6.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135440252584055211" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135440252584055211" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/nitarshan/status/2135440252584055211" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="c2eb4c119e8b2d80">
+  <div class="chead">
+    <span class="rank">17</span>
+    <span class="handle mono">@saprmarks</span>
+    
+    <span class="pill">x-surface</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It’s been a few months since I’ve seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that…</p>
+    <p class="why">Cited by Hacker News (9 points) and Techmeme</p>
+    <p class="meta mono">rank 28.7 · 04:47 UTC | WED 23 DEC 2026 · <a href="https://x.com/saprmarks/status/2135505059924656192" target="_blank" rel="noopener">open post</a> · <a href="/item/ai-agents-do-most-of-anthropic-s-work-talking-more-to-each-other-ae70f28329c8f999.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135505059924656192" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135505059924656192" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/saprmarks/status/2135505059924656192" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-id="77efe4669f226e51">
+  <div class="chead">
+    <span class="rank">18</span>
+    <span class="handle mono">@dummerspast39</span>
+    
+    <span class="pill">news</span>
+    <span class="spacer"></span>
+    <label class="tick"><input type="checkbox" data-field="liked"> liked</label>
+    <label class="tick"><input type="checkbox" data-field="reposted"> reposted</label>
+  </div>
+  <div class="body">
+    <p class="text">Anthropic is reportedly being run by agents now</p>
+    <p class="why">Newsroom attention · score 37.4</p>
+    <p class="meta mono">rank 28.6 · 18:44 UTC | WED 23 DEC 2026 · <a href="https://x.com/dummerspast39/status/2135508670901293479" target="_blank" rel="noopener">open post</a> · <a href="/item/anthropic-is-reportedly-being-run-by-agents-now-4d336d2d9987500b.html" target="_blank" rel="noopener">on site</a></p>
+    <div class="btns">
+      <a class="btn primary" data-mark="liked" href="https://x.com/intent/like?tweet_id=2135508670901293479" target="_blank" rel="noopener">Like on X</a>
+      <a class="btn primary" data-mark="reposted" href="https://x.com/intent/retweet?tweet_id=2135508670901293479" target="_blank" rel="noopener">Repost on X</a>
+      <a class="btn ghost" href="https://x.com/dummerspast39/status/2135508670901293479" target="_blank" rel="noopener">View</a>
+    </div>
+  </div>
+</article>
+
+<footer>
+  Built from <code>data/x-surface.json</code> and newsroom items whose canonical URL
+  is an x.com status. Progress is local to this browser (localStorage), same shape
+  as the posting console. Generated 07:03 UTC | THU 24 DEC 2026.
+</footer>
+</div>
+<script>
+const ITEMS=[{"id":"0826d98c23ab7fc7","status_id":"2135841878721589325"},{"id":"969a5d1c8c16ddd6","status_id":"2135893530501685493"},{"id":"bd17512ddc672d19","status_id":"2135910553868554376"},{"id":"2a6d3b31d601acf6","status_id":"2135866825091301571"},{"id":"c4a5c53e1526d898","status_id":"2135863915674320897"},{"id":"ed76a465565ee57e","status_id":"2135860616409796933"},{"id":"c958b753d2e2a7b5","status_id":"2135852407456448755"},{"id":"d506d10b0f55557c","status_id":"2135850136374747546"},{"id":"91daf206b6849fb5","status_id":"2135849478724673978"},{"id":"296463f9a8e6dd8a","status_id":"2135847761862148508"},{"id":"45c7b3f15f5bef79","status_id":"2135847534958682299"},{"id":"ae9248842a4ddb97","status_id":"2135557879604343046"},{"id":"209492dd57f5c841","status_id":"2135163822889685259"},{"id":"0176e8d589b2e0bc","status_id":"2135517769538101625"},{"id":"d93e78a80085f6a3","status_id":"2135821781680509089"},{"id":"1ea6fdefbcef0789","status_id":"2135440252584055211"},{"id":"c2eb4c119e8b2d80","status_id":"2135505059924656192"},{"id":"77efe4669f226e51","status_id":"2135508670901293479"}];
+const SLATE_ID="2026-12-24T07-03-13Z";
+
+const KEY='siren.engagesheet.'+SLATE_ID;
+function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return {}}}
+function save(s){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
+let ticked=load();
+
+function refreshProgress(){
+  const total=ITEMS.length;
+  const liked=ITEMS.filter(p=>ticked[p.id]&&ticked[p.id].liked).length;
+  const reposted=ITEMS.filter(p=>ticked[p.id]&&ticked[p.id].reposted).length;
+  const done=ITEMS.filter(p=>ticked[p.id]&&ticked[p.id].liked&&ticked[p.id].reposted).length;
+  document.getElementById('pcount').textContent=done+' of '+total+' fully synced · '+liked+' liked · '+reposted+' reposted';
+  document.getElementById('pbar').style.width=(total?100*done/total:0)+'%';
+}
+
+function mark(id, field){
+  const row=ticked[id]||{};
+  row[field]=new Date().toISOString();
+  ticked[id]=row;
+  save(ticked);
+  const card=document.querySelector('.card[data-id="'+id+'"]');
+  if(card){
+    const box=card.querySelector('input[data-field="'+field+'"]');
+    if(box) box.checked=true;
+    const both=ticked[id].liked&&ticked[id].reposted;
+    card.classList.toggle('done',Boolean(both));
+  }
+  refreshProgress();
+}
+
+document.querySelectorAll('.card').forEach(function(card){
+  const id=card.dataset.id;
+  const row=ticked[id]||{};
+  card.querySelectorAll('input[type=checkbox]').forEach(function(box){
+    const field=box.dataset.field;
+    box.checked=Boolean(row[field]);
+    box.addEventListener('change',function(){
+      if(box.checked){
+        mark(id, field);
+      } else {
+        if(ticked[id]) { delete ticked[id][field]; if(!ticked[id].liked && !ticked[id].reposted) delete ticked[id]; }
+        save(ticked);
+        card.classList.toggle('done',Boolean(ticked[id]&&ticked[id].liked&&ticked[id].reposted));
+        refreshProgress();
+      }
+    });
+  });
+  card.classList.toggle('done',Boolean(row.liked&&row.reposted));
+  card.querySelectorAll('a[data-mark]').forEach(function(a){
+    a.addEventListener('click',function(){ mark(id, a.dataset.mark); });
+  });
+});
+
+document.getElementById('reset').addEventListener('click',function(){
+  ticked={}; save(ticked);
+  document.querySelectorAll('.card').forEach(c=>{
+    c.querySelectorAll('input[type=checkbox]').forEach(b=>b.checked=false);
+    c.classList.remove('done');
+  });
+  refreshProgress();
+});
+refreshProgress();
+
+</script>
+</body>
+</html>
