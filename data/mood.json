@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-23T23:33:19.066Z",
-  "news_generated_at": "2026-12-23T23:33:19.066Z",
+  "generated_at": "2026-12-24T00:16:34.684Z",
+  "news_generated_at": "2026-12-24T00:16:34.684Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,36 +18,49 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 179,
+    "headlines_naming_a_company": 173,
     "companies_on_roster": 10,
     "companies_with_headlines": 10,
-    "negative_pair_share": 0.074
+    "negative_pair_share": 0.088
   },
   "glance": {
     "leading": {
-      "id": "anthropic",
-      "name": "Anthropic",
-      "index": 0.2
+      "id": "microsoft",
+      "name": "Microsoft",
+      "index": 0
     },
     "trailing": {
-      "id": "meta",
-      "name": "Meta",
-      "index": -6.4
+      "id": "apple",
+      "name": "Apple",
+      "index": -16
     },
     "most_discussed": {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 67
+      "headlines": 65
     }
   },
   "companies": [
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 1,
-      "index": 0,
-      "mean_headline": 0,
+      "headlines": 2,
+      "index": -16,
+      "mean_headline": -2,
       "sample": [
+        {
+          "id": "2401bebc225b18ab",
+          "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:19:56.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "b5030625caf5375a",
           "title": "Watch Power On: Will Apple Roll Out Agentic Siri AI in 2027?",
@@ -64,10 +77,32 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 30,
-      "index": -0.5,
+      "headlines": 28,
+      "index": -0.6,
       "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "ac9c272ebe57ca6c",
+          "title": "OpenAI asks Washington for a frontier AI regulator",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9rWmg5OHRvQ255OERvVVJwb0RSRW5MWWNJU1d4aHRFcmJZVnBHbm9xb1NkLVZwamZxaGNN?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T00:03:40.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "1908474c44e8e92a",
+          "title": "OpenAI CEO calls for federal agency to regulate most powerful AI systems",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR013RFlhRWhiLWtmRFhvWkpvYUViNFpNWFBKVDIzSmxhSXppbDJUaFJLZGdOUUYzUXZiQTJyYWkxYVFtSVFoRVAwZW55N2FSN2loSTc2MlR0Ri1BakRvdkktX1R0YzVCOUh0WHhDWkI5cUkzczNoMVFvaWI4Ym52dzhVQ2ZPZExlNmdWMWxhbE9xMlRpUTZzOUlMcVNKaHBVenZpeER2WEE5cnY4S2RPZA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:40:33.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "b5a48d299a7783f3",
           "title": "\"Urgent moment for AI\": OpenAI CEO Altman proposes a federal agency to place \"limits on how smart AI can be\" relative to humans",
@@ -135,38 +170,27 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "24501e2d0d98b547",
-          "title": "OpenAI CEO Sam Altman to visit Israel in January, meet high-tech executives",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XbUUxSG5OMlpvTTgtaUV0dHFnQ2ctcmRjbnFFeVlZV2lHLXRfZVFuRDRzbklNeng2YW9YTkR1UXRfM051MXk0bms2LVVreWpCbDZRZWgxZXdzRld3?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:07:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "47047819c2cbbe65",
-          "title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information)",
-          "url": "https://techmeme.com/261223/p32",
-          "source": "techmeme",
-          "published_at": "2026-12-23T21:55:02.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 40,
-      "index": -0.4,
-      "mean_headline": 0,
+      "headlines": 34,
+      "index": -0.9,
+      "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "924367ff1d3b42f2",
+          "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BOGE3QlZyb1BsbUpWM05ZbGRNckplLWJZVjFpdmtvRUxrS3BkRVZSNW9aWTRZb280YVZWbUt5QXd0N0p5NUt5VWZWLWt4bGFDTnRXdVh4TXh0RjNBazVqNlZrOWNUZ3RwTjA3RUx1ZE5pVjFVVTNvZE5R?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:35:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "5ff4c6f45746a2a7",
           "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
@@ -201,46 +225,11 @@
           "clickbait": []
         },
         {
-          "id": "32f23a146185288a",
-          "title": "Dow Jones Futures: Stocks Rally On China Trade Truce, Anthropic, SpaceX, Nvidia Lead",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0wzbDZmVjAyQkkycF9JWXNDcl84eXdxclkxaGVhaG9GZ3F5SGFrVFlUZ2EzM2RZd2ZUV1NCM2wwTk1sb1d3eW5sQmZJOXlmOVJSMGxmRW96Q0hjRWFZYjRfRllIQTJTb1p0WXJJckxHaldwaEdpNC0wMEVKNzNwQ2NFMUpYQnc0ZFozeXgtZ2h4aXRvVzc2T29WNHZtdGF0dFozaXVLMkJpUWY1OU9xQnVXT2txM3Y2M0tOdWF3?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:09:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "81263f40d4bb181e",
           "title": "US Stocks Rise as Key Inflation Print Cools, Nvidia Recovers",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
           "source": "wires-ai",
           "published_at": "2026-12-23T21:51:36.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "95e1cec2180f3559",
-          "title": "Anthropic or Nvidia: Which AI Stock Wins in 2027?",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU3YyeFRuSXlzM3ZrdjVfSHV3cXNpZmJwUDZ0TzFkeEV1R0xOUDRvOElYbVFta09CMF9KaXRVWE5ycE9tZ0ItRzRqQkNfY1ZEUUxnVXhacHRYc3Z0WTJHTHNtSVRQZG1XWWhPZjZJVHBnRnJyMjhmQzVPNWtQVmh4NVpIdlV2RnpsaDUweUJMMVdJTTdHdlB6S0lR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T21:50:02.000Z",
-          "score": 3,
-          "positive": [
-            "wins"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "02bb4599f6713829",
-          "title": "Anthropic, SpaceX, Nvidia, Broadcom, MP Materials, Super Micro, and More Stocks That Explain Today’s Market",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tRHJJOTBrNmV6TVpVM2RHT3R6VHp3TWpmQ0Z3dEJzVDBmN3N2VkhmQnBTVjNobmRlRnBJTGlPOTRKMXlaeHNuQUpXNXlHNVk3U0RZZERjdGVySGNTZHBVQllVNDg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T21:49:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -256,16 +245,84 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        },
+        {
+          "id": "02c94a9935ee7991",
+          "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-23T21:31:43.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "2a011d7f22f4ae16",
+          "title": "Nvidia to keep ownership of AI chips in doubtful deals, Huang says",
+          "url": "https://euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-23T21:10:22.000Z",
+          "score": 3,
+          "positive": [
+            "deals"
+          ],
+          "negative": [],
+          "clickbait": []
         }
       ]
     },
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 67,
-      "index": 0.2,
+      "headlines": 65,
+      "index": -0.1,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "4a704980cf0c9d04",
+          "title": "What Anthropic’s Bitcoin Quantum Notes Say: A Dual-Key Design and Its Costs",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb2x3NEFoOUlwN1NOMGxCc09IUGc1cWFORElrV3RLT0RCWDl0Z0h3aVk1RGgtMjNqZE9DMFcxZy03bXdzdjJpcTBTQTc4dHVjY0VUZFQtVnVBTF9mMTlsZHEzejdISFNLcXM4bXRyUXJVbjREcFM4b1U0V2pCNkpXM05Eb3VtYkxyaFB0LVc1TjhxdjRtdHB2cDBjS19SS1gycFVKb3ZidmVjU3lo?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:46:55.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "eb80bbe713fcdf48",
+          "title": "AI safety report reveals new details about Anthropic’s internal agent swarms",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTdORlptaTh6MWtBTHBRc08yVTBRVmZzdmdLejBwbG1sZEJxTVA2ckFzUWRoZng3OWdfYmNxbUZmb2F2TGtDYXpwWlp2bzZwUnNSWGRjcExLNWlQWlFWRU83cUQ3N3lLWEt6OGVnbTJPRm16alZtZEV1bHB3UVBHcW9SMXg5ejVkNk9CVE42dzJDTGMwVkNPcU51T2JJcWlLOEZKNmtCRnlBQU9iUnZuN0dn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:43:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "19f2a35dbb6f69a2",
+          "title": "Anthropic Jumps 10.9% After Jefferies Names It Top Pick, Price Target $165",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCX0lTdzV6ZU5GMThVNEZhbEFRdzQtb3djcXc2czdDR3lYX1NrWkpaWmtQdDNLS2E4a2hkajFSZ2pYZGtpX3BuZ210YXB1STJBS29HMXBzMEJpODVSM3NCNUNOYmN6cE1TcEl0UlYwQ05sWndWUVE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:35:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "2aa8607545408b4f",
+          "title": "How athenahealth is Connecting Epic, Anthropic's Claude, and Payer Contracts Into One Ecosystem",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWpFcEI0WUdqbUpVS0ROTW5HbXJhLXhKTG1fdUNLaEFfUWJXaEprbExOZDRUd1YxSGFIZjdWWFZXWElQWGx4ZUdmV0RfSGZPX1ZmSGxya1M3U00yNnp6ZTVTVGNtcmJMMkQ5ZjJ4cFVhTkpvNTkwMXkySjZLRDdWV3dKcW44M3ZsbU0tZFBEWTFWbzNzMXhiYVY5clExVHZjd0Y4RUNUbXR3WHBWLWJYc0hHVGdVNVZOdmhrdUxhc3MtbVdLNjQzdE42WG9tTzhKOXpaZQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:26:15.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "7ba1a0e26c0b1785",
           "title": "Anthropic is increasingly run by an army of AI agents – leaving human workers scrambling to keep up: report",
@@ -289,6 +346,17 @@
           "clickbait": []
         },
         {
+          "id": "55338e94aa87bfa7",
+          "title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnJvX3EzZDVXQjFlUUlKcFpTSGtoWFZoUlpvVHNfaGxCS240LVQwS2dlMGpJMGYzTjlnTTZ1WkxrX3Y2Y1ZCM1dqOTNmUXVfeUtOM0pndlhDZmkxRkVfWklkczluUXBEck10LXZiVEhqZXE4RkxTS0E3Yi1sNGVfaDU5dkFPOXpFRl9ocWZRcGM1QmJqclJVckVDVQ?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-23T23:02:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
           "id": "132836376094e47d",
           "title": "Bitcoin jumps to $49K after Anthropic’s quantum report as House letter tells banks to catch up",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ySGJILVpGVGlQX3gzSm1pY1lFQnBTV2l4Q2k0ODNJZF9fSmpOT2hHU003Nk02VGloSVNoZmJGWnJSbnQ3UENoXzB6LVoyaFlSYnNieFZCU0k?oc=5",
@@ -298,73 +366,29 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "360da6a1cda86c71",
-          "title": "Wall Street Rebounds on Tech Strength... Nvidia Up 4%, Anthropic Up 11%",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UcjlsRlFibDhHdVZmb2VFNnJRcWhlRGoyVk81ZUo3Nmo3T1F2cmFXdGREaVJfNlBjWWFCd2p1a2praUIza2ZLU055ZHlKMDRHc1JzQ0dUQUlFb3ZZMWZmcDE3VngxMWtyZXRkQUlB?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:50:57.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "90ed1e9ffda0f8c1",
-          "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSFVFcENKdnVkRkFxeXpjYm5TRDJqdjhWTkxJN0kwY2tyMkdjWEpWV2dLb21TQUM5QnFHZkpmSEhXbGZraWtZV3NENUtyVVlaOXVYOWxZdHNVZUxSdG5XVzBwYm9zYVB0THJhV2tzZ0RTN1RZc1JEdjhNUzVXbXpEczQ2TW9PQmlUaFlaVG5VMkVUUkhfWHI2TVJtcEVEay1RSzRNeXNYc1J4OHF1V0NzZWFiazB3LWI3dlZFZTZFV1ZidkN0Z2VJSjF5dGhoVmtWdXEtTm9ubjRFclE5cEJKQzJIX1ZfOC1xZ2FDeUVVUUlPaWVNZnE3UmlqNllVRlN0MWdZ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:33:12.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "3e499d5e7bfb0638",
-          "title": "Anthropic Walks Back Controversial Training Standards, But 'Model Welfare' Language Remains",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQclZVcGNwa0lBZmdTeFk4ZmZNMEwyRGRrMlFMc2otQ0xwcWJQd3RHSG1GX2E4aHl3cmtnY1drd0tiS2txbzNJb1RnMHlNcXlJSG1oUFQxMVMtdGx4STdNbE1aTlUxZWk3b1hkVTNORkdicEFPbXVBdUU2Z0dhSE5nb3B2RkRqR3RqQlNaVngwalZGSTMycXhlUzBLTklyUUFoTEx3b2RqY0l2VVVsODRJR0NtcjNWeXFZczBN?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:19:20.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "fef987c7a739c5c8",
-          "title": "Citi Keeps Anthropic Price Target at $185, Buy Rating, Says Enterprise AI Growth Is Undervalued",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CNG1sM3VUWkRnc0UwMWxkWWthMHZMWWZtakxjQW5GejljeXdSbDlra3k4d3E0ZERhSzRab3VHV1RSSlhlLXVhQk5WTlZBbEhVS2pIUA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:14:45.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "747b860b561d5fd8",
-          "title": "Why Anthropic Stock Surged Today",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQjJLTE9URHVHLWJ6M0FRbEFCcThsNFRiWF9DODY5a013QUEzN2E3RVpkdHpSSlFhTEZxUEpvMHh4ZURyMzlMTWFHOEJPcTd3Q3F0UFNRbHZwSS1LV3lSNWtDR2xWMDhZT3ZxX1dIZmdSRHhZb2FuZndPWEtMRTlSSA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:12:01.000Z",
-          "score": 3,
-          "positive": [
-            "surged"
-          ],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "meta",
       "name": "Meta",
-      "headlines": 10,
-      "index": -6.4,
-      "mean_headline": -0.8,
+      "headlines": 11,
+      "index": -8.7,
+      "mean_headline": -1.1,
       "sample": [
+        {
+          "id": "2401bebc225b18ab",
+          "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:19:56.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "7d48b94bcee9a59d",
           "title": "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms",
@@ -445,27 +469,27 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "3273dac8b20e73a2",
-          "title": "Meta Muses can now talk to each other",
-          "url": "https://bsky.app/profile/theverge.com/post/3n5auswm4pv2o",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-22T10:41:22.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "xai",
       "name": "xAI",
-      "headlines": 1,
+      "headlines": 2,
       "index": 0,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "6806a32c10a5f301",
+          "title": "xAI's Promised AI Game: Elon Musk's 2026 Deadline Nears",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10QzlKRUtQMjN3RU8wNjNfbGtTeVdXR0FBdmtXaHlIdFRHZDVDWUFsVlFiWkVhRnJ6dXhwQnNHalRVZ1R1WEtLU3ZDUVQwTVVPZ1Y2OGdLYXNfY19mVGY1Z0pxUkxaeUl1aTZYaUFZcXVNTkFlMzJv?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:35:25.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "0bceec9ff5ca3f0f",
           "title": "Tech Transparency Project: a16z has invested hundreds of millions of dollars into AI companion and \"nudify\" platforms, including Character.AI, xAI, and Ex-Human (Financial Times)",
@@ -588,7 +612,7 @@
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 2,
+      "headlines": 1,
       "index": 0,
       "mean_headline": 0,
       "sample": [
@@ -602,44 +626,46 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "b9858b8fa3905fe7",
-          "title": "Microsoft's 1.4B Buildings",
-          "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-23T07:44:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 22,
-      "index": 0,
-      "mean_headline": 0,
+      "headlines": 23,
+      "index": -1.4,
+      "mean_headline": -0.2,
       "sample": [
         {
-          "id": "a56ae62e277c410d",
-          "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI | Amazon Web Services",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeXlWOVl0YU9wVVNmWDNjcHUwV05IZFBKT0c4TWxDX0M4aEdvQUtZSzI0Rkx2Z3R6d3VlbU9DSllmMWx6TFhFeE5vcVNuX3YxZ2lLS0dlbVpTOVVEUTEzSVJieF8xd2JGUVRSS3lJV0RzYm9ydkN5VkNWZHhCRy1oM1F2YzdDd2c1M1Zyb0hXV2RYcEZBNlNTYlVHVHViRWpPZ0FvZC1rd3FWbWNacHBwSjJFMEtNeHk3a1dv?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T21:52:19.000Z",
+          "id": "653960bd3bfae658",
+          "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
+          "source": "aws-ml",
+          "published_at": "2026-12-23T23:54:25.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "d06dce8a44ca027e",
-          "title": "Prediction: Here's What a $1,000 Investment in Amazon Could Be Worth by 2036",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSFdzVnR2V2dfQTFjVzFkZFhwbmYtZ3RkTS1GS3BEWTdoMTI4SEtJTDdsQ0c3OTFNUDdEZlVEa29WMkY0dXVwY3FQa2Q5NnF3YWl3bmdWdXJJNzN3Nmx2dUtlWDA4Q0cyeXBYLWdxODRpWGt0MUFFT1B6SThhc2dzb2xkVXRIb0tTY3dQeExDTnFGcXJNcTM1MXJYWEZLRmVnb2dxZGllV2dIbmh3MlhfckJXR1hQUnZpZ3lyMWx3Mnh5TFZVdm9PVlRna2ZLV2dmNGRDUFhzbUVKaWNGSUdFYkVNaS1GN3dIWnpUcUtNQWFuUlE?oc=5",
+          "id": "2401bebc225b18ab",
+          "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-23T21:40:55.000Z",
+          "published_at": "2026-12-23T23:19:56.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "a56ae62e277c410d",
+          "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI | Amazon Web Services",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeXlWOVl0YU9wVVNmWDNjcHUwV05IZFBKT0c4TWxDX0M4aEdvQUtZSzI0Rkx2Z3R6d3VlbU9DSllmMWx6TFhFeE5vcVNuX3YxZ2lLS0dlbVpTOVVEUTEzSVJieF8xd2JGUVRSS3lJV0RzYm9ydkN5VkNWZHhCRy1oM1F2YzdDd2c1M1Zyb0hXV2RYcEZBNlNTYlVHVHViRWpPZ0FvZC1rd3FWbWNacHBwSjJFMEtNeHk3a1dv?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T21:52:19.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -695,17 +721,6 @@
           "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
           "source": "aws-ml",
           "published_at": "2026-12-23T16:21:50.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "d6a64d73f48d7d2c",
-          "title": "Moving from AWS to Hetzner in three weeks",
-          "url": "https://eaternity.org/insights/product-updates/how-we-moved-from-aws-to-hetzner-in-three-weeks/aws26",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-23T13:33:04.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -784,12 +799,107 @@
   ],
   "ranked": [
     {
-      "id": "anthropic",
-      "name": "Anthropic",
-      "headlines": 67,
-      "index": 0.2,
+      "id": "microsoft",
+      "name": "Microsoft",
+      "headlines": 1,
+      "index": 0,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "29d6a9a143cbeb65",
+          "title": "Microsoft Details AI Attack Framework 'CyberStrikeAI': Credentials Stolen in 7 Minutes, Lateral Spread to 3 Servers in 13 Minutes",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QYVlsS1dmZmh6ampkWWE1UHdaZUZMaHFuTXZ1N2UxTjBweHVTMUlia0NESlNMZU1oUk5rVWM5N0hNaFA5cXBxbDg3U1lMTV9SbjlzMFVfRS1ZaHhURmZoX2NKZG51OE1WdkZUSFR0WTNYRldyckE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:55:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "headlines": 2,
+      "index": 0,
+      "mean_headline": 0,
+      "sample": [
+        {
+          "id": "6806a32c10a5f301",
+          "title": "xAI's Promised AI Game: Elon Musk's 2026 Deadline Nears",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10QzlKRUtQMjN3RU8wNjNfbGtTeVdXR0FBdmtXaHlIdFRHZDVDWUFsVlFiWkVhRnJ6dXhwQnNHalRVZ1R1WEtLU3ZDUVQwTVVPZ1Y2OGdLYXNfY19mVGY1Z0pxUkxaeUl1aTZYaUFZcXVNTkFlMzJv?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:35:25.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0bceec9ff5ca3f0f",
+          "title": "Tech Transparency Project: a16z has invested hundreds of millions of dollars into AI companion and \"nudify\" platforms, including Character.AI, xAI, and Ex-Human (Financial Times)",
+          "url": "https://techmeme.com/261223/p14",
+          "source": "techmeme",
+          "published_at": "2026-12-23T11:45:41.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "headlines": 65,
+      "index": -0.1,
+      "mean_headline": 0,
+      "sample": [
+        {
+          "id": "4a704980cf0c9d04",
+          "title": "What Anthropic’s Bitcoin Quantum Notes Say: A Dual-Key Design and Its Costs",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb2x3NEFoOUlwN1NOMGxCc09IUGc1cWFORElrV3RLT0RCWDl0Z0h3aVk1RGgtMjNqZE9DMFcxZy03bXdzdjJpcTBTQTc4dHVjY0VUZFQtVnVBTF9mMTlsZHEzejdISFNLcXM4bXRyUXJVbjREcFM4b1U0V2pCNkpXM05Eb3VtYkxyaFB0LVc1TjhxdjRtdHB2cDBjS19SS1gycFVKb3ZidmVjU3lo?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:46:55.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "eb80bbe713fcdf48",
+          "title": "AI safety report reveals new details about Anthropic’s internal agent swarms",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTdORlptaTh6MWtBTHBRc08yVTBRVmZzdmdLejBwbG1sZEJxTVA2ckFzUWRoZng3OWdfYmNxbUZmb2F2TGtDYXpwWlp2bzZwUnNSWGRjcExLNWlQWlFWRU83cUQ3N3lLWEt6OGVnbTJPRm16alZtZEV1bHB3UVBHcW9SMXg5ejVkNk9CVE42dzJDTGMwVkNPcU51T2JJcWlLOEZKNmtCRnlBQU9iUnZuN0dn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:43:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "19f2a35dbb6f69a2",
+          "title": "Anthropic Jumps 10.9% After Jefferies Names It Top Pick, Price Target $165",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCX0lTdzV6ZU5GMThVNEZhbEFRdzQtb3djcXc2czdDR3lYX1NrWkpaWmtQdDNLS2E4a2hkajFSZ2pYZGtpX3BuZ210YXB1STJBS29HMXBzMEJpODVSM3NCNUNOYmN6cE1TcEl0UlYwQ05sWndWUVE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:35:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "2aa8607545408b4f",
+          "title": "How athenahealth is Connecting Epic, Anthropic's Claude, and Payer Contracts Into One Ecosystem",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWpFcEI0WUdqbUpVS0ROTW5HbXJhLXhKTG1fdUNLaEFfUWJXaEprbExOZDRUd1YxSGFIZjdWWFZXWElQWGx4ZUdmV0RfSGZPX1ZmSGxya1M3U00yNnp6ZTVTVGNtcmJMMkQ5ZjJ4cFVhTkpvNTkwMXkySjZLRDdWV3dKcW44M3ZsbU0tZFBEWTFWbzNzMXhiYVY5clExVHZjd0Y4RUNUbXR3WHBWLWJYc0hHVGdVNVZOdmhrdUxhc3MtbVdLNjQzdE42WG9tTzhKOXpaZQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:26:15.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "7ba1a0e26c0b1785",
           "title": "Anthropic is increasingly run by an army of AI agents – leaving human workers scrambling to keep up: report",
@@ -813,335 +923,22 @@
           "clickbait": []
         },
         {
+          "id": "55338e94aa87bfa7",
+          "title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnJvX3EzZDVXQjFlUUlKcFpTSGtoWFZoUlpvVHNfaGxCS240LVQwS2dlMGpJMGYzTjlnTTZ1WkxrX3Y2Y1ZCM1dqOTNmUXVfeUtOM0pndlhDZmkxRkVfWklkczluUXBEck10LXZiVEhqZXE4RkxTS0E3Yi1sNGVfaDU5dkFPOXpFRl9ocWZRcGM1QmJqclJVckVDVQ?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-23T23:02:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
           "id": "132836376094e47d",
           "title": "Bitcoin jumps to $49K after Anthropic’s quantum report as House letter tells banks to catch up",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ySGJILVpGVGlQX3gzSm1pY1lFQnBTV2l4Q2k0ODNJZF9fSmpOT2hHU003Nk02VGloSVNoZmJGWnJSbnQ3UENoXzB6LVoyaFlSYnNieFZCU0k?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-23T22:54:40.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "360da6a1cda86c71",
-          "title": "Wall Street Rebounds on Tech Strength... Nvidia Up 4%, Anthropic Up 11%",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UcjlsRlFibDhHdVZmb2VFNnJRcWhlRGoyVk81ZUo3Nmo3T1F2cmFXdGREaVJfNlBjWWFCd2p1a2praUIza2ZLU055ZHlKMDRHc1JzQ0dUQUlFb3ZZMWZmcDE3VngxMWtyZXRkQUlB?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:50:57.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "90ed1e9ffda0f8c1",
-          "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSFVFcENKdnVkRkFxeXpjYm5TRDJqdjhWTkxJN0kwY2tyMkdjWEpWV2dLb21TQUM5QnFHZkpmSEhXbGZraWtZV3NENUtyVVlaOXVYOWxZdHNVZUxSdG5XVzBwYm9zYVB0THJhV2tzZ0RTN1RZc1JEdjhNUzVXbXpEczQ2TW9PQmlUaFlaVG5VMkVUUkhfWHI2TVJtcEVEay1RSzRNeXNYc1J4OHF1V0NzZWFiazB3LWI3dlZFZTZFV1ZidkN0Z2VJSjF5dGhoVmtWdXEtTm9ubjRFclE5cEJKQzJIX1ZfOC1xZ2FDeUVVUUlPaWVNZnE3UmlqNllVRlN0MWdZ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:33:12.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "3e499d5e7bfb0638",
-          "title": "Anthropic Walks Back Controversial Training Standards, But 'Model Welfare' Language Remains",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQclZVcGNwa0lBZmdTeFk4ZmZNMEwyRGRrMlFMc2otQ0xwcWJQd3RHSG1GX2E4aHl3cmtnY1drd0tiS2txbzNJb1RnMHlNcXlJSG1oUFQxMVMtdGx4STdNbE1aTlUxZWk3b1hkVTNORkdicEFPbXVBdUU2Z0dhSE5nb3B2RkRqR3RqQlNaVngwalZGSTMycXhlUzBLTklyUUFoTEx3b2RqY0l2VVVsODRJR0NtcjNWeXFZczBN?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:19:20.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "fef987c7a739c5c8",
-          "title": "Citi Keeps Anthropic Price Target at $185, Buy Rating, Says Enterprise AI Growth Is Undervalued",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CNG1sM3VUWkRnc0UwMWxkWWthMHZMWWZtakxjQW5GejljeXdSbDlra3k4d3E0ZERhSzRab3VHV1RSSlhlLXVhQk5WTlZBbEhVS2pIUA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:14:45.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "747b860b561d5fd8",
-          "title": "Why Anthropic Stock Surged Today",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQjJLTE9URHVHLWJ6M0FRbEFCcThsNFRiWF9DODY5a013QUEzN2E3RVpkdHpSSlFhTEZxUEpvMHh4ZURyMzlMTWFHOEJPcTd3Q3F0UFNRbHZwSS1LV3lSNWtDR2xWMDhZT3ZxX1dIZmdSRHhZb2FuZndPWEtMRTlSSA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:12:01.000Z",
-          "score": 3,
-          "positive": [
-            "surged"
-          ],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "amazon",
-      "name": "Amazon",
-      "headlines": 22,
-      "index": 0,
-      "mean_headline": 0,
-      "sample": [
-        {
-          "id": "a56ae62e277c410d",
-          "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI | Amazon Web Services",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeXlWOVl0YU9wVVNmWDNjcHUwV05IZFBKT0c4TWxDX0M4aEdvQUtZSzI0Rkx2Z3R6d3VlbU9DSllmMWx6TFhFeE5vcVNuX3YxZ2lLS0dlbVpTOVVEUTEzSVJieF8xd2JGUVRSS3lJV0RzYm9ydkN5VkNWZHhCRy1oM1F2YzdDd2c1M1Zyb0hXV2RYcEZBNlNTYlVHVHViRWpPZ0FvZC1rd3FWbWNacHBwSjJFMEtNeHk3a1dv?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T21:52:19.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "d06dce8a44ca027e",
-          "title": "Prediction: Here's What a $1,000 Investment in Amazon Could Be Worth by 2036",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSFdzVnR2V2dfQTFjVzFkZFhwbmYtZ3RkTS1GS3BEWTdoMTI4SEtJTDdsQ0c3OTFNUDdEZlVEa29WMkY0dXVwY3FQa2Q5NnF3YWl3bmdWdXJJNzN3Nmx2dUtlWDA4Q0cyeXBYLWdxODRpWGt0MUFFT1B6SThhc2dzb2xkVXRIb0tTY3dQeExDTnFGcXJNcTM1MXJYWEZLRmVnb2dxZGllV2dIbmh3MlhfckJXR1hQUnZpZ3lyMWx3Mnh5TFZVdm9PVlRna2ZLV2dmNGRDUFhzbUVKaWNGSUdFYkVNaS1GN3dIWnpUcUtNQWFuUlE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T21:40:55.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "01547d01c847b547",
-          "title": "Tech Disruptors: AWS Compute SVP on Bedrock and Model Choice",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSzlmTUc3U0JsVVZhRm9MTVUzWGVWeXRmaEpFd0JHUEwxQ0ZRRnMxNC1jUTZhejc4ajlCeVN5bTFFZk1mYWlnbHJWLTVBNDZKUHlndGZpc3lTQ25vUi1QS0lDTElxdm9GTHdpVTBWNTBzcUh1R1c1VTZieUNldjJDYktRMUJldExNRHJrS1o1RGo1cXExWG5EekkyVUVIR3ZsY1ZZbVFqQS0xSDg?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-23T20:40:37.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "64ad20faa95cbc11",
-          "title": "With AI anyone can build the next Amazon and better",
-          "url": "https://aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-23T18:26:34.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b2134690d76c056c",
-          "title": "We Tracked a Shipment of Rare Books. It Ended at an Amazon AI Training Facility",
-          "url": "https://bsky.app/profile/404media.co/post/3n5e3zu6myg2l",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-23T17:34:08.813Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b0510e9c729b3ff3",
-          "title": "The Chaos of Amazon Is Staring Right at Us",
-          "url": "https://nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
-          "source": "nyt-tech",
-          "published_at": "2026-12-23T17:20:31.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "70d83c168d364293",
-          "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
-          "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
-          "source": "aws-ml",
-          "published_at": "2026-12-23T16:21:50.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "d6a64d73f48d7d2c",
-          "title": "Moving from AWS to Hetzner in three weeks",
-          "url": "https://eaternity.org/insights/product-updates/how-we-moved-from-aws-to-hetzner-in-three-weeks/aws26",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-23T13:33:04.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "apple",
-      "name": "Apple",
-      "headlines": 1,
-      "index": 0,
-      "mean_headline": 0,
-      "sample": [
-        {
-          "id": "b5030625caf5375a",
-          "title": "Watch Power On: Will Apple Roll Out Agentic Siri AI in 2027?",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT25wazR4NXBLTUhmTlhtTGJELXNzME9ieE1Ra0JzekNaZExBVmtZcUhWWFNXTVJvVTVqWkZuQ0NhT0ZYOThZeHpiMEhxSmVBUXZNSGhDQWxwclNtSGRvRU5mdnBiajZ3V0Q0Q0hPUVl1OHdwOEVpc3liUnozMjlDeXQyNUF6dG1temdqdms1WHByMm16RHgybFA3M19JLWo3V0VmanlQUEpWaUE?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-23T14:38:27.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "microsoft",
-      "name": "Microsoft",
-      "headlines": 2,
-      "index": 0,
-      "mean_headline": 0,
-      "sample": [
-        {
-          "id": "29d6a9a143cbeb65",
-          "title": "Microsoft Details AI Attack Framework 'CyberStrikeAI': Credentials Stolen in 7 Minutes, Lateral Spread to 3 Servers in 13 Minutes",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QYVlsS1dmZmh6ampkWWE1UHdaZUZMaHFuTXZ1N2UxTjBweHVTMUlia0NESlNMZU1oUk5rVWM5N0hNaFA5cXBxbDg3U1lMTV9SbjlzMFVfRS1ZaHhURmZoX2NKZG51OE1WdkZUSFR0WTNYRldyckE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:55:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b9858b8fa3905fe7",
-          "title": "Microsoft's 1.4B Buildings",
-          "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-23T07:44:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "xai",
-      "name": "xAI",
-      "headlines": 1,
-      "index": 0,
-      "mean_headline": 0,
-      "sample": [
-        {
-          "id": "0bceec9ff5ca3f0f",
-          "title": "Tech Transparency Project: a16z has invested hundreds of millions of dollars into AI companion and \"nudify\" platforms, including Character.AI, xAI, and Ex-Human (Financial Times)",
-          "url": "https://techmeme.com/261223/p14",
-          "source": "techmeme",
-          "published_at": "2026-12-23T11:45:41.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "nvidia",
-      "name": "NVIDIA",
-      "headlines": 40,
-      "index": -0.4,
-      "mean_headline": 0,
-      "sample": [
-        {
-          "id": "5ff4c6f45746a2a7",
-          "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:54:06.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "360da6a1cda86c71",
-          "title": "Wall Street Rebounds on Tech Strength... Nvidia Up 4%, Anthropic Up 11%",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UcjlsRlFibDhHdVZmb2VFNnJRcWhlRGoyVk81ZUo3Nmo3T1F2cmFXdGREaVJfNlBjWWFCd2p1a2praUIza2ZLU055ZHlKMDRHc1JzQ0dUQUlFb3ZZMWZmcDE3VngxMWtyZXRkQUlB?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:50:57.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "0b4a0e58bd1e6099",
-          "title": "Micron vs. AMD vs. Nvidia: Which AI Stock Delivered the Best Returns in 2026?",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbGItelNfcTNrYXpXY01tcHlGYmZaVW4zMWpRV1lQdk5QRVdhVFBEQy13RDUzRHlwZTVRVzB4SVBIMXBpU2hhTWtCYUhqX1NlaHRhT2xVaVFlbkpSdFozNTVVZEQwSnZuTGJEaDNhOFF3VTNNWkxDV2xvZnNfQlR6UVQ0a3ZKbGRubktXSzhGdnBwV3VDMnJaN0k3XzhNcUZ2V1ZtSkxUallYdUFDQTFFYw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:29:49.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "32f23a146185288a",
-          "title": "Dow Jones Futures: Stocks Rally On China Trade Truce, Anthropic, SpaceX, Nvidia Lead",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0wzbDZmVjAyQkkycF9JWXNDcl84eXdxclkxaGVhaG9GZ3F5SGFrVFlUZ2EzM2RZd2ZUV1NCM2wwTk1sb1d3eW5sQmZJOXlmOVJSMGxmRW96Q0hjRWFZYjRfRllIQTJTb1p0WXJJckxHaldwaEdpNC0wMEVKNzNwQ2NFMUpYQnc0ZFozeXgtZ2h4aXRvVzc2T29WNHZtdGF0dFozaXVLMkJpUWY1OU9xQnVXT2txM3Y2M0tOdWF3?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T22:09:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "81263f40d4bb181e",
-          "title": "US Stocks Rise as Key Inflation Print Cools, Nvidia Recovers",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-23T21:51:36.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "95e1cec2180f3559",
-          "title": "Anthropic or Nvidia: Which AI Stock Wins in 2027?",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU3YyeFRuSXlzM3ZrdjVfSHV3cXNpZmJwUDZ0TzFkeEV1R0xOUDRvOElYbVFta09CMF9KaXRVWE5ycE9tZ0ItRzRqQkNfY1ZEUUxnVXhacHRYc3Z0WTJHTHNtSVRQZG1XWWhPZjZJVHBnRnJyMjhmQzVPNWtQVmh4NVpIdlV2RnpsaDUweUJMMVdJTTdHdlB6S0lR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T21:50:02.000Z",
-          "score": 3,
-          "positive": [
-            "wins"
-          ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "02bb4599f6713829",
-          "title": "Anthropic, SpaceX, Nvidia, Broadcom, MP Materials, Super Micro, and More Stocks That Explain Today’s Market",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tRHJJOTBrNmV6TVpVM2RHT3R6VHp3TWpmQ0Z3dEJzVDBmN3N2VkhmQnBTVjNobmRlRnBJTGlPOTRKMXlaeHNuQUpXNXlHNVk3U0RZZERjdGVySGNTZHBVQllVNDg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-23T21:49:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "21e2d44a7abe7ac8",
-          "title": "Tim Teter, Nvidia Corp: Profile and Biography",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zZUx4X3pPREZWV0lGbXhibXhKRVp1c1FWM3B6N3BQdDR0MUxKRmtmejFHWE1WRFFQRlBFZzdHUDhndlJYZUhFbnR0V05Ld19YUHFUOWRJa2tKWGoz?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-23T21:46:39.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1152,10 +949,32 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 30,
-      "index": -0.5,
+      "headlines": 28,
+      "index": -0.6,
       "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "ac9c272ebe57ca6c",
+          "title": "OpenAI asks Washington for a frontier AI regulator",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9rWmg5OHRvQ255OERvVVJwb0RSRW5MWWNJU1d4aHRFcmJZVnBHbm9xb1NkLVZwamZxaGNN?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T00:03:40.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "1908474c44e8e92a",
+          "title": "OpenAI CEO calls for federal agency to regulate most powerful AI systems",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR013RFlhRWhiLWtmRFhvWkpvYUViNFpNWFBKVDIzSmxhSXppbDJUaFJLZGdOUUYzUXZiQTJyYWkxYVFtSVFoRVAwZW55N2FSN2loSTc2MlR0Ri1BakRvdkktX1R0YzVCOUh0WHhDWkI5cUkzczNoMVFvaWI4Ym52dzhVQ2ZPZExlNmdWMWxhbE9xMlRpUTZzOUlMcVNKaHBVenZpeER2WEE5cnY4S2RPZA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:40:33.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "b5a48d299a7783f3",
           "title": "\"Urgent moment for AI\": OpenAI CEO Altman proposes a federal agency to place \"limits on how smart AI can be\" relative to humans",
@@ -1223,24 +1042,200 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
+        }
+      ]
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA",
+      "headlines": 34,
+      "index": -0.9,
+      "mean_headline": -0.1,
+      "sample": [
         {
-          "id": "24501e2d0d98b547",
-          "title": "OpenAI CEO Sam Altman to visit Israel in January, meet high-tech executives",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XbUUxSG5OMlpvTTgtaUV0dHFnQ2ctcmRjbnFFeVlZV2lHLXRfZVFuRDRzbklNeng2YW9YTkR1UXRfM051MXk0bms2LVVreWpCbDZRZWgxZXdzRld3?oc=5",
+          "id": "924367ff1d3b42f2",
+          "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BOGE3QlZyb1BsbUpWM05ZbGRNckplLWJZVjFpdmtvRUxrS3BkRVZSNW9aWTRZb280YVZWbUt5QXd0N0p5NUt5VWZWLWt4bGFDTnRXdVh4TXh0RjNBazVqNlZrOWNUZ3RwTjA3RUx1ZE5pVjFVVTNvZE5R?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-23T22:07:01.000Z",
+          "published_at": "2026-12-23T23:35:01.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "47047819c2cbbe65",
-          "title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information)",
-          "url": "https://techmeme.com/261223/p32",
-          "source": "techmeme",
-          "published_at": "2026-12-23T21:55:02.000Z",
+          "id": "5ff4c6f45746a2a7",
+          "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:54:06.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "360da6a1cda86c71",
+          "title": "Wall Street Rebounds on Tech Strength... Nvidia Up 4%, Anthropic Up 11%",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UcjlsRlFibDhHdVZmb2VFNnJRcWhlRGoyVk81ZUo3Nmo3T1F2cmFXdGREaVJfNlBjWWFCd2p1a2praUIza2ZLU055ZHlKMDRHc1JzQ0dUQUlFb3ZZMWZmcDE3VngxMWtyZXRkQUlB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:50:57.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0b4a0e58bd1e6099",
+          "title": "Micron vs. AMD vs. Nvidia: Which AI Stock Delivered the Best Returns in 2026?",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbGItelNfcTNrYXpXY01tcHlGYmZaVW4zMWpRV1lQdk5QRVdhVFBEQy13RDUzRHlwZTVRVzB4SVBIMXBpU2hhTWtCYUhqX1NlaHRhT2xVaVFlbkpSdFozNTVVZEQwSnZuTGJEaDNhOFF3VTNNWkxDV2xvZnNfQlR6UVQ0a3ZKbGRubktXSzhGdnBwV3VDMnJaN0k3XzhNcUZ2V1ZtSkxUallYdUFDQTFFYw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T22:29:49.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "81263f40d4bb181e",
+          "title": "US Stocks Rise as Key Inflation Print Cools, Nvidia Recovers",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-23T21:51:36.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "21e2d44a7abe7ac8",
+          "title": "Tim Teter, Nvidia Corp: Profile and Biography",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zZUx4X3pPREZWV0lGbXhibXhKRVp1c1FWM3B6N3BQdDR0MUxKRmtmejFHWE1WRFFQRlBFZzdHUDhndlJYZUhFbnR0V05Ld19YUHFUOWRJa2tKWGoz?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-23T21:46:39.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "02c94a9935ee7991",
+          "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-23T21:31:43.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "2a011d7f22f4ae16",
+          "title": "Nvidia to keep ownership of AI chips in doubtful deals, Huang says",
+          "url": "https://euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-23T21:10:22.000Z",
+          "score": 3,
+          "positive": [
+            "deals"
+          ],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "headlines": 23,
+      "index": -1.4,
+      "mean_headline": -0.2,
+      "sample": [
+        {
+          "id": "653960bd3bfae658",
+          "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
+          "source": "aws-ml",
+          "published_at": "2026-12-23T23:54:25.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "2401bebc225b18ab",
+          "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:19:56.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "a56ae62e277c410d",
+          "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI | Amazon Web Services",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeXlWOVl0YU9wVVNmWDNjcHUwV05IZFBKT0c4TWxDX0M4aEdvQUtZSzI0Rkx2Z3R6d3VlbU9DSllmMWx6TFhFeE5vcVNuX3YxZ2lLS0dlbVpTOVVEUTEzSVJieF8xd2JGUVRSS3lJV0RzYm9ydkN5VkNWZHhCRy1oM1F2YzdDd2c1M1Zyb0hXV2RYcEZBNlNTYlVHVHViRWpPZ0FvZC1rd3FWbWNacHBwSjJFMEtNeHk3a1dv?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T21:52:19.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "01547d01c847b547",
+          "title": "Tech Disruptors: AWS Compute SVP on Bedrock and Model Choice",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSzlmTUc3U0JsVVZhRm9MTVUzWGVWeXRmaEpFd0JHUEwxQ0ZRRnMxNC1jUTZhejc4ajlCeVN5bTFFZk1mYWlnbHJWLTVBNDZKUHlndGZpc3lTQ25vUi1QS0lDTElxdm9GTHdpVTBWNTBzcUh1R1c1VTZieUNldjJDYktRMUJldExNRHJrS1o1RGo1cXExWG5EekkyVUVIR3ZsY1ZZbVFqQS0xSDg?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-23T20:40:37.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "64ad20faa95cbc11",
+          "title": "With AI anyone can build the next Amazon and better",
+          "url": "https://aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-23T18:26:34.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "b2134690d76c056c",
+          "title": "We Tracked a Shipment of Rare Books. It Ended at an Amazon AI Training Facility",
+          "url": "https://bsky.app/profile/404media.co/post/3n5e3zu6myg2l",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-23T17:34:08.813Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "b0510e9c729b3ff3",
+          "title": "The Chaos of Amazon Is Staring Right at Us",
+          "url": "https://nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
+          "source": "nyt-tech",
+          "published_at": "2026-12-23T17:20:31.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "70d83c168d364293",
+          "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+          "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
+          "source": "aws-ml",
+          "published_at": "2026-12-23T16:21:50.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1425,10 +1420,23 @@
     {
       "id": "meta",
       "name": "Meta",
-      "headlines": 10,
-      "index": -6.4,
-      "mean_headline": -0.8,
+      "headlines": 11,
+      "index": -8.7,
+      "mean_headline": -1.1,
       "sample": [
+        {
+          "id": "2401bebc225b18ab",
+          "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:19:56.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "7d48b94bcee9a59d",
           "title": "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms",
@@ -1509,13 +1517,35 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "headlines": 2,
+      "index": -16,
+      "mean_headline": -2,
+      "sample": [
+        {
+          "id": "2401bebc225b18ab",
+          "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-23T23:19:56.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
         },
         {
-          "id": "3273dac8b20e73a2",
-          "title": "Meta Muses can now talk to each other",
-          "url": "https://bsky.app/profile/theverge.com/post/3n5auswm4pv2o",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-22T10:41:22.000Z",
+          "id": "b5030625caf5375a",
+          "title": "Watch Power On: Will Apple Roll Out Agentic Siri AI in 2027?",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT25wazR4NXBLTUhmTlhtTGJELXNzME9ieE1Ra0JzekNaZExBVmtZcUhWWFNXTVJvVTVqWkZuQ0NhT0ZYOThZeHpiMEhxSmVBUXZNSGhDQWxwclNtSGRvRU5mdnBiajZ3V0Q0Q0hPUVl1OHdwOEVpc3liUnozMjlDeXQyNUF6dG1temdqdms1WHByMm16RHgybFA3M19JLWo3V0VmanlQUEpWaUE?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-23T14:38:27.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
