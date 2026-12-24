@@ -26,32 +26,32 @@ Also: [free tools](https://siren.watch/free-tools.html) · [verify a reading](ht
 
 ## Top 10 scored stories
 
-Newsroom window as of 2026-12-24 10:08 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
+Newsroom window as of 2026-12-24 10:21 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
 
 1. [OpenAI mandates safety cases for inference research after Hugging Face incident](https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHhHUUhIMExDN0dKOWFFZ0RmZ3dMMGVwbnhZT2k3VXVuczBCZ3BBRE1zUDA3b0sxR2pKVGVfbTRjZmhqZVhNZ2V3RmUtNUlOMktPN1BnbFZIaUtLVGt0MzZWUVl6eU0tQUsyQ3E2MnBhOVpoajJTa3FxalZNVjEyeDlpaFlYQW4zZmVZNEU3Qzk5MV91eWFQTnVRZkRiVXBnQ2w0dDk0MzFmU28zY25GTXp6UkNMRUV1ZzBqUg?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-22 20:07 UTC · score 84.8 · attention
 2. [Italy antitrust finds Samsung Bioepis, Biogen, Genentech, Novartis breached EU competition rules](https://bsky.app/profile/reuters.com/post/3n5dd7vbajn2f) — Bluesky — AI posts from vetted newsrooms and reporters · 2026-12-23 10:10 UTC · score 77.1 · governance
-3. [An Anthropic researcher describes a "shadow company" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)](https://techmeme.com/261223/p26) — Techmeme front page (AI-filtered) · 2026-12-23 17:05 UTC · score 73.2 · attention
-4. [US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-23 18:02 UTC · score 73.1 · attention
-5. [Musk's SpaceX says it restricted Starlink in Ukraine over drone use](https://bbc.co.uk/news/articles/cxyvv777r1rdo) — BBC News — Technology · 2026-12-23 23:54 UTC · score 72.8 · attention
-6. [Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached](https://news.google.com/rss/articles/CBMiywFBVV95cUxNbXJoWWlZaUk5bEliVmd1UHR4algwMWFTeGFSZHJlTUZ5ank2NjVmdUU4OFRxRnA2dXhCWkgwUGlvY1NCNXQwMlhqVzBaYTRLUkhlNnota095UzByemRzYkRNcnY2b0xaVDNyUE92UFVlbU1zeTBwR1ZseUpfMkpyaWlzVDFyX2oyLTFtRnlxSGQyVWtUX0tzNGRxZEdwWlB4cUtwbHc3eFlmZS1ja2hRclhxd3NtbVJ2cDJONVpfWW5PTC1BM2JXM0VyMA?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-24 08:52 UTC · score 70.5 · attention
+3. [Musk's SpaceX says it restricted Starlink in Ukraine over drone use](https://bbc.co.uk/news/articles/cxyvv777r1rdo) — BBC News — Technology · 2026-12-23 23:54 UTC · score 73.2 · attention
+4. [An Anthropic researcher describes a "shadow company" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)](https://techmeme.com/261223/p26) — Techmeme front page (AI-filtered) · 2026-12-23 17:05 UTC · score 73.1 · attention
+5. [US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-23 18:02 UTC · score 73.0 · attention
+6. [Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached](https://news.google.com/rss/articles/CBMiywFBVV95cUxNbXJoWWlZaUk5bEliVmd1UHR4algwMWFTeGFSZHJlTUZ5ank2NjVmdUU4OFRxRnA2dXhCWkgwUGlvY1NCNXQwMlhqVzBaYTRLUkhlNnota095UzByemRzYkRNcnY2b0xaVDNyUE92UFVlbU1zeTBwR1ZseUpfMkpyaWlzVDFyX2oyLTFtRnlxSGQyVWtUX0tzNGRxZEdwWlB4cUtwbHc3eFlmZS1ja2hRclhxd3NtbVJ2cDJONVpfWW5PTC1BM2JXM0VyMA?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-24 08:52 UTC · score 70.4 · attention
 7. [Sources: US intelligence agencies found Nvidia Jetson chips in Iranian-made drones used to attack US forces; Iran got the chips through Southeast Asia and China (New York Times)](https://techmeme.com/261222/p41) — Techmeme front page (AI-filtered) · 2026-12-22 21:40 UTC · score 69.4 · compute
 8. [Tesla delivers first Cybercab to private customer amid US scrutiny](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGxqSXhIWUZ6eGJwRzgzY1JIUy1EQ1VzXzVLNmhGR08xYnFEM1QzRlM4bjcwaW8tNzJZM1l3a3phdVk1d2lpNmNtcHo0OWJVN040V2o1SS1fWDdQU1J5QWhCd0ZnSmQ4bkZfckE0ckFRWm9kMTdyZU5LaWZaNVpsa1lZZEl2Wlh4aEN6NEY2NjA4Um5Mdk0zOS1mMUYxMWJDS0oyVW8wYzVjc0tLS3hPcGkzb244b3ExOXU5Q19IWHBMUFV3N0tYeA?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-23 18:11 UTC · score 69.1 · attention
-9. [Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVh3d2xuQkFacFNPaDV3ZG1WVkNMR0RVZG12b1F6bE13NzlsRlctN3h0c1BGandEZ0pyR1JJT1JxQzhfYURIbUZGWlQzbWF5bVVVUU8yY2xJRFVEZkprR090VjRuLUE3Ylh5cndrSFAzczZaNGF4VUQxY1BGckdnR2pwYWNhT3pYZlZRbEVLYXkyS1I2c2JBcGdUNHZHazFUcEtkX0xaM21Yc1VuakpCaEVnT2o?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-23 07:00 UTC · score 68.9 · attention
-10. [After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions](https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-23 17:51 UTC · score 67.2 · compute
+9. [Cyberattack calls just jumped 3,000% in three weeks — and AI hacking agents are to blame](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaHJZWkNLTW4ydUFVTTVoMFE2aVE5SDFSNzZnMGlNY3FGUkdrVWdfR0V6Q3pwQmNBOW51VE84WlNoTW5qRTBNOE5KcmhQTzlWR3lrNW1qU25VN2hrcXVPV0RURjdIaW9PNVkzU3lNYzBkZ0draXIzZ19Ua2ppTEpZcGhtZzlvVnh1UDNPYmJ1OU5XVWR1RWk5eDJKem4zbzRjdmhMS3dtcUhZalNlclUtZEJhS09aR2s4OFNHai1GWQ?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-24 10:14 UTC · score 68.8 · attention
+10. [Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVh3d2xuQkFacFNPaDV3ZG1WVkNMR0RVZG12b1F6bE13NzlsRlctN3h0c1BGandEZ0pyR1JJT1JxQzhfYURIbUZGWlQzbWF5bVVVUU8yY2xJRFVEZkprR090VjRuLUE3Ylh5cndrSFAzczZaNGF4VUQxY1BGckdnR2pwYWNhT3pYZlZRbEVLYXkyS1I2c2JBcGdUNHZHazFUcEtkX0xaM21Yc1VuakpCaEVnT2o?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-23 07:00 UTC · score 68.8 · attention
 
 ## Leaders most covered this week
 
 Stories in the press naming each person over the last 7 days (Google News search). Coverage is not a statement by the person.
 
-- Satya Nadella (Microsoft): 287+ stories
-- Sam Altman (OpenAI): 278+ stories
-- Elon Musk (xAI): 213+ stories
+- Satya Nadella (Microsoft): 288+ stories
+- Sam Altman (OpenAI): 282+ stories
+- Elon Musk (xAI): 211+ stories
 - Mark Zuckerberg (Meta): 185+ stories
-- Jensen Huang (Nvidia): 134+ stories
-- Dario Amodei (Anthropic): 131+ stories
-- Alex Karp (Palantir): 90 stories
+- Dario Amodei (Anthropic): 132+ stories
+- Jensen Huang (Nvidia): 132+ stories
+- Alex Karp (Palantir): 88 stories
 - Geoffrey Hinton (University of Toronto): 86 stories
-- Greg Brockman (OpenAI): 85 stories
+- Greg Brockman (OpenAI): 84 stories
 - Sundar Pichai (Alphabet): 76 stories
 
 ## Takeover Watch
