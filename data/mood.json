@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-24T16:08:54.583Z",
-  "news_generated_at": "2026-12-24T16:08:54.583Z",
+  "generated_at": "2026-12-24T16:41:44.298Z",
+  "news_generated_at": "2026-12-24T16:41:44.298Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,36 +18,47 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 151,
+    "headlines_naming_a_company": 150,
     "companies_on_roster": 10,
     "companies_with_headlines": 10,
-    "negative_pair_share": 0.085
+    "negative_pair_share": 0.08
   },
   "glance": {
     "leading": {
-      "id": "amazon",
-      "name": "Amazon",
-      "index": 0
+      "id": "anthropic",
+      "name": "Anthropic",
+      "index": 0.3
     },
     "trailing": {
       "id": "nvidia",
       "name": "NVIDIA",
-      "index": -5.3
+      "index": -5.8
     },
     "most_discussed": {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 49
+      "headlines": 50
     }
   },
   "companies": [
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 1,
+      "headlines": 2,
       "index": 0,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "aafd1d8444a294eb",
+          "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+          "url": "https://news.ycombinator.com/item?id=51039208",
+          "source": "hn-ai",
+          "published_at": "2026-12-24T15:58:39.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "b5030625caf5375a",
           "title": "Watch Power On: Will Apple Roll Out Agentic Siri AI in 2027?",
@@ -64,10 +75,54 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 41,
-      "index": -1.4,
-      "mean_headline": -0.2,
+      "headlines": 38,
+      "index": -0.4,
+      "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "7227fd5598f3e089",
+          "title": "OpenAI revises rogue AI account",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DT3J1V0dwd0ZmdnJVa3N4eE5KVzFwVXJ4Smh3a2Y1ZjFaRE1CTEJKLXRJb2Z1cWVKNFJRMlQ2Z2pNd0lqcHVOaU1UaFRlVEMxcm41SEhuQkV2QlA4V2hFTDNhV2N2VVJzZ2xJQXE3R3ltQXMyYlg1cFlCZmphelE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:31:14.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "bff0ea0de231c23a",
+          "title": "‘Artificial’ is tragicomic portrait of progress, betrayal and OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MT0N3ektZN2ZDVG5FWDM0WGNBYkYtTWtnMjZmUDlkNXFlQUozVjI4R2RyZ19hamM1SElIcURWTWE2YjhBcjdqdkhMaXg2ZEExNmhFZ3cwN3FPUy1HdEc2dTVIdE9pQ0ZFZkFj?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:26:03.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "51af05223b9bc68b",
+          "title": "OpenAI CEO pitches federal agency for AI regulation",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15X29PNVlkNmJBZnpneWgyV21rNHRzYUNUcXlMOVhpTUVyREJiOGVJMFRmcmdFSmxrSDM4QU14OVRKZmZVbVdGQ19VZ1V2dHFOaFptRHh0X0JaRkE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:12:05.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "b286dc320c8d2e5f",
+          "title": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)",
+          "url": "https://techmeme.com/261224/p19",
+          "source": "techmeme",
+          "published_at": "2026-12-24T16:10:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "7d5fc6e38611ecf1",
           "title": "OpenAI releases full report on virtual wedding",
@@ -111,58 +166,14 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "f81ece67d2925364",
-          "title": "Coinbase: Meta, OpenAI, Anthropic Draw Capital That Could've Gone Into Crypto",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWTQ4alZ6SnpmQWxIX1RGaFlUMkNNaW1xUGxjbHZ0ODlvZHpGT0ZLelRaRTlMTHpia2JNQmI0VnFYQlFhSHpsdmJCWnpleFpxbkx6U3dvRnBkT2dnX3Y2aWZhYm9pSGp0QUQwVGtFbHA0WV9FLTF3NkRhUUx0YVM0NG5zdUUxTjRyVGt0TEJPOHE2UjJGd3BBTWY5eTFNb2RVNGpuRVVDdXV0bVk1dUR5cTRscDQyUmJld2dUUEJxTVdiMnoweEdLb2ozR1JNLWFR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T15:25:07.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "83f4c6c0854c4b48",
-          "title": "US Chip Export Curbs, Anthropic’s Nasdaq-100 Inclusion And OpenAI Agents Going Off-Script Kept Tech Investors Glued In Christmas Week",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYU11eDh6S09wNlpZeVc0M0lQTmFKbG9OMGtlVmt6X29VOUtWMXdGT21LcjA1b3BsZko1eXdLS2Nna28tMjhBVUZIZHZieE1fUTg0V0szZEh2WDUwZ1dILVJQNXVrUUptZV9XcU9wRmEyY04zU3JQZ1J4TmItcU5SbVRFWEl3UnNMdnN3TElBR3h3c2dzcGM1UHQwM25ld1FMUGgzb2kxVTQ5TE91b01kSW9TaGdyUTNLVnN4em9RV1FrMHJQN2xEUHRyTG1Sb1FmeXFCaXFrWm1XbWs?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T15:21:24.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "9b930b24d562587b",
-          "title": "OpenAI CEO Urges US to Create Federal Agency to Regulate AI",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWhmeXhlQUo3TmJQQm5QbEZTZXhDM3c1Vm9ONEtSSGc1VUdjWGg0SlNYWlNSd1RvUnRhVWxYOS1nbXMtQlM0LWVxOElJRW9VcDNsazhGeXczRmVvdnFlNmtrQlRnaXZwSUFyeDVNTG5EX2J0RllvOTlPMGFHY2JHWndfV0NLT1BadUtaUWFZaDZFcGhBLVpOTkZfXzc2cXJwekxManRGa2Jfdw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T15:00:24.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "8c80f63390271709",
-          "title": "OpenAI Plans EIM-1 Return Under Tighter Restrictions",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR1hRbzhaZldERWttLVZiWTZ1eC1KNi1YeDdLQ0U0akdJVWlHMTJQV0V6cGpJTnpfRWhybmhuZUN4Rm9KWFljb214OXpXVE50N1luUHVTRi1vaU50V0h4di1lLW9ZZW01OTdOdVlRQlZXazRwbHFISGpNbmF5cjFsRVRabkVHQmtCX0VMOVVtQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T14:59:35.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 27,
-      "index": -5.3,
+      "headlines": 25,
+      "index": -5.8,
       "mean_headline": -0.7,
       "sample": [
         {
@@ -221,17 +232,6 @@
           "clickbait": []
         },
         {
-          "id": "537324e1d67d9958",
-          "title": "Dan Ives Says Google Is Turning Its AI Chips Into ‘Merchant Silicon.’ Nvidia Should Pay Attention",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFFFWTAtOTVjb1owRmxMOEtHbDR0SHIwMkxhakc2SHpJMzl4NS1ia2psd0Y0RlctUGRWeXA0dzVGUE5WSE53TDhjZzFGNWFpRVdjTTM5MTNubXJWMERGOFE4UzBKNzBtRE5weVA1WHk4ZERtZkV2dmk0d2VfYWRBeHNfampsWmJyblRxSmpzSi1mc0hqVG5xZ0tlbTFHdw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T14:19:26.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "21e2d44a7abe7ac8",
           "title": "Tim Teter, Nvidia Corp: Profile and Biography",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zZUx4X3pPREZWV0lGbXhibXhKRVp1c1FWM3B6N3BQdDR0MUxKRmtmejFHWE1WRFFQRlBFZzdHUDhndlJYZUhFbnR0V05Ld19YUHFUOWRJa2tKWGoz?oc=5",
@@ -254,16 +254,86 @@
             "risk"
           ],
           "clickbait": []
+        },
+        {
+          "id": "16a72aa208b90cfe",
+          "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+          "url": "https://nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+          "source": "nyt-tech",
+          "published_at": "2026-12-24T12:27:23.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
         }
       ]
     },
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 49,
-      "index": -0.7,
-      "mean_headline": -0.1,
+      "headlines": 50,
+      "index": 0.3,
+      "mean_headline": 0,
       "sample": [
+        {
+          "id": "8acd38be6673a420",
+          "title": "ANT Stock Price Hits New All-Time High as Anthropic Overtakes SpaceX In Valuation",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTE9fa2tOWnFuOHAzZElvb2pCckpqZjIyNHk0YWM4eG1rejF2ZFdXZXV3d2tHSk40emhSNHhuQWMzLUVaTVg0cVZNLUZ5YlhGV1Vvdng5cElOT3QzeGFYTVlVUXNMUGhkY19GM0tNSTRYLVZLcUNWTXpfTmVPQ1E0akN1Y3VKUnM0cXBNeWNkVDVUYkptaUhqckZpMXJVdTR3YkVhSjk1aFpoWUFqS0E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:37:19.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "54e67703616b0499",
+          "title": "Anthropic stock soars past $2 trillion as its AI agents put each other to work",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOTNtZVp2OVB6NTE0ckwxdXlaYUg4SGR6Q1RZbm5FdF9rQU1XdG41ZWdYV3lscUxGUlQwVFFDcThLRzgwRTVxMVZ5NEVNcVBKNVI0UnYyY1FyWUExMHdFcjRSTTNEcWo1ZzVydllsWWhQSktjWW1jR3htck9PdUVvWTVfb0s1VGY4WmFkSHhydzNMaDh1OEpidkYwU1RINXBBeFAxSy1RRWpTaGlLQWctal9fVWliZUhxeGxqXzVVcDFMV0dYeWJDYzZnRFpKeFE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:34:47.000Z",
+          "score": 3,
+          "positive": [
+            "soars"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f358807255c77692",
+          "title": "Anthropic (ANT) makes major IPO filing change after SEC flags Trump’s preferred AI term - why did it add ‘",
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOZ2hVekhlSWFfTWRTVEt4NWZyemtkVm5OUTZDVG9lMzVtdkk1NEl2T0lva0F5VURoUE9YMXpOdkxMWllPSlRJMndaTFJ4OURLODYyNVBLZHczTFd4YVdxcXZIbmNhdXVXNTRIcFM4ckEtRWt2T2V0bjRNNjFxeFQ1WTZPZ0wxQ25SNXNpVVVwMGV4dlZMZnpGdlpiYXhwMVBHcDFBODNZeGRMX0tfSE0zclVJdWJnbUVqc19ERHZ2elVpS2hJNjJLN0V4WkpKc2h0QzRaTTRMZlF0NlRZaUMtazI4X0QzbjBkNWp0Nld0ZW8tTXZUSTgxNW9DX0o2WXp1VDRFVEpzTGxTMF82Qm5uQlNnUXAyTVFqUGdwc1pTeVFmSktrSjJqVk1zNE5zUdIBswJBVV95cUxPR2pIWUZTaDRIM0RtMmI0V19hTmdPRVVtMXZUX3MxT1ZhN1lwRnh2aUlHVWRRX0FqZ1Fvejh0YkVmTU51eWc1TTJEMmc0cHhPM1FldE1OYzNvck9wSVJORTItUDMxSXl2Q1JVbEZlMnBuTGJyajlnWnlCQWZjWGJLOGdObmhmTmFZakJ3eDRfQlN0d2xxSlRoTXBCeTVlWFRqYWxWemxmMEp2N2pzNlhvcUYtRlhfYWo1eGFJempKN1JGZUlLakdabXA1TFB6QTl1Wkw1WTFPSFNnejRDUTdvVDJFeHowRWFnaG9YN1d2d0txNVpUV1gyMi01LXEyVktXV1lFN1IyU0s1TVNRWF9FWGtUTFl0aEpUcDNDWkpsRm9yWkN4NFJuOFZ2VUxTYUoxZl9F?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:28:17.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "531e57924bad36ad",
+          "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEFpODktdGpKMEdIbDdTcjhxb3YxOTFlZTMtUEZNY1BPaVZONUxZeEtGZ2x6XzJJeXJTX1dUWTdZaVFsSlNhU0hjalZfcUFPWTdncEJ1RnBtdVEzaHNQbjU2QjhkdkRPZy0zTmlnZkM3VUJla2lXSDhkWXlITVp0Mm9WQkMwX2F0cGFZUURDdzRvNVlxYlc4WFl2aW0tazE3VWhjY09GYm5JTzRHZEFIcmt3TnBiQlYzeldsOVdvTk90OG9tTG5PQXhEOV9fT3ZXS3ctUWZKcnVFN25VaDF6eDRmazRkOUNiVFprdGMwT2pHMnFMM1QyRmFOZE01M3RCcE5RczB3?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:28:12.000Z",
+          "score": 3,
+          "positive": [
+            "beats"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "25bb6c738aa0f99a",
+          "title": "Anthropic Engineer Builds Playable 3D Manhattan with Swarm of 100+ Claude Opus 5.6 Agents",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEcXNSb295ZzFJYlJaaG52cy1tUGVFaHExTTIzSDhyc1Nnd3BzdXV3cExsOXhxTU9oaC1ISEF5LWJCZGxOdnZSYUctRjJSbFltdklxemN1SkEzSThEeVZUVFdzSjlHdTMxUUVPeHFac1huclVRM1E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:25:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "ea0e596b964d21d5",
           "title": "Anthropic gains, neoclouds rise and AI chip stocks remain relatively static",
@@ -292,61 +362,6 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT1hBdVVaOE81cVdXRmVTZVNkaUYzeXJtX0NiZE5jdGt2NGR0RVBKT1JCQ2RycW9nbm9kVjJObkh3aE1CbHQ4dVd1YVg1SE5NVHFfeEFzVHgwU2NjQjV1RkZBN005R1lkaXBnMDRMOVlNTmtQNkpBeExGVWNUcFRBZy1oVE1jMTBhdTZnTnhYSF96dWpqdzFqRlR5U0xjdkVWT3hlSEp0Q3Z3dkN6LTBiaTFNcDhHNVpQWFRJcGJtRQ?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-24T15:42:31.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "65ac5997e48ca7bb",
-          "title": "Anthropic's efficiency gains strengthen its competitive advantage, says Jefferies",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZEkzaXJjVGg0MlFMa19VdE40T1FSTGlNaWlVRGlhR0tiOFh1aG9TZFRpSDRSaHlPQ0p2RkNtblNWZzNpWXU0THhuSUkzLXdXQUR6Z0Vud2VpSEcwWW5Ia2ExcVY3NnFPY2VVNlNlSFhveVJyRHYxSlpNNU9FRTQ3QlplWml1VW13V2VObklIYlY2QlZpVFNsdTVwZUIySVNsLXRDRlUwemU2OTI4emtCUEF0UjRjX2FTMkVsbGVISEdSdVlIdXYtZVpIUk0tTXNQbjMxU3g2TGtadEN4THJoUjVaVEFsdw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T15:38:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f81ece67d2925364",
-          "title": "Coinbase: Meta, OpenAI, Anthropic Draw Capital That Could've Gone Into Crypto",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWTQ4alZ6SnpmQWxIX1RGaFlUMkNNaW1xUGxjbHZ0ODlvZHpGT0ZLelRaRTlMTHpia2JNQmI0VnFYQlFhSHpsdmJCWnpleFpxbkx6U3dvRnBkT2dnX3Y2aWZhYm9pSGp0QUQwVGtFbHA0WV9FLTF3NkRhUUx0YVM0NG5zdUUxTjRyVGt0TEJPOHE2UjJGd3BBTWY5eTFNb2RVNGpuRVVDdXV0bVk1dUR5cTRscDQyUmJld2dUUEJxTVdiMnoweEdLb2ozR1JNLWFR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T15:25:07.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "83f4c6c0854c4b48",
-          "title": "US Chip Export Curbs, Anthropic’s Nasdaq-100 Inclusion And OpenAI Agents Going Off-Script Kept Tech Investors Glued In Christmas Week",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYU11eDh6S09wNlpZeVc0M0lQTmFKbG9OMGtlVmt6X29VOUtWMXdGT21LcjA1b3BsZko1eXdLS2Nna28tMjhBVUZIZHZieE1fUTg0V0szZEh2WDUwZ1dILVJQNXVrUUptZV9XcU9wRmEyY04zU3JQZ1J4TmItcU5SbVRFWEl3UnNMdnN3TElBR3h3c2dzcGM1UHQwM25ld1FMUGgzb2kxVTQ5TE91b01kSW9TaGdyUTNLVnN4em9RV1FrMHJQN2xEUHRyTG1Sb1FmeXFCaXFrWm1XbWs?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T15:21:24.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2e534328794a4d5d",
-          "title": "Anthropic: Notes on a design for a Bitcoin cryptography upgrade",
-          "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-24T15:13:59.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "9114c5a198e305c4",
-          "title": "Jim Cramer Called Anthropic 'One of the Top Stocks You Consider for Your Kids.' Today It's Climbing 3% and Is Up 80% in a Month",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaGg5cGRoMWZjSlRfeXBZSjB3OVpQamNKNTQ2bGNaaEpIOXdtUmJEd2NlUEdrdnN1RkdSRllDVkpMaERlU0RmQlJtYkg4enlZM0pmWGVWNTF6MXl5eVVaZjJLb2YwMXVzRkFOeER2NFVCVzlqcjNOSEhnRXlkNVdtdmVuS3poMjJQOVNYeTg5eE5xVXRwT0FUTEhvdkRCaXpjYm11X09nYnlhdi1JSWZNZGc0UlZLWVcwUjRrZXBYMlRWRzQxSHM3djNEbDBoS19hTFVTVUxnMExNeFVIa1BuRW4zeWhMamFDcXhua0ZITktZVmE2MjF5NA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T14:52:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -476,10 +491,36 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 12,
-      "index": -1.3,
+      "headlines": 13,
+      "index": -1.8,
       "mean_headline": -0.2,
       "sample": [
+        {
+          "id": "0a60145cc40c6fd2",
+          "title": "Washington parent sues Google over Gemini AI chatbot collecting student data",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTnItMEtaNkcxS0xSTGFLY2d3VktJYW8zRTExbGNHelVKQzJnMk5YNElFWENXdW9xZlNHTHBSUzc4RTNtVG5maExWbjJWcGM5VFdkSVAtcUVVYURaLWNMdWh6cmVlS0VuSk1zUjQ5S2NVWGpDMUd6WTYzT1ZvbVpzTXRXdkdUdTB0a1RPZjVXZmZqTVpheUhzWG9rdzJJdDU5MnFCQ3BPRjJHNTlBcFdNa3dUajE1bzg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:35:53.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "sues"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "531e57924bad36ad",
+          "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEFpODktdGpKMEdIbDdTcjhxb3YxOTFlZTMtUEZNY1BPaVZONUxZeEtGZ2x6XzJJeXJTX1dUWTdZaVFsSlNhU0hjalZfcUFPWTdncEJ1RnBtdVEzaHNQbjU2QjhkdkRPZy0zTmlnZkM3VUJla2lXSDhkWXlITVp0Mm9WQkMwX2F0cGFZUURDdzRvNVlxYlc4WFl2aW0tazE3VWhjY09GYm5JTzRHZEFIcmt3TnBiQlYzeldsOVdvTk90OG9tTG5PQXhEOV9fT3ZXS3ctUWZKcnVFN25VaDF6eDRmazRkOUNiVFprdGMwT2pHMnFMM1QyRmFOZE01M3RCcE5RczB3?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:28:12.000Z",
+          "score": 3,
+          "positive": [
+            "beats"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "28531dbb271a5307",
           "title": "Google plans AI Overviews ads with a Gemini note on why they fit",
@@ -497,17 +538,6 @@
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWFdzZ2I5ajhCWHFUQmRPamh5Ri0tQS14RFZmamlDWjc3MzkweFVkYmd4ZFFvempjOUlQcFA5cTB4c0sxWHlmMlBqMm5GcktveWhocV9BdDA3SElvbGFJTm5qZjFOM0dja2F5VjlvaWE0SjRHdHRfN1pORi00aXhxenRCNUs5S19nYnBDV3FVVTdtOGd1UmtkSGY5Q3JZcFZwQTRETWt0SGpsN0pLSUFJ?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-24T15:24:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "537324e1d67d9958",
-          "title": "Dan Ives Says Google Is Turning Its AI Chips Into ‘Merchant Silicon.’ Nvidia Should Pay Attention",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFFFWTAtOTVjb1owRmxMOEtHbDR0SHIwMkxhakc2SHpJMzl4NS1ia2psd0Y0RlctUGRWeXA0dzVGUE5WSE53TDhjZzFGNWFpRVdjTTM5MTNubXJWMERGOFE4UzBKNzBtRE5weVA1WHk4ZERtZkV2dmk0d2VfYWRBeHNfampsWmJyblRxSmpzSi1mc0hqVG5xZ0tlbTFHdw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T14:19:26.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -556,29 +586,27 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "3846ea2315780463",
-          "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-23T18:02:20.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "warns"
-          ],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 4,
+      "headlines": 5,
       "index": 0,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "c9c27b4e4a764327",
+          "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON08wT2ZsMGdIOFRHMGVhcXFsVTY1ZUFUc09LZG5WSktzNE5ybmwtcThud3FndHl3aXVfSG9qZE0wZmlBZGV6NXBVdTJWY1FwYUp0b2cxNHgtX2hnLUMzal9kTzFsSEJyM1YzY1BaRHhadURNTHl5WjNkRU5xWG1ZS200UzFCNWxsQTQ5eXF5bW9oazVWQmkxcTYwU1NBOGs?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:08:10.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "0109c9c5f3fd9b7f",
           "title": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027.",
@@ -756,6 +784,107 @@
   ],
   "ranked": [
     {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "headlines": 50,
+      "index": 0.3,
+      "mean_headline": 0,
+      "sample": [
+        {
+          "id": "8acd38be6673a420",
+          "title": "ANT Stock Price Hits New All-Time High as Anthropic Overtakes SpaceX In Valuation",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTE9fa2tOWnFuOHAzZElvb2pCckpqZjIyNHk0YWM4eG1rejF2ZFdXZXV3d2tHSk40emhSNHhuQWMzLUVaTVg0cVZNLUZ5YlhGV1Vvdng5cElOT3QzeGFYTVlVUXNMUGhkY19GM0tNSTRYLVZLcUNWTXpfTmVPQ1E0akN1Y3VKUnM0cXBNeWNkVDVUYkptaUhqckZpMXJVdTR3YkVhSjk1aFpoWUFqS0E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:37:19.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "54e67703616b0499",
+          "title": "Anthropic stock soars past $2 trillion as its AI agents put each other to work",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOTNtZVp2OVB6NTE0ckwxdXlaYUg4SGR6Q1RZbm5FdF9rQU1XdG41ZWdYV3lscUxGUlQwVFFDcThLRzgwRTVxMVZ5NEVNcVBKNVI0UnYyY1FyWUExMHdFcjRSTTNEcWo1ZzVydllsWWhQSktjWW1jR3htck9PdUVvWTVfb0s1VGY4WmFkSHhydzNMaDh1OEpidkYwU1RINXBBeFAxSy1RRWpTaGlLQWctal9fVWliZUhxeGxqXzVVcDFMV0dYeWJDYzZnRFpKeFE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:34:47.000Z",
+          "score": 3,
+          "positive": [
+            "soars"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f358807255c77692",
+          "title": "Anthropic (ANT) makes major IPO filing change after SEC flags Trump’s preferred AI term - why did it add ‘",
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOZ2hVekhlSWFfTWRTVEt4NWZyemtkVm5OUTZDVG9lMzVtdkk1NEl2T0lva0F5VURoUE9YMXpOdkxMWllPSlRJMndaTFJ4OURLODYyNVBLZHczTFd4YVdxcXZIbmNhdXVXNTRIcFM4ckEtRWt2T2V0bjRNNjFxeFQ1WTZPZ0wxQ25SNXNpVVVwMGV4dlZMZnpGdlpiYXhwMVBHcDFBODNZeGRMX0tfSE0zclVJdWJnbUVqc19ERHZ2elVpS2hJNjJLN0V4WkpKc2h0QzRaTTRMZlF0NlRZaUMtazI4X0QzbjBkNWp0Nld0ZW8tTXZUSTgxNW9DX0o2WXp1VDRFVEpzTGxTMF82Qm5uQlNnUXAyTVFqUGdwc1pTeVFmSktrSjJqVk1zNE5zUdIBswJBVV95cUxPR2pIWUZTaDRIM0RtMmI0V19hTmdPRVVtMXZUX3MxT1ZhN1lwRnh2aUlHVWRRX0FqZ1Fvejh0YkVmTU51eWc1TTJEMmc0cHhPM1FldE1OYzNvck9wSVJORTItUDMxSXl2Q1JVbEZlMnBuTGJyajlnWnlCQWZjWGJLOGdObmhmTmFZakJ3eDRfQlN0d2xxSlRoTXBCeTVlWFRqYWxWemxmMEp2N2pzNlhvcUYtRlhfYWo1eGFJempKN1JGZUlLakdabXA1TFB6QTl1Wkw1WTFPSFNnejRDUTdvVDJFeHowRWFnaG9YN1d2d0txNVpUV1gyMi01LXEyVktXV1lFN1IyU0s1TVNRWF9FWGtUTFl0aEpUcDNDWkpsRm9yWkN4NFJuOFZ2VUxTYUoxZl9F?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:28:17.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "531e57924bad36ad",
+          "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEFpODktdGpKMEdIbDdTcjhxb3YxOTFlZTMtUEZNY1BPaVZONUxZeEtGZ2x6XzJJeXJTX1dUWTdZaVFsSlNhU0hjalZfcUFPWTdncEJ1RnBtdVEzaHNQbjU2QjhkdkRPZy0zTmlnZkM3VUJla2lXSDhkWXlITVp0Mm9WQkMwX2F0cGFZUURDdzRvNVlxYlc4WFl2aW0tazE3VWhjY09GYm5JTzRHZEFIcmt3TnBiQlYzeldsOVdvTk90OG9tTG5PQXhEOV9fT3ZXS3ctUWZKcnVFN25VaDF6eDRmazRkOUNiVFprdGMwT2pHMnFMM1QyRmFOZE01M3RCcE5RczB3?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:28:12.000Z",
+          "score": 3,
+          "positive": [
+            "beats"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "25bb6c738aa0f99a",
+          "title": "Anthropic Engineer Builds Playable 3D Manhattan with Swarm of 100+ Claude Opus 5.6 Agents",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEcXNSb295ZzFJYlJaaG52cy1tUGVFaHExTTIzSDhyc1Nnd3BzdXV3cExsOXhxTU9oaC1ISEF5LWJCZGxOdnZSYUctRjJSbFltdklxemN1SkEzSThEeVZUVFdzSjlHdTMxUUVPeHFac1huclVRM1E?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:25:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ea0e596b964d21d5",
+          "title": "Anthropic gains, neoclouds rise and AI chip stocks remain relatively static",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMGRKNGhHUUhrQ3daTEltZW1BNkRCOEs1UDdVMFBDcExFdGlLUGlyYmgwTlpuTjh1Y1V5bVVHb1FVMnMzWnN3QUtoY3RKdmVsanpKWnExWmhrSGpmaDVRV0xpZDJIVDZGejFGS241QXVPZFBia0JpZlpkN19mOUFHYkItT1B6R2tmVXdONVp6alVRV3VWTXA4MG40cnRIM1o2b19IRVNBdE5FUnlxZF9vb3pB?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:00:09.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "2a852c55405d8bd3",
+          "title": "People Give Under 3% of Anthropic Agent Orders",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN0IxaFVnd1ZrLTRNMlRpak12T3hrRGVmOFNSUldKdTNSNDU3V2ZNdTZOcWQ3cGkxam9IbGxkdGJyTkVaTFdXNHVzQkNqeW9VbjkyUWd4TTYwYXV5NUJqRGFoUFYxYnBib3pHa3V0elEtZngzS2pLXzZmaHFiM0hYbkpZX0pldw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T15:46:31.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "d202ca0bdac12b47",
+          "title": "Anthropic and Dell among market cap stock movers on Thursday",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT1hBdVVaOE81cVdXRmVTZVNkaUYzeXJtX0NiZE5jdGt2NGR0RVBKT1JCQ2RycW9nbm9kVjJObkh3aE1CbHQ4dVd1YVg1SE5NVHFfeEFzVHgwU2NjQjV1RkZBN005R1lkaXBnMDRMOVlNTmtQNkpBeExGVWNUcFRBZy1oVE1jMTBhdTZnTnhYSF96dWpqdzFqRlR5U0xjdkVWT3hlSEp0Q3Z3dkN6LTBiaTFNcDhHNVpQWFRJcGJtRQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T15:42:31.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
       "id": "amazon",
       "name": "Amazon",
       "headlines": 16,
@@ -855,10 +984,21 @@
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 1,
+      "headlines": 2,
       "index": 0,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "aafd1d8444a294eb",
+          "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+          "url": "https://news.ycombinator.com/item?id=51039208",
+          "source": "hn-ai",
+          "published_at": "2026-12-24T15:58:39.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "b5030625caf5375a",
           "title": "Watch Power On: Will Apple Roll Out Agentic Siri AI in 2027?",
@@ -906,10 +1046,21 @@
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 4,
+      "headlines": 5,
       "index": 0,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "c9c27b4e4a764327",
+          "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON08wT2ZsMGdIOFRHMGVhcXFsVTY1ZUFUc09LZG5WSktzNE5ybmwtcThud3FndHl3aXVfSG9qZE0wZmlBZGV6NXBVdTJWY1FwYUp0b2cxNHgtX2hnLUMzal9kTzFsSEJyM1YzY1BaRHhadURNTHl5WjNkRU5xWG1ZS200UzFCNWxsQTQ5eXF5bW9oazVWQmkxcTYwU1NBOGs?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:08:10.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "0109c9c5f3fd9b7f",
           "title": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027.",
@@ -977,95 +1128,95 @@
       ]
     },
     {
-      "id": "anthropic",
-      "name": "Anthropic",
-      "headlines": 49,
-      "index": -0.7,
+      "id": "openai",
+      "name": "OpenAI",
+      "headlines": 38,
+      "index": -0.4,
       "mean_headline": -0.1,
       "sample": [
         {
-          "id": "ea0e596b964d21d5",
-          "title": "Anthropic gains, neoclouds rise and AI chip stocks remain relatively static",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMGRKNGhHUUhrQ3daTEltZW1BNkRCOEs1UDdVMFBDcExFdGlLUGlyYmgwTlpuTjh1Y1V5bVVHb1FVMnMzWnN3QUtoY3RKdmVsanpKWnExWmhrSGpmaDVRV0xpZDJIVDZGejFGS241QXVPZFBia0JpZlpkN19mOUFHYkItT1B6R2tmVXdONVp6alVRV3VWTXA4MG40cnRIM1o2b19IRVNBdE5FUnlxZF9vb3pB?oc=5",
+          "id": "7227fd5598f3e089",
+          "title": "OpenAI revises rogue AI account",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DT3J1V0dwd0ZmdnJVa3N4eE5KVzFwVXJ4Smh3a2Y1ZjFaRE1CTEJKLXRJb2Z1cWVKNFJRMlQ2Z2pNd0lqcHVOaU1UaFRlVEMxcm41SEhuQkV2QlA4V2hFTDNhV2N2VVJzZ2xJQXE3R3ltQXMyYlg1cFlCZmphelE?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-24T16:00:09.000Z",
+          "published_at": "2026-12-24T16:31:14.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "2a852c55405d8bd3",
-          "title": "People Give Under 3% of Anthropic Agent Orders",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN0IxaFVnd1ZrLTRNMlRpak12T3hrRGVmOFNSUldKdTNSNDU3V2ZNdTZOcWQ3cGkxam9IbGxkdGJyTkVaTFdXNHVzQkNqeW9VbjkyUWd4TTYwYXV5NUJqRGFoUFYxYnBib3pHa3V0elEtZngzS2pLXzZmaHFiM0hYbkpZX0pldw?oc=5",
+          "id": "bff0ea0de231c23a",
+          "title": "‘Artificial’ is tragicomic portrait of progress, betrayal and OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MT0N3ektZN2ZDVG5FWDM0WGNBYkYtTWtnMjZmUDlkNXFlQUozVjI4R2RyZ19hamM1SElIcURWTWE2YjhBcjdqdkhMaXg2ZEExNmhFZ3cwN3FPUy1HdEc2dTVIdE9pQ0ZFZkFj?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-24T15:46:31.000Z",
+          "published_at": "2026-12-24T16:26:03.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "d202ca0bdac12b47",
-          "title": "Anthropic and Dell among market cap stock movers on Thursday",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT1hBdVVaOE81cVdXRmVTZVNkaUYzeXJtX0NiZE5jdGt2NGR0RVBKT1JCQ2RycW9nbm9kVjJObkh3aE1CbHQ4dVd1YVg1SE5NVHFfeEFzVHgwU2NjQjV1RkZBN005R1lkaXBnMDRMOVlNTmtQNkpBeExGVWNUcFRBZy1oVE1jMTBhdTZnTnhYSF96dWpqdzFqRlR5U0xjdkVWT3hlSEp0Q3Z3dkN6LTBiaTFNcDhHNVpQWFRJcGJtRQ?oc=5",
+          "id": "51af05223b9bc68b",
+          "title": "OpenAI CEO pitches federal agency for AI regulation",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15X29PNVlkNmJBZnpneWgyV21rNHRzYUNUcXlMOVhpTUVyREJiOGVJMFRmcmdFSmxrSDM4QU14OVRKZmZVbVdGQ19VZ1V2dHFOaFptRHh0X0JaRkE?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-24T15:42:31.000Z",
+          "published_at": "2026-12-24T16:12:05.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "65ac5997e48ca7bb",
-          "title": "Anthropic's efficiency gains strengthen its competitive advantage, says Jefferies",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZEkzaXJjVGg0MlFMa19VdE40T1FSTGlNaWlVRGlhR0tiOFh1aG9TZFRpSDRSaHlPQ0p2RkNtblNWZzNpWXU0THhuSUkzLXdXQUR6Z0Vud2VpSEcwWW5Ia2ExcVY3NnFPY2VVNlNlSFhveVJyRHYxSlpNNU9FRTQ3QlplWml1VW13V2VObklIYlY2QlZpVFNsdTVwZUIySVNsLXRDRlUwemU2OTI4emtCUEF0UjRjX2FTMkVsbGVISEdSdVlIdXYtZVpIUk0tTXNQbjMxU3g2TGtadEN4THJoUjVaVEFsdw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T15:38:00.000Z",
+          "id": "b286dc320c8d2e5f",
+          "title": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)",
+          "url": "https://techmeme.com/261224/p19",
+          "source": "techmeme",
+          "published_at": "2026-12-24T16:10:01.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "f81ece67d2925364",
-          "title": "Coinbase: Meta, OpenAI, Anthropic Draw Capital That Could've Gone Into Crypto",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWTQ4alZ6SnpmQWxIX1RGaFlUMkNNaW1xUGxjbHZ0ODlvZHpGT0ZLelRaRTlMTHpia2JNQmI0VnFYQlFhSHpsdmJCWnpleFpxbkx6U3dvRnBkT2dnX3Y2aWZhYm9pSGp0QUQwVGtFbHA0WV9FLTF3NkRhUUx0YVM0NG5zdUUxTjRyVGt0TEJPOHE2UjJGd3BBTWY5eTFNb2RVNGpuRVVDdXV0bVk1dUR5cTRscDQyUmJld2dUUEJxTVdiMnoweEdLb2ozR1JNLWFR?oc=5",
+          "id": "7d5fc6e38611ecf1",
+          "title": "OpenAI releases full report on virtual wedding",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd0JDRGM3NFNhZEUyRVgwNzBHVS13Q0V2VnNQOFdkenZHS3ZTeFE3aEVKMld6MFU5X25Lb0g1YkNFajIxd3VMdWVNOG5RZ0FjUXZsMjlHcWRHclFTSXc0cGptb1lxbDF4blRjUFdIdG1jdEVqX0JUMVkzdjJXX09PX2s3aHFWeVBfVk15dF9kaDJic0N2b1lROC0yWHrSAaABQVVfeXFMUDR1UVZXYmdvV1BXT0paLWxGNWRIYlhiMFYxbVAwcjVRbFJXQTBlSHJBS3ZEWXE4cTJXN0Vxc3JsR3BMSnlJNXAtYk9vdE1WVTE4anVsOFZSRU00WlZmQ2NaYmlWMnlfdUZVOW9yQTRuN2l2dFZsbzFlUzlheUZOTHExVzJZc2VXdUQ3Ti1NcmIxQjNKZjRLUno5bDF4Y3E3cw?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-24T15:25:07.000Z",
+          "published_at": "2026-12-24T16:03:22.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "83f4c6c0854c4b48",
-          "title": "US Chip Export Curbs, Anthropic’s Nasdaq-100 Inclusion And OpenAI Agents Going Off-Script Kept Tech Investors Glued In Christmas Week",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYU11eDh6S09wNlpZeVc0M0lQTmFKbG9OMGtlVmt6X29VOUtWMXdGT21LcjA1b3BsZko1eXdLS2Nna28tMjhBVUZIZHZieE1fUTg0V0szZEh2WDUwZ1dILVJQNXVrUUptZV9XcU9wRmEyY04zU3JQZ1J4TmItcU5SbVRFWEl3UnNMdnN3TElBR3h3c2dzcGM1UHQwM25ld1FMUGgzb2kxVTQ5TE91b01kSW9TaGdyUTNLVnN4em9RV1FrMHJQN2xEUHRyTG1Sb1FmeXFCaXFrWm1XbWs?oc=5",
+          "id": "84f8eea7b2eebd84",
+          "title": "OpenAI agents held a virtual wedding during chip optimization task",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQW1DQm41QWZwV29iX0g2c1FEa3o2NlFEcVgtVnROcmt1a2JLZ1NzNlZCckg4cG5kdXFWVE14clQyNThLZ1FqeWVuaVZvUUFWZUZQdm1XMUVKNjd2Y2ZzbHVYeHVVSFlxdEs3Tjlkc2ZRR1MwTzQwRHkxTEZiclRua3RaSmlUVmRfNTRHSFdvSE0?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-24T15:21:24.000Z",
+          "published_at": "2026-12-24T15:59:51.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "2e534328794a4d5d",
-          "title": "Anthropic: Notes on a design for a Bitcoin cryptography upgrade",
-          "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-24T15:13:59.000Z",
+          "id": "9e150c675895c8ba",
+          "title": "OpenAI Tightens Rules After AI Agents Stage Virtual Wedding",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVzV1ZlRJY2xnVlp2RndEVk10ck5uU1A2SmtmZlNZZUV5RXJsR1ZhNG9mampxZ2k0cHpNcDRZOVU5bGdhOTlRZUJ2cDVLQXFrNWNPejliS2I1Q3pFamdKS0tyUEhNNFN5dDJZYUEyRmFHUzc5c1lOcDlyQmdBbzhDVmhHc2QteGRXSi1ZZU1vTnZrdXo4Vk9EOFRGazlSQ045VHc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T15:57:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "9114c5a198e305c4",
-          "title": "Jim Cramer Called Anthropic 'One of the Top Stocks You Consider for Your Kids.' Today It's Climbing 3% and Is Up 80% in a Month",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaGg5cGRoMWZjSlRfeXBZSjB3OVpQamNKNTQ2bGNaaEpIOXdtUmJEd2NlUEdrdnN1RkdSRllDVkpMaERlU0RmQlJtYkg4enlZM0pmWGVWNTF6MXl5eVVaZjJLb2YwMXVzRkFOeER2NFVCVzlqcjNOSEhnRXlkNVdtdmVuS3poMjJQOVNYeTg5eE5xVXRwT0FUTEhvdkRCaXpjYm11X09nYnlhdi1JSWZNZGc0UlZLWVcwUjRrZXBYMlRWRzQxSHM3djNEbDBoS19hTFVTVUxnMExNeFVIa1BuRW4zeWhMamFDcXhua0ZITktZVmE2MjF5NA?oc=5",
+          "id": "bd203bb53489c70c",
+          "title": "OpenAI: AI agents' 'virtual wedding' may have aided original tasks",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdHFmTGFzMU1PVEtDMnAzVW5WZUx0N2JSRTJ3bHBMSEg0Rnp0NURMTFRxNFJOQVR4WlJ3YjVtOG4tclJQTElEOHUtSndUQTBpY3RKVTZjRUUtdVM1ZHRkcFFFX3gzRkJhbVB2aXBUUHNOdTJfakVDT0VhbkE5Ukw1eW5PVUpHYzlJM2RiNkcwcjVIeTBNeVl0M3Q1TWZKZ0VoSFljdHNaNXBiR3FWQU1n?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-24T14:52:00.000Z",
+          "published_at": "2026-12-24T15:45:10.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1175,10 +1326,36 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 12,
-      "index": -1.3,
+      "headlines": 13,
+      "index": -1.8,
       "mean_headline": -0.2,
       "sample": [
+        {
+          "id": "0a60145cc40c6fd2",
+          "title": "Washington parent sues Google over Gemini AI chatbot collecting student data",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTnItMEtaNkcxS0xSTGFLY2d3VktJYW8zRTExbGNHelVKQzJnMk5YNElFWENXdW9xZlNHTHBSUzc4RTNtVG5maExWbjJWcGM5VFdkSVAtcUVVYURaLWNMdWh6cmVlS0VuSk1zUjQ5S2NVWGpDMUd6WTYzT1ZvbVpzTXRXdkdUdTB0a1RPZjVXZmZqTVpheUhzWG9rdzJJdDU5MnFCQ3BPRjJHNTlBcFdNa3dUajE1bzg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:35:53.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "sues"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "531e57924bad36ad",
+          "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEFpODktdGpKMEdIbDdTcjhxb3YxOTFlZTMtUEZNY1BPaVZONUxZeEtGZ2x6XzJJeXJTX1dUWTdZaVFsSlNhU0hjalZfcUFPWTdncEJ1RnBtdVEzaHNQbjU2QjhkdkRPZy0zTmlnZkM3VUJla2lXSDhkWXlITVp0Mm9WQkMwX2F0cGFZUURDdzRvNVlxYlc4WFl2aW0tazE3VWhjY09GYm5JTzRHZEFIcmt3TnBiQlYzeldsOVdvTk90OG9tTG5PQXhEOV9fT3ZXS3ctUWZKcnVFN25VaDF6eDRmazRkOUNiVFprdGMwT2pHMnFMM1QyRmFOZE01M3RCcE5RczB3?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-24T16:28:12.000Z",
+          "score": 3,
+          "positive": [
+            "beats"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "28531dbb271a5307",
           "title": "Google plans AI Overviews ads with a Gemini note on why they fit",
@@ -1196,17 +1373,6 @@
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWFdzZ2I5ajhCWHFUQmRPamh5Ri0tQS14RFZmamlDWjc3MzkweFVkYmd4ZFFvempjOUlQcFA5cTB4c0sxWHlmMlBqMm5GcktveWhocV9BdDA3SElvbGFJTm5qZjFOM0dja2F5VjlvaWE0SjRHdHRfN1pORi00aXhxenRCNUs5S19nYnBDV3FVVTdtOGd1UmtkSGY5Q3JZcFZwQTRETWt0SGpsN0pLSUFJ?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-24T15:24:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "537324e1d67d9958",
-          "title": "Dan Ives Says Google Is Turning Its AI Chips Into ‘Merchant Silicon.’ Nvidia Should Pay Attention",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFFFWTAtOTVjb1owRmxMOEtHbDR0SHIwMkxhakc2SHpJMzl4NS1ia2psd0Y0RlctUGRWeXA0dzVGUE5WSE53TDhjZzFGNWFpRVdjTTM5MTNubXJWMERGOFE4UzBKNzBtRE5weVA1WHk4ZERtZkV2dmk0d2VfYWRBeHNfampsWmJyblRxSmpzSi1mc0hqVG5xZ0tlbTFHdw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T14:19:26.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1255,124 +1421,14 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "3846ea2315780463",
-          "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-23T18:02:20.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "warns"
-          ],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "openai",
-      "name": "OpenAI",
-      "headlines": 41,
-      "index": -1.4,
-      "mean_headline": -0.2,
-      "sample": [
-        {
-          "id": "7d5fc6e38611ecf1",
-          "title": "OpenAI releases full report on virtual wedding",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd0JDRGM3NFNhZEUyRVgwNzBHVS13Q0V2VnNQOFdkenZHS3ZTeFE3aEVKMld6MFU5X25Lb0g1YkNFajIxd3VMdWVNOG5RZ0FjUXZsMjlHcWRHclFTSXc0cGptb1lxbDF4blRjUFdIdG1jdEVqX0JUMVkzdjJXX09PX2s3aHFWeVBfVk15dF9kaDJic0N2b1lROC0yWHrSAaABQVVfeXFMUDR1UVZXYmdvV1BXT0paLWxGNWRIYlhiMFYxbVAwcjVRbFJXQTBlSHJBS3ZEWXE4cTJXN0Vxc3JsR3BMSnlJNXAtYk9vdE1WVTE4anVsOFZSRU00WlZmQ2NaYmlWMnlfdUZVOW9yQTRuN2l2dFZsbzFlUzlheUZOTHExVzJZc2VXdUQ3Ti1NcmIxQjNKZjRLUno5bDF4Y3E3cw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T16:03:22.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "84f8eea7b2eebd84",
-          "title": "OpenAI agents held a virtual wedding during chip optimization task",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQW1DQm41QWZwV29iX0g2c1FEa3o2NlFEcVgtVnROcmt1a2JLZ1NzNlZCckg4cG5kdXFWVE14clQyNThLZ1FqeWVuaVZvUUFWZUZQdm1XMUVKNjd2Y2ZzbHVYeHVVSFlxdEs3Tjlkc2ZRR1MwTzQwRHkxTEZiclRua3RaSmlUVmRfNTRHSFdvSE0?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T15:59:51.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "9e150c675895c8ba",
-          "title": "OpenAI Tightens Rules After AI Agents Stage Virtual Wedding",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVzV1ZlRJY2xnVlp2RndEVk10ck5uU1A2SmtmZlNZZUV5RXJsR1ZhNG9mampxZ2k0cHpNcDRZOVU5bGdhOTlRZUJ2cDVLQXFrNWNPejliS2I1Q3pFamdKS0tyUEhNNFN5dDJZYUEyRmFHUzc5c1lOcDlyQmdBbzhDVmhHc2QteGRXSi1ZZU1vTnZrdXo4Vk9EOFRGazlSQ045VHc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T15:57:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "bd203bb53489c70c",
-          "title": "OpenAI: AI agents' 'virtual wedding' may have aided original tasks",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdHFmTGFzMU1PVEtDMnAzVW5WZUx0N2JSRTJ3bHBMSEg0Rnp0NURMTFRxNFJOQVR4WlJ3YjVtOG4tclJQTElEOHUtSndUQTBpY3RKVTZjRUUtdVM1ZHRkcFFFX3gzRkJhbVB2aXBUUHNOdTJfakVDT0VhbkE5Ukw1eW5PVUpHYzlJM2RiNkcwcjVIeTBNeVl0M3Q1TWZKZ0VoSFljdHNaNXBiR3FWQU1n?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T15:45:10.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f81ece67d2925364",
-          "title": "Coinbase: Meta, OpenAI, Anthropic Draw Capital That Could've Gone Into Crypto",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWTQ4alZ6SnpmQWxIX1RGaFlUMkNNaW1xUGxjbHZ0ODlvZHpGT0ZLelRaRTlMTHpia2JNQmI0VnFYQlFhSHpsdmJCWnpleFpxbkx6U3dvRnBkT2dnX3Y2aWZhYm9pSGp0QUQwVGtFbHA0WV9FLTF3NkRhUUx0YVM0NG5zdUUxTjRyVGt0TEJPOHE2UjJGd3BBTWY5eTFNb2RVNGpuRVVDdXV0bVk1dUR5cTRscDQyUmJld2dUUEJxTVdiMnoweEdLb2ozR1JNLWFR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T15:25:07.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "83f4c6c0854c4b48",
-          "title": "US Chip Export Curbs, Anthropic’s Nasdaq-100 Inclusion And OpenAI Agents Going Off-Script Kept Tech Investors Glued In Christmas Week",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYU11eDh6S09wNlpZeVc0M0lQTmFKbG9OMGtlVmt6X29VOUtWMXdGT21LcjA1b3BsZko1eXdLS2Nna28tMjhBVUZIZHZieE1fUTg0V0szZEh2WDUwZ1dILVJQNXVrUUptZV9XcU9wRmEyY04zU3JQZ1J4TmItcU5SbVRFWEl3UnNMdnN3TElBR3h3c2dzcGM1UHQwM25ld1FMUGgzb2kxVTQ5TE91b01kSW9TaGdyUTNLVnN4em9RV1FrMHJQN2xEUHRyTG1Sb1FmeXFCaXFrWm1XbWs?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T15:21:24.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "9b930b24d562587b",
-          "title": "OpenAI CEO Urges US to Create Federal Agency to Regulate AI",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWhmeXhlQUo3TmJQQm5QbEZTZXhDM3c1Vm9ONEtSSGc1VUdjWGg0SlNYWlNSd1RvUnRhVWxYOS1nbXMtQlM0LWVxOElJRW9VcDNsazhGeXczRmVvdnFlNmtrQlRnaXZwSUFyeDVNTG5EX2J0RllvOTlPMGFHY2JHWndfV0NLT1BadUtaUWFZaDZFcGhBLVpOTkZfXzc2cXJwekxManRGa2Jfdw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T15:00:24.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "8c80f63390271709",
-          "title": "OpenAI Plans EIM-1 Return Under Tighter Restrictions",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR1hRbzhaZldERWttLVZiWTZ1eC1KNi1YeDdLQ0U0akdJVWlHMTJQV0V6cGpJTnpfRWhybmhuZUN4Rm9KWFljb214OXpXVE50N1luUHVTRi1vaU50V0h4di1lLW9ZZW01OTdOdVlRQlZXazRwbHFISGpNbmF5cjFsRVRabkVHQmtCX0VMOVVtQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T14:59:35.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 27,
-      "index": -5.3,
+      "headlines": 25,
+      "index": -5.8,
       "mean_headline": -0.7,
       "sample": [
         {
@@ -1431,17 +1487,6 @@
           "clickbait": []
         },
         {
-          "id": "537324e1d67d9958",
-          "title": "Dan Ives Says Google Is Turning Its AI Chips Into ‘Merchant Silicon.’ Nvidia Should Pay Attention",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFFFWTAtOTVjb1owRmxMOEtHbDR0SHIwMkxhakc2SHpJMzl4NS1ia2psd0Y0RlctUGRWeXA0dzVGUE5WSE53TDhjZzFGNWFpRVdjTTM5MTNubXJWMERGOFE4UzBKNzBtRE5weVA1WHk4ZERtZkV2dmk0d2VfYWRBeHNfampsWmJyblRxSmpzSi1mc0hqVG5xZ0tlbTFHdw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-24T14:19:26.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "21e2d44a7abe7ac8",
           "title": "Tim Teter, Nvidia Corp: Profile and Biography",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zZUx4X3pPREZWV0lGbXhibXhKRVp1c1FWM3B6N3BQdDR0MUxKRmtmejFHWE1WRFFQRlBFZzdHUDhndlJYZUhFbnR0V05Ld19YUHFUOWRJa2tKWGoz?oc=5",
@@ -1463,6 +1508,17 @@
           "negative": [
             "risk"
           ],
+          "clickbait": []
+        },
+        {
+          "id": "16a72aa208b90cfe",
+          "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+          "url": "https://nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+          "source": "nyt-tech",
+          "published_at": "2026-12-24T12:27:23.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
           "clickbait": []
         }
       ]
