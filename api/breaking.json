@@ -658,12 +658,11 @@
     {
       "breaking_at": "2026-12-24T20:33:14.798Z",
       "clock_skew": true,
-      "corroboration": 3,
+      "corroboration": 2,
       "earliest_published_at": "2026-12-24T19:29:43.711Z",
       "first_seen_at": "2026-12-23T12:04:39.532Z",
       "id": "b37fa0911a01d",
       "item_ids": [
-        "2cc842e563dc91e5",
         "725939b4c3647898",
         "83dcb5ad65a4a5d5",
         "a6f082a4c15541b7",
@@ -674,7 +673,6 @@
       "outlet": "wsj.com",
       "outlets": [
         "economictimes.com",
-        "marketbeat.com",
         "wsj.com"
       ],
       "rule": [
@@ -715,14 +713,6 @@
           "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWmE0c3pMYlB5X294Mlh2RXEtWkEzN2FTS0JZdHNuNDBKRVdNU1didnJhc1QyenRXaTFmV050WWhYcm5zZy1yeUd0UVdUMjJ1NnRLSDdiMHRFVGVpYWZ4bGQxLW5NMHZVM1JnTUtjMGRQZmJIUmI0bVJfM1J4LVlQVi0zT3BZUnFCZWluNjQ3eVVvWmFWZHdLdUJJTDlSLUhyYWFrMnBxVjl3Y2lVQ2JycTVaRlNodF9ZVU1DVC1KWHAyOXprUFZVS3VWTXNfVmc5RklzVUp2Y1N4SkFnVGtpS3BiSVp3T2xiOHpQbGM1OXpSQTVIQ2JLSTVLTXFkYWlVYkNvSVpGaw?oc=5"
         },
         {
-          "outlet": "marketbeat.com",
-          "published_at": "2026-12-24T22:31:00.000Z",
-          "source": "gnews-ai",
-          "tier1": false,
-          "title": "Anthropic PBC (NASDAQ:ANT) Stock Jumps 2.9% - Should You Buy?",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVFREeTFVbkpJNlpnZWM3RHFCdTJBZ2ZYZmRKWTQ2R2g2UXdrNjFrZDg2SDZVSDlCTUxzYi0weU1zcEtZVGdFNnhQSG82OUZ2LXJZdFZpQWRlNHQ3MkpPT3hfZnMzb0hnWnRuRUlOMVJKVFFva0t3UVVCcWlVSm9PT0R0aVhxVUhoMUVVSFl1bmZYakNPNWFMbjhjekVudm1zcHBxVkYtUkpHM1Z2Q2syTnJkbGQ?oc=5"
-        },
-        {
           "outlet": "economictimes.com",
           "published_at": "2026-12-24T23:01:39.000Z",
           "source": "wires-ai",
@@ -733,7 +723,6 @@
       ],
       "source": "wires-ai",
       "sources": [
-        "gnews-ai",
         "wires-ai"
       ],
       "tier1_outlets": [
@@ -1717,7 +1706,7 @@
     }
   ],
   "fresh": "bb14d06cdc1e3",
-  "generated_at": "2026-12-25T01:16:56.107Z",
+  "generated_at": "2026-12-25T01:27:56.627Z",
   "live": 5,
   "rules": {
     "keep": 30,
@@ -1776,8 +1765,8 @@
       },
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 2238,
-        "n": 35,
+        "median_s": 1452,
+        "n": 39,
         "source": "gnews-ai"
       },
       {
@@ -1853,6 +1842,12 @@
         "source": "latent-space"
       },
       {
+        "label": "Techmeme front page (AI-filtered)",
+        "median_s": 40663,
+        "n": 11,
+        "source": "techmeme"
+      },
+      {
         "label": "BBC News — Technology",
         "median_s": 42931,
         "n": 1,
@@ -1863,12 +1858,6 @@
         "median_s": 44022,
         "n": 4,
         "source": "verge-ai"
-      },
-      {
-        "label": "Techmeme front page (AI-filtered)",
-        "median_s": 44263,
-        "n": 10,
-        "source": "techmeme"
       },
       {
         "label": "Bloomberg Technology",
@@ -1934,8 +1923,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 16973,
-      "n": 145
+      "median_s": 15454,
+      "n": 150
     },
     "window_hours": 24
   }
