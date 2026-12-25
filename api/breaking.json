@@ -777,7 +777,7 @@
         "eb7fc3fdba8b7a25"
       ],
       "latency_s": 0,
-      "live": true,
+      "live": false,
       "outlet": "wsj.com",
       "outlets": [
         "36kr.com",
@@ -1199,12 +1199,11 @@
     {
       "breaking_at": "2026-12-24T17:47:26.028Z",
       "clock_skew": true,
-      "corroboration": 5,
-      "earliest_published_at": "2026-12-25T01:39:09.000Z",
+      "corroboration": 4,
+      "earliest_published_at": "2026-12-25T02:09:25.000Z",
       "first_seen_at": "2026-12-23T21:32:24.778Z",
       "id": "b87abde21ae7a",
       "item_ids": [
-        "282cf40dd552db6c",
         "2f521d32f5beb081",
         "49b29eb7261df1cf",
         "6fd5d2b2481f770d",
@@ -1222,7 +1221,6 @@
       "outlets": [
         "connectedtoindia.com",
         "cryptobriefing.com",
-        "economictimes.com",
         "ign.com",
         "livemint.com"
       ],
@@ -1230,14 +1228,6 @@
         "two outlets within 20 min"
       ],
       "sightings": [
-        {
-          "outlet": "economictimes.com",
-          "published_at": "2026-12-25T01:39:09.000Z",
-          "source": "gnews-ai",
-          "tier1": false,
-          "title": "OpenAI's Sam Altman calls for federal AI watchdog, warns models surpass humans",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVXR0ZDF3YkswTXhpTGhxWklpdDhYbnFEdnQ2aExsdVVUNTFWWTE1dEg0T0tEZXFvM0RQdHN3MEZVTG82Z21jd3Y2ajByY0dYRjVUSjYtd3VHQU9WckxjSzZlRjlrWm16YnR6Q0ZIX1FzODZhQm5CYVpqNHlmYUttN2pJbnBvaWEtcGItVXhPTmo3bDNhTm1TbTk0ZUNVQjcwei1XMVNsSzlibk8yaE8zdlhna29vbi12ZUczLTNxTjdzU1VpSnhvclBkd1NtZTZBU1VBTTl6NkMyRnE4blhFM2NvNTl0VjZ3MVV1UmoxaXFCd9IB9wFBVV95cUxNNHlWSlBnTHhJN2FpTTZXMDAwb1Z5Z2tSLUE2VExrRElOSkFZb3pac19BOUxwUDZ1NS11ekVROURLbDhYQXVlM0hndy15TEVuWjdYSC05UUxQMGk0SjE4ZkFVVVA4SG9sRHJHb29lWk84OFhMVF9GMUtsUm5UVl84ZTVkTEN0WjVmXzJHTmtLZnRhR1BhYkVnYTE5a0Q3UjhGNUJnMVBLbFVTSC1QUk9KaTNqekNTZWhEVTNJVnhMejBsLXdoV05ZTVpfbmtuWHM4LUdhMmcwa1pxUkRjZVhfUk9CUE4wN3dZXzdHa21fUS1mRHY5azBF?oc=5"
-        },
         {
           "outlet": "ign.com",
           "published_at": "2026-12-25T02:09:25.000Z",
@@ -1761,8 +1751,8 @@
     }
   ],
   "fresh": "b1fe2164510a8",
-  "generated_at": "2026-12-25T04:30:42.519Z",
-  "live": 6,
+  "generated_at": "2026-12-25T04:41:42.448Z",
+  "live": 5,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1814,14 +1804,14 @@
     "by_source": [
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 1138,
-        "n": 37,
+        "median_s": 951,
+        "n": 41,
         "source": "gnews-ai"
       },
       {
         "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
-        "median_s": 7766,
-        "n": 5,
+        "median_s": 7627,
+        "n": 6,
         "source": "wires-ai"
       },
       {
@@ -1829,6 +1819,12 @@
         "median_s": 15115,
         "n": 7,
         "source": "bluesky-ai"
+      },
+      {
+        "label": "Hugging Face Daily Papers",
+        "median_s": 16602,
+        "n": 14,
+        "source": "hf-daily-papers"
       },
       {
         "label": "LessWrong",
@@ -1847,6 +1843,12 @@
         "median_s": 40318,
         "n": 7,
         "source": "guardian-ai"
+      },
+      {
+        "label": "arXiv cs.AI / cs.LG / cs.CL (newest)",
+        "median_s": 41435,
+        "n": 60,
+        "source": "arxiv-newest"
       },
       {
         "label": "MIT News — AI",
@@ -1954,8 +1956,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 25372,
-      "n": 128
+      "median_s": 37089,
+      "n": 207
     },
     "window_hours": 24
   }
