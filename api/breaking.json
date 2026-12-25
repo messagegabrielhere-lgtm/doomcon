@@ -1174,7 +1174,7 @@
     {
       "breaking_at": "2026-12-25T10:35:03.531Z",
       "clock_skew": true,
-      "corroboration": 8,
+      "corroboration": 9,
       "earliest_published_at": "2026-12-25T14:45:53.000Z",
       "first_seen_at": "2026-12-25T10:06:06.745Z",
       "id": "bf8f69a8bc670",
@@ -1194,13 +1194,15 @@
         "8bf22d8e938c89fb",
         "9fb12a90368af8a4",
         "a4468a3371befb71",
-        "e5f8ba8ac83949d5"
+        "e5f8ba8ac83949d5",
+        "fa7a9b6f59462e3c"
       ],
       "latency_s": 0,
       "live": true,
       "outlet": "nytimes.com",
       "outlets": [
         "beritajejaring.co.id",
+        "businessinsider.com",
         "cnn.com",
         "cwibc.co.id",
         "geo.tv",
@@ -1277,11 +1279,20 @@
           "tier1": false,
           "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
           "url": "https://cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl"
+        },
+        {
+          "outlet": "businessinsider.com",
+          "published_at": "2026-12-25T20:31:00.000Z",
+          "source": "gnews-ai",
+          "tier1": false,
+          "title": "King Charles says AI shouldn't eclipse humanity in Christmas address",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5OZllLWUptLXU1OEgzT09lX3RPNUVLWXRJdjRob0JYb0pNZzZpSUFVbWFBS1NhWmhiYUxGRHJQUnVuZkN4bFdCM3N0aDU0WjlaRWt0VEFLTUZJSWRRbnF4cTFFSmt2SWExV3hMekZqa0c4Yl96blZ6ank4RU4?oc=5"
         }
       ],
       "source": "bluesky-ai",
       "sources": [
         "bluesky-ai",
+        "gnews-ai",
         "guardian-ai",
         "hn-ai",
         "wires-ai"
@@ -1732,7 +1743,7 @@
     }
   ],
   "fresh": null,
-  "generated_at": "2026-12-25T20:29:38.064Z",
+  "generated_at": "2026-12-25T20:42:18.561Z",
   "live": 4,
   "rules": {
     "keep": 30,
@@ -1786,7 +1797,7 @@
       {
         "label": "Google News — AI searches, last hour",
         "median_s": 1701,
-        "n": 23,
+        "n": 33,
         "source": "gnews-ai"
       },
       {
@@ -1898,6 +1909,12 @@
         "source": "github-releases"
       },
       {
+        "label": "Hugging Face Daily Papers",
+        "median_s": 74359,
+        "n": 40,
+        "source": "hf-daily-papers"
+      },
+      {
         "label": "TechCrunch — AI",
         "median_s": 78717,
         "n": 1,
@@ -1907,8 +1924,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 16777,
-      "n": 102
+      "median_s": 30312,
+      "n": 152
     },
     "window_hours": 24
   }
