@@ -30,6 +30,14 @@
           "url": "https://bsky.app/profile/reuters.com/post/3n5hwhjsbmo2f"
         },
         {
+          "outlet": "reuters.com",
+          "published_at": "2026-12-25T06:08:23.909Z",
+          "source": "wires-ai",
+          "tier1": true,
+          "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5"
+        },
+        {
           "outlet": "moneycontrol.com",
           "published_at": "2026-12-25T07:10:04.000Z",
           "source": "wires-ai",
@@ -104,7 +112,7 @@
         "f32cea5e6dd97996"
       ],
       "latency_s": 263,
-      "live": true,
+      "live": false,
       "outlet": "grafa.com",
       "outlets": [
         "cryptopolitan.com",
@@ -1507,13 +1515,14 @@
     {
       "breaking_at": "2026-12-24T17:47:26.028Z",
       "clock_skew": true,
-      "corroboration": 3,
+      "corroboration": 4,
       "earliest_published_at": "2026-12-25T06:17:54.000Z",
       "first_seen_at": "2026-12-23T21:32:24.778Z",
       "id": "b87abde21ae7a",
       "item_ids": [
         "0889eb21acceed73",
         "0e07ca6c4f9d45be",
+        "65c134b485032826",
         "674f7ef79d54522a",
         "6fd5d2b2481f770d",
         "761ba763c8e53a52",
@@ -1528,7 +1537,8 @@
       "outlets": [
         "avenuemail.in",
         "iol.co.za",
-        "varthabharati.in"
+        "varthabharati.in",
+        "youtube.com"
       ],
       "rule": [
         "two outlets within 20 min"
@@ -1557,11 +1567,20 @@
           "tier1": false,
           "title": "OpenAI CEO Sam Altman calls for federal oversight as AI reaches critical turning point",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOa25NNFB0NjV0MUVIVC1hRE5QSTlVS2lEVl9FQXhucUJ1bUpfNU85WkpyZnJPRDRyMU1Od09maVVoRDNuekJDVFg5ams0TjNtQm5uaW1HMm16SnVlNXlRZ2NUOWpRUjJhMG0wczhOTk9JU2M0MVlSRHdRc05LZFB2TWtMZ2FhZVF1dFo0ZkxEX1RtWFZuMDBOYWZEcXRqX04tcUZXRkp6eVFDNFZmVDZ2YVlkeTYwSnVFSnRPb0wtTzZqUUhtaGJjNGR5SFVMd9IB0wFBVV95cUxQeWc4alBVY2xYTE01ZTNSMjgtMkdHUEF0VGNodFB6bEt2YjU1YWJqOVl4R3pYQUd4T01saUhHU3h5WjRsU3l2N0lYc1JxQUkzYlFKTnNKZ3Qzd2ZUbWxCc3g2S0lnaWpMMHpJWlN0WU9vVDNBNzY3YjN2dzFMaEtDUTRMd093TGRxcENLNmdGOEhuR0hISHhJTF8zS2lTamVjWWhiclNWbVpuVzRiT09IMTQ3RHVnbURjN0xmZXFWLWQ0QXM1S3dkOHFMQ21aZ09qUXdV?oc=5"
+        },
+        {
+          "outlet": "youtube.com",
+          "published_at": "2026-12-25T06:44:02.000Z",
+          "source": "hn-fresh-ai",
+          "tier1": false,
+          "title": "OpenAI CEO Sam Altman's $30M Doomsday Bunker [video]",
+          "url": "https://youtube.com/watch?v=BBu9gDD5bsQ"
         }
       ],
       "source": "wires-ai",
       "sources": [
-        "gnews-ai"
+        "gnews-ai",
+        "hn-fresh-ai"
       ],
       "tier1_outlets": [],
       "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
@@ -1653,8 +1672,8 @@
     }
   ],
   "fresh": "b882bf7f0f372",
-  "generated_at": "2026-12-25T07:19:29.478Z",
-  "live": 8,
+  "generated_at": "2026-12-25T07:30:29.731Z",
+  "live": 7,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1706,14 +1725,14 @@
     "by_source": [
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 1073,
-        "n": 57,
+        "median_s": 1109,
+        "n": 63,
         "source": "gnews-ai"
       },
       {
         "label": "Hacker News — newest AI submissions (2h)",
-        "median_s": 4247,
-        "n": 1,
+        "median_s": 2307,
+        "n": 3,
         "source": "hn-fresh-ai"
       },
       {
@@ -1735,6 +1754,12 @@
         "source": "bluesky-ai"
       },
       {
+        "label": "InfoQ — AI/ML",
+        "median_s": 18745,
+        "n": 4,
+        "source": "infoq-ai"
+      },
+      {
         "label": "Hugging Face Daily Papers",
         "median_s": 24988,
         "n": 21,
@@ -1745,12 +1770,6 @@
         "median_s": 30203,
         "n": 6,
         "source": "lesswrong"
-      },
-      {
-        "label": "InfoQ — AI/ML",
-        "median_s": 35125,
-        "n": 3,
-        "source": "infoq-ai"
       },
       {
         "label": "Techmeme front page (AI-filtered)",
@@ -1858,8 +1877,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 29424,
-      "n": 233
+      "median_s": 24988,
+      "n": 242
     },
     "window_hours": 24
   }
