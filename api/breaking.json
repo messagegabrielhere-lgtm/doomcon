@@ -1,7 +1,7 @@
 {
   "clusters": [
     {
-      "breaking_at": "2026-12-25T22:38:09.831Z",
+      "breaking_at": "2026-12-25T22:58:41.402Z",
       "corroboration": 2,
       "earliest_published_at": "2026-12-25T20:43:43.000Z",
       "first_seen_at": "2026-12-25T20:58:37.734Z",
@@ -1306,8 +1306,8 @@
     {
       "breaking_at": "2026-12-25T10:35:03.531Z",
       "clock_skew": true,
-      "corroboration": 4,
-      "earliest_published_at": "2026-12-25T16:16:56.383Z",
+      "corroboration": 5,
+      "earliest_published_at": "2026-12-25T16:07:37.334Z",
       "first_seen_at": "2026-12-25T10:06:06.745Z",
       "id": "bf8f69a8bc670",
       "item_ids": [
@@ -1337,12 +1337,22 @@
         "businessinsider.com",
         "cnn.com",
         "flipit.money",
+        "hespress.com",
         "nytimes.com"
       ],
       "rule": [
+        "two outlets within 20 min",
         "tier-one outlet plus one more"
       ],
       "sightings": [
+        {
+          "outlet": "hespress.com",
+          "published_at": "2026-12-25T16:07:37.334Z",
+          "source": "gnews-ai",
+          "tier1": false,
+          "title": "Pope Leo warns of growing artificial intelligence risks in Christmas sermon",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVWVZeGRMMEZHQ3ZKNGk4VFJNN3ZkWUpidF9OTmJabU03UmR3b3B0Y0JNWjBsZ1Bzc21PTGRBYmE1bk1va3Y1OFNrVTd2RVROR0dlamhFRl9wa1RqMHByVUEtemJnblNMYU52b0JRdWVScTJBZ2Jxdl82cDN4VExfR2h5SE1xZ3A3ODNyVVNXNnRJT0NLRGpRb1B1dlBGTzFjQ3lBWDh5eUMxenMzd3pBNA?oc=5"
+        },
         {
           "outlet": "nytimes.com",
           "published_at": "2026-12-25T16:16:56.383Z",
@@ -1708,8 +1718,8 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbklVSVdDVGpyV2R5MDRueUU5Q0hRUUg1QU94bUZmVWJqUm9OREl0ZlE4Tkt1WE9mSXNuOEpPM2R6U2pQb1k0M1hHd252ZGl4TlZVNWEwTEFFdVFkbnM4Sm9xRmlZdnVITmJmTnFHQU9EdXFNX29fNkduaUk1dVlEVWJubGFGUGJTT29LMXlZUHhoR28?oc=5"
     }
   ],
-  "fresh": "b3e85971b9148",
-  "generated_at": "2026-12-25T22:46:09.797Z",
+  "fresh": null,
+  "generated_at": "2026-12-25T22:58:41.402Z",
   "live": 3,
   "rules": {
     "keep": 30,
@@ -1761,137 +1771,131 @@
   "speed": {
     "by_source": [
       {
+        "label": "Google News — AI searches, last hour",
+        "median_s": 2064,
+        "n": 20,
+        "source": "gnews-ai"
+      },
+      {
         "label": "Hacker News — newest AI submissions (2h)",
-        "median_s": 1006,
+        "median_s": 2329,
         "n": 3,
         "source": "hn-fresh-ai"
       },
       {
-        "label": "Google News — AI searches, last hour",
-        "median_s": 1027,
-        "n": 46,
-        "source": "gnews-ai"
-      },
-      {
         "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
-        "median_s": 6500,
-        "n": 8,
+        "median_s": 6036,
+        "n": 5,
         "source": "wires-ai"
       },
       {
+        "label": "Bluesky — AI posts from vetted newsrooms and reporters",
+        "median_s": 15085,
+        "n": 4,
+        "source": "bluesky-ai"
+      },
+      {
         "label": "404 Media",
-        "median_s": 16995,
+        "median_s": 20059,
         "n": 1,
         "source": "404media"
       },
       {
-        "label": "Bluesky — AI posts from vetted newsrooms and reporters",
-        "median_s": 17547,
-        "n": 6,
-        "source": "bluesky-ai"
-      },
-      {
         "label": "Hacker News AI stories (72h)",
-        "median_s": 21858,
+        "median_s": 24922,
         "n": 11,
         "source": "hn-ai"
       },
       {
         "label": "Lobsters — AI",
-        "median_s": 25049,
+        "median_s": 28113,
         "n": 1,
         "source": "lobsters-ai"
       },
       {
         "label": "The Decoder",
-        "median_s": 27317,
+        "median_s": 30381,
         "n": 7,
         "source": "the-decoder"
       },
       {
         "label": "Simon Willison",
-        "median_s": 30534,
+        "median_s": 33598,
         "n": 2,
         "source": "simon-willison"
       },
       {
         "label": "The Verge — AI",
-        "median_s": 36457,
+        "median_s": 39521,
         "n": 1,
         "source": "verge-ai"
       },
       {
         "label": "The New York Times — Technology",
-        "median_s": 36523,
+        "median_s": 39587,
         "n": 1,
         "source": "nyt-tech"
       },
       {
         "label": "Techmeme front page (AI-filtered)",
-        "median_s": 37956,
-        "n": 12,
+        "median_s": 40121,
+        "n": 11,
         "source": "techmeme"
       },
       {
         "label": "Bloomberg Technology",
-        "median_s": 46475,
+        "median_s": 49539,
         "n": 1,
         "source": "bloomberg-tech"
       },
       {
         "label": "LessWrong",
-        "median_s": 47525,
+        "median_s": 50589,
         "n": 8,
         "source": "lesswrong"
       },
       {
         "label": "InfoQ — AI/ML",
-        "median_s": 55807,
+        "median_s": 58871,
         "n": 2,
         "source": "infoq-ai"
       },
       {
         "label": "The Guardian — AI",
-        "median_s": 58012,
+        "median_s": 61076,
         "n": 7,
         "source": "guardian-ai"
       },
       {
         "label": "SCMP — Tech",
-        "median_s": 59851,
+        "median_s": 62915,
         "n": 5,
         "source": "scmp-tech"
       },
       {
         "label": "Financial Times — AI",
-        "median_s": 61639,
+        "median_s": 64703,
         "n": 5,
         "source": "ft-ai"
       },
       {
         "label": "GitHub releases (AI basket)",
-        "median_s": 77325,
+        "median_s": 80389,
         "n": 1,
         "source": "github-releases"
       },
       {
         "label": "Hugging Face Daily Papers",
-        "median_s": 80592,
+        "median_s": 82721,
         "n": 40,
         "source": "hf-daily-papers"
-      },
-      {
-        "label": "TechCrunch — AI",
-        "median_s": 84895,
-        "n": 1,
-        "source": "techcrunch-ai"
       }
     ],
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 26672,
-      "n": 169
+      "median_s": 43267,
+      "n": 136
     },
     "window_hours": 24
   }
