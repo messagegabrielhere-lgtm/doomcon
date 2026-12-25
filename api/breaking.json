@@ -1286,7 +1286,7 @@
         "fa7a9b6f59462e3c"
       ],
       "latency_s": 0,
-      "live": true,
+      "live": false,
       "outlet": "meta.com",
       "outlets": [
         "businessinsider.com",
@@ -1735,8 +1735,8 @@
     }
   ],
   "fresh": "baed95d2be109",
-  "generated_at": "2026-12-25T22:11:35.515Z",
-  "live": 3,
+  "generated_at": "2026-12-25T22:24:10.342Z",
+  "live": 2,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1788,14 +1788,14 @@
     "by_source": [
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 1221,
-        "n": 28,
+        "median_s": 1154,
+        "n": 32,
         "source": "gnews-ai"
       },
       {
         "label": "Hacker News — newest AI submissions (2h)",
-        "median_s": 6412,
-        "n": 1,
+        "median_s": 3709,
+        "n": 2,
         "source": "hn-fresh-ai"
       },
       {
@@ -1901,6 +1901,12 @@
         "source": "github-releases"
       },
       {
+        "label": "Hugging Face Daily Papers",
+        "median_s": 80592,
+        "n": 40,
+        "source": "hf-daily-papers"
+      },
+      {
         "label": "TechCrunch — AI",
         "median_s": 84895,
         "n": 1,
@@ -1910,8 +1916,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 21035,
-      "n": 106
+      "median_s": 36523,
+      "n": 151
     },
     "window_hours": 24
   }
