@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T04:21:46.864Z",
+  "generated_at": "2026-12-25T04:55:02.391Z",
   "rules": {
     "version": "1.1.0",
     "window_hours": 6,
@@ -47,7 +47,7 @@
       "ycombinator.com"
     ]
   },
-  "live": 6,
+  "live": 4,
   "fresh": "bb71b0d704540",
   "clusters": [
     {
@@ -93,7 +93,7 @@
           "tier1": false
         }
       ],
-      "live": true
+      "live": false
     },
     {
       "id": "bb71b0d704540",
@@ -191,7 +191,7 @@
           "tier1": false
         }
       ],
-      "live": true
+      "live": false
     },
     {
       "id": "b6bf2e920f00e",
@@ -247,15 +247,17 @@
       "outlet": "reuters.com",
       "outlets": [
         "bloomberg.com",
+        "cryptorank.io",
         "nytimes.com"
       ],
       "tier1_outlets": [
         "bloomberg.com",
         "nytimes.com"
       ],
-      "corroboration": 2,
+      "corroboration": 3,
       "sources": [
-        "bluesky-ai"
+        "bluesky-ai",
+        "gnews-ai"
       ],
       "rule": [
         "tier-one outlet plus one more"
@@ -270,6 +272,7 @@
         "186b3b571c38c5cc",
         "18f8148c617ed715",
         "4f2ffb32ff7cb37e",
+        "6b17b882e74b7af7",
         "751b3767b64d02ec",
         "77e4dba03efb852d",
         "81920746f7cdc87d",
@@ -293,6 +296,14 @@
           "url": "https://bsky.app/profile/bloomberg.com/post/3n5hc3mullp2t",
           "published_at": "2026-12-25T00:00:31.000Z",
           "tier1": true
+        },
+        {
+          "source": "gnews-ai",
+          "outlet": "cryptorank.io",
+          "title": "Trump Says He Will Sign AI Chip Export Bill: What It Means for Nvidia",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWG11TTMyYktiV1BPMEx1SndvRXlVMDdYMmY4TWFLai1OdnF1eDVlRlVQZUZ6QWk0cm1tSFlaSXh5YUlVeUNlOXdibzFNOHpCRHhTVi1nUEk5eFIwSjBwMmthVmhHeVpMajNCOG9VM3FTMUVCb2dveHEwWE9mak5YWTc4TERJaVhGWF82SEc4LXliMERfMlVvQnpSMzJXMVF1NlNaVDBodjdrUQ?oc=5",
+          "published_at": "2026-12-25T04:43:54.000Z",
+          "tier1": false
         }
       ],
       "live": true
@@ -400,66 +411,52 @@
       "source": "wires-ai",
       "outlet": "reuters.com",
       "outlets": [
-        "dailypioneer.com",
-        "hindustantimes.com",
-        "reuters.com"
+        "emergent.sh",
+        "the420.in"
       ],
-      "tier1_outlets": [
-        "reuters.com"
-      ],
-      "corroboration": 3,
+      "tier1_outlets": [],
+      "corroboration": 2,
       "sources": [
+        "gnews-ai",
         "wires-ai"
       ],
       "rule": [
-        "two outlets within 20 min",
-        "tier-one outlet plus one more"
+        "two outlets within 20 min"
       ],
-      "earliest_published_at": "2026-12-24T16:55:53.000Z",
-      "first_seen_at": "2026-12-24T17:17:02.976Z",
-      "latency_s": 1270,
+      "earliest_published_at": "2026-12-25T04:39:52.000Z",
+      "first_seen_at": "2026-12-23T21:32:24.778Z",
+      "latency_s": 0,
+      "clock_skew": true,
       "breaking_at": "2026-12-24T22:40:23.121Z",
       "item_ids": [
         "038a4398752b18a4",
         "1d168a754216e8cb",
+        "208aef7a332faa93",
+        "379cf83bbe1b7f73",
+        "6b68c51e54d185cd",
         "af9b0ba64d165080",
+        "b256f6f2204f9928",
         "d9d15385227fdc65"
       ],
       "sightings": [
         {
           "source": "wires-ai",
-          "outlet": "hindustantimes.com",
-          "title": "Singapore healthcare group probes suspected AI cyberattack after 1.1 million records exposed",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOc0xKbVFxYjNOdVZQTjMzMkl6cnJidUk4S2RzN2dWdm9UMUpEaGdFX0t1Y0s5c3JlYUs4c1VwYm9BcEhUM2FtX0xCcFhuRXlDVmpPWjZPR2hqTTJuWGkyWHR2R09NLWFpZ0ZsdU1nb1BQLUE5SEVaNUhrLWhtWHN1R1pTcnlnY1hBOXFkUnp0RVFQM2xxT1BXaUs1c1h5WndZODg3X0ZQY3YzbHhFQllIbi13MEQ4bzFHWmlYV1RvUHlJcTE4SkZET2Vpa1RLMXB2a1Bxcno3YlZPdk45eTRwS1B1RmhWUWgwY0RN?oc=5",
-          "published_at": "2026-12-24T16:55:53.000Z",
+          "outlet": "the420.in",
+          "title": "Identity Numbers and Health-Related Information at Risk in Singapore Cyberattack",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEcEREQ01hbEhSZDVvN1RpYmI0S012NU43eW1IQmZXUWZza0JfQ2MwbkI0NmVOVjRBSkU0bmd3ejUtNzdFU210ajNlNGRiLUM1TXhJREM5MnVRclFvb1B2SDczNU9falRJZTEwMzd2bGRhX29o?oc=5",
+          "published_at": "2026-12-25T04:39:52.000Z",
           "tier1": false
         },
         {
-          "source": "wires-ai",
-          "outlet": "hindustantimes.com",
-          "title": "Singapore healthcare group probes suspected AI cyberattack after 1.1 million records exposed | World News",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOc0xKbVFxYjNOdVZQTjMzMkl6cnJidUk4S2RzN2dWdm9UMUpEaGdFX0t1Y0s5c3JlYUs4c1VwYm9BcEhUM2FtX0xCcFhuRXlDVmpPWjZPR2hqTTJuWGkyWHR2R09NLWFpZ0ZsdU1nb1BQLUE5SEVaNUhrLWhtWHN1R1pTcnlnY1hBOXFkUnp0RVFQM2xxT1BXaUs1c1h5WndZODg3X0ZQY3YzbHhFQllIbi13MEQ4bzFHWmlYV1RvUHlJcTE4SkZET2Vpa1RLMXB2a1Bxcno3YlZPdk45eTRwS1B1RmhWUWgwY0RN0gHwAUFVX3lxTE5GcC1ZdURIODVuWWxlUWloNU1QZV9lbzNkRXRVbmRXR21wYlNyVUJ6V25Qbi1vMUN3UlF2RHVrdnhiU0JTN1ctVXQ2WktBdURFUk1pMm9HLVI4THRVUm5MVm9KMFJBbVB6M3I0SElreVpjN29kM1FlM2hnd1EtTkxUeExEWVF0cFJocmNwZTY0b2p4bHozdmtYT3FKdXI1MzhCUW9WaWRwcVFEQ1U1YkZqTndXUzV1U1R0WUNhX0p4NHBNSE9VaXRUUzdvRlE1aVJ4LVBQTHlrWmtRM3VvYTBQRVhKX3NwanczWEtlVEtXQg?oc=5",
-          "published_at": "2026-12-24T16:55:53.000Z",
-          "tier1": false
-        },
-        {
-          "source": "wires-ai",
-          "outlet": "reuters.com",
-          "title": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbXJoWWlZaUk5bEliVmd1UHR4algwMWFTeGFSZHJlTUZ5ank2NjVmdUU4OFRxRnA2dXhCWkgwUGlvY1NCNXQwMlhqVzBaYTRLUkhlNnota095UzByemRzYkRNcnY2b0xaVDNyUE92UFVlbU1zeTBwR1ZseUpfMkpyaWlzVDFyX2oyLTFtRnlxSGQyVWtUX0tzNGRxZEdwWlB4cUtwbHc3eFlmZS1ja2hRclhxd3NtbVJ2cDJONVpfWW5PTC1BM2JXM0VyMA?oc=5",
-          "published_at": "2026-12-24T17:03:11.000Z",
-          "tier1": true
-        },
-        {
-          "source": "wires-ai",
-          "outlet": "dailypioneer.com",
-          "title": "Suspected AI cyberattack may have exposed data of 1.1 million Singapore residents",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTVU0QnBpNWZ0dVVwWFIwTEc1c2xiQ2xpZnJ3N2w1NmUzREM3N2J5MEdFUHBERS1oWkFuckJpNTdCM0tJQW1OM2JTcWlLX2VmQ2tPY2ZobHd2T0Nlb1d4Z2l1MmVLZ3JkUFRPdkE1c0xoSWRmSGNhTEpFejJtUE9Ic1AwMzVzWkZYaTRMYkZCTVBndU5rbmJVdGVFTGhZc2M1dDZJbmt5QW9yR2VpUkk0bFdFT0FSNzTSAcQBQVVfeXFMT3pzOFF5WnlrMVI4SDBzVW02REVRLV82QkJ0SDRpNU5ENDJLOTFIZEYtZE1YQW92R3ZKVkV1bU85UmMxS2JHcndJVUZ0ZjhYZEJoeFlFLUp5TDBZTzVCYWY5Zk5rQnZxUzlBNzdSeW1ubGtRR1Z6Mzk5eWNQSnplSG5iZy1CODZtc0RnMWR0TF9mMEdSOHdPY1dFMEUxWC10NXVCWU1PZEE5Y0ktbHFqTFk5SUpUaVBkdldOTlhpZS1VYXM5bQ?oc=5",
-          "published_at": "2026-12-24T18:21:46.000Z",
+          "source": "gnews-ai",
+          "outlet": "emergent.sh",
+          "title": "Organizational AGI Paper Targets Self-Evolving Agent Teams",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVThkanhoNEktem1BaG9zd3JyNnJzNDBsTlJ5NnVYcGZaaGIzQ0ZpMFpucTh2WktrNGtwRm96MFpuWUdRd091NE44OE5sT1p4NEktaUNwd1VHY0RQYXdtNzBIYUlKTktuc21hNUxJZE16LUNjMWhpX1JqMElRRnFpQjVKV2xscXJ6VjI0?oc=5",
+          "published_at": "2026-12-25T04:48:12.000Z",
           "tier1": false
         }
       ],
-      "live": false
+      "live": true
     },
     {
       "id": "b297aaed5dc82",
@@ -849,7 +846,7 @@
           "tier1": false
         }
       ],
-      "live": true
+      "live": false
     },
     {
       "id": "b4d0366d63188",
@@ -1200,27 +1197,23 @@
       "outlets": [
         "connectedtoindia.com",
         "cryptobriefing.com",
-        "economictimes.com",
-        "ign.com",
         "livemint.com"
       ],
       "tier1_outlets": [],
-      "corroboration": 5,
+      "corroboration": 3,
       "sources": [
         "gnews-ai"
       ],
       "rule": [
         "two outlets within 20 min"
       ],
-      "earliest_published_at": "2026-12-25T01:39:09.000Z",
+      "earliest_published_at": "2026-12-25T03:03:01.000Z",
       "first_seen_at": "2026-12-23T21:32:24.778Z",
       "latency_s": 0,
       "clock_skew": true,
       "breaking_at": "2026-12-24T17:47:26.028Z",
       "item_ids": [
-        "282cf40dd552db6c",
         "2f521d32f5beb081",
-        "49b29eb7261df1cf",
         "6fd5d2b2481f770d",
         "74fdf8e232f0a67e",
         "761ba763c8e53a52",
@@ -1231,22 +1224,6 @@
         "e97a53baee31a717"
       ],
       "sightings": [
-        {
-          "source": "gnews-ai",
-          "outlet": "economictimes.com",
-          "title": "OpenAI's Sam Altman calls for federal AI watchdog, warns models surpass humans",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVXR0ZDF3YkswTXhpTGhxWklpdDhYbnFEdnQ2aExsdVVUNTFWWTE1dEg0T0tEZXFvM0RQdHN3MEZVTG82Z21jd3Y2ajByY0dYRjVUSjYtd3VHQU9WckxjSzZlRjlrWm16YnR6Q0ZIX1FzODZhQm5CYVpqNHlmYUttN2pJbnBvaWEtcGItVXhPTmo3bDNhTm1TbTk0ZUNVQjcwei1XMVNsSzlibk8yaE8zdlhna29vbi12ZUczLTNxTjdzU1VpSnhvclBkd1NtZTZBU1VBTTl6NkMyRnE4blhFM2NvNTl0VjZ3MVV1UmoxaXFCd9IB9wFBVV95cUxNNHlWSlBnTHhJN2FpTTZXMDAwb1Z5Z2tSLUE2VExrRElOSkFZb3pac19BOUxwUDZ1NS11ekVROURLbDhYQXVlM0hndy15TEVuWjdYSC05UUxQMGk0SjE4ZkFVVVA4SG9sRHJHb29lWk84OFhMVF9GMUtsUm5UVl84ZTVkTEN0WjVmXzJHTmtLZnRhR1BhYkVnYTE5a0Q3UjhGNUJnMVBLbFVTSC1QUk9KaTNqekNTZWhEVTNJVnhMejBsLXdoV05ZTVpfbmtuWHM4LUdhMmcwa1pxUkRjZVhfUk9CUE4wN3dZXzdHa21fUS1mRHY5azBF?oc=5",
-          "published_at": "2026-12-25T01:39:09.000Z",
-          "tier1": false
-        },
-        {
-          "source": "gnews-ai",
-          "outlet": "ign.com",
-          "title": "OpenAI Investor Amazon Ditched Sam Altman Biopic Artificial After CEO Watched It, Report Claims",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWmVxUDdKbVo5aFNYc1BnTkRJWTdlc3BIZXM4SVdWeG9DR3BBRndFc2Y5VlBDSnRYNTkxanRNQUFXaTBqWTFfLXdJWjNOWW1HcnFnZTBHNlNXTjk1MHlZbkFUSVdseUN3R253RnIzTDU5YnNSSTV0eXF6M0xhd3FlckVfRWNnUHI0QUhOdHFDRkNRdGpHcmdRbjZIZTFVOE5XVDhTQUQtNHdIVk9JWElaR3BhQUh3V2NjZTdpbEdPaFh1cm9YMHVLVFkzekk?oc=5",
-          "published_at": "2026-12-25T02:09:25.000Z",
-          "tier1": false
-        },
         {
           "source": "gnews-ai",
           "outlet": "livemint.com",
