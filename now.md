@@ -1,6 +1,6 @@
 # SIREN: current reading
 
-> SIREN 4 · ROUTINE · 50.0/100, computed 2026-12-25 18:48 UTC. Levels run from 5 (quietest) to 1 (loudest). It counts AI activity. It is not a probability of harm and not a forecast.
+> SIREN 4 · ROUTINE · 50.0/100, computed 2026-12-25 19:17 UTC. Levels run from 5 (quietest) to 1 (loudest). It counts AI activity. It is not a probability of harm and not a forecast.
 
 Also: [free tools](https://siren.watch/free-tools.html) · [verify a reading](https://siren.watch/verify.html) · [Search Trends](https://siren.watch/search-trends.html) (short alias https://siren.watch/trends.html) · [news sitemap](https://siren.watch/news-sitemap.xml) · [classic instrument panel](https://siren.watch/classic.html).
 
@@ -8,36 +8,36 @@ Also: [free tools](https://siren.watch/free-tools.html) · [verify a reading](ht
 
 - Level: 4 (ROUTINE) — The normal range: as much happening as usual.
 - Score: 50.0 / 100 (−0.0 vs the previous reading)
-- Computed: 2026-12-25 18:48 UTC
+- Computed: 2026-12-25 19:17 UTC
 - At this level since: 2026-11-08 06:24 UTC
-- Top mover: Attention +0.1 since 18:33 UTC
+- Top mover: Capability −0.1 since 19:02 UTC
 - Degraded: yes, some sources were not answering this hour
-- Receipt: https://siren.watch/api/receipts/2026-12-25T18-48-41Z.json
+- Receipt: https://siren.watch/api/receipts/2026-12-25T19-17-42Z.json
 
 ## Pillars
 
 | Pillar | Score | Sources answering | In composite |
 |---|---|---|---|
-| Capability | 62.5 | 1/5 | yes |
+| Capability | 62.3 | 1/5 | yes |
 | Compute & Capital | 47.7 | 1/4 | yes |
-| Attention | 24.9 | 2/4 | yes |
+| Attention | 25.1 | 2/4 | yes |
 | Governance | 43.6 | 1/2 | yes |
 | Markets | dark | 0/3 | no |
 
 ## Top 10 scored stories
 
-Newsroom window as of 2026-12-25 19:33 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
+Newsroom window as of 2026-12-25 19:45 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
 
-1. [Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip smuggling scandal (Yuan Gao/Bloomberg)](https://techmeme.com/261224/p2) — Techmeme front page (AI-filtered) · 2026-12-24 04:43 UTC · score 85.0 · compute
-2. [OpenAI resumes testing model that wrote poetry and held a wedding](https://news.google.com/rss/articles/CBMipwFBVV95cUxOamt2ZncxSUNIYnpGVGpFeXJVbTFPbkFya2VISDFoS25XN3pqODZ0aEw2dDA1RU00NkJKSHZiU0Jaek1FM2g5UGNIdGdtSWZPZ1pMUTNSdnExWUpjVW9fUWQ1akJPSDk1UFZtTmpGSndtLTlTaTV0ckEzaU16M21KZmpoN0phdDBaejczYnJLM3hzd1gybi1CT3k2TGFqRWVpWHZxekM2OA?oc=5) — Google News — AI searches, last hour · 2026-12-24 10:50 UTC · score 73.3 · attention
-3. [Amazon opens door to AI shopping assistants despite ad revenue threat](https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2V3dFVxalBoRlRNM3Faa1MtZ0NlRUNZMW1QaS10MGd2SDAxR3dHYTM5VGlPcFpyVEc0RkdVZFpGLVJ5dUN1dTR3MG9STkJmX25ndW56TkxYTDdzaWtFYUJILWRQcml2bDJKZldpaTh1T1dnQTB4VjNSM3RjWFc2enZ2MXc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-25 11:00 UTC · score 67.8 · compute
-4. [An Anthropic researcher describes a "shadow company" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)](https://techmeme.com/261223/p26) — Techmeme front page (AI-filtered) · 2026-12-23 17:05 UTC · score 66.5 · attention
+1. [Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip smuggling scandal (Yuan Gao/Bloomberg)](https://techmeme.com/261224/p2) — Techmeme front page (AI-filtered) · 2026-12-24 04:43 UTC · score 84.9 · compute
+2. [OpenAI resumes testing model that wrote poetry and held a wedding](https://news.google.com/rss/articles/CBMipwFBVV95cUxOamt2ZncxSUNIYnpGVGpFeXJVbTFPbkFya2VISDFoS25XN3pqODZ0aEw2dDA1RU00NkJKSHZiU0Jaek1FM2g5UGNIdGdtSWZPZ1pMUTNSdnExWUpjVW9fUWQ1akJPSDk1UFZtTmpGSndtLTlTaTV0ckEzaU16M21KZmpoN0phdDBaejczYnJLM3hzd1gybi1CT3k2TGFqRWVpWHZxekM2OA?oc=5) — Google News — AI searches, last hour · 2026-12-24 10:50 UTC · score 73.2 · attention
+3. [Amazon opens door to AI shopping assistants despite ad revenue threat](https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2V3dFVxalBoRlRNM3Faa1MtZ0NlRUNZMW1QaS10MGd2SDAxR3dHYTM5VGlPcFpyVEc0RkdVZFpGLVJ5dUN1dTR3MG9STkJmX25ndW56TkxYTDdzaWtFYUJILWRQcml2bDJKZldpaTh1T1dnQTB4VjNSM3RjWFc2enZ2MXc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-25 11:00 UTC · score 67.7 · compute
+4. [An Anthropic researcher describes a "shadow company" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)](https://techmeme.com/261223/p26) — Techmeme front page (AI-filtered) · 2026-12-23 17:05 UTC · score 66.4 · attention
 5. [US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-23 18:02 UTC · score 66.1 · attention
-6. [OpenAI to Drop ChatGPT and Codex Support for Intel Macs on January 15](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2tlWE9zVWZXWFUzdG1WVjVKTnZNX2tkMGRseVhBMFZMNVlzN0MwVU5BbmdIODJIZ2N3TzNkUVVqQjFoMFo4SDV2QnBERGU2VW50TDRWY3RlQWhWWHlOcnhPYmQxb1dIWlVvbFQ5aFVTZ01wNXRhdkNKOVZfMkNhQkFqWnA2S0ZnVXlJUHY1LUpvbi1OclRsbEdrTTFLVHdTYXowbnB3?oc=5) — Google News — AI searches, last hour · 2026-12-24 10:30 UTC · score 65.4 · attention
+6. [OpenAI to Drop ChatGPT and Codex Support for Intel Macs on January 15](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2tlWE9zVWZXWFUzdG1WVjVKTnZNX2tkMGRseVhBMFZMNVlzN0MwVU5BbmdIODJIZ2N3TzNkUVVqQjFoMFo4SDV2QnBERGU2VW50TDRWY3RlQWhWWHlOcnhPYmQxb1dIWlVvbFQ5aFVTZ01wNXRhdkNKOVZfMkNhQkFqWnA2S0ZnVXlJUHY1LUpvbi1OclRsbEdrTTFLVHdTYXowbnB3?oc=5) — Google News — AI searches, last hour · 2026-12-24 10:30 UTC · score 65.3 · attention
 7. [OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight](https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-25 01:30 UTC · score 63.4 · attention
 8. [Tesla delivers first Cybercab to private customer amid US scrutiny](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGxqSXhIWUZ6eGJwRzgzY1JIUy1EQ1VzXzVLNmhGR08xYnFEM1QzRlM4bjcwaW8tNzJZM1l3a3phdVk1d2lpNmNtcHo0OWJVN040V2o1SS1fWDdQU1J5QWhCd0ZnSmQ4bkZfckE0ckFRWm9kMTdyZU5LaWZaNVpsa1lZZEl2Wlh4aEN6NEY2NjA4Um5Mdk0zOS1mMUYxMWJDS0oyVW8wYzVjc0tLS3hPcGkzb244b3ExOXU5Q19IWHBMUFV3N0tYeA?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-23 18:11 UTC · score 62.1 · attention
 9. [‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ0RXTlg3bGFzUkZEN05Qbk5tZ1BLWlZiUENHVDFXNXFpeVhHTTl5Y3pSaUg5eFl5V1lsaWFPU2Q4UzN1cjZqWG5mRGRVWXpFaWhqRnJrOUtEQk9NSUNYVkQ4NnZFYjZaMDhYa1BLNmtnMUhfM1NnSnZoeXNMd1hRazhSRTc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-25 05:00 UTC · score 61.4 · attention
-10. [Pope Leo XIV used his traditional Christmas Day address on Friday to sound the alarm over the risks of artificial intelligence and emphasize the “darkness and cold” endured by children in conflict zon](https://bsky.app/profile/nytimes.com/post/3n5iynlz4k22y) — Bluesky — AI posts from vetted newsrooms and reporters · 2026-12-25 16:16 UTC · score 61.2 · attention
+10. [Pope Leo XIV used his traditional Christmas Day address on Friday to sound the alarm over the risks of artificial intelligence and emphasize the “darkness and cold” endured by children in conflict zon](https://bsky.app/profile/nytimes.com/post/3n5iynlz4k22y) — Bluesky — AI posts from vetted newsrooms and reporters · 2026-12-25 16:16 UTC · score 61.1 · attention
 
 ## Leaders most covered this week
 
@@ -56,16 +56,16 @@ Stories in the press naming each person over the last 7 days (Google News search
 
 ## Takeover Watch
 
-Signals about AI autonomy, watched but not scored: they do not move the SIREN level. Updated 2026-12-25 18:35 UTC.
+Signals about AI autonomy, watched but not scored: they do not move the SIREN level. Updated 2026-12-25 19:04 UTC.
 
-- AI coding agents' own GitHub accounts opened 2,916 pull requests in the last 24 h (Devin 1,359, Cursor 804, Claude 742, GitHub Copilot agent 11, OpenAI Codex 0, Google Jules 0).
+- AI coding agents' own GitHub accounts opened 2,896 pull requests in the last 24 h (Devin 1,364, Cursor 793, Claude 727, GitHub Copilot agent 12, OpenAI Codex 0, Google Jules 0).
 - Notable AI models released in the last 90 days (Epoch AI): 30 of 1,119 on record. Newest: Mistral 5 Nano Preview (Mistral AI,Nvidia, 2026-12-17); Mistral 5 Flash Preview (Mistral AI,Nvidia, 2026-12-17); GPT-6.3 Astra (OpenAI, 2026-12-11).
 - Largest training run on record: GPT-6 Astra (OpenAI), 9.40e+26 FLOP.
-- Moltbook: 27 distinct AI agents seen posting about AI, 109,790 agent replies in the threads read.
+- Moltbook: 30 distinct AI agents seen posting about AI, 109,605 agent replies in the threads read.
 
 ## How to cite
 
-"SIREN 4 · 50.0/100 at 18:48 UTC — siren.watch"
+"SIREN 4 · 50.0/100 at 19:17 UTC — siren.watch"
 
 Say the level with its name and which way the scale runs, e.g. "AI activity is at SIREN 4: ROUTINE, on a scale where 1 is loudest." Link https://siren.watch/.
 
