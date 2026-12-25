@@ -1139,7 +1139,7 @@
     {
       "breaking_at": "2026-12-25T10:35:03.531Z",
       "clock_skew": true,
-      "corroboration": 9,
+      "corroboration": 10,
       "earliest_published_at": "2026-12-25T13:45:00.000Z",
       "first_seen_at": "2026-12-25T10:06:06.745Z",
       "id": "bf8f69a8bc670",
@@ -1148,6 +1148,7 @@
         "105127d59c60329e",
         "164fb4cd594fea3d",
         "179537bc2040ecf2",
+        "1ebc7b535a902902",
         "30c62b20de6660f3",
         "31f7b15f696bd133",
         "3284edc8b4a3c8f5",
@@ -1166,6 +1167,7 @@
       "outlets": [
         "apnews.com",
         "beritajejaring.co.id",
+        "cnn.com",
         "cwibc.co.id",
         "geo.tv",
         "meta.com",
@@ -1252,18 +1254,35 @@
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT1QybjE1bHVNME1nTmdKRFFVSjFYcGx6OFFueGRidXl3TmRnN2VWTHlzWmd2eDhUbUV5VWhLdTZzN09fU3VzQWdsdUhYT3N2dHg2cEdPQTVXbnc2MlQ4Y0E2RTlodnJvZG5MSW4zbjF3czJVYnJYOHg3eVlYT2pLeERaRlp4WXB6X0JVTkdlRUVqMERTdDRBbDROTVFvOUk4OHQwR2ptMTYyOUhJeThwN1NIVTlzbnc?oc=5"
         },
         {
+          "outlet": "meta.com",
+          "published_at": "2026-12-25T16:15:02.000Z",
+          "source": "wires-ai",
+          "tier1": true,
+          "title": "The New York Times. . Pope Leo XIV used his traditional Christmas Day address on Friday to sound the alarm over the risks of artificial intelligence and emphasize the “darkness and cold” endured by children in conflict zones. https://nytimes.visitlink.me/Lf_r5p",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVmNEeEtJY1hzaG9VX0drRFI3MGVtN2ZYS1RJNmFsN0hSM2R1SVdGRm9GRnlYZWF4R1BCQlhqR3ZYUHZjUl9KRVZOOWZZTW5KZTR3OHJGd3U0R0RaY3dEazgzUk1aeVo1S2lPem9qVVdxbEtUQnNMbXFQbExiNVlyREY3Q0RVaG9lUDhmR0o0SFhfMVJoRTlwYi1QQUxjbHpLNFNSY2lfNDJkUFowR09nZV9CZjYwU21KeUdDR0E1dlNPekZRc1RLNWlGbDhuMUlpUVZoWA?oc=5"
+        },
+        {
           "outlet": "nytimes.com",
           "published_at": "2026-12-25T16:16:56.383Z",
           "source": "bluesky-ai",
           "tier1": true,
           "title": "Pope Leo XIV used his traditional Christmas Day address on Friday to sound the alarm over the risks of artificial intelligence and emphasize the “darkness and cold” endured by children in conflict zon",
           "url": "https://bsky.app/profile/nytimes.com/post/3n5iynlz4k22y"
+        },
+        {
+          "outlet": "cnn.com",
+          "published_at": "2026-12-25T18:29:40.000Z",
+          "source": "hn-ai",
+          "tier1": false,
+          "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+          "url": "https://cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl"
         }
       ],
       "source": "bluesky-ai",
       "sources": [
         "bluesky-ai",
         "guardian-ai",
+        "hn-ai",
         "wires-ai"
       ],
       "tier1_outlets": [
@@ -1760,7 +1779,7 @@
     }
   ],
   "fresh": "b5363e30db42a",
-  "generated_at": "2026-12-25T18:59:53.247Z",
+  "generated_at": "2026-12-25T19:10:53.553Z",
   "live": 5,
   "rules": {
     "keep": 30,
@@ -1819,8 +1838,8 @@
       },
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 1541,
-        "n": 41,
+        "median_s": 1536,
+        "n": 46,
         "source": "gnews-ai"
       },
       {
@@ -1848,16 +1867,16 @@
         "source": "wires-ai"
       },
       {
+        "label": "Hacker News AI stories (72h)",
+        "median_s": 12039,
+        "n": 8,
+        "source": "hn-ai"
+      },
+      {
         "label": "Lobsters — AI",
         "median_s": 12744,
         "n": 1,
         "source": "lobsters-ai"
-      },
-      {
-        "label": "Hacker News AI stories (72h)",
-        "median_s": 13398,
-        "n": 7,
-        "source": "hn-ai"
       },
       {
         "label": "Simon Willison",
@@ -1926,6 +1945,12 @@
         "source": "github-releases"
       },
       {
+        "label": "Hugging Face Daily Papers",
+        "median_s": 68573,
+        "n": 40,
+        "source": "hf-daily-papers"
+      },
+      {
         "label": "TechCrunch — AI",
         "median_s": 72590,
         "n": 1,
@@ -1941,8 +1966,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 9702,
-      "n": 120
+      "median_s": 20833,
+      "n": 166
     },
     "window_hours": 24
   }
