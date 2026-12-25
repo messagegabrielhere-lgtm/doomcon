@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "index": "BLISS",
-  "generated_at": "2026-12-25T01:02:42.093Z",
+  "generated_at": "2026-12-25T01:41:08.942Z",
   "score": null,
   "level": null,
   "level_name": null,
@@ -22,7 +22,6 @@
     "openness"
   ],
   "uncalibrated_sources": [
-    "openalex-ai-science",
     "clinicaltrials-ai",
     "pubmed-ai-clinical",
     "hf-permissive-models",
@@ -34,9 +33,10 @@
     "github-permissive-ai"
   ],
   "failed_sources": [
-    "arxiv-science-ai"
+    "arxiv-science-ai",
+    "openalex-ai-science"
   ],
-  "sources_reporting": 10,
+  "sources_reporting": 9,
   "sources_total": 11,
   "rule_fired": "no_live_pillars",
   "decision": null,
@@ -166,7 +166,7 @@
       "label": "arXiv AI-method papers outside cs.*",
       "ok": false,
       "uncalibrated": false,
-      "error": "arxiv-science-ai: timed out after 60000ms",
+      "error": "timeout after 40000ms: https://export.arxiv.org/api/query?search_query=(cat:q-bio.BM+OR+cat:q-bio.QM+OR+cat:q-bio.GN+OR+cat:cond-mat.mtrl-sci+OR+cat:physics.chem-ph+OR+cat:physics.med-ph+OR+cat:math.NA+OR+cat:astro-ph.IM)+AND+(abs:%22machine+learning%22+OR+abs:%22deep+learning%22+OR+abs:%22neural+network%22+OR+abs:%22foundation+model%22+OR+abs:%22language+model%22)+AND+submittedDate:[202612180141+TO+202612250141]&start=0&max_results=1",
       "value": null,
       "unit": null,
       "score": null,
@@ -182,23 +182,17 @@
       "pillar": "science",
       "label": "OpenAlex AI-in-science articles",
       "ok": false,
-      "uncalibrated": true,
-      "error": "awaiting_baseline: \"openalex-ai-science\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 258,
-      "unit": "works/30d",
+      "uncalibrated": false,
+      "error": "HTTP 429 Too Many Requests from https://api.openalex.org/works?filter=from_publication_date:2026-11-25,to_publication_date:2026-12-25,type:article,title_and_abstract.search:(machine%20learning%20OR%20deep%20learning)%20AND%20(protein%20structure%20OR%20materials%20discovery)&per-page=1 — {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 13s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":13}",
+      "value": null,
+      "unit": null,
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-25T01:02:42.115Z",
-      "age_seconds": 0,
+      "observed_at": null,
+      "age_seconds": null,
       "last_ok": "2026-12-25T01:02:42.115Z",
-      "meta": {
-        "window_days": 30,
-        "window_from": "2026-11-25",
-        "window_to": "2026-12-25",
-        "search": "(machine learning OR deep learning) AND (protein structure OR materials discovery)",
-        "boolean_operators": 3
-      }
+      "meta": {}
     },
     {
       "id": "clinicaltrials-ai",
@@ -212,9 +206,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-25T01:02:42.116Z",
+      "observed_at": "2026-12-25T01:41:08.961Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-25T01:02:42.116Z",
+      "last_ok": "2026-12-25T01:41:08.961Z",
       "meta": {
         "window_days": 180,
         "start_date_from": "2026-06-28",
@@ -238,9 +232,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-25T01:02:42.116Z",
+      "observed_at": "2026-12-25T01:41:08.961Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-25T01:02:42.116Z",
+      "last_ok": "2026-12-25T01:41:08.961Z",
       "meta": {
         "window_days": 30,
         "edat_from": "2026/11/25",
@@ -266,14 +260,14 @@
       "ok": false,
       "uncalibrated": true,
       "error": "awaiting_baseline: \"hf-permissive-models\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 1427,
+      "value": 1430,
       "unit": "models/24h",
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-25T01:02:42.116Z",
+      "observed_at": "2026-12-25T01:41:08.961Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-25T01:02:42.116Z",
+      "last_ok": "2026-12-25T01:41:08.961Z",
       "meta": {
         "window_hours": 24,
         "licences": [
@@ -281,8 +275,8 @@
           "mit"
         ],
         "per_licence": {
-          "apache-2.0": 1133,
-          "mit": 294
+          "apache-2.0": 1132,
+          "mit": 298
         },
         "pages_fetched": 3,
         "page_size": 1000
@@ -295,25 +289,25 @@
       "ok": false,
       "uncalibrated": true,
       "error": "awaiting_baseline: \"hf-permissive-share\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 0.397825,
+      "value": 0.398773,
       "unit": "share/24h",
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-25T01:02:42.117Z",
+      "observed_at": "2026-12-25T01:41:08.962Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-25T01:02:42.117Z",
+      "last_ok": "2026-12-25T01:41:08.962Z",
       "meta": {
         "window_hours": 24,
         "licences": [
           "apache-2.0",
           "mit"
         ],
-        "permissive_models": 1427,
-        "total_models": 3587,
+        "permissive_models": 1430,
+        "total_models": 3586,
         "per_licence": {
-          "apache-2.0": 1133,
-          "mit": 294
+          "apache-2.0": 1132,
+          "mit": 298
         },
         "pages_licence": 3,
         "pages_total": 4,
@@ -333,9 +327,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-25T01:02:42.117Z",
+      "observed_at": "2026-12-25T01:41:08.962Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-25T01:02:42.117Z",
+      "last_ok": "2026-12-25T01:41:08.962Z",
       "meta": {
         "percentile": 0.1,
         "usd_per_million_tokens": 0.10625,
@@ -349,7 +343,7 @@
         "priced_models": 459,
         "free_models": 18,
         "cheapest_usd_per_million": 0.025,
-        "median_usd_per_million": 1.05
+        "median_usd_per_million": 1.07
       }
     },
     {
@@ -364,9 +358,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-25T01:02:42.117Z",
+      "observed_at": "2026-12-25T01:41:08.962Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-25T01:02:42.117Z",
+      "last_ok": "2026-12-25T01:41:08.962Z",
       "meta": {
         "basket": [
           "sentence-transformers/all-MiniLM-L6-v2",
@@ -404,9 +398,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-25T01:02:42.117Z",
+      "observed_at": "2026-12-25T01:41:08.962Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-25T01:02:42.117Z",
+      "last_ok": "2026-12-25T01:41:08.962Z",
       "meta": {
         "basket": [
           "openai",
@@ -446,9 +440,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-25T01:02:42.118Z",
+      "observed_at": "2026-12-25T01:41:08.962Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-25T01:02:42.118Z",
+      "last_ok": "2026-12-25T01:41:08.962Z",
       "meta": {
         "window_days": 365,
         "open_weight_models": 49,
@@ -482,9 +476,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-25T01:02:42.118Z",
+      "observed_at": "2026-12-25T01:41:08.962Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-25T01:02:42.118Z",
+      "last_ok": "2026-12-25T01:41:08.962Z",
       "meta": {
         "window_days": 30,
         "created_from": "2026-11-25",
@@ -503,10 +497,10 @@
       "level_name": null
     },
     "doomcon": {
-      "score": 51.6181,
+      "score": 51.494,
       "level": 4,
       "level_name": "ROUTINE",
-      "generated_at": "2026-12-25T01:01:16.544Z"
+      "generated_at": "2026-12-25T01:40:50.564Z"
     },
     "divergence": null,
     "divergence_band": 3,
