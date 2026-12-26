@@ -26,18 +26,18 @@ Also: [free tools](https://siren.watch/free-tools.html) · [verify a reading](ht
 
 ## Top 10 scored stories
 
-Newsroom window as of 2026-12-26 08:08 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
+Newsroom window as of 2026-12-26 08:21 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
 
 1. [26-Year-Old Hacker Uses Claude Code and ARTEX to Breach 9 South Korean Banks, Exposing 68,000 People's Data](https://news.google.com/rss/articles/CBMivgFBVV95cUxQckFfY2JRQ2pwajBTSDYwZHhPc0VBRWYwd1Y0RTh1a3FhcDBsVnRmXzlfdEhnNkFVbmpNWE1oeldzVGVyd01FekFFSVQ1WHdDQzFsVGN1QklsOTBaYjRZTzdKZ0RHZDJvMl9iV0JoNEhSWlN2bWh6eENRUVZTRHBJVkpnSXZXU1R0U3poNURIVy1IR05FZ1JrOWgyWkRZVC10NWJwWElKVDlxRExUWnRncnhmNmJNYzZwSHFnYUFB?oc=5) — Google News — AI searches, last hour · 2026-12-26 05:51 UTC · score 83.1 · attention
 2. [Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip smuggling scandal (Yuan Gao/Bloomberg)](https://techmeme.com/261224/p2) — Techmeme front page (AI-filtered) · 2026-12-24 04:43 UTC · score 82.9 · compute
-3. [OpenAI resumes testing model that wrote poetry and held a wedding](https://news.google.com/rss/articles/CBMipwFBVV95cUxOamt2ZncxSUNIYnpGVGpFeXJVbTFPbkFya2VISDFoS25XN3pqODZ0aEw2dDA1RU00NkJKSHZiU0Jaek1FM2g5UGNIdGdtSWZPZ1pMUTNSdnExWUpjVW9fUWQ1akJPSDk1UFZtTmpGSndtLTlTaTV0ckEzaU16M21KZmpoN0phdDBaejczYnJLM3hzd1gybi1CT3k2TGFqRWVpWHZxekM2OA?oc=5) — Google News — AI searches, last hour · 2026-12-24 10:50 UTC · score 71.0 · attention
-4. [Stanford researcher says Claude Opus silently removed protein sequences from training data](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjlXU0E2OWlYc0s0QnlnWldnYS04dmFUZzIxemhKTkc1RlJQSWg1cGxNbE5FOHNiSDlpUzRqOERVVTZtaW9oTE9yZklpRjBKU2h6MUhQV3JsUzgteXZxbmN5a1QyeGpaYnRqdzdNNG53Q3owT0tKaVBubUQxYi1KU0I4VnVid2VxdW9tbUd5c2VvY2w1XzBadXRBSDdZdGVrbUg2aXFieXZYbmFDTUhScm9BYkl1dHdR?oc=5) — Google News — AI searches, last hour · 2026-12-25 05:34 UTC · score 69.4 · attention
+3. [OpenAI resumes testing model that wrote poetry and held a wedding](https://news.google.com/rss/articles/CBMipwFBVV95cUxOamt2ZncxSUNIYnpGVGpFeXJVbTFPbkFya2VISDFoS25XN3pqODZ0aEw2dDA1RU00NkJKSHZiU0Jaek1FM2g5UGNIdGdtSWZPZ1pMUTNSdnExWUpjVW9fUWQ1akJPSDk1UFZtTmpGSndtLTlTaTV0ckEzaU16M21KZmpoN0phdDBaejczYnJLM3hzd1gybi1CT3k2TGFqRWVpWHZxekM2OA?oc=5) — Google News — AI searches, last hour · 2026-12-24 10:50 UTC · score 70.9 · attention
+4. [Stanford researcher says Claude Opus silently removed protein sequences from training data](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjlXU0E2OWlYc0s0QnlnWldnYS04dmFUZzIxemhKTkc1RlJQSWg1cGxNbE5FOHNiSDlpUzRqOERVVTZtaW9oTE9yZklpRjBKU2h6MUhQV3JsUzgteXZxbmN5a1QyeGpaYnRqdzdNNG53Q3owT0tKaVBubUQxYi1KU0I4VnVid2VxdW9tbUd5c2VvY2w1XzBadXRBSDdZdGVrbUg2aXFieXZYbmFDTUhScm9BYkl1dHdR?oc=5) — Google News — AI searches, last hour · 2026-12-25 05:34 UTC · score 69.3 · attention
 5. [South Korea Customs Probes Suspected AI Cyberattack](https://news.google.com/rss/articles/CBMia0FVX3lxTE93Z1prZjgycjdlN2VNZjFyT21fN1pSTUVjd00wb0FhM0dQZWE5UmNjSGsxaUV3VHdwaGpLSGdnSXJlTDJFalFsdGhUTW5zdWpBYm1tRmxBYlNPWm9vRkMxTGxDazhHU0hJeGtV?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-25 06:05 UTC · score 65.7 · attention
 6. [An Anthropic researcher describes a "shadow company" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)](https://techmeme.com/261223/p26) — Techmeme front page (AI-filtered) · 2026-12-23 17:05 UTC · score 64.8 · attention
 7. [US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-23 18:02 UTC · score 64.4 · attention
 8. [Amazon opens door to AI shopping assistants despite ad revenue threat](https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2V3dFVxalBoRlRNM3Faa1MtZ0NlRUNZMW1QaS10MGd2SDAxR3dHYTM5VGlPcFpyVEc0RkdVZFpGLVJ5dUN1dTR3MG9STkJmX25ndW56TkxYTDdzaWtFYUJILWRQcml2bDJKZldpaTh1T1dnQTB4VjNSM3RjWFc2enZ2MXc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-25 11:00 UTC · score 64.1 · compute
 9. [OpenAI to Drop ChatGPT and Codex Support for Intel Macs on January 15](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2tlWE9zVWZXWFUzdG1WVjVKTnZNX2tkMGRseVhBMFZMNVlzN0MwVU5BbmdIODJIZ2N3TzNkUVVqQjFoMFo4SDV2QnBERGU2VW50TDRWY3RlQWhWWHlOcnhPYmQxb1dIWlVvbFQ5aFVTZ01wNXRhdkNKOVZfMkNhQkFqWnA2S0ZnVXlJUHY1LUpvbi1OclRsbEdrTTFLVHdTYXowbnB3?oc=5) — Google News — AI searches, last hour · 2026-12-24 10:30 UTC · score 63.1 · attention
-10. [Pope Leo and King Charles Have the Right Idea About Trump and AI](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEVNMWlMZkpYd01SZzBZMWJ5M0hKR3cwUTFIb1NUemdBQVZQNVpOSmhObEgydG8zUTBnemJWaV9OMnhVR3NucjJfTzhyZldqT3ZmZmRoM1hRMDF1RjdvS1JTZE1CWmd6MEtiNmJ0OTZTV3hKN0pQUjU1R19WaC1pWTE2WXA2dktBT0Z0ODhHMnV5c1BQQjQ1cjlmTzFpMVpkVGhZdTRxT194Sk02SHRKa2sxMWtPek40dEE?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-24 05:00 UTC · score 60.6 · attention
+10. [King Charles warns AI must not eclipse humanity in Christmas message](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-25 15:42 UTC · score 60.8 · attention
 
 ## Leaders most covered this week
 
@@ -45,14 +45,14 @@ Stories in the press naming each person over the last 7 days (Google News search
 
 - Sam Altman (OpenAI): 343+ stories
 - Satya Nadella (Microsoft): 282+ stories
-- Elon Musk (xAI): 176+ stories
+- Elon Musk (xAI): 179+ stories
 - Jensen Huang (Nvidia): 142+ stories
-- Dario Amodei (Anthropic): 138 stories
+- Dario Amodei (Anthropic): 140 stories
 - Mark Zuckerberg (Meta): 133+ stories
 - Greg Brockman (OpenAI): 86 stories
 - Sundar Pichai (Alphabet): 79 stories
 - Yann LeCun (AMI Labs): 76 stories
-- Geoffrey Hinton (University of Toronto): 74 stories
+- Geoffrey Hinton (University of Toronto): 73 stories
 
 ## Takeover Watch
 
