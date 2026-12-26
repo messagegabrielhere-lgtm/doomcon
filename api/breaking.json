@@ -660,13 +660,12 @@
     {
       "breaking_at": "2026-12-25T14:59:58.629Z",
       "clock_skew": true,
-      "corroboration": 5,
-      "earliest_published_at": "2026-12-25T23:39:00.000Z",
+      "corroboration": 4,
+      "earliest_published_at": "2026-12-25T23:40:00.000Z",
       "first_seen_at": "2026-12-24T04:30:44.853Z",
       "id": "b97c07e678c83",
       "item_ids": [
         "2b840d93b53ed6bc",
-        "2c3518d4f69644d9",
         "300898dc54d9de72",
         "331e4635889c5636",
         "38abcd8f017d1db8",
@@ -679,10 +678,9 @@
         "f7af6266c1e98678"
       ],
       "latency_s": 0,
-      "live": true,
+      "live": false,
       "outlet": "theverge.com",
       "outlets": [
-        "bsinews.id",
         "creepycatalog.com",
         "fnnews.com",
         "limapagi.id",
@@ -692,14 +690,6 @@
         "two outlets within 20 min"
       ],
       "sightings": [
-        {
-          "outlet": "bsinews.id",
-          "published_at": "2026-12-25T23:39:00.000Z",
-          "source": "gnews-ai",
-          "tier1": false,
-          "title": "OpenAI Publishes AI Wedding Investigation and Restarts EIM-1",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53RUZINy00eTNwOWNzZ0pzY2FTS0JQYnp6Sm45V2o2Nng4Y0IzdG1nVzdYaUR4TEUwOHhycW5JSDY0a2NtcGFYVkdDSElmSmNhOEFYa1BVOGdRakNqTmtHbHlFMGVWVHdHbGc?oc=5"
-        },
         {
           "outlet": "peradaban.id",
           "published_at": "2026-12-25T23:40:00.000Z",
@@ -1718,8 +1708,8 @@
     }
   ],
   "fresh": "b58119f0d10c4",
-  "generated_at": "2026-12-26T02:29:20.150Z",
-  "live": 5,
+  "generated_at": "2026-12-26T02:41:02.997Z",
+  "live": 4,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1772,7 +1762,7 @@
       {
         "label": "Google News — AI searches, last hour",
         "median_s": 1386,
-        "n": 69,
+        "n": 75,
         "source": "gnews-ai"
       },
       {
@@ -1782,16 +1772,16 @@
         "source": "bbc-tech"
       },
       {
-        "label": "Hacker News — newest AI submissions (2h)",
-        "median_s": 1664,
-        "n": 4,
-        "source": "hn-fresh-ai"
-      },
-      {
         "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
         "median_s": 1760,
         "n": 6,
         "source": "wires-ai"
+      },
+      {
+        "label": "Hacker News — newest AI submissions (2h)",
+        "median_s": 2063,
+        "n": 6,
+        "source": "hn-fresh-ai"
       },
       {
         "label": "GitHub releases (AI basket)",
@@ -1801,8 +1791,8 @@
       },
       {
         "label": "Bluesky — AI posts from vetted newsrooms and reporters",
-        "median_s": 4511,
-        "n": 5,
+        "median_s": 3827,
+        "n": 6,
         "source": "bluesky-ai"
       },
       {
@@ -1842,6 +1832,12 @@
         "source": "simon-willison"
       },
       {
+        "label": "Techmeme front page (AI-filtered)",
+        "median_s": 44055,
+        "n": 12,
+        "source": "techmeme"
+      },
+      {
         "label": "The Verge — AI",
         "median_s": 45705,
         "n": 1,
@@ -1852,12 +1848,6 @@
         "median_s": 45771,
         "n": 1,
         "source": "nyt-tech"
-      },
-      {
-        "label": "Techmeme front page (AI-filtered)",
-        "median_s": 46305,
-        "n": 11,
-        "source": "techmeme"
       },
       {
         "label": "The Guardian — AI",
@@ -1899,8 +1889,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 3143,
-      "n": 153
+      "median_s": 2962,
+      "n": 163
     },
     "window_hours": 24
   }
