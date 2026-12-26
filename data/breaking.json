@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T17:10:18.628Z",
+  "generated_at": "2026-12-26T17:41:21.694Z",
   "rules": {
     "version": "1.1.0",
     "window_hours": 6,
@@ -47,7 +47,7 @@
       "ycombinator.com"
     ]
   },
-  "live": 3,
+  "live": 2,
   "fresh": "b7315869b6383",
   "clusters": [
     {
@@ -103,11 +103,12 @@
       "outlet": "apnews.com",
       "outlets": [
         "biggo.com",
+        "mlq.ai",
         "omanobserver.om",
         "thenextweb.com"
       ],
       "tier1_outlets": [],
-      "corroboration": 3,
+      "corroboration": 4,
       "sources": [
         "gnews-ai"
       ],
@@ -145,6 +146,14 @@
           "title": "Andy Jassy says Amazon is 'pretty far along' with some AI agents",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MdHV3TmI1anliYnl0ODlleGpody1oWGRZNmFKUDFmM29UalZEMC1yNkZFVmxTYV9SeUc2UGMxV1VfaWIwUWQxWUZtbk5NZFpLWm9nZ0pJUGxsS0M4QUZYaWxwMDJXNTdOdjdOR051V05mNndLa3g3SmdSY2pRYUU?oc=5",
           "published_at": "2026-12-26T15:27:37.000Z",
+          "tier1": false
+        },
+        {
+          "source": "gnews-ai",
+          "outlet": "mlq.ai",
+          "title": "Andy Jassy says Amazon is 'pretty far along' with outside shopping agents",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeDFHRmRpZS04S0U4QVNsdmVzZVFqN3FkNm9ELVoxU3o1OHluaDhMa0FBemxDS3dpTjVVQTZCQzNjaUhocWRpMW1xdWJnUmNEZ3p3SUtvVlRuRE1nTWdLQ3RZemFnUWRYd0o2MUk2R2pGVjRLRElnanAwUDZ2Zk01QUlfU3otY3p1cHFQYjBabklPd0YzSHdV?oc=5",
+          "published_at": "2026-12-26T15:38:52.811Z",
           "tier1": false
         },
         {
@@ -259,7 +268,7 @@
           "tier1": false
         }
       ],
-      "live": true
+      "live": false
     },
     {
       "id": "b5b369f496de3",
@@ -1612,8 +1621,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 2716,
-      "n": 194
+      "median_s": 3465,
+      "n": 270
     },
     "by_source": [
       {
@@ -1625,14 +1634,14 @@
       {
         "source": "gnews-ai",
         "label": "Google News — AI searches, last hour",
-        "median_s": 857,
-        "n": 95
+        "median_s": 1208,
+        "n": 121
       },
       {
         "source": "hn-fresh-ai",
         "label": "Hacker News — newest AI submissions (2h)",
-        "median_s": 1511,
-        "n": 4
+        "median_s": 1523,
+        "n": 5
       },
       {
         "source": "bbc-tech",
@@ -1653,16 +1662,22 @@
         "n": 1
       },
       {
+        "source": "wires-ai",
+        "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
+        "median_s": 5575,
+        "n": 21
+      },
+      {
         "source": "bluesky-ai",
         "label": "Bluesky — AI posts from vetted newsrooms and reporters",
         "median_s": 5739,
-        "n": 7
+        "n": 11
       },
       {
-        "source": "wires-ai",
-        "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
-        "median_s": 5766,
-        "n": 12
+        "source": "ieee-ai",
+        "label": "IEEE Spectrum — AI",
+        "median_s": 9680,
+        "n": 1
       },
       {
         "source": "404media",
@@ -1671,34 +1686,52 @@
         "n": 1
       },
       {
+        "source": "wired-ai",
+        "label": "WIRED — AI",
+        "median_s": 26782,
+        "n": 2
+      },
+      {
+        "source": "hn-ai",
+        "label": "Hacker News AI stories (72h)",
+        "median_s": 26905,
+        "n": 21
+      },
+      {
         "source": "bloomberg-tech",
         "label": "Bloomberg Technology",
         "median_s": 28071,
         "n": 2
       },
       {
-        "source": "hn-ai",
-        "label": "Hacker News AI stories (72h)",
-        "median_s": 28541,
+        "source": "the-decoder",
+        "label": "The Decoder",
+        "median_s": 29229,
         "n": 15
       },
       {
-        "source": "the-decoder",
-        "label": "The Decoder",
-        "median_s": 36565,
-        "n": 7
+        "source": "guardian-ai",
+        "label": "The Guardian — AI",
+        "median_s": 30207,
+        "n": 12
       },
       {
-        "source": "simon-willison",
-        "label": "Simon Willison",
-        "median_s": 39782,
-        "n": 2
+        "source": "lesswrong",
+        "label": "LessWrong",
+        "median_s": 34698,
+        "n": 14
       },
       {
         "source": "techmeme",
         "label": "Techmeme front page (AI-filtered)",
-        "median_s": 44055,
-        "n": 12
+        "median_s": 41782,
+        "n": 17
+      },
+      {
+        "source": "simon-willison",
+        "label": "Simon Willison",
+        "median_s": 45035,
+        "n": 3
       },
       {
         "source": "verge-ai",
@@ -1713,34 +1746,22 @@
         "n": 1
       },
       {
-        "source": "lesswrong",
-        "label": "LessWrong",
-        "median_s": 47505,
-        "n": 10
-      },
-      {
-        "source": "guardian-ai",
-        "label": "The Guardian — AI",
-        "median_s": 50765,
-        "n": 6
-      },
-      {
         "source": "scmp-tech",
         "label": "SCMP — Tech",
-        "median_s": 60782,
+        "median_s": 52464,
+        "n": 7
+      },
+      {
+        "source": "ft-ai",
+        "label": "Financial Times — AI",
+        "median_s": 60092,
         "n": 6
       },
       {
         "source": "infoq-ai",
         "label": "InfoQ — AI/ML",
-        "median_s": 65055,
-        "n": 2
-      },
-      {
-        "source": "ft-ai",
-        "label": "Financial Times — AI",
-        "median_s": 70887,
-        "n": 5
+        "median_s": 63165,
+        "n": 3
       }
     ]
   }
