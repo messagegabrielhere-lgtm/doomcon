@@ -26,13 +26,13 @@ Also: [free tools](https://siren.watch/free-tools.html) · [verify a reading](ht
 
 ## Top 10 scored stories
 
-Newsroom window as of 2026-12-27 09:40 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
+Newsroom window as of 2026-12-27 09:53 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
 
 1. [Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip smuggling scandal (Yuan Gao/Bloomberg)](https://techmeme.com/261224/p2) — Techmeme front page (AI-filtered) · 2026-12-24 04:43 UTC · score 80.0 · compute
 2. [SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZnozbmtRTkRKZ1I4YXE2bTVtNlU4Yi1xal9mV2drSFpqYkhxSVdud1BDb3dFQnFhQjN3ejR6OUo2OTRnNmtKRjZQaEt2WE9rRnN3a2JDNmkzS0RQZVdSbW9BbGFFYk9qSThDSDJ4cjVMSVZLQmg1TTFUSDdtLWRfT1ZpZVpDTXkydlFvd2gxSTdMUDUyckhLS2wzVzdCazVzT0ZPa3lMcXh4aTRxSVR0TDJZU28?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 02:16 UTC · score 74.1 · attention
 3. [Coinbase says attackers exploited a bug to steal a "small amount" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)](https://techmeme.com/261225/p9) — Techmeme front page (AI-filtered) · 2026-12-25 14:35 UTC · score 70.1 · attention
 4. [OpenAI resumes testing model that wrote poetry and held a wedding](https://news.google.com/rss/articles/CBMipwFBVV95cUxOamt2ZncxSUNIYnpGVGpFeXJVbTFPbkFya2VISDFoS25XN3pqODZ0aEw2dDA1RU00NkJKSHZiU0Jaek1FM2g5UGNIdGdtSWZPZ1pMUTNSdnExWUpjVW9fUWQ1akJPSDk1UFZtTmpGSndtLTlTaTV0ckEzaU16M21KZmpoN0phdDBaejczYnJLM3hzd1gybi1CT3k2TGFqRWVpWHZxekM2OA?oc=5) — Google News — AI searches, last hour · 2026-12-24 10:50 UTC · score 67.7 · attention
-5. [AI-powered hack hits over 50 Chinese payment firms, Caixin reports](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 05:35 UTC · score 66.8 · attention
+5. [AI-powered hack hits over 50 Chinese payment firms, Caixin reports](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 05:35 UTC · score 66.7 · attention
 6. [South Korea Customs Probes Suspected AI Cyberattack](https://news.google.com/rss/articles/CBMia0FVX3lxTE93Z1prZjgycjdlN2VNZjFyT21fN1pSTUVjd00wb0FhM0dQZWE5UmNjSGsxaUV3VHdwaGpLSGdnSXJlTDJFalFsdGhUTW5zdWpBYm1tRmxBYlNPWm9vRkMxTGxDazhHU0hJeGtV?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-25 06:05 UTC · score 66.0 · attention
 7. [Stanford researcher says Claude Opus silently removed protein sequences from training data](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjlXU0E2OWlYc0s0QnlnWldnYS04dmFUZzIxemhKTkc1RlJQSWg1cGxNbE5FOHNiSDlpUzRqOERVVTZtaW9oTE9yZklpRjBKU2h6MUhQV3JsUzgteXZxbmN5a1QyeGpaYnRqdzdNNG53Q3owT0tKaVBubUQxYi1KU0I4VnVid2VxdW9tbUd5c2VvY2w1XzBadXRBSDdZdGVrbUg2aXFieXZYbmFDTUhScm9BYkl1dHdR?oc=5) — Google News — AI searches, last hour · 2026-12-25 05:34 UTC · score 64.7 · attention
 8. [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering) — TechCrunch — AI · 2026-12-26 21:30 UTC · score 60.8 · compute
@@ -43,15 +43,15 @@ Newsroom window as of 2026-12-27 09:40 UTC. Story score is the newsroom's own 0-
 
 Stories in the press naming each person over the last 7 days (Google News search). Coverage is not a statement by the person.
 
-- Sam Altman (OpenAI): 339 stories
+- Sam Altman (OpenAI): 337 stories
 - Satya Nadella (Microsoft): 268+ stories
 - Elon Musk (xAI): 181+ stories
-- Mark Zuckerberg (Meta): 150+ stories
+- Mark Zuckerberg (Meta): 151+ stories
 - Dario Amodei (Anthropic): 147 stories
-- Jensen Huang (Nvidia): 143 stories
+- Jensen Huang (Nvidia): 144 stories
 - Greg Brockman (OpenAI): 85 stories
-- Yann LeCun (AMI Labs): 76 stories
-- Sundar Pichai (Alphabet): 75 stories
+- Sundar Pichai (Alphabet): 76 stories
+- Yann LeCun (AMI Labs): 72 stories
 - Ilya Sutskever (Safe Superintelligence): 69 stories
 
 ## Takeover Watch
