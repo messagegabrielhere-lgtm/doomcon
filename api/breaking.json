@@ -3,7 +3,7 @@
     {
       "breaking_at": "2026-12-27T22:39:30.743Z",
       "clock_skew": true,
-      "corroboration": 3,
+      "corroboration": 2,
       "earliest_published_at": "2026-12-27T22:15:00.000Z",
       "first_seen_at": "2026-12-24T20:33:14.798Z",
       "id": "b23da058329b2",
@@ -17,11 +17,9 @@
       "outlet": "techcrunch.com",
       "outlets": [
         "france24.com",
-        "nytimes.com",
         "techcrunch.com"
       ],
       "rule": [
-        "two outlets within 20 min",
         "tier-one outlet plus one more"
       ],
       "sightings": [
@@ -40,24 +38,14 @@
           "tier1": false,
           "title": "Trump says he will not sign bill tightening AI chip export restrictions",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzYyYWVlUWlwUUc1NW9PSURqcXdsMFd1c3ViMDhUSjRfRW1nNUw2cXBYUEh2akphamIxZXhhNHk0dUZJWGoyTEROU1lQTlhseDdjRWZaY0I4cUdxeG9Bbng3LXFhTXI0eWRiV1laZVpNcXJ5SkFJQllQWHFKM0E4aWVSbGdfS2JadWVHNGYwWQ?oc=5"
-        },
-        {
-          "outlet": "nytimes.com",
-          "published_at": "2026-12-27T22:39:30.743Z",
-          "source": "bluesky-ai",
-          "tier1": true,
-          "title": "Trump Says He Will Not Sign A.I. Chip Bill",
-          "url": "https://bsky.app/profile/nytimes.com/post/3n5ooyx2imb2p"
         }
       ],
       "source": "techcrunch-ai",
       "sources": [
-        "bluesky-ai",
         "techcrunch-ai",
         "wires-ai"
       ],
       "tier1_outlets": [
-        "nytimes.com",
         "techcrunch.com"
       ],
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -229,7 +217,7 @@
         "827c2de230149021"
       ],
       "latency_s": 1791,
-      "live": true,
+      "live": false,
       "outlet": "yahoo.com",
       "outlets": [
         "tikr.com",
@@ -428,7 +416,7 @@
         "f6ccbdee477e2fac"
       ],
       "latency_s": 0,
-      "live": true,
+      "live": false,
       "outlet": "reuters.com",
       "outlets": [
         "heraldonline.com",
@@ -1597,8 +1585,8 @@
     }
   ],
   "fresh": "b4d329317ffa9",
-  "generated_at": "2026-12-27T22:57:02.099Z",
-  "live": 6,
+  "generated_at": "2026-12-27T23:08:03.035Z",
+  "live": 4,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1650,14 +1638,14 @@
     "by_source": [
       {
         "label": "The Guardian — AI",
-        "median_s": 103,
-        "n": 3,
+        "median_s": 81,
+        "n": 4,
         "source": "guardian-ai"
       },
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 1450,
-        "n": 108,
+        "median_s": 1418,
+        "n": 117,
         "source": "gnews-ai"
       },
       {
@@ -1679,16 +1667,16 @@
         "source": "hn-fresh-ai"
       },
       {
+        "label": "Bluesky — AI posts from vetted newsrooms and reporters",
+        "median_s": 5067,
+        "n": 15,
+        "source": "bluesky-ai"
+      },
+      {
         "label": "Lobsters — AI",
         "median_s": 7321,
         "n": 2,
         "source": "lobsters-ai"
-      },
-      {
-        "label": "Bluesky — AI posts from vetted newsrooms and reporters",
-        "median_s": 7671,
-        "n": 14,
-        "source": "bluesky-ai"
       },
       {
         "label": "Anthropic / Claude incident history",
@@ -1727,6 +1715,12 @@
         "source": "techcrunch-ai"
       },
       {
+        "label": "Techmeme front page (AI-filtered)",
+        "median_s": 21036,
+        "n": 11,
+        "source": "techmeme"
+      },
+      {
         "label": "SCMP — Tech",
         "median_s": 21723,
         "n": 2,
@@ -1737,12 +1731,6 @@
         "median_s": 23917,
         "n": 3,
         "source": "bloomberg-tech"
-      },
-      {
-        "label": "Techmeme front page (AI-filtered)",
-        "median_s": 26417,
-        "n": 10,
-        "source": "techmeme"
       },
       {
         "label": "Financial Times — AI",
@@ -1772,8 +1760,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 2891,
-      "n": 221
+      "median_s": 2803,
+      "n": 233
     },
     "window_hours": 24
   }
