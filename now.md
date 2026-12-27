@@ -26,17 +26,17 @@ Also: [free tools](https://siren.watch/free-tools.html) · [verify a reading](ht
 
 ## Top 10 scored stories
 
-Newsroom window as of 2026-12-27 07:59 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
+Newsroom window as of 2026-12-27 08:11 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
 
 1. [Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip smuggling scandal (Yuan Gao/Bloomberg)](https://techmeme.com/261224/p2) — Techmeme front page (AI-filtered) · 2026-12-24 04:43 UTC · score 80.2 · compute
-2. [SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZnozbmtRTkRKZ1I4YXE2bTVtNlU4Yi1xal9mV2drSFpqYkhxSVdud1BDb3dFQnFhQjN3ejR6OUo2OTRnNmtKRjZQaEt2WE9rRnN3a2JDNmkzS0RQZVdSbW9BbGFFYk9qSThDSDJ4cjVMSVZLQmg1TTFUSDdtLWRfT1ZpZVpDTXkydlFvd2gxSTdMUDUyckhLS2wzVzdCazVzT0ZPa3lMcXh4aTRxSVR0TDJZU28?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 02:16 UTC · score 74.7 · attention
+2. [SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZnozbmtRTkRKZ1I4YXE2bTVtNlU4Yi1xal9mV2drSFpqYkhxSVdud1BDb3dFQnFhQjN3ejR6OUo2OTRnNmtKRjZQaEt2WE9rRnN3a2JDNmkzS0RQZVdSbW9BbGFFYk9qSThDSDJ4cjVMSVZLQmg1TTFUSDdtLWRfT1ZpZVpDTXkydlFvd2gxSTdMUDUyckhLS2wzVzdCazVzT0ZPa3lMcXh4aTRxSVR0TDJZU28?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 02:16 UTC · score 74.6 · attention
 3. [Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna) — Hacker News — newest AI submissions (2h) · 2026-12-26 15:20 UTC · score 73.5 · attention
 4. [Coinbase says attackers exploited a bug to steal a "small amount" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)](https://techmeme.com/261225/p9) — Techmeme front page (AI-filtered) · 2026-12-25 14:35 UTC · score 70.4 · attention
-5. [AI-powered hack hits over 50 Chinese payment firms, Caixin reports](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 05:35 UTC · score 67.2 · attention
-6. [South Korea Customs Probes Suspected AI Cyberattack](https://news.google.com/rss/articles/CBMia0FVX3lxTE93Z1prZjgycjdlN2VNZjFyT21fN1pSTUVjd00wb0FhM0dQZWE5UmNjSGsxaUV3VHdwaGpLSGdnSXJlTDJFalFsdGhUTW5zdWpBYm1tRmxBYlNPWm9vRkMxTGxDazhHU0hJeGtV?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-25 06:05 UTC · score 66.3 · attention
-7. [Stanford researcher says Claude Opus silently removed protein sequences from training data](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjlXU0E2OWlYc0s0QnlnWldnYS04dmFUZzIxemhKTkc1RlJQSWg1cGxNbE5FOHNiSDlpUzRqOERVVTZtaW9oTE9yZklpRjBKU2h6MUhQV3JsUzgteXZxbmN5a1QyeGpaYnRqdzdNNG53Q3owT0tKaVBubUQxYi1KU0I4VnVid2VxdW9tbUd5c2VvY2w1XzBadXRBSDdZdGVrbUg2aXFieXZYbmFDTUhScm9BYkl1dHdR?oc=5) — Google News — AI searches, last hour · 2026-12-25 05:34 UTC · score 65.0 · attention
+5. [AI-powered hack hits over 50 Chinese payment firms, Caixin reports](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 05:35 UTC · score 67.1 · attention
+6. [South Korea Customs Probes Suspected AI Cyberattack](https://news.google.com/rss/articles/CBMia0FVX3lxTE93Z1prZjgycjdlN2VNZjFyT21fN1pSTUVjd00wb0FhM0dQZWE5UmNjSGsxaUV3VHdwaGpLSGdnSXJlTDJFalFsdGhUTW5zdWpBYm1tRmxBYlNPWm9vRkMxTGxDazhHU0hJeGtV?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-25 06:05 UTC · score 66.2 · attention
+7. [Stanford researcher says Claude Opus silently removed protein sequences from training data](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjlXU0E2OWlYc0s0QnlnWldnYS04dmFUZzIxemhKTkc1RlJQSWg1cGxNbE5FOHNiSDlpUzRqOERVVTZtaW9oTE9yZklpRjBKU2h6MUhQV3JsUzgteXZxbmN5a1QyeGpaYnRqdzdNNG53Q3owT0tKaVBubUQxYi1KU0I4VnVid2VxdW9tbUd5c2VvY2w1XzBadXRBSDdZdGVrbUg2aXFieXZYbmFDTUhScm9BYkl1dHdR?oc=5) — Google News — AI searches, last hour · 2026-12-25 05:34 UTC · score 64.9 · attention
 8. [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering) — TechCrunch — AI · 2026-12-26 21:30 UTC · score 61.3 · compute
-9. [26-Year-Old Hacker Uses Claude Code and ARTEX to Breach 9 South Korean Banks, Exposing 68,000 People's Data](https://news.google.com/rss/articles/CBMivgFBVV95cUxQckFfY2JRQ2pwajBTSDYwZHhPc0VBRWYwd1Y0RTh1a3FhcDBsVnRmXzlfdEhnNkFVbmpNWE1oeldzVGVyd01FekFFSVQ1WHdDQzFsVGN1QklsOTBaYjRZTzdKZ0RHZDJvMl9iV0JoNEhSWlN2bWh6eENRUVZTRHBJVkpnSXZXU1R0U3poNURIVy1IR05FZ1JrOWgyWkRZVC10NWJwWElKVDlxRExUWnRncnhmNmJNYzZwSHFnYUFB?oc=5) — Google News — AI searches, last hour · 2026-12-26 05:51 UTC · score 61.1 · attention
+9. [26-Year-Old Hacker Uses Claude Code and ARTEX to Breach 9 South Korean Banks, Exposing 68,000 People's Data](https://news.google.com/rss/articles/CBMivgFBVV95cUxQckFfY2JRQ2pwajBTSDYwZHhPc0VBRWYwd1Y0RTh1a3FhcDBsVnRmXzlfdEhnNkFVbmpNWE1oeldzVGVyd01FekFFSVQ1WHdDQzFsVGN1QklsOTBaYjRZTzdKZ0RHZDJvMl9iV0JoNEhSWlN2bWh6eENRUVZTRHBJVkpnSXZXU1R0U3poNURIVy1IR05FZ1JrOWgyWkRZVC10NWJwWElKVDlxRExUWnRncnhmNmJNYzZwSHFnYUFB?oc=5) — Google News — AI searches, last hour · 2026-12-26 05:51 UTC · score 61.0 · attention
 10. [OpenAI to Drop ChatGPT and Codex Support for Intel Macs on January 15](https://news.google.com/rss/articles/CBMipgFBVV95cUxOd2tlWE9zVWZXWFUzdG1WVjVKTnZNX2tkMGRseVhBMFZMNVlzN0MwVU5BbmdIODJIZ2N3TzNkUVVqQjFoMFo4SDV2QnBERGU2VW50TDRWY3RlQWhWWHlOcnhPYmQxb1dIWlVvbFQ5aFVTZ01wNXRhdkNKOVZfMkNhQkFqWnA2S0ZnVXlJUHY1LUpvbi1OclRsbEdrTTFLVHdTYXowbnB3?oc=5) — Google News — AI searches, last hour · 2026-12-24 10:30 UTC · score 60.0 · attention
 
 ## Leaders most covered this week
@@ -46,13 +46,13 @@ Stories in the press naming each person over the last 7 days (Google News search
 - Sam Altman (OpenAI): 339 stories
 - Satya Nadella (Microsoft): 270+ stories
 - Elon Musk (xAI): 181+ stories
-- Mark Zuckerberg (Meta): 147+ stories
+- Mark Zuckerberg (Meta): 149+ stories
 - Dario Amodei (Anthropic): 145 stories
 - Jensen Huang (Nvidia): 143 stories
 - Greg Brockman (OpenAI): 88 stories
-- Yann LeCun (AMI Labs): 74 stories
-- Sundar Pichai (Alphabet): 73 stories
-- Mustafa Suleyman (Microsoft AI): 71 stories
+- Sundar Pichai (Alphabet): 77 stories
+- Yann LeCun (AMI Labs): 75 stories
+- Mustafa Suleyman (Microsoft AI): 70 stories
 
 ## Takeover Watch
 
