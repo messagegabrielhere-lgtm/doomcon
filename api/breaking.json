@@ -93,7 +93,7 @@
     {
       "breaking_at": "2026-12-27T04:08:40.135Z",
       "clock_skew": true,
-      "corroboration": 2,
+      "corroboration": 3,
       "earliest_published_at": "2026-12-27T02:53:41.000Z",
       "first_seen_at": "2026-12-26T16:08:26.069Z",
       "id": "b435941b677da",
@@ -109,10 +109,12 @@
       "live": true,
       "outlet": "reuters.com",
       "outlets": [
+        "asiaone.com",
         "bloomberg.com",
         "reuters.com"
       ],
       "rule": [
+        "two outlets within 20 min",
         "tier-one outlet plus one more"
       ],
       "sightings": [
@@ -141,6 +143,14 @@
           "url": "https://bsky.app/profile/reuters.com/post/3n5mvyqrpsq2p"
         },
         {
+          "outlet": "asiaone.com",
+          "published_at": "2026-12-27T05:54:06.000Z",
+          "source": "gnews-ai",
+          "tier1": false,
+          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports, Digital News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOejJSRm5IOGtCR1ZjYUVxSE4zdzFwM1RxQkYxUkZ0bWVvcy1jdU1kSDNWcER6VWxPcm9tSHlUX3lIWVUxMGNNRTd3bnoyVnYwcjVBNnlwRU1KMnhHMlRUQ1BiZTVZNG5tNjB1NTI2X3l3aU9wcFlJNWl6M2J1WDFjcV9nalVtdW9mTjdQMjE2X05yX184Q2NoQVZoU29pUQ?oc=5"
+        },
+        {
           "outlet": "techmeme.com",
           "published_at": "2026-12-27T06:30:45.000Z",
           "source": "techmeme",
@@ -153,6 +163,7 @@
       "sources": [
         "bloomberg-tech",
         "bluesky-ai",
+        "gnews-ai",
         "techmeme",
         "wires-ai"
       ],
@@ -1655,7 +1666,7 @@
     }
   ],
   "fresh": null,
-  "generated_at": "2026-12-27T06:41:07.539Z",
+  "generated_at": "2026-12-27T06:52:08.809Z",
   "live": 4,
   "rules": {
     "keep": 30,
@@ -1708,14 +1719,14 @@
     "by_source": [
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 1729,
-        "n": 52,
+        "median_s": 1910,
+        "n": 56,
         "source": "gnews-ai"
       },
       {
         "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
-        "median_s": 5274,
-        "n": 14,
+        "median_s": 5256,
+        "n": 15,
         "source": "wires-ai"
       },
       {
@@ -1818,8 +1829,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 5337,
-      "n": 157
+      "median_s": 5328,
+      "n": 162
     },
     "window_hours": 24
   }
