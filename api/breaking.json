@@ -101,6 +101,7 @@
         "05840f790bf08b12",
         "26450c0d6753f351",
         "8827a0b1844a3b5c",
+        "af60653dd6aa8528",
         "e141918fb794f573",
         "fc57ff20f37553c3"
       ],
@@ -138,12 +139,21 @@
           "tier1": true,
           "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
           "url": "https://bsky.app/profile/reuters.com/post/3n5mvyqrpsq2p"
+        },
+        {
+          "outlet": "techmeme.com",
+          "published_at": "2026-12-27T06:30:45.000Z",
+          "source": "techmeme",
+          "tier1": false,
+          "title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
+          "url": "https://techmeme.com/261227/p5"
         }
       ],
       "source": "wires-ai",
       "sources": [
         "bloomberg-tech",
         "bluesky-ai",
+        "techmeme",
         "wires-ai"
       ],
       "tier1_outlets": [
@@ -1645,7 +1655,7 @@
     }
   ],
   "fresh": null,
-  "generated_at": "2026-12-27T06:29:07.797Z",
+  "generated_at": "2026-12-27T06:41:07.539Z",
   "live": 4,
   "rules": {
     "keep": 30,
@@ -1698,15 +1708,9 @@
     "by_source": [
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 1878,
-        "n": 45,
+        "median_s": 1729,
+        "n": 52,
         "source": "gnews-ai"
-      },
-      {
-        "label": "Hacker News — newest AI submissions (2h)",
-        "median_s": 5160,
-        "n": 2,
-        "source": "hn-fresh-ai"
       },
       {
         "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
@@ -1715,9 +1719,15 @@
         "source": "wires-ai"
       },
       {
+        "label": "Hacker News — newest AI submissions (2h)",
+        "median_s": 6069,
+        "n": 3,
+        "source": "hn-fresh-ai"
+      },
+      {
         "label": "Bluesky — AI posts from vetted newsrooms and reporters",
-        "median_s": 8493,
-        "n": 16,
+        "median_s": 8042,
+        "n": 17,
         "source": "bluesky-ai"
       },
       {
@@ -1781,16 +1791,16 @@
         "source": "infoq-ai"
       },
       {
+        "label": "Techmeme front page (AI-filtered)",
+        "median_s": 37145,
+        "n": 9,
+        "source": "techmeme"
+      },
+      {
         "label": "TechCrunch — AI",
         "median_s": 37876,
         "n": 2,
         "source": "techcrunch-ai"
-      },
-      {
-        "label": "Techmeme front page (AI-filtered)",
-        "median_s": 38413,
-        "n": 8,
-        "source": "techmeme"
       },
       {
         "label": "SCMP — Tech",
@@ -1808,8 +1818,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 6069,
-      "n": 147
+      "median_s": 5337,
+      "n": 157
     },
     "window_hours": 24
   }
