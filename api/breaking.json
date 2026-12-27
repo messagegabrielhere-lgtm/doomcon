@@ -55,7 +55,7 @@
         "78f8268befa7302e"
       ],
       "latency_s": 463,
-      "live": true,
+      "live": false,
       "outlet": "tradingkey.com",
       "outlets": [
         "newsbreak.com",
@@ -1643,8 +1643,8 @@
     }
   ],
   "fresh": "b38aa32d2f0ce",
-  "generated_at": "2026-12-27T05:00:08.247Z",
-  "live": 4,
+  "generated_at": "2026-12-27T05:11:06.898Z",
+  "live": 3,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1696,9 +1696,15 @@
     "by_source": [
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 2336,
-        "n": 57,
+        "median_s": 1946,
+        "n": 69,
         "source": "gnews-ai"
+      },
+      {
+        "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
+        "median_s": 5602,
+        "n": 15,
+        "source": "wires-ai"
       },
       {
         "label": "Hacker News — newest AI submissions (2h)",
@@ -1707,22 +1713,16 @@
         "source": "hn-fresh-ai"
       },
       {
-        "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
-        "median_s": 6333,
-        "n": 13,
-        "source": "wires-ai"
+        "label": "Bluesky — AI posts from vetted newsrooms and reporters",
+        "median_s": 7019,
+        "n": 14,
+        "source": "bluesky-ai"
       },
       {
         "label": "Bloomberg Technology",
         "median_s": 9009,
         "n": 3,
         "source": "bloomberg-tech"
-      },
-      {
-        "label": "Bluesky — AI posts from vetted newsrooms and reporters",
-        "median_s": 9269,
-        "n": 12,
-        "source": "bluesky-ai"
       },
       {
         "label": "IEEE Spectrum — AI",
@@ -1806,8 +1806,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 6402,
-      "n": 148
+      "median_s": 4840,
+      "n": 164
     },
     "window_hours": 24
   }
