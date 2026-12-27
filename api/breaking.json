@@ -208,7 +208,7 @@
         "d4f946fd081b1d2f"
       ],
       "latency_s": 944,
-      "live": true,
+      "live": false,
       "outlet": "fool.com",
       "outlets": [
         "fool.com",
@@ -322,8 +322,8 @@
       "live": true,
       "outlet": "reuters.com",
       "outlets": [
+        "aol.com",
         "gizmodo.com",
-        "kelo.com",
         "reuters.com",
         "techcrunch.com"
       ],
@@ -341,20 +341,20 @@
           "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
         },
         {
-          "outlet": "techcrunch.com",
-          "published_at": "2026-12-27T19:33:24.000Z",
-          "source": "bluesky-ai",
-          "tier1": true,
-          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-          "url": "https://bsky.app/profile/techcrunch.com/post/3n5oekqxkcv2t"
-        },
-        {
           "outlet": "gizmodo.com",
           "published_at": "2026-12-27T20:21:57.000Z",
           "source": "gnews-ai",
           "tier1": false,
           "title": "Google Says It’s Adding Safeguards to Gemini Aimed at Preventing a Cryptography Apocalypse",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNFB6NFhJZjR6YjRpVmQyNXpDQzZnUG5PaEppVUJ0S1JhWnlITnNnREtuRF9wanhqQlI3TmkxM2N2Mjk3RWJLdXRSMEgzTUxhbDByZFp1bDVTU29SQklqU240dTBJLXVYRG0wWk9yaXlaVEJEZ1JfSzI2Q20wS2JUVVJmSzBFTVk3bXVIMEpxNWEyZ2Z0NjRvdXFqaHluNUI2R3pKMG9scGwxV194QmRzMUlsNWFteWhpZHdEVw?oc=5"
+        },
+        {
+          "outlet": "aol.com",
+          "published_at": "2026-12-27T21:36:37.000Z",
+          "source": "gnews-ai",
+          "tier1": false,
+          "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ2tLbWdUaEp4NFhVRno3TGU3RFAyOWR6QWxUM1RUdnRnajVnTl9qN2M2ME9ZazREVlcxQ1IzTDVmYUhKMHI5ZTFjeFU1ZTBMRXVMTW5lMTg0aXBncHpYX011TE9abVA0amRYcnhZNDdhbFJoZlVNT0RpZTdtT3p2MTk5NGhaZw?oc=5"
         },
         {
           "outlet": "reuters.com",
@@ -371,14 +371,6 @@
           "tier1": true,
           "title": "Google rolls out Gemini safeguards to curb cryptography risks",
           "url": "https://bsky.app/profile/reuters.com/post/3n5olnfr25623"
-        },
-        {
-          "outlet": "kelo.com",
-          "published_at": "2026-12-27T21:48:03.646Z",
-          "source": "gnews-ai",
-          "tier1": false,
-          "title": "Google rolls out Gemini safeguards to curb cryptography risks",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNckFRQ21TVEdhMmE2YWZnREpPN0dCM3pfUlYxQTAyQ3hQVGllaE1UWXFjNjMwRzlIWmtRcnRCQmwwelc4dzk5QTludDZYRW5ZZ1g1LVVXN2JySGp3MVZ4UVRZRWlrZWRxeGpzU3pjQUFGM2ExUDZOem96elBMbUZpNEJuN2xBTk05aGpPN2ZOeHBBcFNC?oc=5"
         }
       ],
       "source": "wires-ai",
@@ -1635,8 +1627,8 @@
     }
   ],
   "fresh": "bbfbc19a5c6be",
-  "generated_at": "2026-12-27T21:59:57.330Z",
-  "live": 6,
+  "generated_at": "2026-12-27T22:10:57.546Z",
+  "live": 5,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1694,8 +1686,8 @@
       },
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 1553,
-        "n": 107,
+        "median_s": 1544,
+        "n": 115,
         "source": "gnews-ai"
       },
       {
@@ -1723,16 +1715,16 @@
         "source": "lobsters-ai"
       },
       {
+        "label": "Bluesky — AI posts from vetted newsrooms and reporters",
+        "median_s": 8932,
+        "n": 12,
+        "source": "bluesky-ai"
+      },
+      {
         "label": "Anthropic / Claude incident history",
         "median_s": 9443,
         "n": 1,
         "source": "anthropic-status"
-      },
-      {
-        "label": "Bluesky — AI posts from vetted newsrooms and reporters",
-        "median_s": 9783,
-        "n": 11,
-        "source": "bluesky-ai"
       },
       {
         "label": "Simon Willison",
@@ -1810,8 +1802,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 3008,
-      "n": 211
+      "median_s": 2960,
+      "n": 220
     },
     "window_hours": 24
   }
