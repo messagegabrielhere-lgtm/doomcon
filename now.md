@@ -26,33 +26,33 @@ Also: [free tools](https://siren.watch/free-tools.html) · [verify a reading](ht
 
 ## Top 10 scored stories
 
-Newsroom window as of 2026-12-28 14:41 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
+Newsroom window as of 2026-12-28 14:52 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
 
 1. [Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips](https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXFtWTB6LUh2OWpMeXFMUXJYRVdROGdUbnAyOUZLOTByc2dJQ2pPaUJXd0lEdU15YjI0SDQ1U3Y4TVpseG1CaS1kZG5mamY2bEN2d2RaX2VMYjc1dWtVal9hTkRZSGVTMDU1S2lWd2NfdGFLd2t2NWVFYXNTLUxFOWE4eTU0M1NLWDFfVkI0X2NZY3dKS3p4ZlA4UlBDMXBmTUVHaC1qa1VMMkVZa1lj?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-28 05:45 UTC · score 89.1 · compute
-2. [Google rolls out Gemini safeguards to curb cryptography risks](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 21:37 UTC · score 83.2 · attention
-3. [France’s Mistral AI Suffered Cyberattack in November, AFP Says](https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 19:46 UTC · score 81.8 · attention
-4. [AI debt insurance cost surges to record level](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTy1fQTAxdWVwc0Q4Um10XzhwT1doYk03X2ZnRW5jU2NjQTN3MDV3Yk13ZkNKMEhwQmVVbzZmbXpPRE1rZHJYTXlWZVhEYXBqcTRZVUdublNYLS1QY1k1Yzd3ckc2ZGhrZW1kRjNmbW5DOVpHNENtbmE3MFBzTXVBdnNlVlg?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 17:00 UTC · score 72.7 · attention
+2. [Google rolls out Gemini safeguards to curb cryptography risks](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 21:37 UTC · score 83.1 · attention
+3. [France’s Mistral AI Suffered Cyberattack in November, AFP Says](https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 19:46 UTC · score 81.7 · attention
+4. [AI debt insurance cost surges to record level](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTy1fQTAxdWVwc0Q4Um10XzhwT1doYk03X2ZnRW5jU2NjQTN3MDV3Yk13ZkNKMEhwQmVVbzZmbXpPRE1rZHJYTXlWZVhEYXBqcTRZVUdublNYLS1QY1k1Yzd3ckc2ZGhrZW1kRjNmbW5DOVpHNENtbmE3MFBzTXVBdnNlVlg?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 17:00 UTC · score 72.6 · attention
 5. [26-Year-Old Hacker Uses Claude Code and ARTEX to Breach 9 South Korean Banks, Exposing 68,000 People's Data](https://news.google.com/rss/articles/CBMivgFBVV95cUxQckFfY2JRQ2pwajBTSDYwZHhPc0VBRWYwd1Y0RTh1a3FhcDBsVnRmXzlfdEhnNkFVbmpNWE1oeldzVGVyd01FekFFSVQ1WHdDQzFsVGN1QklsOTBaYjRZTzdKZ0RHZDJvMl9iV0JoNEhSWlN2bWh6eENRUVZTRHBJVkpnSXZXU1R0U3poNURIVy1IR05FZ1JrOWgyWkRZVC10NWJwWElKVDlxRExUWnRncnhmNmJNYzZwSHFnYUFB?oc=5) — Google News — AI searches, last hour · 2026-12-26 05:51 UTC · score 70.7 · attention
 6. [Coinbase says attackers exploited a bug to steal a "small amount" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)](https://techmeme.com/261225/p9) — Techmeme front page (AI-filtered) · 2026-12-25 14:35 UTC · score 66.4 · attention
-7. [Mistral AI Breach Exposed Vibe Sandboxes, Customers Told Seven Weeks Later](https://news.google.com/rss/articles/CBMiakFVX3lxTE94M0RtTks5U2ZjV29qM3VPNXRNNkRxVjUtWi03WGlRUVJQMlpkZmVPOWFMSEJuWk15SDVuMVFwb2R0amVGa1FXbWZGWk5BWVJucXEtVkFHaUNFbDdjOTZyVEFlNEtwVDZwdEE?oc=5) — Google News — AI searches, last hour · 2026-12-28 13:06 UTC · score 66.2 · attention
+7. [Mistral AI Breach Exposed Vibe Sandboxes, Customers Told Seven Weeks Later](https://news.google.com/rss/articles/CBMiakFVX3lxTE94M0RtTks5U2ZjV29qM3VPNXRNNkRxVjUtWi03WGlRUVJQMlpkZmVPOWFMSEJuWk15SDVuMVFwb2R0amVGa1FXbWZGWk5BWVJucXEtVkFHaUNFbDdjOTZyVEFlNEtwVDZwdEE?oc=5) — Google News — AI searches, last hour · 2026-12-28 13:06 UTC · score 66.1 · attention
 8. [OpenAI resumes testing model that wrote poetry and held a wedding](https://news.google.com/rss/articles/CBMipwFBVV95cUxOamt2ZncxSUNIYnpGVGpFeXJVbTFPbkFya2VISDFoS25XN3pqODZ0aEw2dDA1RU00NkJKSHZiU0Jaek1FM2g5UGNIdGdtSWZPZ1pMUTNSdnExWUpjVW9fUWQ1akJPSDk1UFZtTmpGSndtLTlTaTV0ckEzaU16M21KZmpoN0phdDBaejczYnJLM3hzd1gybi1CT3k2TGFqRWVpWHZxekM2OA?oc=5) — Google News — AI searches, last hour · 2026-12-24 10:50 UTC · score 65.5 · attention
-9. [Anthropic Employee's Post Saying Claude Should Be "Allowed to Kill" Sparks Backlash](https://news.google.com/rss/articles/CBMigwFBVV95cUxOczhVNVdaM3NJU1h4SnNpYWJzeHlUbzlQMzA4Rlp1LWlESHl3ZnRPeUlzZGVxRUVKUXhCbFJwbzc2dVBoek8tTDZlX3hmYWlUSFhDaE9TVk5QTzRxQ3JGOWYtOWU2ai1Va01jTHNteFZvX3VUNzgyQW1rdWdLLXFCTXo1OA?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 17:21 UTC · score 63.6 · attention
+9. [Anthropic Employee's Post Saying Claude Should Be "Allowed to Kill" Sparks Backlash](https://news.google.com/rss/articles/CBMigwFBVV95cUxOczhVNVdaM3NJU1h4SnNpYWJzeHlUbzlQMzA4Rlp1LWlESHl3ZnRPeUlzZGVxRUVKUXhCbFJwbzc2dVBoek8tTDZlX3hmYWlUSFhDaE9TVk5QTzRxQ3JGOWYtOWU2ai1Va01jTHNteFZvX3VUNzgyQW1rdWdLLXFCTXo1OA?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 17:21 UTC · score 63.5 · attention
 10. [Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip smuggling scandal (Yuan Gao/Bloomberg)](https://techmeme.com/261224/p2) — Techmeme front page (AI-filtered) · 2026-12-24 04:43 UTC · score 63.1 · compute
 
 ## Leaders most covered this week
 
 Stories in the press naming each person over the last 7 days (Google News search). Coverage is not a statement by the person.
 
-- Sam Altman (OpenAI): 339+ stories
-- Elon Musk (xAI): 177+ stories
-- Satya Nadella (Microsoft): 169+ stories
-- Dario Amodei (Anthropic): 160 stories
-- Mark Zuckerberg (Meta): 159+ stories
+- Sam Altman (OpenAI): 338+ stories
+- Elon Musk (xAI): 178+ stories
+- Satya Nadella (Microsoft): 167+ stories
+- Mark Zuckerberg (Meta): 160+ stories
+- Dario Amodei (Anthropic): 159 stories
 - Jensen Huang (Nvidia): 158 stories
 - Geoffrey Hinton (University of Toronto): 149 stories
-- Greg Brockman (OpenAI): 95 stories
-- Sundar Pichai (Alphabet): 84 stories
+- Greg Brockman (OpenAI): 94 stories
 - Ilya Sutskever (Safe Superintelligence): 82 stories
+- Sundar Pichai (Alphabet): 81 stories
 
 ## Takeover Watch
 
