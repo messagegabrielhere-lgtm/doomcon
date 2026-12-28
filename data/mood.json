@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-28T19:05:58.572Z",
-  "news_generated_at": "2026-12-28T19:05:58.572Z",
+  "generated_at": "2026-12-28T19:42:17.402Z",
+  "news_generated_at": "2026-12-28T19:42:17.402Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,36 +18,49 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 151,
+    "headlines_naming_a_company": 156,
     "companies_on_roster": 10,
     "companies_with_headlines": 9,
-    "negative_pair_share": 0.109
+    "negative_pair_share": 0.071
   },
   "glance": {
     "leading": {
-      "id": "meta",
-      "name": "Meta",
-      "index": 5.3
+      "id": "apple",
+      "name": "Apple",
+      "index": 12
     },
     "trailing": {
-      "id": "microsoft",
-      "name": "Microsoft",
+      "id": "google",
+      "name": "Google",
       "index": -6.4
     },
     "most_discussed": {
-      "id": "openai",
-      "name": "OpenAI",
-      "headlines": 45
+      "id": "anthropic",
+      "name": "Anthropic",
+      "headlines": 42
     }
   },
   "companies": [
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 1,
-      "index": 0,
-      "mean_headline": 0,
+      "headlines": 2,
+      "index": 12,
+      "mean_headline": 1.5,
       "sample": [
+        {
+          "id": "87499cab690ed0da",
+          "title": "Apple wins document order against OpenAI, but must narrow its searches",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS09ZbVFsT0UxT0hlaGs1ZlE0VEhBakxRcEt0bTh4b19NX0V1QXFLQ2pIWlVxVmpwcHlsYjgxbV9RbUhsVDJndmpDOFJadDNZTHE4NmE5eTNMLUZKdkx4UXdOb2dfR2dOdXg5MHlmbS1iemd4NEkyNnJpaGRpek5NLWdBZWhDcmtTOG9XMDVqNGZNWUFRRDBPOGptRF9iMWNwTnhn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:29:00.000Z",
+          "score": 3,
+          "positive": [
+            "wins"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "aafd1d8444a294eb",
           "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
@@ -64,10 +77,45 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 45,
-      "index": -1.8,
-      "mean_headline": -0.2,
+      "headlines": 42,
+      "index": 0.4,
+      "mean_headline": 0,
       "sample": [
+        {
+          "id": "87499cab690ed0da",
+          "title": "Apple wins document order against OpenAI, but must narrow its searches",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS09ZbVFsT0UxT0hlaGs1ZlE0VEhBakxRcEt0bTh4b19NX0V1QXFLQ2pIWlVxVmpwcHlsYjgxbV9RbUhsVDJndmpDOFJadDNZTHE4NmE5eTNMLUZKdkx4UXdOb2dfR2dOdXg5MHlmbS1iemd4NEkyNnJpaGRpek5NLWdBZWhDcmtTOG9XMDVqNGZNWUFRRDBPOGptRF9iMWNwTnhn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:29:00.000Z",
+          "score": 3,
+          "positive": [
+            "wins"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "613904ece071c451",
+          "title": "Amazon sends unexpected message to Meta and OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGRQbEpYUUNOYl94ZnJnNVAxUFludF91eFh4a2gxZHRDVDFZa1FLRlVFZDJrNWVzaUpuNjQ1WGR5Q04xc1FIb19nQms5VkM3bEwzYzBMaDFBR3JvY3d4MHFyZ0MweVdDWmpjejRmM2hKUUUxdjRoQVJDSUtLbjk0bkVBdEtKQkFseG1ZdTAybkphekx1dkpwQk9vaWI2WEQ3M2c?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:17:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "2d46787e73b160f7",
+          "title": "Woman challenging tax break for Oracle, OpenAI data center near Saline in court",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOblNWX1lHSmR0ZFFCWnpIcnJramRyZlBLS0VOd3d6MXZ4ZTA0bWJVanowenFFZHhNZWtYVjFmVDNTdlphNGhWaGRNWXhBYXpzMklCQ0VKMDE1S1ZPcUFKVmxfdjRaSzRteDhQOVA5YVdVQnVCUHpnWVdjdTI5d2xpVDNrV0dLcnBUOHVRUHZuejM5cFNSSEdjZGdqeHU4aEFoRUltRzlLM014d1R2Z0ZuYng1MTFGZWFnczMySUlpaUVZdFBweVFF?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:09:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "aabfd644e2b0df89",
           "title": "Court filings reveal claims of rushed AI safety reviews at OpenAI",
@@ -122,85 +170,36 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "561ad74ce91cfc2a",
-          "title": "Bad News for Oracle: OpenAI “Must Go Public Next Year,” and It Reportedly Just Missed Its Q4 Target",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTHpIWXllcmd6cEVmMHhhSEFWLXZpUkxpR3IyMmdfQ3pDLTJwWGozYTk3R0tyM09uSC05N1JKUEt6bk54WndONlpXejlpZU9TcXVZclNrS1B3Z3V2WU4wVlNWSExlZVVveUFPOWxQNEsydVFvLW1VbTdIUUc0Y3RLeE91VUhTTWFmcDNXY09TN29tUmxqakNHTXpaRnRELTBqeDlVaUplWXl6UEZXWnI2Q2dTWFdhWnA1dGw2ZWYzcU9LekNXZ3h0LXEzUWNIanZoWHBjczNVX0JhbHF6SVdIQURGcHdLanU0WlJiRnNxSHBHQ3lr?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T18:21:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "33aefc09365b4a14",
-          "title": "AWS details OpenAI agent preview that keeps task context for days",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPemZ2al90eWlsRWU1MWw4dThqTUlWNmxsZ0QzTkx2Yno2Vi0zYVV4QU1rdmtfU0lXUTVoQ0tBbGp0Q29FWWVBU2ppR3M0c1VGX2ZpMUdiVHk0dGFTUDg2Xzc5QTloRUJsWFAwNVQyS2hDUjlGYlpud3pOX0JoUnRiSkFRbTczYUlHa0tfdXJBaXlJOXRFWW9tV1pxWXNnSXZQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T18:18:15.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "3ba2c6618f19f4c3",
-          "title": "OpenAI, Anthropic face AI safety allegations as 7 researchers flag concerns over model releases and safeguards | Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxObUlDZ0h5ZW0yb3BaNTRRMkVJU0tTU0twNjVrdEsweVBSQlpsNnJaU2JtR3V4d082UG96SzZPNE82YkYxY29Ed01DZFAzQ2tGVGtUQndnbFVBTVJHZlVvaE8zcndEakxyTXpJWmZRNjh6d0RiajVnTExIMF91SVNnYURDbzB3eDRSTUFvTUR0bDY5YnZQVnlYT1o2MnFMVXNlR2V6ME94NVYxRUZyS2xUQVhhc000MEJZWEVjeXJkTGpXZ2dleTlVbE55V0Ezb01tNnMyOHBtU0JzU1Q1M0U0aVlXTURUMEJwRzVBSFQzbm1qc01xOXRaNVk5eE13ZFhfU3FHQlVqQlFlTlBz0gGSAkFVX3lxTE1nT3B1bjFYazNxLTlSb3h4SzhvUnJnVzhMd0k3dDlRWVBFdzlsbEdELWxEZ0lrcEI0NWIxdDhnNkU1M1c0Y3JWeWNpYnBid1RqS0VlN0E0aTBFQ3JQUXRzelFlQnRhUkZJbVloS3lMOFhUOFc5NFplSFJlWnpBUGFkWXBJWUhJWnF0Q1ZJeTBIQjZSUmU3bFlqZENneGVUek5hM0pTVjVPMjRhZzdBTU9oZW9YUXB3N3U1YmxZNXJFd0pqb0xaZVo0dExnZFVoTE9DOU5HajVkWTlKZnhrZ0lPMlZlV0pzcHpyMjB6UXFTSEtSbFFQZWZqM1BzUThZYWJmV2FYUFV1Ykdra1NHX2dxU2c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T18:13:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 20,
-      "index": -5.6,
-      "mean_headline": -0.7,
+      "headlines": 18,
+      "index": -2.2,
+      "mean_headline": -0.3,
       "sample": [
         {
-          "id": "dcd9f4af556de110",
-          "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain — report cites $100,000 cash payment, perks, and fixer photo",
-          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxONl9qdmcwVkRTV05fQnVJS3BCQ1pJdzVoX2swN0VLTUk5cHJkWVRtQ3BpZVlvYkpkTmFnOGlIdXNZRmtyZ3RGM18wUldSVFBvanRsX3dVYTJXUnVNeDZDMHoyWEgtZWNqcmdFMllFeVAyX25PaEhQVVdueHhGVExsNDlFTEp6VWhXR3N2QzUxdGxNY1cwTURLU25pUUdyU2pMbm1xMFdfN29nb3Z0bzhPMzBHV1BlNmt6SDc2RTFfR2NZZnJhVGJWUTFkQnVCVkdqeDd2NWs2WEJ0bHZzQ2RnMUh5M244Qkp6S3drSWprRm1xMVplcXNLTFFKZWpKUDJ5VzdNQ281M0J5X3Y3OXU5U19PUFJ5c0dmU1hubGoyLU9jUzlhek1WYUJFcE9IYU1RbkpEaUQwa3ZrQ0hFY3BsMGFEeGZGTW80UXdtRWg2eHo?oc=5",
+          "id": "3a85523a17d434af",
+          "title": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZjFYTGFWU1FvOU9nbGY5bHcwRzNFQjhubWt4LWhib1RjZGRjRHVQS0RtWkl6UkZlR3BKNl9MMjlZNUs2UEdwTjFSOGNSMFJ1TWxVVjJRSTVkREh5RkFJV05CNmdSMjRUNzRLSGp2R0lRRV9xdmoyRVFWMWVMU2JRaXJtSjFXZFJyT2thRWdlblUtQV9JMnJ1Vk1qWkpfdWowNkdQa0U3Zw?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-28T17:35:00.000Z",
+          "published_at": "2026-12-28T19:33:17.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "15b74acbef56a13e",
-          "title": "NVIDIA To Release A 2-Trillion Parameter Flagship Nemotron Model Next Year, Reveals Researcher",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQlN1N3AxTkNJUG52X1U4WG5ZODdXRVpyQkJreU9QX0dyU0k0WUwyMXNjOERvMWpWZC16Tk9WMWpWUTFvRHg5djlvdDNWSWp1UlBfd2k1azZNS0toVE5kLTl5TDhmU2VyRGppYWd3ZElyNHUzRUZHdXYybk5EVTVZT2ZWYXNES3IxSWZhSTBDb1M4Y3hRa2JXU0RxTlVucnlxU2x2dWNkU0h2V2xJVTF2Q1c4RG9HS1NmcXNNbw?oc=5",
+          "id": "99dc9ed67b66ed12",
+          "title": "Moritz: 'Bank of Nvidia' dries up, AI startups face 2027 squeeze",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRG1HZDZCSzVuRGhtVWxrU1k5TXVFRU9QNzhGbENXVVpPNy05WDU5ZnROTDVTNGlacUMtZlY2MHpCSnh2R2ExVFJYalNIMXo0U005VW8tay1CM05qVUtWcXpla3hEaTc3ODhBejBQLVBuekpSQ2NWN1RmU0FJOVMyQnJQVndITzdXblVrX0g2V0lad29GM2R1eXl3?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-28T17:25:19.000Z",
+          "published_at": "2026-12-28T19:10:32.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "23941e00ee45441a",
-          "title": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTktNSWxjM3ZyLUIxcjZFRzVkUThIV1JhYjRHczYyUUZxbTloY0ZaV2ZFaWhnMXp0b2V4bng5ZFdfenJ0TjlCcG40WHplcVNza1FLbDBfQVgyRU0xTEFDNlVVak0wYlU5eGQzS2NmSjl0WUNPVy1QYzEyUENvcUJlZnh3REZxb1E4bndzR2w0UHhIaFI1bElGMEtOelhSR1llSW5MLVY0cWNBc0NjOHBXelcyYThZbjFteGtXX05n?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T17:18:22.000Z",
-          "score": -5,
-          "positive": [
-            "soar"
-          ],
-          "negative": [
-            "risk",
-            "warnings"
-          ],
           "clickbait": []
         },
         {
@@ -237,24 +236,33 @@
           "clickbait": []
         },
         {
-          "id": "5557226906b634a9",
-          "title": "Watch Megaspeed Charged in Singapore Probe of Nvidia Diversion",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTBkcUc0MFVvakgxc3N4Q1hxUmxSdHVlbVNtSVM0VU9qVUp2eUUxZTRTcm5yS1R1YW1CbkprUEJrdFdxNEZkcGJxLThuMERtVW5IcU5JS0UzS0RnSENiUXAtcERNTlJWdklacWJCVFFWTEtiTjl2U1lQS3l4ODRQVXJsLTRGYWtDQmV3ampuMV8tanFyZ3YtdVdXTDY4RjVQQlhsb2ltWkhjR0RvUzRwTA?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-28T09:40:47.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "probe"
-          ],
-          "clickbait": []
-        },
-        {
           "id": "b415ea5c9816cfc9",
           "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXFtWTB6LUh2OWpMeXFMUXJYRVdROGdUbnAyOUZLOTByc2dJQ2pPaUJXd0lEdU15YjI0SDQ1U3Y4TVpseG1CaS1kZG5mamY2bEN2d2RaX2VMYjc1dWtVal9hTkRZSGVTMDU1S2lWd2NfdGFLd2t2NWVFYXNTLUxFOWE4eTU0M1NLWDFfVkI0X2NZY3dKS3p4ZlA4UlBDMXBmTUVHaC1qa1VMMkVZa1lj?oc=5",
           "source": "wires-ai",
           "published_at": "2026-12-28T05:45:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "b5550fe4e65e5ba0",
+          "title": "Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi (Shikhar Gupta/CNBC)",
+          "url": "https://techmeme.com/261228/p2",
+          "source": "techmeme",
+          "published_at": "2026-12-28T05:35:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8f42c7a23ea53ac8",
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://bbc.co.uk/news/articles/c6wyy9080x2mo",
+          "source": "bbc-tech",
+          "published_at": "2026-12-28T03:37:58.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -266,9 +274,66 @@
       "id": "anthropic",
       "name": "Anthropic",
       "headlines": 42,
-      "index": -4,
-      "mean_headline": -0.5,
+      "index": -1.7,
+      "mean_headline": -0.2,
       "sample": [
+        {
+          "id": "3b54dc32ce56f918",
+          "title": "Anthropic disables undocumented Claude Desktop scanner that could check more than 120 data points",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0xiZFhfWGVpTTUzai10cnlNbmJ2bUplNXNlMUpxWU9iQXYyR3VLOGlQTUkzdkVMWG9DQ0lJZlV5d2pNQjhBc0JYeGxQdU8tNnBUcDctLWN6STRKSWFLUUZ5SEl4WlJaMEtzUHNTM1dKbFlLM19MNUNYYU1DRm1aRC0zT01OMjdqWWlVUjRmWVlBajloaE5pa0JKWlNuLW9XenNZMlNRUQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:35:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "483588c80a964b4a",
+          "title": "Cryptographer Calls Out Anthropic Over a Claude Study Backed by ‘1,600 Lines of Nothing’",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzc3ZTJDYjlJZHZSbWswM180LUNWWmxZc2RSdVRXQUt1czVzQXJxUUFwLWhpSmRaTUZsTkRKaEctU2l4Z0hNR1FLbnBMVFUtNnNYaTczb3BmQkxmT005bmV1dXdyUFdrUEttWHlUVXlrZTJXQkN6NVduay1GZy1nUllEMlptbnlWQjEwTWIwZVlLcUVUQTB0bkFFeWVScGo0TDVOVHp4UC1RTTZ6RnFveWdRNm8?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:25:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "25ddfc3762cfb62b",
+          "title": "Anthropic Revised Security Rules About 8 Days Before Opus 4 Launch",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQzhJNlhDRnhTY3pHX2pjUm5jZy1MYkhNXzBCU0xyT3N1bzc4VU95S1RMWlhjaGRqNG40emZqdkJzYjhCck1QRFBDQkxKbWVRbTY5MWQyVGQ5X3owaFQzWWVScFdfa1k2cWJ4ZGNJMUhOWHNsV3N2SUI2d3Zuc3UwNWhGRlh2X0RrcldFcXV0Qm1MWlpJM2hfdjdfWlV0VlJMRi1nYVVacUtEdmhObk5FTjNHN08ta3N3QmtZN0xzX0ZHMExTaDV1T0tOT2JzUnM3eERmM2lmbkdVeFYzcG5xQS04dGkyQWhtNGlv?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:24:02.000Z",
+          "score": 3,
+          "positive": [
+            "launch"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "74630e36c91523ce",
+          "title": "My takeaways from the METR embedded assessments of Anthropic",
+          "url": "https://lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic",
+          "source": "lesswrong",
+          "published_at": "2026-12-28T19:08:34.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "428d42bdda23ba83",
+          "title": "Thoughts on Anthropic's Waiting Period Pilot",
+          "url": "https://lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot",
+          "source": "lesswrong",
+          "published_at": "2026-12-28T19:06:29.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "fb5aa7b2b9e04efa",
           "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
@@ -301,71 +366,27 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "424061eba5f0c022",
-          "title": "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2M5RE5ZblhrS0FHekRLYjhvUEo5TlV1WUpsamMwT01OU21GaDFjd21PeHVvYkJsd1hGdkpTSWgycnJzLW1oSGd3aUludEtJLWxxWm5KbFU0VlI0WUdVN1A4WmN4VXItTzBOWG9HUHk1OW5ZWmxhSERMTExNdWw0TmJJM3V6cTREckZ5enotRzVnc2JWckpzLVlsMkNtR0pRUmR1d1hB?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T18:45:08.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "00ed04d426d83419",
-          "title": "Anthropic's IPO Has Me Questioning My Life Choices",
-          "url": "https://nytimes.com/2026/12/28/opinion/anthropic-ipo-envy.html",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-28T18:29:51.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "51123f3551b00a0e",
-          "title": "Anthropic Just Got Caught Doing the 1 Thing No Company Should Ever Do",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmpHRnBndG9aUjNGMTJEQlZWS1p3QWhEOXg5OXlHSVJYelJRdzRyWFhVbmdNWm1VYkJudVp6dWkwNXFyRVhCcGJWWnVmRGVQeW5rdHhSbGFkbnNYSHJmeVZJZmtmRUhjMWtyTi1WT2lHei1zek55YTh2aWt2cWd2emwwY2hZNDFROV9nRW9NTHZWM3dVeFRxRmYxUmJrOGVHc3V0MlVZY1NWZHZsNlE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T18:13:26.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "3ba2c6618f19f4c3",
-          "title": "OpenAI, Anthropic face AI safety allegations as 7 researchers flag concerns over model releases and safeguards | Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxObUlDZ0h5ZW0yb3BaNTRRMkVJU0tTU0twNjVrdEsweVBSQlpsNnJaU2JtR3V4d082UG96SzZPNE82YkYxY29Ed01DZFAzQ2tGVGtUQndnbFVBTVJHZlVvaE8zcndEakxyTXpJWmZRNjh6d0RiajVnTExIMF91SVNnYURDbzB3eDRSTUFvTUR0bDY5YnZQVnlYT1o2MnFMVXNlR2V6ME94NVYxRUZyS2xUQVhhc000MEJZWEVjeXJkTGpXZ2dleTlVbE55V0Ezb01tNnMyOHBtU0JzU1Q1M0U0aVlXTURUMEJwRzVBSFQzbm1qc01xOXRaNVk5eE13ZFhfU3FHQlVqQlFlTlBz0gGSAkFVX3lxTE1nT3B1bjFYazNxLTlSb3h4SzhvUnJnVzhMd0k3dDlRWVBFdzlsbEdELWxEZ0lrcEI0NWIxdDhnNkU1M1c0Y3JWeWNpYnBid1RqS0VlN0E0aTBFQ3JQUXRzelFlQnRhUkZJbVloS3lMOFhUOFc5NFplSFJlWnpBUGFkWXBJWUhJWnF0Q1ZJeTBIQjZSUmU3bFlqZENneGVUek5hM0pTVjVPMjRhZzdBTU9oZW9YUXB3N3U1YmxZNXJFd0pqb0xaZVo0dExnZFVoTE9DOU5HajVkWTlKZnhrZ0lPMlZlV0pzcHpyMjB6UXFTSEtSbFFQZWZqM1BzUThZYWJmV2FYUFV1Ykdra1NHX2dxU2c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T18:13:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "16cae2cfdd4d1ba4",
-          "title": "Anthropic Hid a Device-Inspection Tool in Claude Desktop",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdzY0YTgyWFVfdEptMWZQdEpOemQ1MG9uM25hWklFRGlfVXV3cVJHaFJ4d2ZyNUR2QmNHVjN0dkNsY3IwR3Q0MkVDWFNsZlp6UlBKdmNpNUh1Wjc5Z01HTUdBMnN2MDZnMndqRXhDdEFvb2pYZFkycW9RX1c3X1BaczdhLU5ZQkNCZVpPX1RtSGw5TWRXRFRHVg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T18:10:33.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "meta",
       "name": "Meta",
-      "headlines": 12,
-      "index": 5.3,
-      "mean_headline": 0.7,
+      "headlines": 13,
+      "index": 4.9,
+      "mean_headline": 0.6,
       "sample": [
+        {
+          "id": "613904ece071c451",
+          "title": "Amazon sends unexpected message to Meta and OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGRQbEpYUUNOYl94ZnJnNVAxUFludF91eFh4a2gxZHRDVDFZa1FLRlVFZDJrNWVzaUpuNjQ1WGR5Q04xc1FIb19nQms5VkM3bEwzYzBMaDFBR3JvY3d4MHFyZ0MweVdDWmpjejRmM2hKUUUxdjRoQVJDSUtLbjk0bkVBdEtKQkFseG1ZdTAybkphekx1dkpwQk9vaWI2WEQ3M2c?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:17:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "7d334990c6764808",
           "title": "Hackers Simply Asked Meta AI to Give Them Access to High-Profile Instagram Accounts. It Worked",
@@ -446,17 +467,6 @@
           "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately",
           "source": "the-decoder",
           "published_at": "2026-12-25T14:43:05.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "00a1b675883e6874",
-          "title": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
-          "url": "https://techmeme.com/261224/p26",
-          "source": "techmeme",
-          "published_at": "2026-12-25T01:20:00.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -578,10 +588,54 @@
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 5,
-      "index": -6.4,
-      "mean_headline": -0.8,
+      "headlines": 9,
+      "index": -3.6,
+      "mean_headline": -0.4,
       "sample": [
+        {
+          "id": "1ea2462ad00bc027",
+          "title": "Microsoft CEO Satya Nadella is unsure if AI is actually good for humanity",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaGtPc1hRT0FOVDVMblFtQm5LNlQ5NW90VTlvbjVSVXhkaDFYb3FZUkx3WmJEbzFmUHotSUJzbWF5U0dmTjUyZThaT0dPUjFfNGEySm45d2ZFRENFLXR1bmVEcHo2Vi0yVUY2czNobnpfREEzRTlsTWQ5VTZodVA5dTFrWGF6RExwMFBlUnREWjVtb3pUT1QyX1VtQks1WWh0UmVscw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:30:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "33eeb4ee0417e6ca",
+          "title": "The head of Microsoft compared the AI boom to the Renaissance and wondered whether it would improve people's lives",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWTBJbktnS0xXeTlEMWpBWFI3eFEzYmprZlpBZWNrZzR4aXRrY211SC1KTTdjZHNVQTNuaDFoTDBjOVV6Y0h3bkJtRTRldngzcGR4ZndFWnhFekQ1WXB0MXFrNDV4cktMaUR1RTFuZFAtcVUxeEZKZmc5dkM4SlRDTlBLYUpxcVJnWGJadHBWMkthZl8zRWR6ZVE1bU5TRE55aFFpRXFkUFhqODlZdFVRTnFTRmIxaWp4Z0tBb3NSQ2thcDBXYWpOLWxZN0VXZVE5ZHZ0UXBSVlJ2X3dOalJj?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:25:14.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "6c3641007eab7844",
+          "title": "Microsoft CEO Wonders Aloud Whether AI Is Actually Helping Anyone",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcnRZYndfTUc0X1FVbC1iZ2NJVTFrQUNIbzdLbmVXcEpaRU01RVlaMjZQYUNkelRtZDZlR3Q3QUJVMGtET1B5Y2xPNHBtTHlmWTRPNGNXbDB3bFJIejlnZGdpX0ZlYUFDcU43dkRyelBPaEhkZmtPSDRGUzBnTXdtUDFRY2pEeTc3bFYtdnM0bFlZNkFFZHlUZUN3?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:24:08.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "7696756b02a4498e",
+          "title": "Microsoft exec once wanted its own AI model, now calls Copilot's rival-powered approach “awesome”",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcnNFOVVGdkxUNnpWeVoybXYtUzFZQXhhWUdyckhhRklpeDJoMUlSSkE1U0pRQ3o0ZHpmOVl5S0tsdk55N2JmUjFKcFA4QWU3aGhXYWEtSXF0Yk81UDgwX3lacDNMVHRfN2VJZ05YMzlsQlAwaFV3SXpMTGZaTy1VU01YdXZ3UUJmeUFrYVNJVkl4T0E4Zm5UWEZUSkFWb2xiS1d2Szl2NTV0anl6NlJaNEFOdmhxbGloSWw1bA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:20:15.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "69beca171dc7e6cb",
           "title": "Citi Cuts Microsoft Price Target to $650, Keeps Buy Rating, Bullish on FY2027 AI Tailwinds",
@@ -627,27 +681,49 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "9917a5d3fc841386",
-          "title": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)",
-          "url": "https://techmeme.com/261224/p9",
-          "source": "techmeme",
-          "published_at": "2026-12-24T07:25:03.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 22,
-      "index": 1.8,
+      "headlines": 25,
+      "index": 1.6,
       "mean_headline": 0.2,
       "sample": [
+        {
+          "id": "198296bc7ca3701b",
+          "title": "Researchers tricked Amazon’s Health AI into listing its own flaws",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcTJqN3d3Y05fUDQ5eXBhQWZGSlZKVTNVZzdKNDB2eWhLTzdGVjUtWnpKX2pyanJiTTVNRl9HUnlDdThJQ1cxLVJneERmQk5CWk1nNFByc2xaUzRZRi04WU9XczRKMUlsbDB6YUZMeFFrNTNZWXc5V3J1X2RiaktjZ2pyeHQwcUFnS1FDcw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:25:41.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "613904ece071c451",
+          "title": "Amazon sends unexpected message to Meta and OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGRQbEpYUUNOYl94ZnJnNVAxUFludF91eFh4a2gxZHRDVDFZa1FLRlVFZDJrNWVzaUpuNjQ1WGR5Q04xc1FIb19nQms5VkM3bEwzYzBMaDFBR3JvY3d4MHFyZ0MweVdDWmpjejRmM2hKUUUxdjRoQVJDSUtLbjk0bkVBdEtKQkFseG1ZdTAybkphekx1dkpwQk9vaWI2WEQ3M2c?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:17:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5bb90712fe929e24",
+          "title": "Amazon Has 285 Ways to Get to Orbit",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzhidFpLRkZiQWdQTE9Wd0RzVk9qNXZ4SWRzRmtHdUk1aEpfeUNISnFLbDlWdGVRcHJEWmhpSFJpSERFQXZSTXJCckhra1prTzBYYXFtd1N2bjAzaDVmM3NJOUtIMWNYSjlKTkM3dVVEWkg1aDZrNzlSbUpsQ3hRSmEwQjFuTXdELUZLS0xpaTJpWGlyRkJDdGFUeWpqcnM3SDVKLUl0bmtQV09YSDNhX0dYZnM2WWdPSEJnUEtn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:05:15.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "c67e11477c27713f",
           "title": "AWS details its Codex-powered OpenAI agents, free during preview",
@@ -671,6 +747,17 @@
           "clickbait": []
         },
         {
+          "id": "5f3ac245e4ddac6a",
+          "title": "NYC’s Amazon Bill Leaves Delivery Firms in Limbo",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTkJNU1pCN2IwcHhMbm14S1FKbmlscXAtVjQ4Y2s2Vzh1SXZLSGh5M1laS0VWNVBwQUJHMko3dC13YlRTcWNwTUJGM2UzemVGTjlOdkswRHluTm1qbEg3SEl3dnFidm1ZaDNJSlRwdW1keFcyNGlOYm85UTQ4S2t2TmlGSVN2aUprbFdVYk9nalpzeG1kUXpSbA?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-28T18:17:28.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
           "id": "9d21573280f4457b",
           "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
           "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
@@ -687,50 +774,6 @@
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KUEdJMWRCS0lqT0QtaTRvMnhpMUFSNVZNbDBmU0ZNYzdTYkdiY09ZcjR3eW96YnBESGs2M0tYeHcwRjZZdERXTzlBM05UVTBLYnA2RWs3X21ZSnJReV91OHgtbVZfQjJOc2Q2X3J0dzdabVgtU0U2QTU4MA?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-28T17:55:34.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "7491667f006654ce",
-          "title": "AWS Details Bedrock Managed Agents Update for OpenAI Models",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdmRRTzhZNWpKa2Rxc0d5dVdFNEdUMzZwVndBRGRWZHBqMk1oWHRjRHdRc2RHY0FDQm5QU1JTQjdSSFVOTnpraWFqSHl3NmV2bW5ETjNZb2tmdVpGZWY3cU5FTmVoeThfNzZMd0g5Vm01cC05XzMzYjhsV1gxemhFODFFcWtFZjdNMkZTYVgtUFlRQ2JFcndUbQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T17:40:03.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5a65675dce8cfc5e",
-          "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
-          "source": "aws-ml",
-          "published_at": "2026-12-28T17:08:11.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "63d4e0445191a5fa",
-          "title": "Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey (Jennifer Pattison Tuohy/The Verge)",
-          "url": "https://techmeme.com/261228/p18",
-          "source": "techmeme",
-          "published_at": "2026-12-28T16:40:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "fe812e200199a836",
-          "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-          "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
-          "source": "aws-ml",
-          "published_at": "2026-12-28T16:30:45.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -783,12 +826,56 @@
   ],
   "ranked": [
     {
+      "id": "apple",
+      "name": "Apple",
+      "headlines": 2,
+      "index": 12,
+      "mean_headline": 1.5,
+      "sample": [
+        {
+          "id": "87499cab690ed0da",
+          "title": "Apple wins document order against OpenAI, but must narrow its searches",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS09ZbVFsT0UxT0hlaGs1ZlE0VEhBakxRcEt0bTh4b19NX0V1QXFLQ2pIWlVxVmpwcHlsYjgxbV9RbUhsVDJndmpDOFJadDNZTHE4NmE5eTNMLUZKdkx4UXdOb2dfR2dOdXg5MHlmbS1iemd4NEkyNnJpaGRpek5NLWdBZWhDcmtTOG9XMDVqNGZNWUFRRDBPOGptRF9iMWNwTnhn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:29:00.000Z",
+          "score": 3,
+          "positive": [
+            "wins"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "aafd1d8444a294eb",
+          "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+          "url": "https://news.ycombinator.com/item?id=51039208",
+          "source": "hn-ai",
+          "published_at": "2026-12-24T15:58:39.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
       "id": "meta",
       "name": "Meta",
-      "headlines": 12,
-      "index": 5.3,
-      "mean_headline": 0.7,
+      "headlines": 13,
+      "index": 4.9,
+      "mean_headline": 0.6,
       "sample": [
+        {
+          "id": "613904ece071c451",
+          "title": "Amazon sends unexpected message to Meta and OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGRQbEpYUUNOYl94ZnJnNVAxUFludF91eFh4a2gxZHRDVDFZa1FLRlVFZDJrNWVzaUpuNjQ1WGR5Q04xc1FIb19nQms5VkM3bEwzYzBMaDFBR3JvY3d4MHFyZ0MweVdDWmpjejRmM2hKUUUxdjRoQVJDSUtLbjk0bkVBdEtKQkFseG1ZdTAybkphekx1dkpwQk9vaWI2WEQ3M2c?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:17:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "7d334990c6764808",
           "title": "Hackers Simply Asked Meta AI to Give Them Access to High-Profile Instagram Accounts. It Worked",
@@ -873,27 +960,49 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "00a1b675883e6874",
-          "title": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
-          "url": "https://techmeme.com/261224/p26",
-          "source": "techmeme",
-          "published_at": "2026-12-25T01:20:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 22,
-      "index": 1.8,
+      "headlines": 25,
+      "index": 1.6,
       "mean_headline": 0.2,
       "sample": [
+        {
+          "id": "198296bc7ca3701b",
+          "title": "Researchers tricked Amazon’s Health AI into listing its own flaws",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcTJqN3d3Y05fUDQ5eXBhQWZGSlZKVTNVZzdKNDB2eWhLTzdGVjUtWnpKX2pyanJiTTVNRl9HUnlDdThJQ1cxLVJneERmQk5CWk1nNFByc2xaUzRZRi04WU9XczRKMUlsbDB6YUZMeFFrNTNZWXc5V3J1X2RiaktjZ2pyeHQwcUFnS1FDcw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:25:41.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "613904ece071c451",
+          "title": "Amazon sends unexpected message to Meta and OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGRQbEpYUUNOYl94ZnJnNVAxUFludF91eFh4a2gxZHRDVDFZa1FLRlVFZDJrNWVzaUpuNjQ1WGR5Q04xc1FIb19nQms5VkM3bEwzYzBMaDFBR3JvY3d4MHFyZ0MweVdDWmpjejRmM2hKUUUxdjRoQVJDSUtLbjk0bkVBdEtKQkFseG1ZdTAybkphekx1dkpwQk9vaWI2WEQ3M2c?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:17:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5bb90712fe929e24",
+          "title": "Amazon Has 285 Ways to Get to Orbit",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzhidFpLRkZiQWdQTE9Wd0RzVk9qNXZ4SWRzRmtHdUk1aEpfeUNISnFLbDlWdGVRcHJEWmhpSFJpSERFQXZSTXJCckhra1prTzBYYXFtd1N2bjAzaDVmM3NJOUtIMWNYSjlKTkM3dVVEWkg1aDZrNzlSbUpsQ3hRSmEwQjFuTXdELUZLS0xpaTJpWGlyRkJDdGFUeWpqcnM3SDVKLUl0bmtQV09YSDNhX0dYZnM2WWdPSEJnUEtn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:05:15.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "c67e11477c27713f",
           "title": "AWS details its Codex-powered OpenAI agents, free during preview",
@@ -911,6 +1020,17 @@
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPemZ2al90eWlsRWU1MWw4dThqTUlWNmxsZ0QzTkx2Yno2Vi0zYVV4QU1rdmtfU0lXUTVoQ0tBbGp0Q29FWWVBU2ppR3M0c1VGX2ZpMUdiVHk0dGFTUDg2Xzc5QTloRUJsWFAwNVQyS2hDUjlGYlpud3pOX0JoUnRiSkFRbTczYUlHa0tfdXJBaXlJOXRFWW9tV1pxWXNnSXZQ?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-28T18:18:15.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5f3ac245e4ddac6a",
+          "title": "NYC’s Amazon Bill Leaves Delivery Firms in Limbo",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTkJNU1pCN2IwcHhMbm14S1FKbmlscXAtVjQ4Y2s2Vzh1SXZLSGh5M1laS0VWNVBwQUJHMko3dC13YlRTcWNwTUJGM2UzemVGTjlOdkswRHluTm1qbEg3SEl3dnFidm1ZaDNJSlRwdW1keFcyNGlOYm85UTQ4S2t2TmlGSVN2aUprbFdVYk9nalpzeG1kUXpSbA?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-28T18:17:28.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -937,122 +1057,51 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "7491667f006654ce",
-          "title": "AWS Details Bedrock Managed Agents Update for OpenAI Models",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdmRRTzhZNWpKa2Rxc0d5dVdFNEdUMzZwVndBRGRWZHBqMk1oWHRjRHdRc2RHY0FDQm5QU1JTQjdSSFVOTnpraWFqSHl3NmV2bW5ETjNZb2tmdVpGZWY3cU5FTmVoeThfNzZMd0g5Vm01cC05XzMzYjhsV1gxemhFODFFcWtFZjdNMkZTYVgtUFlRQ2JFcndUbQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T17:40:03.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5a65675dce8cfc5e",
-          "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
-          "source": "aws-ml",
-          "published_at": "2026-12-28T17:08:11.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "63d4e0445191a5fa",
-          "title": "Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey (Jennifer Pattison Tuohy/The Verge)",
-          "url": "https://techmeme.com/261228/p18",
-          "source": "techmeme",
-          "published_at": "2026-12-28T16:40:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "fe812e200199a836",
-          "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-          "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
-          "source": "aws-ml",
-          "published_at": "2026-12-28T16:30:45.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "apple",
-      "name": "Apple",
-      "headlines": 1,
-      "index": 0,
-      "mean_headline": 0,
-      "sample": [
-        {
-          "id": "aafd1d8444a294eb",
-          "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-          "url": "https://news.ycombinator.com/item?id=51039208",
-          "source": "hn-ai",
-          "published_at": "2026-12-24T15:58:39.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "deepseek",
-      "name": "DeepSeek",
-      "headlines": 3,
-      "index": 0,
-      "mean_headline": 0,
-      "sample": [
-        {
-          "id": "6e0beddff680b103",
-          "title": "Chinese AI: What Can Winston Churchill Teach DeepSeek in 2027?",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFJMMUpETTdJMWR5THRadldsRlBHcWVTWkVwakQ1SWd6SHctMHRsblhPT2RrVnBtb0d2YW1tUmtXa2xjU0ZGaGtMZlB1SkFJbXhjZGVnaVFnakVCbU4xSkJTSHg2cng5Y0FlNzFsbU9PVzZJRE1sYVNUWTBwNTRPLTF6SEZKQlVXWHpockxCV1E3MFJOdDB4elExTlV0X1ZyampCRThhTzI0LUFOanNJRnI1REs?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-28T18:00:08.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "81cfcd42ff6644e2",
-          "title": "DeepSeek-V4.1-Flash ranks second on Arena’s Agent Arena Index with 1,154 points",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tLTMwSGFEX0VneTdCdUdtTGE0MkNhbE5xOUYyS1lCNm5GekgzX0lKRXRabmkyZi1MM1VuTVIwc2czU2Y0ai03Y2l0aXJhZllUTmtDQ2dJemRtaHFyLTdBVjB0bUZjYWc5MTUyZU1keVVMc011M2c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T17:44:03.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "31404a86bdf804be",
-          "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-          "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less",
-          "source": "the-decoder",
-          "published_at": "2026-12-26T09:48:43.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 45,
-      "index": -1.8,
-      "mean_headline": -0.2,
+      "headlines": 42,
+      "index": 0.4,
+      "mean_headline": 0,
       "sample": [
+        {
+          "id": "87499cab690ed0da",
+          "title": "Apple wins document order against OpenAI, but must narrow its searches",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS09ZbVFsT0UxT0hlaGs1ZlE0VEhBakxRcEt0bTh4b19NX0V1QXFLQ2pIWlVxVmpwcHlsYjgxbV9RbUhsVDJndmpDOFJadDNZTHE4NmE5eTNMLUZKdkx4UXdOb2dfR2dOdXg5MHlmbS1iemd4NEkyNnJpaGRpek5NLWdBZWhDcmtTOG9XMDVqNGZNWUFRRDBPOGptRF9iMWNwTnhn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:29:00.000Z",
+          "score": 3,
+          "positive": [
+            "wins"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "613904ece071c451",
+          "title": "Amazon sends unexpected message to Meta and OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGRQbEpYUUNOYl94ZnJnNVAxUFludF91eFh4a2gxZHRDVDFZa1FLRlVFZDJrNWVzaUpuNjQ1WGR5Q04xc1FIb19nQms5VkM3bEwzYzBMaDFBR3JvY3d4MHFyZ0MweVdDWmpjejRmM2hKUUUxdjRoQVJDSUtLbjk0bkVBdEtKQkFseG1ZdTAybkphekx1dkpwQk9vaWI2WEQ3M2c?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:17:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "2d46787e73b160f7",
+          "title": "Woman challenging tax break for Oracle, OpenAI data center near Saline in court",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOblNWX1lHSmR0ZFFCWnpIcnJramRyZlBLS0VOd3d6MXZ4ZTA0bWJVanowenFFZHhNZWtYVjFmVDNTdlphNGhWaGRNWXhBYXpzMklCQ0VKMDE1S1ZPcUFKVmxfdjRaSzRteDhQOVA5YVdVQnVCUHpnWVdjdTI5d2xpVDNrV0dLcnBUOHVRUHZuejM5cFNSSEdjZGdqeHU4aEFoRUltRzlLM014d1R2Z0ZuYng1MTFGZWFnczMySUlpaUVZdFBweVFF?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:09:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "aabfd644e2b0df89",
           "title": "Court filings reveal claims of rushed AI safety reviews at OpenAI",
@@ -1107,35 +1156,44 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
+        }
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "headlines": 3,
+      "index": 0,
+      "mean_headline": 0,
+      "sample": [
         {
-          "id": "561ad74ce91cfc2a",
-          "title": "Bad News for Oracle: OpenAI “Must Go Public Next Year,” and It Reportedly Just Missed Its Q4 Target",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTHpIWXllcmd6cEVmMHhhSEFWLXZpUkxpR3IyMmdfQ3pDLTJwWGozYTk3R0tyM09uSC05N1JKUEt6bk54WndONlpXejlpZU9TcXVZclNrS1B3Z3V2WU4wVlNWSExlZVVveUFPOWxQNEsydVFvLW1VbTdIUUc0Y3RLeE91VUhTTWFmcDNXY09TN29tUmxqakNHTXpaRnRELTBqeDlVaUplWXl6UEZXWnI2Q2dTWFdhWnA1dGw2ZWYzcU9LekNXZ3h0LXEzUWNIanZoWHBjczNVX0JhbHF6SVdIQURGcHdLanU0WlJiRnNxSHBHQ3lr?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T18:21:00.000Z",
+          "id": "6e0beddff680b103",
+          "title": "Chinese AI: What Can Winston Churchill Teach DeepSeek in 2027?",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFJMMUpETTdJMWR5THRadldsRlBHcWVTWkVwakQ1SWd6SHctMHRsblhPT2RrVnBtb0d2YW1tUmtXa2xjU0ZGaGtMZlB1SkFJbXhjZGVnaVFnakVCbU4xSkJTSHg2cng5Y0FlNzFsbU9PVzZJRE1sYVNUWTBwNTRPLTF6SEZKQlVXWHpockxCV1E3MFJOdDB4elExTlV0X1ZyampCRThhTzI0LUFOanNJRnI1REs?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-28T18:00:08.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "33aefc09365b4a14",
-          "title": "AWS details OpenAI agent preview that keeps task context for days",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPemZ2al90eWlsRWU1MWw4dThqTUlWNmxsZ0QzTkx2Yno2Vi0zYVV4QU1rdmtfU0lXUTVoQ0tBbGp0Q29FWWVBU2ppR3M0c1VGX2ZpMUdiVHk0dGFTUDg2Xzc5QTloRUJsWFAwNVQyS2hDUjlGYlpud3pOX0JoUnRiSkFRbTczYUlHa0tfdXJBaXlJOXRFWW9tV1pxWXNnSXZQ?oc=5",
+          "id": "81cfcd42ff6644e2",
+          "title": "DeepSeek-V4.1-Flash ranks second on Arena’s Agent Arena Index with 1,154 points",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tLTMwSGFEX0VneTdCdUdtTGE0MkNhbE5xOUYyS1lCNm5GekgzX0lKRXRabmkyZi1MM1VuTVIwc2czU2Y0ai03Y2l0aXJhZllUTmtDQ2dJemRtaHFyLTdBVjB0bUZjYWc5MTUyZU1keVVMc011M2c?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-28T18:18:15.000Z",
+          "published_at": "2026-12-28T17:44:03.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "3ba2c6618f19f4c3",
-          "title": "OpenAI, Anthropic face AI safety allegations as 7 researchers flag concerns over model releases and safeguards | Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxObUlDZ0h5ZW0yb3BaNTRRMkVJU0tTU0twNjVrdEsweVBSQlpsNnJaU2JtR3V4d082UG96SzZPNE82YkYxY29Ed01DZFAzQ2tGVGtUQndnbFVBTVJHZlVvaE8zcndEakxyTXpJWmZRNjh6d0RiajVnTExIMF91SVNnYURDbzB3eDRSTUFvTUR0bDY5YnZQVnlYT1o2MnFMVXNlR2V6ME94NVYxRUZyS2xUQVhhc000MEJZWEVjeXJkTGpXZ2dleTlVbE55V0Ezb01tNnMyOHBtU0JzU1Q1M0U0aVlXTURUMEJwRzVBSFQzbm1qc01xOXRaNVk5eE13ZFhfU3FHQlVqQlFlTlBz0gGSAkFVX3lxTE1nT3B1bjFYazNxLTlSb3h4SzhvUnJnVzhMd0k3dDlRWVBFdzlsbEdELWxEZ0lrcEI0NWIxdDhnNkU1M1c0Y3JWeWNpYnBid1RqS0VlN0E0aTBFQ3JQUXRzelFlQnRhUkZJbVloS3lMOFhUOFc5NFplSFJlWnpBUGFkWXBJWUhJWnF0Q1ZJeTBIQjZSUmU3bFlqZENneGVUek5hM0pTVjVPMjRhZzdBTU9oZW9YUXB3N3U1YmxZNXJFd0pqb0xaZVo0dExnZFVoTE9DOU5HajVkWTlKZnhrZ0lPMlZlV0pzcHpyMjB6UXFTSEtSbFFQZWZqM1BzUThZYWJmV2FYUFV1Ykdra1NHX2dxU2c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T18:13:01.000Z",
+          "id": "31404a86bdf804be",
+          "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+          "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less",
+          "source": "the-decoder",
+          "published_at": "2026-12-26T09:48:43.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1147,9 +1205,66 @@
       "id": "anthropic",
       "name": "Anthropic",
       "headlines": 42,
-      "index": -4,
-      "mean_headline": -0.5,
+      "index": -1.7,
+      "mean_headline": -0.2,
       "sample": [
+        {
+          "id": "3b54dc32ce56f918",
+          "title": "Anthropic disables undocumented Claude Desktop scanner that could check more than 120 data points",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0xiZFhfWGVpTTUzai10cnlNbmJ2bUplNXNlMUpxWU9iQXYyR3VLOGlQTUkzdkVMWG9DQ0lJZlV5d2pNQjhBc0JYeGxQdU8tNnBUcDctLWN6STRKSWFLUUZ5SEl4WlJaMEtzUHNTM1dKbFlLM19MNUNYYU1DRm1aRC0zT01OMjdqWWlVUjRmWVlBajloaE5pa0JKWlNuLW9XenNZMlNRUQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:35:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "483588c80a964b4a",
+          "title": "Cryptographer Calls Out Anthropic Over a Claude Study Backed by ‘1,600 Lines of Nothing’",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzc3ZTJDYjlJZHZSbWswM180LUNWWmxZc2RSdVRXQUt1czVzQXJxUUFwLWhpSmRaTUZsTkRKaEctU2l4Z0hNR1FLbnBMVFUtNnNYaTczb3BmQkxmT005bmV1dXdyUFdrUEttWHlUVXlrZTJXQkN6NVduay1GZy1nUllEMlptbnlWQjEwTWIwZVlLcUVUQTB0bkFFeWVScGo0TDVOVHp4UC1RTTZ6RnFveWdRNm8?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:25:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "25ddfc3762cfb62b",
+          "title": "Anthropic Revised Security Rules About 8 Days Before Opus 4 Launch",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQzhJNlhDRnhTY3pHX2pjUm5jZy1MYkhNXzBCU0xyT3N1bzc4VU95S1RMWlhjaGRqNG40emZqdkJzYjhCck1QRFBDQkxKbWVRbTY5MWQyVGQ5X3owaFQzWWVScFdfa1k2cWJ4ZGNJMUhOWHNsV3N2SUI2d3Zuc3UwNWhGRlh2X0RrcldFcXV0Qm1MWlpJM2hfdjdfWlV0VlJMRi1nYVVacUtEdmhObk5FTjNHN08ta3N3QmtZN0xzX0ZHMExTaDV1T0tOT2JzUnM3eERmM2lmbkdVeFYzcG5xQS04dGkyQWhtNGlv?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:24:02.000Z",
+          "score": 3,
+          "positive": [
+            "launch"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "74630e36c91523ce",
+          "title": "My takeaways from the METR embedded assessments of Anthropic",
+          "url": "https://lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic",
+          "source": "lesswrong",
+          "published_at": "2026-12-28T19:08:34.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "428d42bdda23ba83",
+          "title": "Thoughts on Anthropic's Waiting Period Pilot",
+          "url": "https://lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot",
+          "source": "lesswrong",
+          "published_at": "2026-12-28T19:06:29.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "fb5aa7b2b9e04efa",
           "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
@@ -1182,107 +1297,36 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "424061eba5f0c022",
-          "title": "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2M5RE5ZblhrS0FHekRLYjhvUEo5TlV1WUpsamMwT01OU21GaDFjd21PeHVvYkJsd1hGdkpTSWgycnJzLW1oSGd3aUludEtJLWxxWm5KbFU0VlI0WUdVN1A4WmN4VXItTzBOWG9HUHk1OW5ZWmxhSERMTExNdWw0TmJJM3V6cTREckZ5enotRzVnc2JWckpzLVlsMkNtR0pRUmR1d1hB?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T18:45:08.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "00ed04d426d83419",
-          "title": "Anthropic's IPO Has Me Questioning My Life Choices",
-          "url": "https://nytimes.com/2026/12/28/opinion/anthropic-ipo-envy.html",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-28T18:29:51.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "51123f3551b00a0e",
-          "title": "Anthropic Just Got Caught Doing the 1 Thing No Company Should Ever Do",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmpHRnBndG9aUjNGMTJEQlZWS1p3QWhEOXg5OXlHSVJYelJRdzRyWFhVbmdNWm1VYkJudVp6dWkwNXFyRVhCcGJWWnVmRGVQeW5rdHhSbGFkbnNYSHJmeVZJZmtmRUhjMWtyTi1WT2lHei1zek55YTh2aWt2cWd2emwwY2hZNDFROV9nRW9NTHZWM3dVeFRxRmYxUmJrOGVHc3V0MlVZY1NWZHZsNlE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T18:13:26.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "3ba2c6618f19f4c3",
-          "title": "OpenAI, Anthropic face AI safety allegations as 7 researchers flag concerns over model releases and safeguards | Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxObUlDZ0h5ZW0yb3BaNTRRMkVJU0tTU0twNjVrdEsweVBSQlpsNnJaU2JtR3V4d082UG96SzZPNE82YkYxY29Ed01DZFAzQ2tGVGtUQndnbFVBTVJHZlVvaE8zcndEakxyTXpJWmZRNjh6d0RiajVnTExIMF91SVNnYURDbzB3eDRSTUFvTUR0bDY5YnZQVnlYT1o2MnFMVXNlR2V6ME94NVYxRUZyS2xUQVhhc000MEJZWEVjeXJkTGpXZ2dleTlVbE55V0Ezb01tNnMyOHBtU0JzU1Q1M0U0aVlXTURUMEJwRzVBSFQzbm1qc01xOXRaNVk5eE13ZFhfU3FHQlVqQlFlTlBz0gGSAkFVX3lxTE1nT3B1bjFYazNxLTlSb3h4SzhvUnJnVzhMd0k3dDlRWVBFdzlsbEdELWxEZ0lrcEI0NWIxdDhnNkU1M1c0Y3JWeWNpYnBid1RqS0VlN0E0aTBFQ3JQUXRzelFlQnRhUkZJbVloS3lMOFhUOFc5NFplSFJlWnpBUGFkWXBJWUhJWnF0Q1ZJeTBIQjZSUmU3bFlqZENneGVUek5hM0pTVjVPMjRhZzdBTU9oZW9YUXB3N3U1YmxZNXJFd0pqb0xaZVo0dExnZFVoTE9DOU5HajVkWTlKZnhrZ0lPMlZlV0pzcHpyMjB6UXFTSEtSbFFQZWZqM1BzUThZYWJmV2FYUFV1Ykdra1NHX2dxU2c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T18:13:01.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "16cae2cfdd4d1ba4",
-          "title": "Anthropic Hid a Device-Inspection Tool in Claude Desktop",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdzY0YTgyWFVfdEptMWZQdEpOemQ1MG9uM25hWklFRGlfVXV3cVJHaFJ4d2ZyNUR2QmNHVjN0dkNsY3IwR3Q0MkVDWFNsZlp6UlBKdmNpNUh1Wjc5Z01HTUdBMnN2MDZnMndqRXhDdEFvb2pYZFkycW9RX1c3X1BaczdhLU5ZQkNCZVpPX1RtSGw5TWRXRFRHVg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T18:10:33.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 20,
-      "index": -5.6,
-      "mean_headline": -0.7,
+      "headlines": 18,
+      "index": -2.2,
+      "mean_headline": -0.3,
       "sample": [
         {
-          "id": "dcd9f4af556de110",
-          "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain — report cites $100,000 cash payment, perks, and fixer photo",
-          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxONl9qdmcwVkRTV05fQnVJS3BCQ1pJdzVoX2swN0VLTUk5cHJkWVRtQ3BpZVlvYkpkTmFnOGlIdXNZRmtyZ3RGM18wUldSVFBvanRsX3dVYTJXUnVNeDZDMHoyWEgtZWNqcmdFMllFeVAyX25PaEhQVVdueHhGVExsNDlFTEp6VWhXR3N2QzUxdGxNY1cwTURLU25pUUdyU2pMbm1xMFdfN29nb3Z0bzhPMzBHV1BlNmt6SDc2RTFfR2NZZnJhVGJWUTFkQnVCVkdqeDd2NWs2WEJ0bHZzQ2RnMUh5M244Qkp6S3drSWprRm1xMVplcXNLTFFKZWpKUDJ5VzdNQ281M0J5X3Y3OXU5U19PUFJ5c0dmU1hubGoyLU9jUzlhek1WYUJFcE9IYU1RbkpEaUQwa3ZrQ0hFY3BsMGFEeGZGTW80UXdtRWg2eHo?oc=5",
+          "id": "3a85523a17d434af",
+          "title": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZjFYTGFWU1FvOU9nbGY5bHcwRzNFQjhubWt4LWhib1RjZGRjRHVQS0RtWkl6UkZlR3BKNl9MMjlZNUs2UEdwTjFSOGNSMFJ1TWxVVjJRSTVkREh5RkFJV05CNmdSMjRUNzRLSGp2R0lRRV9xdmoyRVFWMWVMU2JRaXJtSjFXZFJyT2thRWdlblUtQV9JMnJ1Vk1qWkpfdWowNkdQa0U3Zw?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-28T17:35:00.000Z",
+          "published_at": "2026-12-28T19:33:17.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
           "clickbait": []
         },
         {
-          "id": "15b74acbef56a13e",
-          "title": "NVIDIA To Release A 2-Trillion Parameter Flagship Nemotron Model Next Year, Reveals Researcher",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQlN1N3AxTkNJUG52X1U4WG5ZODdXRVpyQkJreU9QX0dyU0k0WUwyMXNjOERvMWpWZC16Tk9WMWpWUTFvRHg5djlvdDNWSWp1UlBfd2k1azZNS0toVE5kLTl5TDhmU2VyRGppYWd3ZElyNHUzRUZHdXYybk5EVTVZT2ZWYXNES3IxSWZhSTBDb1M4Y3hRa2JXU0RxTlVucnlxU2x2dWNkU0h2V2xJVTF2Q1c4RG9HS1NmcXNNbw?oc=5",
+          "id": "99dc9ed67b66ed12",
+          "title": "Moritz: 'Bank of Nvidia' dries up, AI startups face 2027 squeeze",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRG1HZDZCSzVuRGhtVWxrU1k5TXVFRU9QNzhGbENXVVpPNy05WDU5ZnROTDVTNGlacUMtZlY2MHpCSnh2R2ExVFJYalNIMXo0U005VW8tay1CM05qVUtWcXpla3hEaTc3ODhBejBQLVBuekpSQ2NWN1RmU0FJOVMyQnJQVndITzdXblVrX0g2V0lad29GM2R1eXl3?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-28T17:25:19.000Z",
+          "published_at": "2026-12-28T19:10:32.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "23941e00ee45441a",
-          "title": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTktNSWxjM3ZyLUIxcjZFRzVkUThIV1JhYjRHczYyUUZxbTloY0ZaV2ZFaWhnMXp0b2V4bng5ZFdfenJ0TjlCcG40WHplcVNza1FLbDBfQVgyRU0xTEFDNlVVak0wYlU5eGQzS2NmSjl0WUNPVy1QYzEyUENvcUJlZnh3REZxb1E4bndzR2w0UHhIaFI1bElGMEtOelhSR1llSW5MLVY0cWNBc0NjOHBXelcyYThZbjFteGtXX05n?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T17:18:22.000Z",
-          "score": -5,
-          "positive": [
-            "soar"
-          ],
-          "negative": [
-            "risk",
-            "warnings"
-          ],
           "clickbait": []
         },
         {
@@ -1319,24 +1363,132 @@
           "clickbait": []
         },
         {
-          "id": "5557226906b634a9",
-          "title": "Watch Megaspeed Charged in Singapore Probe of Nvidia Diversion",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTBkcUc0MFVvakgxc3N4Q1hxUmxSdHVlbVNtSVM0VU9qVUp2eUUxZTRTcm5yS1R1YW1CbkprUEJrdFdxNEZkcGJxLThuMERtVW5IcU5JS0UzS0RnSENiUXAtcERNTlJWdklacWJCVFFWTEtiTjl2U1lQS3l4ODRQVXJsLTRGYWtDQmV3ampuMV8tanFyZ3YtdVdXTDY4RjVQQlhsb2ltWkhjR0RvUzRwTA?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-28T09:40:47.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "probe"
-          ],
-          "clickbait": []
-        },
-        {
           "id": "b415ea5c9816cfc9",
           "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXFtWTB6LUh2OWpMeXFMUXJYRVdROGdUbnAyOUZLOTByc2dJQ2pPaUJXd0lEdU15YjI0SDQ1U3Y4TVpseG1CaS1kZG5mamY2bEN2d2RaX2VMYjc1dWtVal9hTkRZSGVTMDU1S2lWd2NfdGFLd2t2NWVFYXNTLUxFOWE4eTU0M1NLWDFfVkI0X2NZY3dKS3p4ZlA4UlBDMXBmTUVHaC1qa1VMMkVZa1lj?oc=5",
           "source": "wires-ai",
           "published_at": "2026-12-28T05:45:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "b5550fe4e65e5ba0",
+          "title": "Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi (Shikhar Gupta/CNBC)",
+          "url": "https://techmeme.com/261228/p2",
+          "source": "techmeme",
+          "published_at": "2026-12-28T05:35:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8f42c7a23ea53ac8",
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://bbc.co.uk/news/articles/c6wyy9080x2mo",
+          "source": "bbc-tech",
+          "published_at": "2026-12-28T03:37:58.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "headlines": 9,
+      "index": -3.6,
+      "mean_headline": -0.4,
+      "sample": [
+        {
+          "id": "1ea2462ad00bc027",
+          "title": "Microsoft CEO Satya Nadella is unsure if AI is actually good for humanity",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaGtPc1hRT0FOVDVMblFtQm5LNlQ5NW90VTlvbjVSVXhkaDFYb3FZUkx3WmJEbzFmUHotSUJzbWF5U0dmTjUyZThaT0dPUjFfNGEySm45d2ZFRENFLXR1bmVEcHo2Vi0yVUY2czNobnpfREEzRTlsTWQ5VTZodVA5dTFrWGF6RExwMFBlUnREWjVtb3pUT1QyX1VtQks1WWh0UmVscw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:30:01.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "33eeb4ee0417e6ca",
+          "title": "The head of Microsoft compared the AI boom to the Renaissance and wondered whether it would improve people's lives",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWTBJbktnS0xXeTlEMWpBWFI3eFEzYmprZlpBZWNrZzR4aXRrY211SC1KTTdjZHNVQTNuaDFoTDBjOVV6Y0h3bkJtRTRldngzcGR4ZndFWnhFekQ1WXB0MXFrNDV4cktMaUR1RTFuZFAtcVUxeEZKZmc5dkM4SlRDTlBLYUpxcVJnWGJadHBWMkthZl8zRWR6ZVE1bU5TRE55aFFpRXFkUFhqODlZdFVRTnFTRmIxaWp4Z0tBb3NSQ2thcDBXYWpOLWxZN0VXZVE5ZHZ0UXBSVlJ2X3dOalJj?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:25:14.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "6c3641007eab7844",
+          "title": "Microsoft CEO Wonders Aloud Whether AI Is Actually Helping Anyone",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcnRZYndfTUc0X1FVbC1iZ2NJVTFrQUNIbzdLbmVXcEpaRU01RVlaMjZQYUNkelRtZDZlR3Q3QUJVMGtET1B5Y2xPNHBtTHlmWTRPNGNXbDB3bFJIejlnZGdpX0ZlYUFDcU43dkRyelBPaEhkZmtPSDRGUzBnTXdtUDFRY2pEeTc3bFYtdnM0bFlZNkFFZHlUZUN3?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:24:08.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "7696756b02a4498e",
+          "title": "Microsoft exec once wanted its own AI model, now calls Copilot's rival-powered approach “awesome”",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcnNFOVVGdkxUNnpWeVoybXYtUzFZQXhhWUdyckhhRklpeDJoMUlSSkE1U0pRQ3o0ZHpmOVl5S0tsdk55N2JmUjFKcFA4QWU3aGhXYWEtSXF0Yk81UDgwX3lacDNMVHRfN2VJZ05YMzlsQlAwaFV3SXpMTGZaTy1VU01YdXZ3UUJmeUFrYVNJVkl4T0E4Zm5UWEZUSkFWb2xiS1d2Szl2NTV0anl6NlJaNEFOdmhxbGloSWw1bA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T19:20:15.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "69beca171dc7e6cb",
+          "title": "Citi Cuts Microsoft Price Target to $650, Keeps Buy Rating, Bullish on FY2027 AI Tailwinds",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0RUctUEhhVE5CS3d1YlNOSktHUjl2VmoyT3hrX1FkaV9xdlVPM1g4c21YY3d0c1NIYVR4U1dNRGxwZ3dLc3JmZDk2RUJCNGt3dlBrQ2drcktKU3JyVm5adldJbVY0cUtWNHNzYUFUOXFRbjVaV3c?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-28T18:15:00.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "cuts"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "5b34b38c9f2213ba",
+          "title": "Microsoft Windows 10 or 11 on the desktop? What a shitshow",
+          "url": "https://unixdigest.com/articles/microsoft-windows-10-or-11-on-the-desktop-what-a-shitshow.html",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-28T09:11:57.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "c33167d84441b99c",
+          "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
+          "url": "https://windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
+          "source": "hn-ai",
+          "published_at": "2026-12-28T03:46:30.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "dbb53dc85fcc30d5",
+          "title": "Cert-EU: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-024",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-27T12:59:59.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1440,72 +1592,6 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVUQ5ZG1PdEdmbmtwVE5Qb0k1czEycWlfVHlISzRhcVVzbXlpcTVqM1hEWFdrdTM5ZzNMbnRFN1NPWkZicWhXZXdQQnplLUR3N1RmeDJBWmQzeGt4UFlLZ3g5b1dzNlBqSnJaNWZRcTRpZXZVOHl2cE94MkdvSFJLNA?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-27T14:53:18.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "microsoft",
-      "name": "Microsoft",
-      "headlines": 5,
-      "index": -6.4,
-      "mean_headline": -0.8,
-      "sample": [
-        {
-          "id": "69beca171dc7e6cb",
-          "title": "Citi Cuts Microsoft Price Target to $650, Keeps Buy Rating, Bullish on FY2027 AI Tailwinds",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0RUctUEhhVE5CS3d1YlNOSktHUjl2VmoyT3hrX1FkaV9xdlVPM1g4c21YY3d0c1NIYVR4U1dNRGxwZ3dLc3JmZDk2RUJCNGt3dlBrQ2drcktKU3JyVm5adldJbVY0cUtWNHNzYUFUOXFRbjVaV3c?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-28T18:15:00.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "cuts"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "5b34b38c9f2213ba",
-          "title": "Microsoft Windows 10 or 11 on the desktop? What a shitshow",
-          "url": "https://unixdigest.com/articles/microsoft-windows-10-or-11-on-the-desktop-what-a-shitshow.html",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-28T09:11:57.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "c33167d84441b99c",
-          "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
-          "url": "https://windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
-          "source": "hn-ai",
-          "published_at": "2026-12-28T03:46:30.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "dbb53dc85fcc30d5",
-          "title": "Cert-EU: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
-          "url": "https://cert.europa.eu/publications/security-advisories/2026-024",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-27T12:59:59.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "9917a5d3fc841386",
-          "title": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)",
-          "url": "https://techmeme.com/261224/p9",
-          "source": "techmeme",
-          "published_at": "2026-12-24T07:25:03.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
