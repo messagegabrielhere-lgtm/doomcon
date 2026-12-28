@@ -209,7 +209,7 @@
         "e90dcf05c9cc0832"
       ],
       "latency_s": 450,
-      "live": true,
+      "live": false,
       "outlet": "globalbankingandfinance.com",
       "outlets": [
         "globalbankingandfinance.com",
@@ -281,16 +281,15 @@
         {
           "outlet": "reuters.com",
           "published_at": "2026-12-28T17:19:20.000Z",
-          "source": "wires-ai",
+          "source": "gnews-ai",
           "tier1": true,
           "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5"
         }
       ],
-      "source": "wires-ai",
+      "source": "gnews-ai",
       "sources": [
-        "gnews-ai",
-        "wires-ai"
+        "gnews-ai"
       ],
       "tier1_outlets": [
         "reuters.com"
@@ -507,6 +506,14 @@
           "tier1": false,
           "title": "People are accusing Claude of spying on their computers as Anthropic removes test code to catch resellers",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdDhpY05FdXhDdGdYQy03QW5RWjc0dk81TS1wR1RpOTFTeWlVLW10WVFIa2lJRGt2QlRVY0RHT1NwVjVqSXFQblFLY1YxS2hYamxLaGplQWoyMm45a2xvYWlncHhRRDZqdWM1ZXE5YkFIeDBWZkNnb21KOWRINXk1SGtkUFlHTWIwVW9jUFYtRUx6SnRnYmZEWWNtaHU0X1JSa0FJelRRRDRyWmt3WHk1emNWMmtPWEQ2MVEzTU9vdmtULTZtVUFscUJkYkRscEMwckpr?oc=5"
+        },
+        {
+          "outlet": "businessinsider.com",
+          "published_at": "2026-12-28T16:55:55.000Z",
+          "source": "gnews-ai",
+          "tier1": false,
+          "title": "Anthropic's push to catch Claude resellers sparks a privacy backlash",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0hPOExEcU1pUndQMVR0c0V0WDd3YndVWVkxcTlPODZpbXFvSDUzMFNtZ3ZRNkR1cXkyRmROOG1kaXpsR1FkMTJQWnAxSFRONU5YSjlVZXpyUWpaNWIyOS1rbHlNVFpmYnNtLVk3WUMxTWpUZkk4c0dqZC1QVWZDQWVseS11NE5ydFVWT2NmZ0pac2Nvc2llVy1tNzhWOFA3Z1dCUE5sT1RadUVIZGRHbWdIWDhWUQ?oc=5"
         }
       ],
       "source": "wires-ai",
@@ -1640,8 +1647,8 @@
     }
   ],
   "fresh": "b48328dd55952",
-  "generated_at": "2026-12-28T17:54:12.994Z",
-  "live": 8,
+  "generated_at": "2026-12-28T18:05:13.023Z",
+  "live": 7,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1693,8 +1700,8 @@
     "by_source": [
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 1706,
-        "n": 56,
+        "median_s": 1400,
+        "n": 65,
         "source": "gnews-ai"
       },
       {
@@ -1705,8 +1712,8 @@
       },
       {
         "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
-        "median_s": 4219,
-        "n": 16,
+        "median_s": 4060,
+        "n": 17,
         "source": "wires-ai"
       },
       {
@@ -1833,8 +1840,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 8685,
-      "n": 189
+      "median_s": 8027,
+      "n": 199
     },
     "window_hours": 24
   }
