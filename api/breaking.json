@@ -10,7 +10,7 @@
         "139712d60f9d68c6"
       ],
       "latency_s": 0,
-      "live": true,
+      "live": false,
       "outlet": "cryptobriefing.com",
       "outlets": [
         "cryptobriefing.com",
@@ -106,7 +106,7 @@
       ],
       "latency_s": 1576,
       "live": true,
-      "outlet": "testingcatalog.com",
+      "outlet": "cryptobriefing.com",
       "outlets": [
         "cryptobriefing.com",
         "testingcatalog.com"
@@ -137,8 +137,8 @@
         "gnews-ai"
       ],
       "tier1_outlets": [],
-      "title": "ChatGPT is working on a built-in Spotify music player",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1RzWXNZczlyQTE4djhMQ096VFh2eUI0VkZfOWxVNlE0WmN6S203cHhCTkRhVVVHdzltX01sSEhOZ1NobG80Z0lhSkxKd3hzMUpibWdEMHBaM2R1Y3VQVmM4S3EzOWt0Um9wQkNXbGlJTXJhS2NZU1dRdVZBR1hMMHpkbEQ4ZVBWTEpCalhB?oc=5"
+      "title": "ChatGPT is reportedly building a Spotify player that streams full songs in chat",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WVFlVb2VDYWZHZnI0cV9VUHBoVDFCTEMtLWY1bG8xZUNYZFpTb2lMUVJKR1dCSkJwNV9WWG8yMDJGajJwOURkM3BoRll1OWRpVjR6akl6NkF1ajBFWl92SmVzSnc4SkxQVm5VWnRWZ1EtdVdXa2pYdHR3?oc=5"
     },
     {
       "breaking_at": "2026-12-27T22:52:07.937Z",
@@ -1590,8 +1590,8 @@
     }
   ],
   "fresh": "bdef572203350",
-  "generated_at": "2026-12-28T00:04:33.723Z",
-  "live": 5,
+  "generated_at": "2026-12-28T00:16:01.343Z",
+  "live": 4,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1650,26 +1650,26 @@
       {
         "label": "Google News — AI searches, last hour",
         "median_s": 1411,
-        "n": 123,
+        "n": 131,
         "source": "gnews-ai"
       },
       {
         "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
-        "median_s": 2437,
-        "n": 16,
+        "median_s": 1719,
+        "n": 17,
         "source": "wires-ai"
+      },
+      {
+        "label": "Hacker News — newest AI submissions (2h)",
+        "median_s": 3454,
+        "n": 6,
+        "source": "hn-fresh-ai"
       },
       {
         "label": "Google DeepMind blog",
         "median_s": 3668,
         "n": 1,
         "source": "deepmind"
-      },
-      {
-        "label": "Hacker News — newest AI submissions (2h)",
-        "median_s": 3876,
-        "n": 5,
-        "source": "hn-fresh-ai"
       },
       {
         "label": "Bluesky — AI posts from vetted newsrooms and reporters",
@@ -1708,6 +1708,12 @@
         "source": "wired-ai"
       },
       {
+        "label": "Bloomberg Technology",
+        "median_s": 18694,
+        "n": 4,
+        "source": "bloomberg-tech"
+      },
+      {
         "label": "LessWrong",
         "median_s": 19405,
         "n": 11,
@@ -1730,12 +1736,6 @@
         "median_s": 23434,
         "n": 5,
         "source": "techcrunch-ai"
-      },
-      {
-        "label": "Bloomberg Technology",
-        "median_s": 23917,
-        "n": 3,
-        "source": "bloomberg-tech"
       },
       {
         "label": "Financial Times — AI",
@@ -1765,8 +1765,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 2839,
-      "n": 240
+      "median_s": 2810,
+      "n": 251
     },
     "window_hours": 24
   }
