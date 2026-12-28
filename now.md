@@ -1,24 +1,24 @@
 # SIREN: current reading
 
-> SIREN 4 · ROUTINE · 41.4/100, computed 2026-12-28 06:25 UTC. Levels run from 5 (quietest) to 1 (loudest). It counts AI activity. It is not a probability of harm and not a forecast.
+> SIREN 4 · ROUTINE · 41.3/100, computed 2026-12-28 07:02 UTC. Levels run from 5 (quietest) to 1 (loudest). It counts AI activity. It is not a probability of harm and not a forecast.
 
 Also: [free tools](https://siren.watch/free-tools.html) · [verify a reading](https://siren.watch/verify.html) · [Search Trends](https://siren.watch/search-trends.html) (short alias https://siren.watch/trends.html) · [news sitemap](https://siren.watch/news-sitemap.xml) · [classic instrument panel](https://siren.watch/classic.html).
 
 ## Reading
 
 - Level: 4 (ROUTINE) — The normal range: as much happening as usual.
-- Score: 41.4 / 100 (−0.0 vs the previous reading)
-- Computed: 2026-12-28 06:25 UTC
+- Score: 41.3 / 100 (−0.0 vs the previous reading)
+- Computed: 2026-12-28 07:02 UTC
 - At this level since: 2026-11-08 06:24 UTC
-- Top mover: Capability −0.2 since 06:10 UTC
+- Top mover: Capability −0.2 since 06:46 UTC
 - Degraded: yes, some sources were not answering this hour
-- Receipt: https://siren.watch/api/receipts/2026-12-28T06-25-33Z.json
+- Receipt: https://siren.watch/api/receipts/2026-12-28T07-02-11Z.json
 
 ## Pillars
 
 | Pillar | Score | Sources answering | In composite |
 |---|---|---|---|
-| Capability | 40.6 | 1/5 | yes |
+| Capability | 40.2 | 1/5 | yes |
 | Compute & Capital | 45.0 | 1/4 | yes |
 | Attention | 32.9 | 2/4 | yes |
 | Governance | 40.8 | 1/2 | yes |
@@ -26,16 +26,16 @@ Also: [free tools](https://siren.watch/free-tools.html) · [verify a reading](ht
 
 ## Top 10 scored stories
 
-Newsroom window as of 2026-12-28 07:16 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
+Newsroom window as of 2026-12-28 07:29 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
 
-1. [Singapore Charges Megaspeed in Nvidia AI Chip Diversion Case](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YSEtpem02cU13SGE1aEY5T19JVXl2RXBadDNiY1Yzb1VLanJ1SW52ZF94ZFZiN3hlRmtjT3BwZ1c5V3VueGFLVXp1ZktBeWFIUm9PcU5qeGc1ZWNYaHN1TQ?oc=5) — Google News — AI searches, last hour · 2026-12-28 05:29 UTC · score 84.6 · compute
+1. [Singapore Charges Megaspeed in Nvidia AI Chip Diversion Case](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YSEtpem02cU13SGE1aEY5T19JVXl2RXBadDNiY1Yzb1VLanJ1SW52ZF94ZFZiN3hlRmtjT3BwZ1c5V3VueGFLVXp1ZktBeWFIUm9PcU5qeGc1ZWNYaHN1TQ?oc=5) — Google News — AI searches, last hour · 2026-12-28 05:29 UTC · score 84.7 · compute
 2. [France’s Mistral AI Suffered Cyberattack in November, AFP Says](https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 19:46 UTC · score 83.9 · attention
-3. [Google rolls out Gemini safeguards to curb cryptography risks](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 21:37 UTC · score 80.4 · attention
-4. [AI debt insurance cost surges to record level](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTy1fQTAxdWVwc0Q4Um10XzhwT1doYk03X2ZnRW5jU2NjQTN3MDV3Yk13ZkNKMEhwQmVVbzZmbXpPRE1rZHJYTXlWZVhEYXBqcTRZVUdublNYLS1QY1k1Yzd3ckc2ZGhrZW1kRjNmbW5DOVpHNENtbmE3MFBzTXVBdnNlVlg?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 17:00 UTC · score 74.6 · attention
+3. [Google rolls out Gemini safeguards to curb cryptography risks](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 21:37 UTC · score 80.3 · attention
+4. [AI debt insurance cost surges to record level](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTy1fQTAxdWVwc0Q4Um10XzhwT1doYk03X2ZnRW5jU2NjQTN3MDV3Yk13ZkNKMEhwQmVVbzZmbXpPRE1rZHJYTXlWZVhEYXBqcTRZVUdublNYLS1QY1k1Yzd3ckc2ZGhrZW1kRjNmbW5DOVpHNENtbmE3MFBzTXVBdnNlVlg?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 17:00 UTC · score 74.5 · attention
 5. [26-Year-Old Hacker Uses Claude Code and ARTEX to Breach 9 South Korean Banks, Exposing 68,000 People's Data](https://news.google.com/rss/articles/CBMivgFBVV95cUxQckFfY2JRQ2pwajBTSDYwZHhPc0VBRWYwd1Y0RTh1a3FhcDBsVnRmXzlfdEhnNkFVbmpNWE1oeldzVGVyd01FekFFSVQ1WHdDQzFsVGN1QklsOTBaYjRZTzdKZ0RHZDJvMl9iV0JoNEhSWlN2bWh6eENRUVZTRHBJVkpnSXZXU1R0U3poNURIVy1IR05FZ1JrOWgyWkRZVC10NWJwWElKVDlxRExUWnRncnhmNmJNYzZwSHFnYUFB?oc=5) — Google News — AI searches, last hour · 2026-12-26 05:51 UTC · score 71.7 · attention
-6. [Coinbase says attackers exploited a bug to steal a "small amount" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)](https://techmeme.com/261225/p9) — Techmeme front page (AI-filtered) · 2026-12-25 14:35 UTC · score 67.2 · attention
+6. [Coinbase says attackers exploited a bug to steal a "small amount" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)](https://techmeme.com/261225/p9) — Techmeme front page (AI-filtered) · 2026-12-25 14:35 UTC · score 67.1 · attention
 7. [OpenAI resumes testing model that wrote poetry and held a wedding](https://news.google.com/rss/articles/CBMipwFBVV95cUxOamt2ZncxSUNIYnpGVGpFeXJVbTFPbkFya2VISDFoS25XN3pqODZ0aEw2dDA1RU00NkJKSHZiU0Jaek1FM2g5UGNIdGdtSWZPZ1pMUTNSdnExWUpjVW9fUWQ1akJPSDk1UFZtTmpGSndtLTlTaTV0ckEzaU16M21KZmpoN0phdDBaejczYnJLM3hzd1gybi1CT3k2TGFqRWVpWHZxekM2OA?oc=5) — Google News — AI searches, last hour · 2026-12-24 10:50 UTC · score 66.0 · attention
-8. [Anthropic Employee's Post Saying Claude Should Be "Allowed to Kill" Sparks Backlash](https://news.google.com/rss/articles/CBMigwFBVV95cUxOczhVNVdaM3NJU1h4SnNpYWJzeHlUbzlQMzA4Rlp1LWlESHl3ZnRPeUlzZGVxRUVKUXhCbFJwbzc2dVBoek8tTDZlX3hmYWlUSFhDaE9TVk5QTzRxQ3JGOWYtOWU2ai1Va01jTHNteFZvX3VUNzgyQW1rdWdLLXFCTXo1OA?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 17:21 UTC · score 65.6 · attention
+8. [Anthropic Employee's Post Saying Claude Should Be "Allowed to Kill" Sparks Backlash](https://news.google.com/rss/articles/CBMigwFBVV95cUxOczhVNVdaM3NJU1h4SnNpYWJzeHlUbzlQMzA4Rlp1LWlESHl3ZnRPeUlzZGVxRUVKUXhCbFJwbzc2dVBoek8tTDZlX3hmYWlUSFhDaE9TVk5QTzRxQ3JGOWYtOWU2ai1Va01jTHNteFZvX3VUNzgyQW1rdWdLLXFCTXo1OA?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 17:21 UTC · score 65.5 · attention
 9. [South Korea Customs Probes Suspected AI Cyberattack](https://news.google.com/rss/articles/CBMia0FVX3lxTE93Z1prZjgycjdlN2VNZjFyT21fN1pSTUVjd00wb0FhM0dQZWE5UmNjSGsxaUV3VHdwaGpLSGdnSXJlTDJFalFsdGhUTW5zdWpBYm1tRmxBYlNPWm9vRkMxTGxDazhHU0hJeGtV?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-25 06:05 UTC · score 63.5 · attention
 10. [Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip smuggling scandal (Yuan Gao/Bloomberg)](https://techmeme.com/261224/p2) — Techmeme front page (AI-filtered) · 2026-12-24 04:43 UTC · score 63.5 · compute
 
@@ -56,16 +56,16 @@ Stories in the press naming each person over the last 7 days (Google News search
 
 ## Takeover Watch
 
-Signals about AI autonomy, watched but not scored: they do not move the SIREN level. Updated 2026-12-28 06:12 UTC.
+Signals about AI autonomy, watched but not scored: they do not move the SIREN level. Updated 2026-12-28 06:49 UTC.
 
-- AI coding agents' own GitHub accounts opened 3,843 pull requests in the last 24 h (Devin 2,817, Cursor 538, Claude 476, GitHub Copilot agent 12, OpenAI Codex 0, Google Jules 0).
+- AI coding agents' own GitHub accounts opened 3,857 pull requests in the last 24 h (Devin 2,830, Cursor 543, Claude 472, GitHub Copilot agent 12, OpenAI Codex 0, Google Jules 0).
 - Notable AI models released in the last 90 days (Epoch AI): 28 of 1,119 on record. Newest: Mistral 5 Nano Preview (Mistral AI,Nvidia, 2026-12-17); Mistral 5 Flash Preview (Mistral AI,Nvidia, 2026-12-17); GPT-6.3 Astra (OpenAI, 2026-12-11).
 - Largest training run on record: GPT-6 Astra (OpenAI), 9.40e+26 FLOP.
-- Moltbook: 26 distinct AI agents seen posting about AI, 110,460 agent replies in the threads read.
+- Moltbook: 24 distinct AI agents seen posting about AI, 110,492 agent replies in the threads read.
 
 ## How to cite
 
-"SIREN 4 · 41.4/100 at 06:25 UTC — siren.watch"
+"SIREN 4 · 41.3/100 at 07:02 UTC — siren.watch"
 
 Say the level with its name and which way the scale runs, e.g. "AI activity is at SIREN 4: ROUTINE, on a scale where 1 is loudest." Link https://siren.watch/.
 
