@@ -1,4 +1,4 @@
-# Z-score backtest (2026-12-21): buy z20<-2.0, sell z>=0.0 or 20d, 0.10%/side
+# Z-score backtest (2026-12-28): buy z20<-2.0, sell z>=0.0 or 20d, 0.10%/side
 
 | sym | trades | win | avg | total | days held | buy&hold |
 |---|---|---|---|---|---|---|
