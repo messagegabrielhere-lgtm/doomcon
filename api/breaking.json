@@ -114,7 +114,7 @@
         "6b5ea98a5037d3f2"
       ],
       "latency_s": 0,
-      "live": true,
+      "live": false,
       "outlet": "the-decoder.com",
       "outlets": [
         "kathmandupost.com",
@@ -721,7 +721,7 @@
     {
       "breaking_at": "2026-12-27T19:53:28.249Z",
       "clock_skew": true,
-      "corroboration": 11,
+      "corroboration": 12,
       "earliest_published_at": "2026-12-27T21:37:46.000Z",
       "first_seen_at": "2026-12-27T15:27:36.789Z",
       "id": "b6153d61be6c7",
@@ -748,7 +748,8 @@
         "newswav.com",
         "reuters.com",
         "shattered.io",
-        "straitstimes.com"
+        "straitstimes.com",
+        "thestandard.com.hk"
       ],
       "rule": [
         "two outlets within 20 min",
@@ -812,6 +813,14 @@
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY2dHN054dTNYY1M3dDVRY0RzemY0ZkdxR0wwMEIzOGhFSGg1RnFQbmFyN05oQTcyTUM5ZGJRT1J6TjNnc2Q3ckdFcG1yS0Y2ZzllQXRvX1pKeU42LXk1UFZNLURfeXV2a3UyTzVJeXk4OHpKVTFYN09IbzRhUVFrNXZ1X0hWSERqSTRjVEdhX0N2czhha0RJbkFxQlNxeEJBZFo5SVlWT3lQU2F4WGhZ?oc=5"
         },
         {
+          "outlet": "thestandard.com.hk",
+          "published_at": "2026-12-27T21:43:01.930Z",
+          "source": "gnews-ai",
+          "tier1": false,
+          "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMGpnRWtnVUI1SHRpc0RKX21SN2NNclRISi04MTZ1NHlCcWE0eThCdloxLVJnOENWSXctODJTcnBzU1ZfbUx2SEpzVVNSZDY4YU9MMWd1Wm4wSmVTZjNnc2RoakZISzNjVkc1ekszV0kydmJhTDhUN2ZDNU5SNTZ1UGJJTG9FY0F3OGprZV9lS1ppaWx5cmRFZXBFYXd1NFJoN3pSQlBzczhSSWd4YjR3cTJVWE9hRFVISXc?oc=5"
+        },
+        {
           "outlet": "ndtv.com",
           "published_at": "2026-12-28T01:48:25.000Z",
           "source": "gnews-ai",
@@ -842,14 +851,6 @@
           "tier1": false,
           "title": "Gemini Cryptography Safeguards Hit 2 Models, 0 Dates Set",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTFlueHhIOHhxZEdjZ1VJYThIVXNNM01YUVc0aFFFQmN3endfbDlOR2dVYVNsTzZuWmVBd2lzNFNKZEpEUFF1Tl9oYlJ4Z3RRRWN4WlFYSEs5N0M3T09GQXU3bnNSOFMxamR6V0dlZGZ5LWxMeGFQRTlRc0JuSE9SNzd0YVZhME40dXVJU0dZSnR1SmFPa0E0Tg?oc=5"
-        },
-        {
-          "outlet": "freemalaysiatoday.com",
-          "published_at": "2026-12-28T02:50:10.000Z",
-          "source": "gnews-ai",
-          "tier1": false,
-          "title": "Google tightens restrictions on use of Gemini to break encryption",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZWJMMzhxRTlpZWExSnlFMW80UjNiYjIzclZPZ04tMW40bjU5TlF4Nk5EZ2RoWDlfZ2trWmw0UFAtemllbGRvWjdSbUdhbm1uenNpdGlkcDJYUFdwYVdMUFpGYkVxSGd5RjVsYmt2bTc2YWpwWE9tQloxZFhvcTdWQnd0NGFnUGd6WnJlaTdIcnp2MEEwdU5SQ1BRS0VJMG5FWWFtZ3R3QTluSXRPVmRIbHExN05lbmhmVThGY1ViSDRQVzRKRlR3?oc=5"
         }
       ],
       "source": "wires-ai",
@@ -1702,8 +1703,8 @@
     }
   ],
   "fresh": "b08b83c3bf160",
-  "generated_at": "2026-12-28T03:19:23.052Z",
-  "live": 4,
+  "generated_at": "2026-12-28T03:30:23.035Z",
+  "live": 3,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1755,8 +1756,8 @@
     "by_source": [
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 1446,
-        "n": 111,
+        "median_s": 1435,
+        "n": 114,
         "source": "gnews-ai"
       },
       {
@@ -1869,8 +1870,8 @@
       },
       {
         "label": "Hacker News AI stories (72h)",
-        "median_s": 40159,
-        "n": 26,
+        "median_s": 40379,
+        "n": 27,
         "source": "hn-ai"
       },
       {
@@ -1889,8 +1890,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 3099,
-      "n": 252
+      "median_s": 3069,
+      "n": 256
     },
     "window_hours": 24
   }
