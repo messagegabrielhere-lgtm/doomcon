@@ -26,33 +26,33 @@ Also: [free tools](https://siren.watch/free-tools.html) · [verify a reading](ht
 
 ## Top 10 scored stories
 
-Newsroom window as of 2026-12-28 17:20 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
+Newsroom window as of 2026-12-28 17:30 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
 
-1. [Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips](https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXFtWTB6LUh2OWpMeXFMUXJYRVdROGdUbnAyOUZLOTByc2dJQ2pPaUJXd0lEdU15YjI0SDQ1U3Y4TVpseG1CaS1kZG5mamY2bEN2d2RaX2VMYjc1dWtVal9hTkRZSGVTMDU1S2lWd2NfdGFLd2t2NWVFYXNTLUxFOWE4eTU0M1NLWDFfVkI0X2NZY3dKS3p4ZlA4UlBDMXBmTUVHaC1qa1VMMkVZa1lj?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-28 05:45 UTC · score 88.3 · compute
+1. [Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips](https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXFtWTB6LUh2OWpMeXFMUXJYRVdROGdUbnAyOUZLOTByc2dJQ2pPaUJXd0lEdU15YjI0SDQ1U3Y4TVpseG1CaS1kZG5mamY2bEN2d2RaX2VMYjc1dWtVal9hTkRZSGVTMDU1S2lWd2NfdGFLd2t2NWVFYXNTLUxFOWE4eTU0M1NLWDFfVkI0X2NZY3dKS3p4ZlA4UlBDMXBmTUVHaC1qa1VMMkVZa1lj?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-28 05:45 UTC · score 88.2 · compute
 2. [France’s Mistral AI Suffered Cyberattack in November, AFP Says](https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 19:46 UTC · score 81.1 · attention
 3. [Anthropic Employee's Post Saying Claude Should Be "Allowed to Kill" Sparks Backlash](https://news.google.com/rss/articles/CBMigwFBVV95cUxOczhVNVdaM3NJU1h4SnNpYWJzeHlUbzlQMzA4Rlp1LWlESHl3ZnRPeUlzZGVxRUVKUXhCbFJwbzc2dVBoek8tTDZlX3hmYWlUSFhDaE9TVk5QTzRxQ3JGOWYtOWU2ai1Va01jTHNteFZvX3VUNzgyQW1rdWdLLXFCTXo1OA?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 17:21 UTC · score 80.4 · attention
-4. [Google rolls out Gemini safeguards to curb cryptography risks](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 21:37 UTC · score 77.5 · attention
-5. [Trump refuses to sign tougher AI export control bill — but will let it become law](https://bsky.app/profile/theverge.com/post/3n5qguswav226) — Bluesky — AI posts from vetted newsrooms and reporters · 2026-12-28 15:13 UTC · score 72.0 · governance
+4. [Google rolls out Gemini safeguards to curb cryptography risks](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 21:37 UTC · score 77.4 · attention
+5. [Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show](https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-28 17:15 UTC · score 75.3 · governance
 6. [AI debt insurance cost surges to record level](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTy1fQTAxdWVwc0Q4Um10XzhwT1doYk03X2ZnRW5jU2NjQTN3MDV3Yk13ZkNKMEhwQmVVbzZmbXpPRE1rZHJYTXlWZVhEYXBqcTRZVUdublNYLS1QY1k1Yzd3ckc2ZGhrZW1kRjNmbW5DOVpHNENtbmE3MFBzTXVBdnNlVlg?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-27 17:00 UTC · score 72.0 · attention
-7. [Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show](https://bsky.app/profile/reuters.com/post/3n5qncj4eym2p) — Bluesky — AI posts from vetted newsrooms and reporters · 2026-12-28 17:07 UTC · score 71.1 · governance
-8. [26-Year-Old Hacker Uses Claude Code and ARTEX to Breach 9 South Korean Banks, Exposing 68,000 People's Data](https://news.google.com/rss/articles/CBMivgFBVV95cUxQckFfY2JRQ2pwajBTSDYwZHhPc0VBRWYwd1Y0RTh1a3FhcDBsVnRmXzlfdEhnNkFVbmpNWE1oeldzVGVyd01FekFFSVQ1WHdDQzFsVGN1QklsOTBaYjRZTzdKZ0RHZDJvMl9iV0JoNEhSWlN2bWh6eENRUVZTRHBJVkpnSXZXU1R0U3poNURIVy1IR05FZ1JrOWgyWkRZVC10NWJwWElKVDlxRExUWnRncnhmNmJNYzZwSHFnYUFB?oc=5) — Google News — AI searches, last hour · 2026-12-26 05:51 UTC · score 70.4 · attention
-9. [Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-28 12:02 UTC · score 69.3 · attention
-10. [New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHA4VXFfNFltOUpscXIySVliVXBVOFBhRVpnZGdvTVVpemF0MTktQVpfOHl4VXVGTmJpSFFNUGpIMWFnQ1BnYzFiMzdHUEtUTVRXVmFHN3o3dFBSaHg3MXZJb3FoTWVaOGUzVHoySF92enA4eFlsdWNLY3RZbTRVTkd5TG5JbFVmSmdqRHhXRE0?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-28 11:00 UTC · score 66.9 · attention
+7. [Trump refuses to sign tougher AI export control bill — but will let it become law](https://bsky.app/profile/theverge.com/post/3n5qguswav226) — Bluesky — AI posts from vetted newsrooms and reporters · 2026-12-28 15:13 UTC · score 71.9 · governance
+8. [26-Year-Old Hacker Uses Claude Code and ARTEX to Breach 9 South Korean Banks, Exposing 68,000 People's Data](https://news.google.com/rss/articles/CBMivgFBVV95cUxQckFfY2JRQ2pwajBTSDYwZHhPc0VBRWYwd1Y0RTh1a3FhcDBsVnRmXzlfdEhnNkFVbmpNWE1oeldzVGVyd01FekFFSVQ1WHdDQzFsVGN1QklsOTBaYjRZTzdKZ0RHZDJvMl9iV0JoNEhSWlN2bWh6eENRUVZTRHBJVkpnSXZXU1R0U3poNURIVy1IR05FZ1JrOWgyWkRZVC10NWJwWElKVDlxRExUWnRncnhmNmJNYzZwSHFnYUFB?oc=5) — Google News — AI searches, last hour · 2026-12-26 05:51 UTC · score 70.3 · attention
+9. [Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-28 12:02 UTC · score 69.2 · attention
+10. [Coinbase says attackers exploited a bug to steal a "small amount" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)](https://techmeme.com/261225/p9) — Techmeme front page (AI-filtered) · 2026-12-25 14:35 UTC · score 66.1 · attention
 
 ## Leaders most covered this week
 
 Stories in the press naming each person over the last 7 days (Google News search). Coverage is not a statement by the person.
 
 - Sam Altman (OpenAI): 334+ stories
-- Elon Musk (xAI): 179+ stories
-- Dario Amodei (Anthropic): 160 stories
-- Mark Zuckerberg (Meta): 160+ stories
+- Elon Musk (xAI): 178+ stories
+- Dario Amodei (Anthropic): 158 stories
+- Mark Zuckerberg (Meta): 158+ stories
 - Jensen Huang (Nvidia): 158 stories
-- Geoffrey Hinton (University of Toronto): 152 stories
-- Satya Nadella (Microsoft): 140+ stories
-- Greg Brockman (OpenAI): 88 stories
-- Ilya Sutskever (Safe Superintelligence): 79 stories
-- Sundar Pichai (Alphabet): 78 stories
+- Geoffrey Hinton (University of Toronto): 153 stories
+- Satya Nadella (Microsoft): 137+ stories
+- Greg Brockman (OpenAI): 82 stories
+- Sundar Pichai (Alphabet): 79 stories
+- Ilya Sutskever (Safe Superintelligence): 76 stories
 
 ## Takeover Watch
 
