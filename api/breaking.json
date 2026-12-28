@@ -71,14 +71,14 @@
     {
       "breaking_at": "2026-12-28T00:30:09.715Z",
       "corroboration": 2,
-      "earliest_published_at": "2026-12-28T00:00:24.000Z",
+      "earliest_published_at": "2026-12-27T23:59:44.000Z",
       "first_seen_at": "2026-12-28T00:30:09.715Z",
       "id": "bab2cdbf5d561",
       "item_ids": [
         "740758e8e05835db"
       ],
-      "latency_s": 1786,
-      "live": true,
+      "latency_s": 1826,
+      "live": false,
       "outlet": "reuters.com",
       "outlets": [
         "reuters.com",
@@ -88,6 +88,14 @@
         "tier-one outlet plus one more"
       ],
       "sightings": [
+        {
+          "outlet": "reuters.com",
+          "published_at": "2026-12-27T23:59:44.000Z",
+          "source": "wires-ai",
+          "tier1": true,
+          "title": "France's Mistral says security incident hit sandboxes",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5"
+        },
         {
           "outlet": "reuters.com",
           "published_at": "2026-12-28T00:00:24.000Z",
@@ -108,7 +116,8 @@
       "source": "bluesky-ai",
       "sources": [
         "bluesky-ai",
-        "gnews-ai"
+        "gnews-ai",
+        "wires-ai"
       ],
       "tier1_outlets": [
         "reuters.com"
@@ -185,7 +194,7 @@
         "ab3cbe6ed7525cfc"
       ],
       "latency_s": 0,
-      "live": true,
+      "live": false,
       "outlet": "nytimes.com",
       "outlets": [
         "moomoo.com",
@@ -231,7 +240,7 @@
         "d587874c1028466d"
       ],
       "latency_s": 1359,
-      "live": true,
+      "live": false,
       "outlet": "testingcatalog.com",
       "outlets": [
         "cryptobriefing.com",
@@ -1633,9 +1642,9 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZzlaWU1NSWttOU83SEJDYUY0UzR4WE01ZHl4dGlZcklfS3FDTm5PNFJWWE4weTNQZy1pNmc5S0tkSkswSzZKNlRkNlFfa0dBY1FUazFiS3R6akpxQnRhcWdCSWRDOHRsUE1GMXJ1MThENDVGWnVMcG80WThydGRKSmdXTjBIb3ZrWERWcGdoZ3A3UW1sUVlCcDlwYnZaMHA3VUlqamt6ZUJ0TEUyMTljeHp4el9yUEE?oc=5"
     }
   ],
-  "fresh": "bab2cdbf5d561",
-  "generated_at": "2026-12-28T01:25:38.196Z",
-  "live": 5,
+  "fresh": null,
+  "generated_at": "2026-12-28T01:36:37.871Z",
+  "live": 2,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1687,8 +1696,8 @@
     "by_source": [
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 1538,
-        "n": 106,
+        "median_s": 1496,
+        "n": 114,
         "source": "gnews-ai"
       },
       {
@@ -1704,16 +1713,16 @@
         "source": "bbc-tech"
       },
       {
+        "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
+        "median_s": 3569,
+        "n": 18,
+        "source": "wires-ai"
+      },
+      {
         "label": "Google DeepMind blog",
         "median_s": 3668,
         "n": 1,
         "source": "deepmind"
-      },
-      {
-        "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
-        "median_s": 3816,
-        "n": 17,
-        "source": "wires-ai"
       },
       {
         "label": "Hacker News — newest AI submissions (2h)",
@@ -1815,8 +1824,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 3119,
-      "n": 228
+      "median_s": 3099,
+      "n": 237
     },
     "window_hours": 24
   }
