@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "index": "BLISS",
-  "generated_at": "2026-12-28T08:08:08.211Z",
+  "generated_at": "2026-12-28T08:43:14.890Z",
   "score": null,
   "level": null,
   "level_name": null,
@@ -9,13 +9,12 @@
   "level_since": "2026-09-24T03:08:24.487Z",
   "delta_from_previous": null,
   "posture": "awaiting-baseline",
-  "degraded": true,
+  "degraded": false,
   "awaiting_baseline": true,
   "reference_present": false,
-  "dark_pillars": [
-    "science"
-  ],
+  "dark_pillars": [],
   "uncalibrated_pillars": [
+    "science",
     "medicine",
     "access",
     "adoption",
@@ -23,6 +22,7 @@
   ],
   "uncalibrated_sources": [
     "arxiv-science-ai",
+    "openalex-ai-science",
     "clinicaltrials-ai",
     "pubmed-ai-clinical",
     "hf-permissive-models",
@@ -33,10 +33,8 @@
     "epoch-open-weights",
     "github-permissive-ai"
   ],
-  "failed_sources": [
-    "openalex-ai-science"
-  ],
-  "sources_reporting": 10,
+  "failed_sources": [],
+  "sources_reporting": 11,
   "sources_total": 11,
   "rule_fired": "no_live_pillars",
   "decision": null,
@@ -105,8 +103,8 @@
       "percentile": null,
       "sources_ok": 0,
       "sources_total": 2,
-      "dark": true,
-      "uncalibrated": false,
+      "dark": false,
+      "uncalibrated": true,
       "blurb": "AI methods showing up in other people’s fields.",
       "description": "Papers outside computer science whose method is a model: structural biology, materials, chemistry, numerical analysis. Not the field talking about itself — the field being used by somebody solving a different problem."
     },
@@ -172,13 +170,13 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-28T08:08:08.228Z",
+      "observed_at": "2026-12-28T08:43:14.905Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-28T08:08:08.228Z",
+      "last_ok": "2026-12-28T08:43:14.905Z",
       "meta": {
         "window_days": 7,
-        "window_from": "202612210808",
-        "window_to": "202612280808",
+        "window_from": "202612210843",
+        "window_to": "202612280843",
         "categories": [
           "q-bio.BM",
           "q-bio.QM",
@@ -203,17 +201,23 @@
       "pillar": "science",
       "label": "OpenAlex AI-in-science articles",
       "ok": false,
-      "uncalibrated": false,
-      "error": "HTTP 429 Too Many Requests from https://api.openalex.org/works?filter=from_publication_date:2026-11-28,to_publication_date:2026-12-28,type:article,title_and_abstract.search:(machine%20learning%20OR%20deep%20learning)%20AND%20(protein%20structure%20OR%20materials%20discovery)&per-page=1 — {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 33s, or use a free API key for uninterrupted access: https://openalex.org/rest-api.\",\"retryAfter\":33}",
-      "value": null,
-      "unit": null,
+      "uncalibrated": true,
+      "error": "awaiting_baseline: \"openalex-ai-science\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
+      "value": 253,
+      "unit": "works/30d",
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": null,
-      "age_seconds": null,
-      "last_ok": "2026-12-28T07:36:40.300Z",
-      "meta": {}
+      "observed_at": "2026-12-28T08:43:14.909Z",
+      "age_seconds": 0,
+      "last_ok": "2026-12-28T08:43:14.909Z",
+      "meta": {
+        "window_days": 30,
+        "window_from": "2026-11-28",
+        "window_to": "2026-12-28",
+        "search": "(machine learning OR deep learning) AND (protein structure OR materials discovery)",
+        "boolean_operators": 3
+      }
     },
     {
       "id": "clinicaltrials-ai",
@@ -227,9 +231,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-28T08:08:08.235Z",
+      "observed_at": "2026-12-28T08:43:14.910Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-28T08:08:08.235Z",
+      "last_ok": "2026-12-28T08:43:14.910Z",
       "meta": {
         "window_days": 180,
         "start_date_from": "2026-07-01",
@@ -253,9 +257,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-28T08:08:08.235Z",
+      "observed_at": "2026-12-28T08:43:14.910Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-28T08:08:08.235Z",
+      "last_ok": "2026-12-28T08:43:14.910Z",
       "meta": {
         "window_days": 30,
         "edat_from": "2026/11/28",
@@ -281,14 +285,14 @@
       "ok": false,
       "uncalibrated": true,
       "error": "awaiting_baseline: \"hf-permissive-models\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 1660,
+      "value": 1684,
       "unit": "models/24h",
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-28T08:08:08.235Z",
+      "observed_at": "2026-12-28T08:43:14.910Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-28T08:08:08.235Z",
+      "last_ok": "2026-12-28T08:43:14.910Z",
       "meta": {
         "window_hours": 24,
         "licences": [
@@ -296,8 +300,8 @@
           "mit"
         ],
         "per_licence": {
-          "apache-2.0": 1241,
-          "mit": 419
+          "apache-2.0": 1252,
+          "mit": 432
         },
         "pages_fetched": 3,
         "page_size": 1000
@@ -310,25 +314,25 @@
       "ok": false,
       "uncalibrated": true,
       "error": "awaiting_baseline: \"hf-permissive-share\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 0.44196,
+      "value": 0.444444,
       "unit": "share/24h",
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-28T08:08:08.235Z",
+      "observed_at": "2026-12-28T08:43:14.910Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-28T08:08:08.235Z",
+      "last_ok": "2026-12-28T08:43:14.910Z",
       "meta": {
         "window_hours": 24,
         "licences": [
           "apache-2.0",
           "mit"
         ],
-        "permissive_models": 1660,
-        "total_models": 3756,
+        "permissive_models": 1684,
+        "total_models": 3789,
         "per_licence": {
-          "apache-2.0": 1241,
-          "mit": 419
+          "apache-2.0": 1252,
+          "mit": 432
         },
         "pages_licence": 3,
         "pages_total": 4,
@@ -348,9 +352,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-28T08:08:08.235Z",
+      "observed_at": "2026-12-28T08:43:14.911Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-28T08:08:08.235Z",
+      "last_ok": "2026-12-28T08:43:14.911Z",
       "meta": {
         "percentile": 0.1,
         "usd_per_million_tokens": 0.11,
@@ -374,14 +378,14 @@
       "ok": false,
       "uncalibrated": true,
       "error": "awaiting_baseline: \"hf-model-downloads\" has no entry in data/bliss-reference.json yet, so it is collected and published but not scored",
-      "value": 151435710,
+      "value": 151398577,
       "unit": "downloads/30d",
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-28T08:08:08.236Z",
+      "observed_at": "2026-12-28T08:43:14.911Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-28T08:08:08.236Z",
+      "last_ok": "2026-12-28T08:43:14.911Z",
       "meta": {
         "basket": [
           "sentence-transformers/all-MiniLM-L6-v2",
@@ -397,12 +401,12 @@
         "per_model": {
           "sentence-transformers/all-MiniLM-L6-v2": 133187784,
           "Qwen/Qwen2.5-7B-Instruct": 4854463,
-          "meta-llama/Llama-3.1-8B-Instruct": 3286821,
+          "meta-llama/Llama-3.1-8B-Instruct": 3274160,
           "openai/whisper-large-v3": 2920084,
           "stabilityai/stable-diffusion-xl-base-1.0": 5054042,
-          "mistralai/Mistral-7B-Instruct-v0.3": 1398259,
-          "google/gemma-2-9b-it": 476288,
-          "microsoft/Phi-3-mini-4k-instruct": 257969
+          "mistralai/Mistral-7B-Instruct-v0.3": 1386931,
+          "google/gemma-2-9b-it": 464181,
+          "microsoft/Phi-3-mini-4k-instruct": 256932
         },
         "field": "downloads (trailing 30d)"
       }
@@ -419,9 +423,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-28T08:08:08.236Z",
+      "observed_at": "2026-12-28T08:43:14.911Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-28T08:08:08.236Z",
+      "last_ok": "2026-12-28T08:43:14.911Z",
       "meta": {
         "basket": [
           "openai",
@@ -461,9 +465,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-28T08:08:08.236Z",
+      "observed_at": "2026-12-28T08:43:14.911Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-28T08:08:08.236Z",
+      "last_ok": "2026-12-28T08:43:14.911Z",
       "meta": {
         "window_days": 365,
         "open_weight_models": 49,
@@ -497,9 +501,9 @@
       "score": null,
       "score_raw": null,
       "percentile": null,
-      "observed_at": "2026-12-28T08:08:08.236Z",
+      "observed_at": "2026-12-28T08:43:14.911Z",
       "age_seconds": 0,
-      "last_ok": "2026-12-28T08:08:08.236Z",
+      "last_ok": "2026-12-28T08:43:14.911Z",
       "meta": {
         "window_days": 30,
         "created_from": "2026-11-28",
@@ -518,10 +522,10 @@
       "level_name": null
     },
     "doomcon": {
-      "score": 41.1766,
+      "score": 41.1038,
       "level": 4,
       "level_name": "ROUTINE",
-      "generated_at": "2026-12-28T08:07:13.639Z"
+      "generated_at": "2026-12-28T08:42:47.851Z"
     },
     "divergence": null,
     "divergence_band": 3,
