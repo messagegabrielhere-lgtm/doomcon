@@ -7,28 +7,26 @@
     "markets"
   ],
   "degraded": true,
-  "delta_from_previous": 0.0287,
+  "delta_from_previous": 0.081,
   "engine_version": "1.0.0",
   "failed_sources": [
-    "hf-datasets",
-    "huggingface",
     "intelligence-arena",
     "kalshi"
   ],
-  "generated_at": "2026-12-29T10:57:57.628Z",
+  "generated_at": "2026-12-29T11:29:18.807Z",
   "genesis_under_degradation": false,
   "health": {
-    "expected_next_run_utc": "2026-12-29T11:38:42.000Z",
+    "expected_next_run_utc": "2026-12-29T12:38:00.000Z",
     "pillars_dark": 1,
     "pillars_live": 4,
     "pillars_total": 5,
     "pillars_uncalibrated": 0,
     "schedule_cron": "7 * * * *",
-    "sources_failed": 4,
-    "sources_reporting": 14,
+    "sources_failed": 2,
+    "sources_reporting": 16,
     "sources_scored": 5,
     "sources_total": 18,
-    "typical_lag_minutes": 31.7
+    "typical_lag_minutes": 31
   },
   "level": 4,
   "level_name": "ROUTINE",
@@ -39,8 +37,8 @@
       "id": "capability",
       "in_composite": true,
       "name": "Capability",
-      "percentile": 0.443514,
-      "score": 48.4092,
+      "percentile": 0.440811,
+      "score": 48.6349,
       "sources_ok": 1,
       "sources_total": 5,
       "uncalibrated": false,
@@ -51,8 +49,8 @@
       "id": "compute",
       "in_composite": true,
       "name": "Compute & Capital",
-      "percentile": 0.392478,
-      "score": 46.5892,
+      "percentile": 0.39926,
+      "score": 46.608,
       "sources_ok": 1,
       "sources_total": 4,
       "uncalibrated": false,
@@ -63,8 +61,8 @@
       "id": "attention",
       "in_composite": true,
       "name": "Attention",
-      "percentile": 0.260815,
-      "score": 31.6152,
+      "percentile": 0.266168,
+      "score": 31.5223,
       "sources_ok": 2,
       "sources_total": 4,
       "uncalibrated": false,
@@ -96,13 +94,13 @@
     }
   ],
   "post_suppressed": false,
-  "prev_receipt_hash": "sha256:b329cf040aaadaa2cab6e351e260f41175bf1b538ebf517143b637f8030f67d3",
+  "prev_receipt_hash": "sha256:9e652e058c6f8426080f0b8a9ba04f41644e40f0f0ec15ca8f808b39a5d66cca",
   "previous_level": 3,
-  "receipt_hash": "sha256:45c9d6d6ebeb800ccf05bfefaea870678cb63271522b53f02488b02ab49b2f47",
-  "receipt_id": "2026-12-29T10-57-57Z",
+  "receipt_hash": "sha256:bd209c89f238e5121c789ee94959c00135340e202991d7c5147db72190885373",
+  "receipt_id": "2026-12-29T11-29-18Z",
   "rule_fired": "frozen_dark_pillar",
   "schema": 1,
-  "score": 43.8139,
+  "score": 43.9081,
   "shadow": {
     "addenda_built_at": "2026-10-08T03:08:24.187Z",
     "addenda_hash": "sha256:6f85af30f82e79df9bfbdc1b71271264368468c4bb297ac6acd1c01c651d1225",
@@ -113,7 +111,7 @@
     "dark_pillars": [
       "markets"
     ],
-    "delta_vs_official": -1.9493,
+    "delta_vs_official": -1.9509,
     "level_estimate": 4,
     "level_name_estimate": "ROUTINE",
     "note": "SHADOW. Scored against data/reference.json (v1, frozen) plus data/reference-addenda.json. Not the official index: no receipt, no level change, level is the band the shadow score falls in. See docs/REFERENCE-VERSIONING.md for the promotion rule.",
@@ -121,19 +119,19 @@
       {
         "dark": false,
         "id": "capability",
-        "score": 48.4092,
+        "score": 48.6349,
         "uncalibrated": false
       },
       {
         "dark": false,
         "id": "compute",
-        "score": 35.4502,
+        "score": 35.4596,
         "uncalibrated": false
       },
       {
         "dark": false,
         "id": "attention",
-        "score": 31.6152,
+        "score": 31.5223,
         "uncalibrated": false
       },
       {
@@ -151,8 +149,20 @@
     ],
     "reference": "v1+addenda",
     "reference_v1_hash": "sha256:f91658b2dc572ae2b5a74ff21e869dd9aa6f814ff68f1b66462708b91dfaf6e7",
-    "score": 41.8646,
+    "score": 41.9572,
     "series": [
+      {
+        "sources": {
+          "stockanalysis": 24.3111
+        },
+        "t": "2026-12-29T11:29:18.807Z"
+      },
+      {
+        "sources": {
+          "stockanalysis": 24.3111
+        },
+        "t": "2026-12-29T11:14:01.551Z"
+      },
       {
         "sources": {
           "stockanalysis": 24.3111
@@ -212,18 +222,6 @@
           "stockanalysis": 24.3111
         },
         "t": "2026-12-29T08:24:10.462Z"
-      },
-      {
-        "sources": {
-          "stockanalysis": 24.3111
-        },
-        "t": "2026-12-29T07:50:20.113Z"
-      },
-      {
-        "sources": {
-          "stockanalysis": 24.3111
-        },
-        "t": "2026-12-29T07:31:58.449Z"
       }
     ],
     "sources": [
@@ -243,15 +241,15 @@
       "error": null,
       "id": "arxiv",
       "label": null,
-      "last_ok": "2026-12-29T10:57:57.646Z",
-      "observed_at": "2026-12-29T10:57:57.646Z",
+      "last_ok": "2026-12-29T11:29:18.826Z",
+      "observed_at": "2026-12-29T11:29:18.826Z",
       "ok": true,
-      "percentile": 0.443514,
+      "percentile": 0.440811,
       "pillar": "capability",
-      "score": 48.4092,
+      "score": 48.6349,
       "uncalibrated": false,
       "unit": "papers/7d",
-      "value": 1908
+      "value": 1902
     },
     {
       "age_seconds": 0,
@@ -259,7 +257,7 @@
       "id": "github-releases",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-29T10:57:57.650Z",
+      "observed_at": "2026-12-29T11:29:18.830Z",
       "ok": false,
       "percentile": null,
       "pillar": "capability",
@@ -269,34 +267,34 @@
       "value": 86
     },
     {
-      "age_seconds": null,
-      "error": "HTTP 429 Too Many Requests from https://huggingface.co/api/datasets?sort=createdAt&direction=-1&limit=1000 — {\"error\":\"We had to rate limit your IP (3.42.157.123). To continue using our service, create a HF account or login to your existing account, and make sure you pass a HF_TOKEN if you're using the API.\",\"retryAfter\":133}",
+      "age_seconds": 0,
+      "error": "uncalibrated: \"hf-datasets\" has no entry in data/reference.json yet, so it is collected and published but not scored",
       "id": "hf-datasets",
       "label": null,
       "last_ok": null,
-      "observed_at": null,
+      "observed_at": "2026-12-29T11:29:18.831Z",
       "ok": false,
       "percentile": null,
       "pillar": "capability",
       "score": null,
-      "uncalibrated": false,
-      "unit": null,
-      "value": null
+      "uncalibrated": true,
+      "unit": "datasets/24h",
+      "value": 3410
     },
     {
-      "age_seconds": null,
-      "error": "HTTP 429 Too Many Requests from https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000 — {\"error\":\"We had to rate limit your IP (3.42.157.123). To continue using our service, create a HF account or login to your existing account, and make sure you pass a HF_TOKEN if you're using the API.\",\"retryAfter\":132}",
+      "age_seconds": 0,
+      "error": "uncalibrated: \"huggingface\" has no entry in data/reference.json yet, so it is collected and published but not scored",
       "id": "huggingface",
       "label": null,
       "last_ok": null,
-      "observed_at": null,
+      "observed_at": "2026-12-29T11:29:18.832Z",
       "ok": false,
       "percentile": null,
       "pillar": "capability",
       "score": null,
-      "uncalibrated": false,
-      "unit": null,
-      "value": null
+      "uncalibrated": true,
+      "unit": "models/24h",
+      "value": 4138
     },
     {
       "age_seconds": 0,
@@ -304,7 +302,7 @@
       "id": "openrouter",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-29T10:57:57.652Z",
+      "observed_at": "2026-12-29T11:29:18.832Z",
       "ok": false,
       "percentile": null,
       "pillar": "capability",
@@ -319,7 +317,7 @@
       "id": "datacrunch",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-29T10:57:58.967Z",
+      "observed_at": "2026-12-29T11:29:20.150Z",
       "ok": false,
       "percentile": null,
       "pillar": "compute",
@@ -333,15 +331,15 @@
       "error": null,
       "id": "sec-fts",
       "label": null,
-      "last_ok": "2026-12-29T10:57:57.652Z",
-      "observed_at": "2026-12-29T10:57:57.652Z",
+      "last_ok": "2026-12-29T11:29:18.832Z",
+      "observed_at": "2026-12-29T11:29:18.832Z",
       "ok": true,
-      "percentile": 0.392478,
+      "percentile": 0.39926,
       "pillar": "compute",
-      "score": 46.5892,
+      "score": 46.608,
       "uncalibrated": false,
       "unit": "filings/30d",
-      "value": 3082
+      "value": 3104
     },
     {
       "age_seconds": 0,
@@ -349,7 +347,7 @@
       "id": "stockanalysis",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-29T10:57:57.652Z",
+      "observed_at": "2026-12-29T11:29:18.833Z",
       "ok": false,
       "percentile": null,
       "pillar": "compute",
@@ -364,7 +362,7 @@
       "id": "vastai",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-29T10:57:58.185Z",
+      "observed_at": "2026-12-29T11:29:19.216Z",
       "ok": false,
       "percentile": null,
       "pillar": "compute",
@@ -378,15 +376,15 @@
       "error": null,
       "id": "hn",
       "label": null,
-      "last_ok": "2026-12-29T10:57:57.653Z",
-      "observed_at": "2026-12-29T10:57:57.653Z",
+      "last_ok": "2026-12-29T11:29:18.833Z",
+      "observed_at": "2026-12-29T11:29:18.833Z",
       "ok": true,
-      "percentile": 0.521631,
+      "percentile": 0.532337,
       "pillar": "attention",
-      "score": 50.6742,
+      "score": 50.4884,
       "uncalibrated": false,
       "unit": "points/24h",
-      "value": 1674
+      "value": 1714
     },
     {
       "age_seconds": null,
@@ -404,19 +402,19 @@
       "value": null
     },
     {
-      "age_seconds": 125878,
+      "age_seconds": 41359,
       "error": null,
       "id": "wikipedia",
       "label": null,
-      "last_ok": "2026-12-27T23:59:59.999Z",
-      "observed_at": "2026-12-27T23:59:59.999Z",
+      "last_ok": "2026-12-28T23:59:59.999Z",
+      "observed_at": "2026-12-28T23:59:59.999Z",
       "ok": true,
       "percentile": 0,
       "pillar": "attention",
       "score": 12.5563,
       "uncalibrated": false,
       "unit": "pageviews/day",
-      "value": 63418.57142857143
+      "value": 62825.00000000001
     },
     {
       "age_seconds": 0,
@@ -424,22 +422,22 @@
       "id": "wikipedia-zh",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-29T10:57:57.912Z",
+      "observed_at": "2026-12-29T11:29:19.094Z",
       "ok": false,
       "percentile": null,
       "pillar": "attention",
       "score": null,
       "uncalibrated": true,
       "unit": "pageviews/day",
-      "value": 301.2063492063492
+      "value": 295.3174603174603
     },
     {
       "age_seconds": 0,
       "error": null,
       "id": "federal-register",
       "label": null,
-      "last_ok": "2026-12-29T10:57:57.653Z",
-      "observed_at": "2026-12-29T10:57:57.653Z",
+      "last_ok": "2026-12-29T11:29:18.834Z",
+      "observed_at": "2026-12-29T11:29:18.834Z",
       "ok": true,
       "percentile": 0.23,
       "pillar": "governance",
@@ -454,7 +452,7 @@
       "id": "govuk",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-29T10:57:57.654Z",
+      "observed_at": "2026-12-29T11:29:18.834Z",
       "ok": false,
       "percentile": null,
       "pillar": "governance",
@@ -465,7 +463,7 @@
     },
     {
       "age_seconds": null,
-      "error": "kalshi: 5 of 30 series probes failed (5 rate-limited); basket is incomplete and the weighted mean would not be comparable to previous runs. First failure: KXFTCAIBOOKS — HTTP 429 Too Many Requests from https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXFTCAIBOOKS&status=open&with_nested_markets=true&limit=200 — {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
+      "error": "kalshi: 8 of 30 series probes failed (8 rate-limited); basket is incomplete and the weighted mean would not be comparable to previous runs. First failure: KXBUCKMASTERSUE — HTTP 429 Too Many Requests from https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXBUCKMASTERSUE&status=open&with_nested_markets=true&limit=200 — {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
       "id": "kalshi",
       "label": null,
       "last_ok": null,
@@ -487,14 +485,14 @@
       "id": "manifold",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-29T10:57:58.794Z",
+      "observed_at": "2026-12-29T11:29:20.660Z",
       "ok": false,
       "percentile": null,
       "pillar": "markets",
       "score": null,
       "uncalibrated": true,
       "unit": "mana/24h",
-      "value": 45930.05273829703
+      "value": 44378.10273829704
     },
     {
       "age_seconds": 0,
@@ -505,19 +503,21 @@
       "id": "polymarket",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-29T10:58:02.575Z",
+      "observed_at": "2026-12-29T11:29:23.714Z",
       "ok": false,
       "percentile": null,
       "pillar": "markets",
       "score": null,
       "uncalibrated": true,
       "unit": "prob_points/day",
-      "value": 0.04000615201405309
+      "value": 0.041210935022492505
     }
   ],
   "uncalibrated_pillars": [],
   "uncalibrated_sources": [
     "github-releases",
+    "hf-datasets",
+    "huggingface",
     "openrouter",
     "datacrunch",
     "stockanalysis",
