@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "1.0.0",
-  "generated_at": "2026-12-29T10:22:29.579Z",
+  "generated_at": "2026-12-29T10:59:33.101Z",
   "rule": {
     "statement": "Every board is a republish of a public upstream ranking. SIREN does not invent Elo, token volumes or download counts. A board that fails to fetch or parse is dark for this run."
   },
@@ -115,7 +115,7 @@
       "source": "LMArena text arena",
       "source_url": "https://lmarena.ai/leaderboard/text",
       "ok": false,
-      "error": "HTTP 403 Forbidden from https://lmarena.ai/leaderboard/text — <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal…",
+      "error": "HTTP 403 Forbidden from https://lmarena.ai/leaderboard/text — <!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![e…",
       "note": "Blind head-to-head votes. Order from the published ItemList; Elo attached when the HTML carries it.",
       "rows": []
     },
@@ -125,146 +125,10 @@
       "unit": "downloads",
       "source": "Hugging Face",
       "source_url": "https://huggingface.co/models?pipeline_tag=text-to-video",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTP 429 Too Many Requests from https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=downloads&limit=15 — {\"error\":\"We had to rate limit your IP (3.42.157.123). To continue using our service, create a HF account or login to your existing account, and make sure you pass a HF_TOKEN if you're using the API.\",\"retryAfter\":37}",
       "note": "Open-weight text-to-video models ranked by downloads across listed variants.",
-      "rows": [
-        {
-          "rank": 1,
-          "id": "QuantStack/Wan2.2-TI2V-5B-GGUF",
-          "name": "Wan2.2-TI2V-5B-GGUF",
-          "author": "QuantStack",
-          "downloads": 1176307,
-          "likes": 310,
-          "source_url": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF"
-        },
-        {
-          "rank": 2,
-          "id": "unsloth/Wan2.2-TI2V-5B-GGUF",
-          "name": "Wan2.2-TI2V-5B-GGUF",
-          "author": "unsloth",
-          "downloads": 631974,
-          "likes": 45,
-          "source_url": "https://huggingface.co/unsloth/Wan2.2-TI2V-5B-GGUF"
-        },
-        {
-          "rank": 3,
-          "id": "Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
-          "name": "Wan2.1-T2V-1.3B-Diffusers",
-          "author": "Wan-AI",
-          "downloads": 425529,
-          "likes": 186,
-          "source_url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B-Diffusers"
-        },
-        {
-          "rank": 4,
-          "id": "t8star/Vdn-Minimax-H3-Comfy",
-          "name": "Vdn-Minimax-H3-Comfy",
-          "author": "t8star",
-          "downloads": 369169,
-          "likes": 28,
-          "source_url": "https://huggingface.co/t8star/Vdn-Minimax-H3-Comfy"
-        },
-        {
-          "rank": 5,
-          "id": "calcuis/wan-1.3b-gguf",
-          "name": "wan-1.3b-gguf",
-          "author": "calcuis",
-          "downloads": 353646,
-          "likes": 49,
-          "source_url": "https://huggingface.co/calcuis/wan-1.3b-gguf"
-        },
-        {
-          "rank": 6,
-          "id": "ChrisColeTech/LTX-2.5-uncensored-v1.1-FP8",
-          "name": "LTX-2.5-uncensored-v1.1-FP8",
-          "author": "ChrisColeTech",
-          "downloads": 344919,
-          "likes": 371,
-          "source_url": "https://huggingface.co/ChrisColeTech/LTX-2.5-uncensored-v1.1-FP8"
-        },
-        {
-          "rank": 7,
-          "id": "QuantStack/Wan2.2-T2V-A14B-GGUF",
-          "name": "Wan2.2-T2V-A14B-GGUF",
-          "author": "QuantStack",
-          "downloads": 333972,
-          "likes": 335,
-          "source_url": "https://huggingface.co/QuantStack/Wan2.2-T2V-A14B-GGUF"
-        },
-        {
-          "rank": 8,
-          "id": "Comfy-Org/PAN2",
-          "name": "PAN2",
-          "author": "Comfy-Org",
-          "downloads": 318900,
-          "likes": 60,
-          "source_url": "https://huggingface.co/Comfy-Org/PAN2"
-        },
-        {
-          "rank": 9,
-          "id": "drbaph/MiniMax-H3-Turbo-Lora-ComfyUI",
-          "name": "MiniMax-H3-Turbo-Lora-ComfyUI",
-          "author": "drbaph",
-          "downloads": 291913,
-          "likes": 537,
-          "source_url": "https://huggingface.co/drbaph/MiniMax-H3-Turbo-Lora-ComfyUI"
-        },
-        {
-          "rank": 10,
-          "id": "unsloth/LTX-2.5-FP8",
-          "name": "LTX-2.5-FP8",
-          "author": "unsloth",
-          "downloads": 256815,
-          "likes": 5,
-          "source_url": "https://huggingface.co/unsloth/LTX-2.5-FP8"
-        },
-        {
-          "rank": 11,
-          "id": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
-          "name": "Wan2.2-TI2V-5B-Diffusers",
-          "author": "Wan-AI",
-          "downloads": 228937,
-          "likes": 186,
-          "source_url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B-Diffusers"
-        },
-        {
-          "rank": 12,
-          "id": "Comfy-Org/Bernini-R",
-          "name": "Bernini-R",
-          "author": "Comfy-Org",
-          "downloads": 202771,
-          "likes": 83,
-          "source_url": "https://huggingface.co/Comfy-Org/Bernini-R"
-        },
-        {
-          "rank": 13,
-          "id": "Wan-AI/Wan2.1-T2V-14B",
-          "name": "Wan2.1-T2V-14B",
-          "author": "Wan-AI",
-          "downloads": 200292,
-          "likes": 1607,
-          "source_url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-14B"
-        },
-        {
-          "rank": 14,
-          "id": "Wan-AI/Wan2.2-T2V-A14B-Diffusers",
-          "name": "Wan2.2-T2V-A14B-Diffusers",
-          "author": "Wan-AI",
-          "downloads": 198456,
-          "likes": 166,
-          "source_url": "https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B-Diffusers"
-        },
-        {
-          "rank": 15,
-          "id": "QuantStack/Wan2.1_14B_VACE-GGUF",
-          "name": "Wan2.1_14B_VACE-GGUF",
-          "author": "QuantStack",
-          "downloads": 180891,
-          "likes": 251,
-          "source_url": "https://huggingface.co/QuantStack/Wan2.1_14B_VACE-GGUF"
-        }
-      ]
+      "rows": []
     }
   ],
   "glance": {
@@ -278,16 +142,8 @@
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4-1-flash-1214"
     },
     "lmarena_top": null,
-    "hf_video_top": {
-      "rank": 1,
-      "id": "QuantStack/Wan2.2-TI2V-5B-GGUF",
-      "name": "Wan2.2-TI2V-5B-GGUF",
-      "author": "QuantStack",
-      "downloads": 1176307,
-      "likes": 310,
-      "source_url": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF"
-    },
-    "boards_ok": 2,
+    "hf_video_top": null,
+    "boards_ok": 1,
     "boards_total": 3
   }
 }

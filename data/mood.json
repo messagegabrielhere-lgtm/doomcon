@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-29T10:17:23.253Z",
-  "news_generated_at": "2026-12-29T10:17:23.253Z",
+  "generated_at": "2026-12-29T10:54:09.253Z",
+  "news_generated_at": "2026-12-29T10:54:09.253Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -21,13 +21,13 @@
     "headlines_naming_a_company": 111,
     "companies_on_roster": 10,
     "companies_with_headlines": 9,
-    "negative_pair_share": 0.102
+    "negative_pair_share": 0.11
   },
   "glance": {
     "leading": {
-      "id": "deepseek",
-      "name": "DeepSeek",
-      "index": 4
+      "id": "apple",
+      "name": "Apple",
+      "index": 8
     },
     "trailing": {
       "id": "google",
@@ -44,10 +44,23 @@
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 2,
-      "index": 0,
-      "mean_headline": 0,
+      "headlines": 3,
+      "index": 8,
+      "mean_headline": 1,
       "sample": [
+        {
+          "id": "6162174a388d68d7",
+          "title": "Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg)",
+          "url": "https://techmeme.com/261229/p3",
+          "source": "techmeme",
+          "published_at": "2026-12-29T10:45:02.000Z",
+          "score": 3,
+          "positive": [
+            "raised"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "b654b6dac9632410",
           "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
@@ -75,10 +88,35 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 20,
-      "index": -3.2,
-      "mean_headline": -0.4,
+      "headlines": 21,
+      "index": -6.1,
+      "mean_headline": -0.8,
       "sample": [
+        {
+          "id": "382260cc8083408a",
+          "title": "Michael Burry Warned Oracle 'Could Fail' if OpenAI Did. Sam Altman's OpenAI Reportedly Just Missed Its Own Targets. Here's What It Means for a Retiree With 1,000 Shares",
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNb1hhWXZld0RJOUVEOFc0LWo5eURVU1VnZEFPRlU0bXpDVTBqeWk0TDNSa2xkLUFqLXo2NWdEcC11eFBIekgzU3ZvZWl5Z1V5bkVkeno4dHBzNTluTFQ2WFdNVW1CU1J4UDBYdk5CTzgyRkRlV3IyS1Y5X2dSRGw3Wk8wZDFUdWhwZXM4SVctaG0xRzlGNUQ0ZkpISjczTGhOcXhlYUU1bkt3NC1XZXoyeDdOMTBjTG1fT080UEt4dXBYZzIydG5UNzZEOWM1VFZIV3N0dGpzTnlOSk93UVdKZHdZczhOWmZLdGNwMXhCX0hWbm9nUkVoc0RUMlRVTFd3U0tlYjZ1QmtyNEFyRkt5S3J5NHlsQ3FIeHZCYlAydWo5RmpWUllpZDJ6OWJqZw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-29T10:43:00.000Z",
+          "score": -8,
+          "positive": [],
+          "negative": [
+            "fail",
+            "warned"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "b73fb50f0d4cf8c2",
+          "title": "Convinced OpenAI will reach IPO, says Antler CEO",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaUREWXFvWFhuRXkyYTc4MWF4cXFGUmpyeElpNHR4Z1RjVlR1c2JmYjRuZlZDWEFZVWIyVlBKQjJRUVJFREdTS0Z3cTQ5ZnZnSXNOSkluNVlQOFgxdzRLUU5nRjB4N3psNVNEVTRESXowRjBiMEdxS3huZlZxZGQ2UzVvWFZRN0pMZ3lva2ltVExoRXRq?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-29T10:42:44.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "93c0c51fac3f901e",
           "title": "OpenAI’s IPO under pressure as company must cut costs",
@@ -148,38 +186,27 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "a4d8c56f042a1675",
-          "title": "An OpenAI model took it upon itself to write poems and plan a wedding. Here’s what to know",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS1AtSFZRRm9scHlNdWVPVlRYbjdPRTlfU04xT3pzUFpjeE15aEdkUUVfZ1k1bU9QZHliYTZEZWhRSUR2UkpQcElCWnp2UmpYY3RsN1VTMXVDYkNlMTY4RUg2Slk4eHk1LWhhT2VnWHdVSkFDdTRlWE5rbnBFQy0xME94aEczNFRRRWlBcC1EUXd0bmdvX1psOENzbWxxLTlrX2RqYXRMM2doblRFSTF3d05kUEI4LXBHMTFVZFRqNTFDaWVDc3c40gHMAUFVX3lxTE03MVFBUnMtTUVlZDYzM1lNWm8wbHQ4RUFRLVVGd1NJWkE2a2NGc0NiZWtQTlVYWkxMeWhnTXFIUWJZZWZLZWl3elg0bUxDT1RjWm5haEtpdUZhSVNVMURJVFVobjZsb1dQdDYyb0UyTXVoNVJacnJna1dPTTh0d0VidklxQ1pBTnFvSlhOZnpKaV9SaWJxbktrOTh0alJuRWlyUk13RE5rMUhxRUZuXzlPWXBfbWFWbXktZ3Ezd0VjbTRYWDVWN1E2bjUyeg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T08:39:11.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "cf4ce0842a1c9ad7",
-          "title": "“It’s magic.” Fedorov praised OpenAI’s Skydive and said he considers people who still don’t work with AI voice to be ineffective",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYWV6VElEeWU0a3VDcWExMDhPazdTcE03aU1NaVUxOHJXMWRwNUQ3TWNKWGtWZ09fRGlHZjhrWkNIekxpalVDSVhtWkdfeFZJalN2REhaRHJUYWxIX1h1bkFyYXpuSmZfZ2wtSGNLa19xcjFyYmRfVWJxZndxOFhHdF9Vdmt1MWJ2b19MUUIybTVqdlVVaXlOclRZa3FaQV9tWDV5Snk2TzU2aFFXeDNZdUdXS21US0lGdXdzVlh1VXd3OFU0dElzV0V1WnhmRzMtZHZhUVJpWVNhMEZHZklKbG45ZGpPaWJiT25mYlZzTVRVYVZQZ29pbk5R?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T08:32:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 17,
-      "index": 2.8,
+      "headlines": 15,
+      "index": 3.2,
       "mean_headline": 0.4,
       "sample": [
+        {
+          "id": "7aa7bb135cb7ee6f",
+          "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeENsc3lPSzZ3eU81RTE1S0FrSS1Gck9Gd2xnRmdGU3p0QUozdU10X0lGclZ6eDh4NURWaUJ5T1dXZDRvdGpYRjJMVHNmR19DSnVHU0dCNFdRRnpDVFFVOG9jUUpOUU9RQktUMW43ME0yakNFbE1PbFNJakp0NmIyeHRoRXpVaXFKNEp5ckt0V042VzNBamVQZkduaUUwYXVzdklPMGxtLXV2QjJfLTZNdnhYN001Q3dUbDBUeGZnU09ZdDdPZy05U3FHdVMwd21peTBKTDd1U1ZRTHVVQVZzSmlHVDdXY05JS2x3dUlXX3gtcUhqd2ZwOHRHOUJHcEVwb3c?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-29T10:17:11.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "5426f5416480a90a",
           "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
@@ -227,44 +254,33 @@
           "clickbait": []
         },
         {
-          "id": "494951e409eafae8",
-          "title": "Ericsson, NVIDIA & Samsung: The Top AI-RAN stories of 2026",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnBmcUNxZGJwWVExUkl2MHJWYW1OejZYM3FmdlNlME1VR1VXY0FsNEhpOW5PZGltNmNNUjhfNlliblE3N0FfSVdxZzNyNVl2WWhDb2VlWDZPMGhGQy1IbEZZYl9xMDZTZkZjcWVxVE9fZTAydzJickk3bTA3NXdVWFF0ZFRXZ24xaHdWamJaRDlua3N2NW5IbnBwaUl4elBQb29z?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T08:30:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "bd1f79dee0c2bde2",
-          "title": "Michael Burry says AI bubble is busted, questions Nvidia's reliance on Jensen Huang (NVDA)",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWlU3UE93bjI4MWdhN3FaTkJ4UXg0MmpER2pMclF5NjFKM0xNcURDREtuSnNqZThzVXM0amZXbmtzR3lWQURrb0MwUjNVS0dLZjhuOW90X0k0T1hMeEIyS3M5ZGp5ZjJlaEdfZ0FYVTdVZDZ1Y05wVWtFMmlORGVkX0ZTOERfanF3WVRlNF95NTVLY0tnQ21BT2hnOG5OU3dwMHhaSm0tWmJoY2JfUVBUeF9uQXFjQVJaUlZn?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T08:27:42.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "046f95bc389beffb",
-          "title": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOU0tsd3ZUWVhRcWRVeHdUdC02VGloRTI5Wlhua0VRMUFEa0JJanpQYkxEUHViVk4taURKdUh2UHZtdjVqSlczQnR2VnZBeVNtNXg1cWtnY01YMGZWaklnT3lzdWVlcDlzZTZSQXpLSkYySUd1dlB3VE9BWTdDTkstVWRrMnZDc2dmdjE4Z1psM3cxdW9QMGhPWU5Xak1uNkxXaGJVQ0QtUTluMHlHT1J3VVpkTXhrX2hXby1iSWUwZzlqWTlSWGVYVmxqZnRZQlFQWmptNFUyaEwtb2M5UlJXanc5V0VFTHM?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T08:21:37.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "cb9e3a3c71304c8c",
           "title": "Apple Silicon driver for Nvidia eGPUs",
           "url": "https://github.com/roman01la/nvgpu-apple-kext",
           "source": "hn-fresh-ai",
           "published_at": "2026-12-28T23:20:58.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "4e11011d72502bb2",
+          "title": "Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex (Geoff Weiss/Business Insider)",
+          "url": "https://techmeme.com/261228/p11",
+          "source": "techmeme",
+          "published_at": "2026-12-28T11:35:02.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f3c3501b6c6f81e3",
+          "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-28T10:56:26.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -279,6 +295,17 @@
       "index": -4.1,
       "mean_headline": -0.5,
       "sample": [
+        {
+          "id": "bafdf708fa0c5fc1",
+          "title": "Anthropic has lost the plot",
+          "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-29T10:49:54.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "5864855de123cbbb",
           "title": "Online grocer Everli joins Anthropic partner network in AI push",
@@ -295,7 +322,7 @@
           "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-29T10:10:12.000Z",
+          "published_at": "2026-12-29T10:09:51.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -310,19 +337,6 @@
           "score": 0,
           "positive": [],
           "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f9718cb639f9e01c",
-          "title": "Anthropic Ends Claude Desktop Fraud Test After Privacy Concerns",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUy1NTmJ3SXR1SGhyNVRET1pmT2ZWX2ZXSDhGMUw2OW03N0FtYmRhcDVic0hwYnIyV2ZLY292WVR6UkpibVhCS0s4ODdmMFNxdEZJNUtHeXY3Rmp3WGtlb0NBdXp3anprX1V0UjRqVGo3VkNiWDM2U3U2Wi1BcE5RMGl4YzUzVGQtaW8taUg1ZXlYMmFPZlRZ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T10:07:43.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "fraud"
-          ],
           "clickbait": []
         },
         {
@@ -819,6 +833,50 @@
   ],
   "ranked": [
     {
+      "id": "apple",
+      "name": "Apple",
+      "headlines": 3,
+      "index": 8,
+      "mean_headline": 1,
+      "sample": [
+        {
+          "id": "6162174a388d68d7",
+          "title": "Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg)",
+          "url": "https://techmeme.com/261229/p3",
+          "source": "techmeme",
+          "published_at": "2026-12-29T10:45:02.000Z",
+          "score": 3,
+          "positive": [
+            "raised"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "b654b6dac9632410",
+          "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFlpY1FTaFlwUkJpU2ZkWEtudHpldU9uYmY4eXBzWkthS1FaTnVfaDBIVEZnM3pjaURzTFlBUU5td05ZMUpReHlyTWZQM3h4RkpMdTFua3RTZUJrMmU3ZFZPaXZnWGZHZXJZRW56bjU3MlFDZW1XQmNPNXJ3aEpWc1o4NFA0Sm9WZ0tCZWJkVHZBVkk3ZFVpZ09STXJDVWFFRDRuT0pBRkN1OHktdFQ3SkhjMWY?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-29T01:26:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "cb9e3a3c71304c8c",
+          "title": "Apple Silicon driver for Nvidia eGPUs",
+          "url": "https://github.com/roman01la/nvgpu-apple-kext",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-28T23:20:58.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
       "id": "deepseek",
       "name": "DeepSeek",
       "headlines": 6,
@@ -898,10 +956,21 @@
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 17,
-      "index": 2.8,
+      "headlines": 15,
+      "index": 3.2,
       "mean_headline": 0.4,
       "sample": [
+        {
+          "id": "7aa7bb135cb7ee6f",
+          "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeENsc3lPSzZ3eU81RTE1S0FrSS1Gck9Gd2xnRmdGU3p0QUozdU10X0lGclZ6eDh4NURWaUJ5T1dXZDRvdGpYRjJMVHNmR19DSnVHU0dCNFdRRnpDVFFVOG9jUUpOUU9RQktUMW43ME0yakNFbE1PbFNJakp0NmIyeHRoRXpVaXFKNEp5ckt0V042VzNBamVQZkduaUUwYXVzdklPMGxtLXV2QjJfLTZNdnhYN001Q3dUbDBUeGZnU09ZdDdPZy05U3FHdVMwd21peTBKTDd1U1ZRTHVVQVZzSmlHVDdXY05JS2x3dUlXX3gtcUhqd2ZwOHRHOUJHcEVwb3c?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-29T10:17:11.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "5426f5416480a90a",
           "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
@@ -949,44 +1018,33 @@
           "clickbait": []
         },
         {
-          "id": "494951e409eafae8",
-          "title": "Ericsson, NVIDIA & Samsung: The Top AI-RAN stories of 2026",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnBmcUNxZGJwWVExUkl2MHJWYW1OejZYM3FmdlNlME1VR1VXY0FsNEhpOW5PZGltNmNNUjhfNlliblE3N0FfSVdxZzNyNVl2WWhDb2VlWDZPMGhGQy1IbEZZYl9xMDZTZkZjcWVxVE9fZTAydzJickk3bTA3NXdVWFF0ZFRXZ24xaHdWamJaRDlua3N2NW5IbnBwaUl4elBQb29z?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T08:30:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "bd1f79dee0c2bde2",
-          "title": "Michael Burry says AI bubble is busted, questions Nvidia's reliance on Jensen Huang (NVDA)",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWlU3UE93bjI4MWdhN3FaTkJ4UXg0MmpER2pMclF5NjFKM0xNcURDREtuSnNqZThzVXM0amZXbmtzR3lWQURrb0MwUjNVS0dLZjhuOW90X0k0T1hMeEIyS3M5ZGp5ZjJlaEdfZ0FYVTdVZDZ1Y05wVWtFMmlORGVkX0ZTOERfanF3WVRlNF95NTVLY0tnQ21BT2hnOG5OU3dwMHhaSm0tWmJoY2JfUVBUeF9uQXFjQVJaUlZn?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T08:27:42.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "046f95bc389beffb",
-          "title": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOU0tsd3ZUWVhRcWRVeHdUdC02VGloRTI5Wlhua0VRMUFEa0JJanpQYkxEUHViVk4taURKdUh2UHZtdjVqSlczQnR2VnZBeVNtNXg1cWtnY01YMGZWaklnT3lzdWVlcDlzZTZSQXpLSkYySUd1dlB3VE9BWTdDTkstVWRrMnZDc2dmdjE4Z1psM3cxdW9QMGhPWU5Xak1uNkxXaGJVQ0QtUTluMHlHT1J3VVpkTXhrX2hXby1iSWUwZzlqWTlSWGVYVmxqZnRZQlFQWmptNFUyaEwtb2M5UlJXanc5V0VFTHM?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T08:21:37.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
           "id": "cb9e3a3c71304c8c",
           "title": "Apple Silicon driver for Nvidia eGPUs",
           "url": "https://github.com/roman01la/nvgpu-apple-kext",
           "source": "hn-fresh-ai",
           "published_at": "2026-12-28T23:20:58.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "4e11011d72502bb2",
+          "title": "Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex (Geoff Weiss/Business Insider)",
+          "url": "https://techmeme.com/261228/p11",
+          "source": "techmeme",
+          "published_at": "2026-12-28T11:35:02.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f3c3501b6c6f81e3",
+          "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
+          "source": "wires-ai",
+          "published_at": "2026-12-28T10:56:26.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1166,144 +1224,23 @@
       ]
     },
     {
-      "id": "apple",
-      "name": "Apple",
-      "headlines": 2,
-      "index": 0,
-      "mean_headline": 0,
-      "sample": [
-        {
-          "id": "b654b6dac9632410",
-          "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFlpY1FTaFlwUkJpU2ZkWEtudHpldU9uYmY4eXBzWkthS1FaTnVfaDBIVEZnM3pjaURzTFlBUU5td05ZMUpReHlyTWZQM3h4RkpMdTFua3RTZUJrMmU3ZFZPaXZnWGZHZXJZRW56bjU3MlFDZW1XQmNPNXJ3aEpWc1o4NFA0Sm9WZ0tCZWJkVHZBVkk3ZFVpZ09STXJDVWFFRDRuT0pBRkN1OHktdFQ3SkhjMWY?oc=5",
-          "source": "wires-ai",
-          "published_at": "2026-12-29T01:26:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "cb9e3a3c71304c8c",
-          "title": "Apple Silicon driver for Nvidia eGPUs",
-          "url": "https://github.com/roman01la/nvgpu-apple-kext",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-28T23:20:58.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "openai",
-      "name": "OpenAI",
-      "headlines": 20,
-      "index": -3.2,
-      "mean_headline": -0.4,
-      "sample": [
-        {
-          "id": "93c0c51fac3f901e",
-          "title": "OpenAI’s IPO under pressure as company must cut costs",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGgyb0QtZkU0MUQ2M3Q4Qml2cmNsQ3M3ZnZ2eFlEalpxbE1hY1FRWEs4MExKaFBoU3NrdUdDcnRHUTRVRlRSQzd3ZXpxV21uNUJBU1lTUWdZdFBIMHB5UGFGS29NQ2NnSzR5blJBb21jX2c4VmxBZEYtWmdvS19BX2ZWR3VlelAxQVdTc19QMXRRMFBjdXY4SzdobWRTMk1VUUgxTzNn?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T09:27:52.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "cut"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "bb930da0d2757147",
-          "title": "OpenAI takes potshots at Anthropic on X, followed by a new reset for ChatGPT users",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1hhc3hyRjM0a3pqeFU4aEdUa3NXT0k4UDBpUVF2UXVuZ0pNRzlaajZpYmM2R0lGb0JtaURYSVh3ZzlXd1BMSEw4cGNOTjA2RUdWRFl1azZtcDRuR2Y1eW5kMFEzU19uTzlrVjlSX3NJTjkwVElrLThIVVFGRVRsNWVLRFNDRTI1Yk1tTkg2V2pVeVRWd054eG5mSzZTNEJZOU1nYm1HZFNabFpyWVplLVYzUQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T09:11:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "66a7ff27da8ea1bb",
-          "title": "OpenAI pauses experimental AI model after agents 'pursue their own goals'",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUEFIYlV6VGJnNUdPLXR6M2o0eE1lOGRIc3RmUldMZUlhNWNuLTZPd28yQXpZa2diY25tX1htQmN0cEItVWNocFo0MGZFcDJrTXRwZXZmU3Jwb2lOUmhPVDhxZm0teV9Jc053OGpqQy02Z3dLcDhSVk5JUjFNc18zRHRCakFxakVENjRJOWpQakFBZndBOUVSa3Z1eDJkcWQ4ck9YUXl5NEFxaDhYOEJV?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T09:10:45.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "246e515efd13ae8e",
-          "title": "OpenAI Takes a Dig at Anthropic Over 'Spyware' Backlash After Claude Secretly Collects Users' Device Data",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGNpbE1DM1l5Z0xwUzlvbjRFcnhITUJXLXBHRkc3S3RDSVRZUE8tazVTQzBXdVNnLWRET0RXV2pGZHhWRk9nbjg3QUVqNXdDUWNJbjZ5dlJfUEpRTUdZbXdlT2NhbjRWUjVodk83bXpKQ3k5akt1Z1hjMHRSTUY0R0tYcjZLNEc2WDJHaw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T09:06:36.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "backlash"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "8fd3e940d9e6edfb",
-          "title": "OpenAI CEO Sam Altman is spending millions on his estate. Is he preparing for doomsday?",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV2FnLXRPQUF3eEFBNWhSeTFHbURzY2FTQnVlckRiakFza3doWFBEUkFodEdNTTBDTUsta0p4TFY2Z0J0cEd4cWthaDhqeHNKQzJxcVQ3TkFLTmM1aFVhTjUwaW9vdFFSS2I2eEFGUVZHTjc4TkZCVkZJRXhxelFLTlVKZVkwbE5SdkZ0WUNISTc4VF8zYTljam82RExPS295ZEExQmh1NVVnYl9ZUlZUTldVZDFKamxtUkxJX2RDZ9IB0wFBVV95cUxNTDRoNDM1SmxMYnpja1l3RXF3Z1VEdUp1TVI0U3pJc0Y3QUZWRTJLdGlrcHRSLVlCVTE4NmlpQjc5MGZnNDFMSVhUcmotUFRuS0hMZ0VDQmdPam9XdGo4aWNkbWZ3ZlNBdGZkZjBaSEVHOWFDaWJreklHUExBRFRKQWp3bUpvTlE3MlEtUGtNek9YYnpVbVFBNlZGOS15VjNJWlJQNklMT1d0d3Voa1NYQmhFOUJLWGR1TGcwQ0JlRVB3M0piSEt5eWdGR2ppaU1ETFBN?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T09:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "0ec1dae5d163fb10",
-          "title": "OpenAI, Anthropic Face AI Safety Allegations as Former Researchers Flag Rushed Model Releases",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRW04YnFuSTNBZmtkbzBjU0VtbWNIRUJNeVdEenlad2Z1Q3pKQ1FHSHJIS3BYU3A4bEo2VEZWMjhsb2VVMVJiV0NDWjBQYUZVNjNpTlJhNUlIdWZzNmhwa1dVOTBPU29WVGFkbnlPZUZFSExWcjE0YTlfYVdoc19MWWp4Y3dJX2YxeXVCWGUzckRJOGZoX1R1Z3FOUjBYeVNoT2JBQUxQVnBZc3Vmc1c2Y3Y4X3RvUnVwYkl3a0ZPY1h6RlQwYXVtdlE2eG92ci12R1hVcURFMVd4QlBrTVhQcXMzUmFWSnZU?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T08:42:51.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "a4d8c56f042a1675",
-          "title": "An OpenAI model took it upon itself to write poems and plan a wedding. Here’s what to know",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS1AtSFZRRm9scHlNdWVPVlRYbjdPRTlfU04xT3pzUFpjeE15aEdkUUVfZ1k1bU9QZHliYTZEZWhRSUR2UkpQcElCWnp2UmpYY3RsN1VTMXVDYkNlMTY4RUg2Slk4eHk1LWhhT2VnWHdVSkFDdTRlWE5rbnBFQy0xME94aEczNFRRRWlBcC1EUXd0bmdvX1psOENzbWxxLTlrX2RqYXRMM2doblRFSTF3d05kUEI4LXBHMTFVZFRqNTFDaWVDc3c40gHMAUFVX3lxTE03MVFBUnMtTUVlZDYzM1lNWm8wbHQ4RUFRLVVGd1NJWkE2a2NGc0NiZWtQTlVYWkxMeWhnTXFIUWJZZWZLZWl3elg0bUxDT1RjWm5haEtpdUZhSVNVMURJVFVobjZsb1dQdDYyb0UyTXVoNVJacnJna1dPTTh0d0VidklxQ1pBTnFvSlhOZnpKaV9SaWJxbktrOTh0alJuRWlyUk13RE5rMUhxRUZuXzlPWXBfbWFWbXktZ3Ezd0VjbTRYWDVWN1E2bjUyeg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T08:39:11.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "cf4ce0842a1c9ad7",
-          "title": "“It’s magic.” Fedorov praised OpenAI’s Skydive and said he considers people who still don’t work with AI voice to be ineffective",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYWV6VElEeWU0a3VDcWExMDhPazdTcE03aU1NaVUxOHJXMWRwNUQ3TWNKWGtWZ09fRGlHZjhrWkNIekxpalVDSVhtWkdfeFZJalN2REhaRHJUYWxIX1h1bkFyYXpuSmZfZ2wtSGNLa19xcjFyYmRfVWJxZndxOFhHdF9Vdmt1MWJ2b19MUUIybTVqdlVVaXlOclRZa3FaQV9tWDV5Snk2TzU2aFFXeDNZdUdXS21US0lGdXdzVlh1VXd3OFU0dElzV0V1WnhmRzMtZHZhUVJpWVNhMEZHZklKbG45ZGpPaWJiT25mYlZzTVRVYVZQZ29pbk5R?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T08:32:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
       "id": "anthropic",
       "name": "Anthropic",
       "headlines": 39,
       "index": -4.1,
       "mean_headline": -0.5,
       "sample": [
+        {
+          "id": "bafdf708fa0c5fc1",
+          "title": "Anthropic has lost the plot",
+          "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-29T10:49:54.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "5864855de123cbbb",
           "title": "Online grocer Everli joins Anthropic partner network in AI push",
@@ -1320,7 +1257,7 @@
           "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5",
           "source": "gnews-ai",
-          "published_at": "2026-12-29T10:10:12.000Z",
+          "published_at": "2026-12-29T10:09:51.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1335,19 +1272,6 @@
           "score": 0,
           "positive": [],
           "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "f9718cb639f9e01c",
-          "title": "Anthropic Ends Claude Desktop Fraud Test After Privacy Concerns",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUy1NTmJ3SXR1SGhyNVRET1pmT2ZWX2ZXSDhGMUw2OW03N0FtYmRhcDVic0hwYnIyV2ZLY292WVR6UkpibVhCS0s4ODdmMFNxdEZJNUtHeXY3Rmp3WGtlb0NBdXp3anprX1V0UjRqVGo3VkNiWDM2U3U2Wi1BcE5RMGl4YzUzVGQtaW8taUg1ZXlYMmFPZlRZ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-29T10:07:43.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "fraud"
-          ],
           "clickbait": []
         },
         {
@@ -1477,6 +1401,110 @@
           "url": "https://windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
           "source": "hn-ai",
           "published_at": "2026-12-28T03:46:30.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "headlines": 21,
+      "index": -6.1,
+      "mean_headline": -0.8,
+      "sample": [
+        {
+          "id": "382260cc8083408a",
+          "title": "Michael Burry Warned Oracle 'Could Fail' if OpenAI Did. Sam Altman's OpenAI Reportedly Just Missed Its Own Targets. Here's What It Means for a Retiree With 1,000 Shares",
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNb1hhWXZld0RJOUVEOFc0LWo5eURVU1VnZEFPRlU0bXpDVTBqeWk0TDNSa2xkLUFqLXo2NWdEcC11eFBIekgzU3ZvZWl5Z1V5bkVkeno4dHBzNTluTFQ2WFdNVW1CU1J4UDBYdk5CTzgyRkRlV3IyS1Y5X2dSRGw3Wk8wZDFUdWhwZXM4SVctaG0xRzlGNUQ0ZkpISjczTGhOcXhlYUU1bkt3NC1XZXoyeDdOMTBjTG1fT080UEt4dXBYZzIydG5UNzZEOWM1VFZIV3N0dGpzTnlOSk93UVdKZHdZczhOWmZLdGNwMXhCX0hWbm9nUkVoc0RUMlRVTFd3U0tlYjZ1QmtyNEFyRkt5S3J5NHlsQ3FIeHZCYlAydWo5RmpWUllpZDJ6OWJqZw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-29T10:43:00.000Z",
+          "score": -8,
+          "positive": [],
+          "negative": [
+            "fail",
+            "warned"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "b73fb50f0d4cf8c2",
+          "title": "Convinced OpenAI will reach IPO, says Antler CEO",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaUREWXFvWFhuRXkyYTc4MWF4cXFGUmpyeElpNHR4Z1RjVlR1c2JmYjRuZlZDWEFZVWIyVlBKQjJRUVJFREdTS0Z3cTQ5ZnZnSXNOSkluNVlQOFgxdzRLUU5nRjB4N3psNVNEVTRESXowRjBiMEdxS3huZlZxZGQ2UzVvWFZRN0pMZ3lva2ltVExoRXRq?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-29T10:42:44.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "93c0c51fac3f901e",
+          "title": "OpenAI’s IPO under pressure as company must cut costs",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGgyb0QtZkU0MUQ2M3Q4Qml2cmNsQ3M3ZnZ2eFlEalpxbE1hY1FRWEs4MExKaFBoU3NrdUdDcnRHUTRVRlRSQzd3ZXpxV21uNUJBU1lTUWdZdFBIMHB5UGFGS29NQ2NnSzR5blJBb21jX2c4VmxBZEYtWmdvS19BX2ZWR3VlelAxQVdTc19QMXRRMFBjdXY4SzdobWRTMk1VUUgxTzNn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-29T09:27:52.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "cut"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "bb930da0d2757147",
+          "title": "OpenAI takes potshots at Anthropic on X, followed by a new reset for ChatGPT users",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1hhc3hyRjM0a3pqeFU4aEdUa3NXT0k4UDBpUVF2UXVuZ0pNRzlaajZpYmM2R0lGb0JtaURYSVh3ZzlXd1BMSEw4cGNOTjA2RUdWRFl1azZtcDRuR2Y1eW5kMFEzU19uTzlrVjlSX3NJTjkwVElrLThIVVFGRVRsNWVLRFNDRTI1Yk1tTkg2V2pVeVRWd054eG5mSzZTNEJZOU1nYm1HZFNabFpyWVplLVYzUQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-29T09:11:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "66a7ff27da8ea1bb",
+          "title": "OpenAI pauses experimental AI model after agents 'pursue their own goals'",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUEFIYlV6VGJnNUdPLXR6M2o0eE1lOGRIc3RmUldMZUlhNWNuLTZPd28yQXpZa2diY25tX1htQmN0cEItVWNocFo0MGZFcDJrTXRwZXZmU3Jwb2lOUmhPVDhxZm0teV9Jc053OGpqQy02Z3dLcDhSVk5JUjFNc18zRHRCakFxakVENjRJOWpQakFBZndBOUVSa3Z1eDJkcWQ4ck9YUXl5NEFxaDhYOEJV?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-29T09:10:45.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "246e515efd13ae8e",
+          "title": "OpenAI Takes a Dig at Anthropic Over 'Spyware' Backlash After Claude Secretly Collects Users' Device Data",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGNpbE1DM1l5Z0xwUzlvbjRFcnhITUJXLXBHRkc3S3RDSVRZUE8tazVTQzBXdVNnLWRET0RXV2pGZHhWRk9nbjg3QUVqNXdDUWNJbjZ5dlJfUEpRTUdZbXdlT2NhbjRWUjVodk83bXpKQ3k5akt1Z1hjMHRSTUY0R0tYcjZLNEc2WDJHaw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-29T09:06:36.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "backlash"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "8fd3e940d9e6edfb",
+          "title": "OpenAI CEO Sam Altman is spending millions on his estate. Is he preparing for doomsday?",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV2FnLXRPQUF3eEFBNWhSeTFHbURzY2FTQnVlckRiakFza3doWFBEUkFodEdNTTBDTUsta0p4TFY2Z0J0cEd4cWthaDhqeHNKQzJxcVQ3TkFLTmM1aFVhTjUwaW9vdFFSS2I2eEFGUVZHTjc4TkZCVkZJRXhxelFLTlVKZVkwbE5SdkZ0WUNISTc4VF8zYTljam82RExPS295ZEExQmh1NVVnYl9ZUlZUTldVZDFKamxtUkxJX2RDZ9IB0wFBVV95cUxNTDRoNDM1SmxMYnpja1l3RXF3Z1VEdUp1TVI0U3pJc0Y3QUZWRTJLdGlrcHRSLVlCVTE4NmlpQjc5MGZnNDFMSVhUcmotUFRuS0hMZ0VDQmdPam9XdGo4aWNkbWZ3ZlNBdGZkZjBaSEVHOWFDaWJreklHUExBRFRKQWp3bUpvTlE3MlEtUGtNek9YYnpVbVFBNlZGOS15VjNJWlJQNklMT1d0d3Voa1NYQmhFOUJLWGR1TGcwQ0JlRVB3M0piSEt5eWdGR2ppaU1ETFBN?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-29T09:00:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "0ec1dae5d163fb10",
+          "title": "OpenAI, Anthropic Face AI Safety Allegations as Former Researchers Flag Rushed Model Releases",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRW04YnFuSTNBZmtkbzBjU0VtbWNIRUJNeVdEenlad2Z1Q3pKQ1FHSHJIS3BYU3A4bEo2VEZWMjhsb2VVMVJiV0NDWjBQYUZVNjNpTlJhNUlIdWZzNmhwa1dVOTBPU29WVGFkbnlPZUZFSExWcjE0YTlfYVdoc19MWWp4Y3dJX2YxeXVCWGUzckRJOGZoX1R1Z3FOUjBYeVNoT2JBQUxQVnBZc3Vmc1c2Y3Y4X3RvUnVwYkl3a0ZPY1h6RlQwYXVtdlE2eG92ci12R1hVcURFMVd4QlBrTVhQcXMzUmFWSnZU?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-29T08:42:51.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
