@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T14:27:24.175Z",
-  "news_generated_at": "2026-12-29T14:27:24.175Z",
+  "generated_at": "2026-12-29T15:08:24.578Z",
+  "news_generated_at": "2026-12-29T15:08:24.578Z",
   "matcher_version": "1.2.0",
   "window_days": 7,
-  "window_start": "2026-12-22T14:27:24.175Z",
+  "window_start": "2026-12-22T15:08:24.578Z",
   "rule": {
     "headline_only": true,
     "statement": "Only the headline is ever reproduced, exactly as the publication printed it. No quotation is generated, paraphrased, summarised or reconstructed anywhere in this file.",
@@ -141,29 +141,31 @@
     "scanned": 800,
     "max_items": 800,
     "window_binds": true,
-    "oldest_item_at": "2026-12-26T12:21:20.000Z",
-    "newest_item_at": "2026-12-29T14:24:12.000Z",
-    "named_without_cue": 5
+    "oldest_item_at": "2026-12-26T12:54:15.000Z",
+    "newest_item_at": "2026-12-29T15:07:04.000Z",
+    "named_without_cue": 6
   },
   "cross_check": {
     "source": "data/race.json",
     "present": true,
-    "race_generated_at": "2026-12-29T14:27:39.929Z",
+    "race_generated_at": "2026-12-29T15:08:41.773Z",
     "players_matched": 8,
     "wire_fills_gap": [
-      "musk"
+      "altman",
+      "musk",
+      "zuckerberg"
     ]
   },
   "totals": {
     "leaders": 23,
-    "on_record": 1,
-    "no_line": 22,
-    "lines": 1,
-    "distinct_items": 1,
-    "quiet": 18,
+    "on_record": 3,
+    "no_line": 20,
+    "lines": 4,
+    "distinct_items": 2,
+    "quiet": 16,
     "unreachable": 4,
     "no_sources": 3,
-    "press_lines": 1,
+    "press_lines": 4,
     "direct_lines": 0
   },
   "direct": {
@@ -188,15 +190,15 @@
     "source": "Google News search RSS (news.google.com/rss/search), one exact-phrase query per person",
     "is_statement": false,
     "means": "Stories in the press that mention the person, counted as distinct (title, outlet) pairs ever observed. Coverage is not a statement: it never puts anyone on the record, and only the outlet's own headline is shown.",
-    "generated_at": "2026-12-29T14:32:38.143Z",
+    "generated_at": "2026-12-29T15:13:37.094Z",
     "min_interval_minutes": 15,
     "days": 14,
     "ran": true,
     "polled": 23,
     "leaders_with_data": 23,
     "leaders_dark": 0,
-    "total_24h": 180,
-    "total_7d": 1801,
+    "total_24h": 185,
+    "total_7d": 1795,
     "trend_means": "Week over week: this 7 days against the 7 before. Shown only once a full previous week has been observed; flat inside ±10% or ±2 stories.",
     "profile_source": "Wikipedia REST summary (en.wikipedia.org/api/rest_v1/page/summary), CC BY-SA 4.0, refreshed at most daily",
     "profile_min_interval_hours": 24,
@@ -214,11 +216,59 @@
         "Sam Altman",
         "Altman"
       ],
-      "state": "no_line",
-      "count": 0,
-      "sources": [],
-      "latest": null,
-      "lines": [],
+      "state": "on_record",
+      "count": 1,
+      "sources": [
+        "nyt-tech"
+      ],
+      "latest": {
+        "item_id": "c4e75fd6d55ba7a9",
+        "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+        "source": "nyt-tech",
+        "kind": "press",
+        "url": "https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+        "published_at": "2026-12-29T15:03:19.000Z",
+        "score": 37.5,
+        "pillar": "governance",
+        "matched_alias": "Altman",
+        "cue": "testify",
+        "cue_group": "core",
+        "cue_class": "verb",
+        "cue_text": "Testify",
+        "cues": [
+          "testify"
+        ],
+        "corroboration": 1,
+        "also_sources": [
+          "nyt-tech"
+        ],
+        "via": "press"
+      },
+      "lines": [
+        {
+          "item_id": "c4e75fd6d55ba7a9",
+          "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+          "source": "nyt-tech",
+          "kind": "press",
+          "url": "https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+          "published_at": "2026-12-29T15:03:19.000Z",
+          "score": 37.5,
+          "pillar": "governance",
+          "matched_alias": "Altman",
+          "cue": "testify",
+          "cue_group": "core",
+          "cue_class": "verb",
+          "cue_text": "Testify",
+          "cues": [
+            "testify"
+          ],
+          "corroboration": 1,
+          "also_sources": [
+            "nyt-tech"
+          ],
+          "via": "press"
+        }
+      ],
       "watch_floor": {
         "tracked": true,
         "player_id": "openai",
@@ -227,22 +277,24 @@
         "reason": null,
         "feed": "blog.samaltman.com",
         "posts_30d": 0,
-        "verdict": "both_quiet",
-        "note": "The watch floor reads dormant and no headline in this window named Sam Altman beside a speech cue. Two separate silences, neither imputed from the other."
+        "verdict": "wire_fills_gap",
+        "note": "The watch floor reads dormant for Sam Altman and that reading stands: it is about feeds we can fetch. The one line on the wire came from the press instead — nyt-tech — and links to the publication that printed it."
       },
-      "group": "quiet",
-      "reason": "quiet",
-      "press_count": 0,
+      "group": "on_record",
+      "reason": null,
+      "press_count": 1,
       "direct_count": 0,
-      "press_sources": [],
-      "last_statement_at": "2026-12-29T10:43:00.000Z",
+      "press_sources": [
+        "nyt-tech"
+      ],
+      "last_statement_at": "2026-12-29T15:03:19.000Z",
       "last_statement": {
-        "headline": "Michael Burry Warned Oracle 'Could Fail' if OpenAI Did. Sam Altman's OpenAI Reportedly Just Missed Its Own Targets. Here's What It Means for a Retiree With 1,000 Shares",
-        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNb1hhWXZld0RJOUVEOFc0LWo5eURVU1VnZEFPRlU0bXpDVTBqeWk0TDNSa2xkLUFqLXo2NWdEcC11eFBIekgzU3ZvZWl5Z1V5bkVkeno4dHBzNTluTFQ2WFdNVW1CU1J4UDBYdk5CTzgyRkRlV3IyS1Y5X2dSRGw3Wk8wZDFUdWhwZXM4SVctaG0xRzlGNUQ0ZkpISjczTGhOcXhlYUU1bkt3NC1XZXoyeDdOMTBjTG1fT080UEt4dXBYZzIydG5UNzZEOWM1VFZIV3N0dGpzTnlOSk93UVdKZHdZczhOWmZLdGNwMXhCX0hWbm9nUkVoc0RUMlRVTFd3U0tlYjZ1QmtyNEFyRkt5S3J5NHlsQ3FIeHZCYlAydWo5RmpWUllpZDJ6OWJqZw?oc=5",
-        "source": "gnews-ai",
-        "published_at": "2026-12-29T10:43:00.000Z",
+        "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+        "url": "https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+        "source": "nyt-tech",
+        "published_at": "2026-12-29T15:03:19.000Z",
         "via": "press",
-        "remembered": true
+        "remembered": false
       },
       "days_silent": 0,
       "sources_checked": 4,
@@ -259,7 +311,7 @@
           "ok": true,
           "error": null,
           "entries": 30,
-          "fetched_at": "2026-12-29T14:32:38.144Z",
+          "fetched_at": "2026-12-29T15:13:37.095Z",
           "attributed": 20,
           "newest_attributed_at": "2026-04-10T22:55:13.000Z"
         },
@@ -274,7 +326,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-29T14:32:38.465Z",
+          "fetched_at": "2026-12-29T15:13:37.522Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -289,7 +341,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-29T14:32:38.966Z",
+          "fetched_at": "2026-12-29T15:13:37.986Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -311,11 +363,17 @@
         "source": "Google News search (RSS)",
         "query": "\"Sam Altman\"",
         "url": "https://news.google.com/rss/search?q=%22Sam%20Altman%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:38.150Z",
-        "fetched_at": "2026-12-29T14:32:38.150Z",
+        "attempted_at": "2026-12-29T15:13:37.101Z",
+        "fetched_at": "2026-12-29T15:13:37.101Z",
         "error": null,
         "state": "ok",
         "headlines": [
+          {
+            "title": "How OpenAI founder Sam Altman is spending millions ‘prepping for doomsday’",
+            "outlet": "The Independent",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejN5QUUwUWdIYnBzYlBJVUo2OHpZZnFtZGhpVUtyc2xaejZ2dkoxVTZxX19jcE1fdWI2WEdvdDNoYmZhZkJJbGFMR1MyRjJCNkZmRHhuUDdxNEpGb003SGo2R2MzamNZQ0d1cVh2d0hhaS1oU0otQ2JCRXRQNHNnR3Bfb0FWRWtRVEVuTVptQWZQbzZDYzZ0bFJTQXdwbGRoeHJhc3Z2UFk?oc=5",
+            "published_at": "2026-12-29T14:12:00.000Z"
+          },
           {
             "title": "Sam Altman, the King of the AI Humanity Destroyers",
             "outlet": "The New Republic",
@@ -357,17 +415,11 @@
             "outlet": "Daily Mail",
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQenRlN0ZWYTdDTkhoNFB3ek1vNWxvUi1PaEVLMHRuY29lN1FwLVZrQ0V3REpQOGI4RE1xbzRnR0hPbURpejNiVUNXSG0wdFY2bXJPT2Y0ZW05VU1zYWlrb3JiLTBmYkc4SUpuMzRBVWZ6cEJLV0dueWVTTXRXOFVZaVNtcnBZejhpUkpfVlE4RFVwWEh2QVB0b01peDJtNWRUaUg3LU5teTZvRUxw?oc=5",
             "published_at": "2026-12-29T01:07:00.000Z"
-          },
-          {
-            "title": "OpenAI employees are being invited to watch a roasting of their boss",
-            "outlet": "Business Insider",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3RyakVjMnByenVzdFRYUkxMM01FVV9iWWlUZUR0bVF0SUhHNXBJbEgtRk11ejI1VmlqeEt0UFh6ZzRFSkhvbWtURjhWMmdCQk9zbmViRFJiYzdudkZCbWVST29zQ2x0VmJPS3g3Z0JZSHp3SW5FRWZ3NlQ0b1BqMG1BeTY2ZTIxT0c3emxkVzZneTZKcU9OVjVSUXU2bUxJSjRqQ1plR2pHN1l3LTRURTdTQ1BzUmFwZ1E?oc=5",
-            "published_at": "2026-12-28T21:00:00.000Z"
           }
         ],
-        "count_24h": 13,
-        "count_7d": 267,
-        "count_prev_7d": 303,
+        "count_24h": 14,
+        "count_7d": 264,
+        "count_prev_7d": 305,
         "daily": [
           {
             "day": "2026-12-16",
@@ -423,13 +475,13 @@
           },
           {
             "day": "2026-12-29",
-            "n": 7
+            "n": 8
           }
         ],
         "trend": {
           "dir": "down",
-          "delta": -36,
-          "pct": -12,
+          "delta": -41,
+          "pct": -13,
           "baseline_complete": true
         },
         "saturated": true,
@@ -492,7 +544,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-29T14:32:38.971Z",
+          "fetched_at": "2026-12-29T15:13:38.001Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -514,11 +566,23 @@
         "source": "Google News search (RSS)",
         "query": "\"Dario Amodei\"",
         "url": "https://news.google.com/rss/search?q=%22Dario%20Amodei%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:38.150Z",
-        "fetched_at": "2026-12-29T14:32:38.150Z",
+        "attempted_at": "2026-12-29T15:13:37.101Z",
+        "fetched_at": "2026-12-29T15:13:37.101Z",
         "error": null,
         "state": "ok",
         "headlines": [
+          {
+            "title": "Anthropic’s Loss Could Be OpenAI’s Win",
+            "outlet": "The Information",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU0NKSTNYbE15aERiUWJoNEhkM3BkXzNUZ0c5WFBreDk4S0hwSDhqd01zc3pRYXBrYUNVZjNReW4wQ1M2N2hBd3dqclFhVHhHcVJ0Y1kwc3huTlA3dElQdGcySW1ZTXRscDNHQjctWWJZYlR1UzRTMG1zYmRKd0NOZ3JyVkZRYms?oc=5",
+            "published_at": "2026-12-29T15:00:00.000Z"
+          },
+          {
+            "title": "'Cyber incident every week', 'Superhuman AI': 5 startling AI predictions for 2027 from...",
+            "outlet": "Moneycontrol.com",
+            "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOd2VpZlR1emotWFFZdnJRNnRMcWFQMmtwQU1ITy1FVFZsRE1KcHkxeDVnX1I0UGk1MzBQWTk4emtFb0xfZ1RBaHppbVhTZHc1MzRLdzlNc0VFRHc5eWw1bUJGT0g5TWlkM0pNNFFYS3N5Y2RYcUNPN29TbTlfRmFHMk5vVXFScUZ2RDdKaHVBVkE3TEVsNFBmUUJ6Zk5NQVVNS0Y5eHJXWEtpTUZrWkFfdXFqREd4aXhNeWtRLTRxU2Y0eWlpTkhWTEhaSWZXOGdlRWZNejdtbnJzMzZfU19BWUZva3BUU1VRN2g2QUc2OWZCTzczM1ZUWkRBd9IBgAJBVV95cUxOZllwc1k2SDk4ZF81czVuWmxhYnhjTHE4TGQ3cHhMT002aG9NRmY1aGpFU3ZQYms1MnV3cjY5UUdHY2w1SFhsMVJfZVBjRUFtZk1lZzlUWVp4ZmFyQUt1eERSNmpQX21NZEZ6bWt2Tm5vZlNKNzNLMUpRVWZ4VXVId0JVS2hrQkZqRmI3RTlIdVpiVV9KbVZFVGZieVNKSm9vclRvOFlSQ1dkMDUwQkZpQldXT0piTE04RkxRLUxyUGhHVVR1Q09zdkhwUjgtdUR5SUE2akdobTRFcHZxYWhqRTh5SUxNMnJwVkZRUzNySlNrTVJ4cWZxanJlamZibUtN?oc=5",
+            "published_at": "2026-12-29T14:54:28.000Z"
+          },
           {
             "title": "Weeks after Anthropic CEO Dario Amodei called for an AI 'speed limit', Uber co-founder Travis Kalanick pr",
             "outlet": "The Times of India",
@@ -554,23 +618,11 @@
             "outlet": "Idealista",
             "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaG14N212c1MxMUo0RklEblczZnpiSjViRmFqU2dXdDRWZFI2OUc0MC0xZlRhRHZTekpSMGxkYXNxZUdLT2hFNmtwQlAyaDhjNkhHc0pzRzFFQlMzMUcyLUlKSG1BQWFrc1c4T0tGNzFtclA2M0ZKdEhheEdNeDhJT05tWmZsWlplR3AxWFJRSkFJR3JCeS1VdzBmb01xckdGeTB2ZF9rV2NGUXIyUW9pRS1Dc3JqZ2NBWEVfel9BQU0xX3lQVXlj0gHMAUFVX3lxTFBOZ2FobXFpWV9uUmZ0ZnBmNEtSWGt6WVRGNmZweGkwTmt0SUJnTUZQMGV4VHNNNnJKNkZFN3hMMHlHWmtRTHdFTXZrcERjc2pyWThXTEZlTU5UOVowcVNKcFNKSkFVU2RWZzBKMk9Qek15Z3ExMnlKMkZGcDEyWFpQZl9FeXFLQURqVVBwV2IwRFVBbVd3aVZyaEROT0s5N2lFd1lUaTE2Nl9tNWxfVjg4SDF5U3pLbk4tbG5VVGt3dzdhWEozcVlWZkpTTA?oc=5",
             "published_at": "2026-12-29T07:30:00.000Z"
-          },
-          {
-            "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards",
-            "outlet": "RNZ",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTkx0R3NzRXpBblRrSkpPb2tIU1lxVjJabzlycGQ1YTZwQVk3ME5PVTFaeVpvWmZVeFYyWHNZMEM5LVhCQ1M0UkhfR3V3bTRoald5NE5lUXJMWVZYNFgwWlFEQnlIeFJLNmJrTmtpQUFxbUV0bW5kUVVWYzNYeHJfMDE5TmpjbWI1cUNjdXIza2hwN3JhQ3Y5R2J5OEwzelNuOERncmVVc3VrT0JXN3o4cmxVYUhKVzg?oc=5",
-            "published_at": "2026-12-29T07:02:18.000Z"
-          },
-          {
-            "title": "Anthropic admits Claude collected users’ data",
-            "outlet": "ITP.net",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KRnJJMkRtT1VIQm5JSFh0b0d3em5vTkg2MGNFQ0V0SkI4QmpRNWdENGZmcjR3MWFkSjVfdmxRYUVVZDdnR0ZZY0EtYmdHVGdLVGVmalhsMzlEU0FIOHZYS2xLRC1YMVo2ZkFUT3hyRGs2STFtSEhvXw?oc=5",
-            "published_at": "2026-12-29T06:13:59.000Z"
           }
         ],
-        "count_24h": 21,
+        "count_24h": 24,
         "count_7d": 163,
-        "count_prev_7d": 230,
+        "count_prev_7d": 231,
         "daily": [
           {
             "day": "2026-12-16",
@@ -626,12 +678,12 @@
           },
           {
             "day": "2026-12-29",
-            "n": 15
+            "n": 18
           }
         ],
         "trend": {
           "dir": "down",
-          "delta": -67,
+          "delta": -68,
           "pct": -29,
           "baseline_complete": true
         },
@@ -695,7 +747,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-29T14:32:38.528Z",
+          "fetched_at": "2026-12-29T15:13:37.637Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -710,7 +762,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-29T14:32:38.693Z",
+          "fetched_at": "2026-12-29T15:13:37.648Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -725,7 +777,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-29T14:32:38.885Z",
+          "fetched_at": "2026-12-29T15:13:37.827Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -740,7 +792,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-29T14:32:38.975Z",
+          "fetched_at": "2026-12-29T15:13:38.015Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -762,8 +814,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Demis Hassabis\"",
         "url": "https://news.google.com/rss/search?q=%22Demis%20Hassabis%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:38.150Z",
-        "fetched_at": "2026-12-29T14:32:38.150Z",
+        "attempted_at": "2026-12-29T15:13:37.101Z",
+        "fetched_at": "2026-12-29T15:13:37.101Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -818,7 +870,7 @@
         ],
         "count_24h": 3,
         "count_7d": 33,
-        "count_prev_7d": 100,
+        "count_prev_7d": 98,
         "daily": [
           {
             "day": "2026-12-16",
@@ -879,8 +931,8 @@
         ],
         "trend": {
           "dir": "down",
-          "delta": -67,
-          "pct": -67,
+          "delta": -65,
+          "pct": -66,
           "baseline_complete": true
         },
         "saturated": false,
@@ -899,35 +951,58 @@
         "Musk"
       ],
       "state": "on_record",
-      "count": 1,
+      "count": 2,
       "sources": [
+        "nyt-tech",
         "wires-ai"
       ],
       "latest": {
-        "item_id": "1750a751eec57bc2",
-        "headline": "Musk says SpaceX will transfer two shares to claimed US child accounts",
-        "source": "wires-ai",
+        "item_id": "c4e75fd6d55ba7a9",
+        "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+        "source": "nyt-tech",
         "kind": "press",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
-        "published_at": "2026-12-27T02:29:10.000Z",
-        "score": 46.7,
-        "pillar": "attention",
+        "url": "https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+        "published_at": "2026-12-29T15:03:19.000Z",
+        "score": 37.5,
+        "pillar": "governance",
         "matched_alias": "Musk",
-        "cue": "says",
+        "cue": "testify",
         "cue_group": "core",
         "cue_class": "verb",
-        "cue_text": "says",
+        "cue_text": "Testify",
         "cues": [
-          "says"
+          "testify"
         ],
-        "corroboration": 2,
+        "corroboration": 1,
         "also_sources": [
-          "bluesky-ai",
-          "wires-ai"
+          "nyt-tech"
         ],
         "via": "press"
       },
       "lines": [
+        {
+          "item_id": "c4e75fd6d55ba7a9",
+          "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+          "source": "nyt-tech",
+          "kind": "press",
+          "url": "https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+          "published_at": "2026-12-29T15:03:19.000Z",
+          "score": 37.5,
+          "pillar": "governance",
+          "matched_alias": "Musk",
+          "cue": "testify",
+          "cue_group": "core",
+          "cue_class": "verb",
+          "cue_text": "Testify",
+          "cues": [
+            "testify"
+          ],
+          "corroboration": 1,
+          "also_sources": [
+            "nyt-tech"
+          ],
+          "via": "press"
+        },
         {
           "item_id": "1750a751eec57bc2",
           "headline": "Musk says SpaceX will transfer two shares to claimed US child accounts",
@@ -935,7 +1010,7 @@
           "kind": "press",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
           "published_at": "2026-12-27T02:29:10.000Z",
-          "score": 46.7,
+          "score": 46.6,
           "pillar": "attention",
           "matched_alias": "Musk",
           "cue": "says",
@@ -962,23 +1037,24 @@
         "feed": null,
         "posts_30d": null,
         "verdict": "wire_fills_gap",
-        "note": "The watch floor reads no feed for Elon Musk and that reading stands: it is about feeds we can fetch. The one line on the wire came from the press instead — wires-ai — and links to the publication that printed it."
+        "note": "The watch floor reads no feed for Elon Musk and that reading stands: it is about feeds we can fetch. All 2 lines on the wire came from the press instead — nyt-tech, wires-ai — each linked to the publication that printed it."
       },
       "group": "on_record",
       "reason": null,
-      "press_count": 1,
+      "press_count": 2,
       "direct_count": 0,
       "press_sources": [
+        "nyt-tech",
         "wires-ai"
       ],
-      "last_statement_at": "2026-12-29T01:35:27.000Z",
+      "last_statement_at": "2026-12-29T15:03:19.000Z",
       "last_statement": {
-        "headline": "Musk: Superintelligence “Will Exceed Almost All (Maybe All) Humans” in 2027. SpaceX’s Chip Bill Depends on It",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQazA0X0R5enVZeUdBYVFKYjZLa3JxRENiWWpsQ082UnZ4WXNOa0RYZjF5dy1pdjlhaTZ4SlYwN0syU3gtSnNrNUY4Ym5OQ0hHRHg0WXhUemJ6N3VrazhCVjVfVXlCcnJybTVrYWJ1OTlyblJQOEk5VC1xMmR6U3p5TG0zMVBoam1tS1pvbHZzN2tPRHIwYk9IM1lCZHNEZWRtNTAzR3RocWNLV3hmbkFBQkRaVHlKQnMtZ1ZyS3FvVHR6bGlXb1FiVnNDdkN6TjhUWEZyQWNvbHFRVnBhM3R4LWFQNF9pcTVlWVl0ZlhlVndaMnczY2dsY3poNjBhakpaOWFha3VabG5sZzg?oc=5",
-        "source": "gnews-ai",
-        "published_at": "2026-12-29T01:35:27.000Z",
+        "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+        "url": "https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+        "source": "nyt-tech",
+        "published_at": "2026-12-29T15:03:19.000Z",
         "via": "press",
-        "remembered": true
+        "remembered": false
       },
       "days_silent": 0,
       "sources_checked": 3,
@@ -995,7 +1071,7 @@
           "ok": true,
           "error": null,
           "entries": 1,
-          "fetched_at": "2026-12-29T14:32:39.001Z",
+          "fetched_at": "2026-12-29T15:13:38.123Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1010,7 +1086,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-29T14:32:39.010Z",
+          "fetched_at": "2026-12-29T15:13:38.125Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -1032,8 +1108,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Elon Musk\"",
         "url": "https://news.google.com/rss/search?q=%22Elon%20Musk%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:38.150Z",
-        "fetched_at": "2026-12-29T14:32:38.150Z",
+        "attempted_at": "2026-12-29T15:13:37.101Z",
+        "fetched_at": "2026-12-29T15:13:37.101Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -1086,9 +1162,9 @@
             "published_at": "2026-12-29T08:00:02.000Z"
           }
         ],
-        "count_24h": 21,
-        "count_7d": 169,
-        "count_prev_7d": 214,
+        "count_24h": 20,
+        "count_7d": 166,
+        "count_prev_7d": 216,
         "daily": [
           {
             "day": "2026-12-16",
@@ -1149,8 +1225,8 @@
         ],
         "trend": {
           "dir": "down",
-          "delta": -45,
-          "pct": -21,
+          "delta": -50,
+          "pct": -23,
           "baseline_complete": true
         },
         "saturated": true,
@@ -1169,11 +1245,59 @@
         "Zuckerberg",
         "Zuck"
       ],
-      "state": "no_line",
-      "count": 0,
-      "sources": [],
-      "latest": null,
-      "lines": [],
+      "state": "on_record",
+      "count": 1,
+      "sources": [
+        "nyt-tech"
+      ],
+      "latest": {
+        "item_id": "c4e75fd6d55ba7a9",
+        "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+        "source": "nyt-tech",
+        "kind": "press",
+        "url": "https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+        "published_at": "2026-12-29T15:03:19.000Z",
+        "score": 37.5,
+        "pillar": "governance",
+        "matched_alias": "Zuckerberg",
+        "cue": "testify",
+        "cue_group": "core",
+        "cue_class": "verb",
+        "cue_text": "Testify",
+        "cues": [
+          "testify"
+        ],
+        "corroboration": 1,
+        "also_sources": [
+          "nyt-tech"
+        ],
+        "via": "press"
+      },
+      "lines": [
+        {
+          "item_id": "c4e75fd6d55ba7a9",
+          "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+          "source": "nyt-tech",
+          "kind": "press",
+          "url": "https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+          "published_at": "2026-12-29T15:03:19.000Z",
+          "score": 37.5,
+          "pillar": "governance",
+          "matched_alias": "Zuckerberg",
+          "cue": "testify",
+          "cue_group": "core",
+          "cue_class": "verb",
+          "cue_text": "Testify",
+          "cues": [
+            "testify"
+          ],
+          "corroboration": 1,
+          "also_sources": [
+            "nyt-tech"
+          ],
+          "via": "press"
+        }
+      ],
       "watch_floor": {
         "tracked": true,
         "player_id": "meta",
@@ -1182,24 +1306,26 @@
         "reason": "Posts on Facebook and Instagram, neither of which exposes a free per-person feed at any documented path.",
         "feed": null,
         "posts_30d": null,
-        "verdict": "both_quiet",
-        "note": "The watch floor reads no feed and no headline in this window named Mark Zuckerberg beside a speech cue. Two separate silences, neither imputed from the other."
+        "verdict": "wire_fills_gap",
+        "note": "The watch floor reads no feed for Mark Zuckerberg and that reading stands: it is about feeds we can fetch. The one line on the wire came from the press instead — nyt-tech — and links to the publication that printed it."
       },
-      "group": "quiet",
-      "reason": "quiet",
-      "press_count": 0,
+      "group": "on_record",
+      "reason": null,
+      "press_count": 1,
       "direct_count": 0,
-      "press_sources": [],
-      "last_statement_at": "2026-12-27T13:01:02.000Z",
+      "press_sources": [
+        "nyt-tech"
+      ],
+      "last_statement_at": "2026-12-29T15:03:19.000Z",
       "last_statement": {
-        "headline": "Four US States Use Elon Musk and Mark Zuckerberg's Own AI Warnings in Lawsuit Against Nine Tech Companies",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWlIyaDNLS3RDLW9pSEZMNTV3LUxYamN0Njh2cjNON25UYlpBdmpSM3hjd1N0Z2xrelRaLVh5RExScjJTSkZWekFhTkVDWFBjd3FnbnJHa2t4NXZlTGNFWFFaaUMtcTE3ZWxOTFVfS0pfd0lDRldueHV1dzRtMWU0N0pqdw?oc=5",
-        "source": "gnews-ai",
-        "published_at": "2026-12-27T13:01:02.000Z",
+        "headline": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+        "url": "https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+        "source": "nyt-tech",
+        "published_at": "2026-12-29T15:03:19.000Z",
         "via": "press",
-        "remembered": true
+        "remembered": false
       },
-      "days_silent": 2,
+      "days_silent": 0,
       "sources_checked": 3,
       "sources_ok": 3,
       "direct_sources": [
@@ -1214,7 +1340,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-29T14:32:38.914Z",
+          "fetched_at": "2026-12-29T15:13:37.893Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1229,7 +1355,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-29T14:32:38.997Z",
+          "fetched_at": "2026-12-29T15:13:38.087Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -1251,11 +1377,17 @@
         "source": "Google News search (RSS)",
         "query": "\"Mark Zuckerberg\"",
         "url": "https://news.google.com/rss/search?q=%22Mark%20Zuckerberg%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:38.658Z",
-        "fetched_at": "2026-12-29T14:32:38.658Z",
+        "attempted_at": "2026-12-29T15:13:37.541Z",
+        "fetched_at": "2026-12-29T15:13:37.541Z",
         "error": null,
         "state": "ok",
         "headlines": [
+          {
+            "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+            "outlet": "The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5",
+            "published_at": "2026-12-29T15:00:03.000Z"
+          },
           {
             "title": "Mark Zuckerberg And Priscilla Chan Expecting Fourth Child",
             "outlet": "LEADERSHIP Newspapers",
@@ -1267,6 +1399,12 @@
             "outlet": "Business Insider",
             "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdGMxZDlzc1FDb2VSN3dtTks3WU5kdHhBcFYzQkpZQW13a1dYVW1EUm43dV9STEhDb3lMM0kxQjdpRXlxazk1ZWlNcmlaN1FpT1pVanlFRk44MHN6bjhzRml2cnA0N3VucTBObEZjaTBYUDNNOWtTNlJDekdjUmlrTGZjWnFWbzJ4ZmlsdnhrR19HWlg5TUtueQ?oc=5",
             "published_at": "2026-12-29T10:38:00.000Z"
+          },
+          {
+            "title": "After graphic Facebook Live videos, Mark Zuckerberg finally admits humans are necessary",
+            "outlet": "Mashable",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OQXB0VXhhUnZPTTAwUXV4bFUxaDROcTBOM09LR0pId3BCdWpIc1Rzb3dVZnZaOWhncUNZVlJHVk1aekFJNVoyaVR2QWQ2ellvckpYZVlNSjNyN0JkcXh2ZUtEZ1dNb0F3c1NEV0JZdHJUYzAx?oc=5",
+            "published_at": "2026-12-29T10:00:00.000Z"
           },
           {
             "title": "Dutch court bans Meta's smart glasses",
@@ -1291,23 +1429,11 @@
             "outlet": "HT Tech",
             "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOVFLN2JYUHVaV01uWDg2Rm4wQ2lIZGRvU0o1dVN3NTh0VUZWcGdXQUpvY2JWVnVHZ2FNMTNsQ3lIcEFKdW1oLTBuSk13ZmxJVkVBc2Y1Ync5TWNWSVVwQ2hJbVNXZHd0Qkk2dHdJUS1iZTBRNF9Na2staC1rV1Q3bWUxTWFDZkI5dVFOVmF3RkJiOENxSzFCeW4tUzJxak9JUHV5UjRnalBJeWc3dEJabmVYM2NJQS1UNmJUaXZzNHppNWpha05PaWtCZVV5eTJ2U3lLM3pvd0Y1bWc?oc=5",
             "published_at": "2026-12-28T23:45:02.000Z"
-          },
-          {
-            "title": "Meta Q3 Ad Revenue Surges 26% to $63.1 Billion as AI Drives Up Ad Prices",
-            "outlet": "BigGo Finance",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWTnI4dWx5SE83OURxbFZUYUR3RjBTbXNUZlNsT09QeE0tbGFQemJRa0pQbVpBdVllZXJicEgxclpQVlFBN1poQzQzRjhlVUdseWItRTZkV2lIUjd1N1JTbVNIVjVDTTZrZDNaZGJyMm16NWlIaEE?oc=5",
-            "published_at": "2026-12-28T18:05:00.000Z"
-          },
-          {
-            "title": "Mark Zuckerberg's Private Jets N68885 — Live Jet Tracker",
-            "outlet": "Celebplanes",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FRUZhZ1lydWduWUNneEUzeHVQRUw4bDYzbDlEMGh0QVFJRFRFR2JoZ1YtWUtwNEY5azZBNXlmNmhTWmN3SUFheHRNMEtmZlhrTmhlZHRLaFhYN2JaTTFjbF9uQQ?oc=5",
-            "published_at": "2026-12-28T17:47:55.000Z"
           }
         ],
-        "count_24h": 8,
-        "count_7d": 139,
-        "count_prev_7d": 280,
+        "count_24h": 9,
+        "count_7d": 140,
+        "count_prev_7d": 281,
         "daily": [
           {
             "day": "2026-12-16",
@@ -1363,7 +1489,7 @@
           },
           {
             "day": "2026-12-29",
-            "n": 3
+            "n": 5
           }
         ],
         "trend": {
@@ -1431,7 +1557,7 @@
           "ok": true,
           "error": null,
           "entries": 18,
-          "fetched_at": "2026-12-29T14:32:38.905Z",
+          "fetched_at": "2026-12-29T15:13:37.883Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1446,7 +1572,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-29T14:32:38.988Z",
+          "fetched_at": "2026-12-29T15:13:38.055Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -1468,11 +1594,17 @@
         "source": "Google News search (RSS)",
         "query": "\"Jensen Huang\"",
         "url": "https://news.google.com/rss/search?q=%22Jensen%20Huang%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:38.772Z",
-        "fetched_at": "2026-12-29T14:32:38.772Z",
+        "attempted_at": "2026-12-29T15:13:37.685Z",
+        "fetched_at": "2026-12-29T15:13:37.685Z",
         "error": null,
         "state": "ok",
         "headlines": [
+          {
+            "title": "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story",
+            "outlet": "TradingView",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbnBjaUlRWTRYLWU2MDBWX1ZOZUJzam9yZ0dvZWtvQUtrMm1CTGstYm11cnFyX1FzeDhKQU1acmR4SkJwUEdZbWwtMXhHUHRvRG9UVDJaQ0dhc3dfT3JLNmtuNkNCaUxCUHp0SDF3SmlDRjZFY3JpYVFoTHdjcnlIeXduYTE3TkFjYU8xVjJuTXhETzFIWUx2WWNrRzFxZmlVODdXaU5zTnNGMTFseU1Uc2s1ZG4tWDI4cHBOOEd3?oc=5",
+            "published_at": "2026-12-29T14:51:24.000Z"
+          },
           {
             "title": "Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift",
             "outlet": "Yahoo Finance",
@@ -1489,7 +1621,7 @@
             "title": "Investigations deepen around Nvidia and Jensen Huang",
             "outlet": "The Verge",
             "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
-            "published_at": "2026-12-29T10:32:50.000Z"
+            "published_at": "2026-12-29T12:02:50.000Z"
           },
           {
             "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
@@ -1514,17 +1646,11 @@
             "outlet": "Stocktwits",
             "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZkFGT2dMbkh2OXdUcW5Ta2twT0JXbTlqdnh5WTFDZTBHRnkwd0NkY29UQnlxSk5iTURQRnk1LVN6NG5KRk5wZ0N4MVYwYUI5SEJfQVI4U1lJNUNtbmI2cTFBQUd3Y1doMXloU2ZGNWdFXzFwUEc1MGJ4dGpORUNIY29RallHcmJWWjYzRjQyc3h6dHN5RUswbGRoVnFNYTJpN3B5MXlPc2pQamJ1RkZCNW4zZ254NXFPMlZTa3VHQXpZd1pBMUo4ZkltbmM?oc=5",
             "published_at": "2026-12-29T05:16:00.000Z"
-          },
-          {
-            "title": "Elon Musk’s $51 Billion Nvidia Bet Meets Jensen Huang’s AI Ambitions",
-            "outlet": "Newsweek",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWExacEJ3TXBiblNjOGotNEpKZ1RPa2t6N19lM1pILWVyRTV0bjhrT3hGNjJqSlhkM0FrZEYtTlZrVjh6VG8yelJWOUdtVGp5YkROdjNmM1JFV0h3NjhKaXZBUXBfSUFWZEJjajR5MGlFc0hDSm8tNS1EWG9EV2E1TjRyMjdwMXBtWklsMUprS2J0dGVORXNMWk9XQU5TYllF?oc=5",
-            "published_at": "2026-12-29T03:41:00.000Z"
           }
         ],
-        "count_24h": 13,
-        "count_7d": 154,
-        "count_prev_7d": 218,
+        "count_24h": 14,
+        "count_7d": 152,
+        "count_prev_7d": 221,
         "daily": [
           {
             "day": "2026-12-16",
@@ -1552,7 +1678,7 @@
           },
           {
             "day": "2026-12-22",
-            "n": 65
+            "n": 66
           },
           {
             "day": "2026-12-23",
@@ -1580,13 +1706,13 @@
           },
           {
             "day": "2026-12-29",
-            "n": 7
+            "n": 8
           }
         ],
         "trend": {
           "dir": "down",
-          "delta": -64,
-          "pct": -29,
+          "delta": -69,
+          "pct": -31,
           "baseline_complete": true
         },
         "saturated": true,
@@ -1648,7 +1774,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-29T14:32:38.819Z",
+          "fetched_at": "2026-12-29T15:13:37.782Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1663,7 +1789,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-29T14:32:38.869Z",
+          "fetched_at": "2026-12-29T15:13:37.787Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1678,7 +1804,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-29T14:32:38.985Z",
+          "fetched_at": "2026-12-29T15:13:38.034Z",
           "attributed": 2,
           "newest_attributed_at": "2026-11-18T03:03:23.000Z"
         }
@@ -1700,11 +1826,17 @@
         "source": "Google News search (RSS)",
         "query": "\"Satya Nadella\"",
         "url": "https://news.google.com/rss/search?q=%22Satya%20Nadella%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:38.780Z",
-        "fetched_at": "2026-12-29T14:32:38.780Z",
+        "attempted_at": "2026-12-29T15:13:37.744Z",
+        "fetched_at": "2026-12-29T15:13:37.744Z",
         "error": null,
         "state": "ok",
         "headlines": [
+          {
+            "title": "Even Microsoft’s Satya Nadella wonders if AI 'will actually leave people better off'",
+            "outlet": "Tom's Guide",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSlBLeHNISWh4eHpHNklqV1pJWWVpQXRGeXRjeEtLYU8yV2VxZEdUQjgxNzYwcjhRY1ZYSlA0UkJPZEtfaVEyamp6UWhURHNXbjdpbEVSRVNJejhXN1RMOGE3MEJjcC02aDJnb2FaZ1FYcFhaYUJGRkRJU05Ha2xaRnhMcm5KdGVKaG5HMmZWXzFtM3JNV2Z5clE0RVJqUGVVdlZFOWpualNQaHk2REEybEVPT2tFeWVaVVB0VzNrZUFGME5yd0Nn?oc=5",
+            "published_at": "2026-12-29T14:36:33.000Z"
+          },
           {
             "title": "Microsoft CEO Satya Nadella Understands What Many CEOs Get Wrong About Success",
             "outlet": "Inc.com",
@@ -1727,7 +1859,7 @@
             "title": "Microsoft CEO questions whether AI boom is leaving people better off",
             "outlet": "Anadolu Ajansı",
             "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM3VQSzNyQTdRUXE0RjYwMzVoZTlqZVBMbWk0cUlYY0ctZGh4WHVaUWxlSG1pWVJ3WFVma1R2RGhnajZJenBINUxGSFZIZlBXd1k2aThYbEFaV3FxN1NhbjhycmwyS01VRXUxMWFtTDlwcVZDYklPcDh3NEtYRlZQMjg5Mnd0LUYzM3Qyci10WWJZUkF3S0pvaW9DbTg4RnNUam5RRnBWb1Q0Zw?oc=5",
-            "published_at": "2026-12-29T09:48:29.000Z"
+            "published_at": "2026-12-29T09:48:44.000Z"
           },
           {
             "title": "Satya Nadella Questions Whether AI Advancements Are Making Human Lives Better, Calls for Greater Human Co...",
@@ -1746,17 +1878,11 @@
             "outlet": "TheStreet",
             "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0NyY3dMdXhpV1hwTmQ2NERfNzF1Xy1leE9tMWt4OURtZElVVXN3b3h2NUFzRW5xbmp1OEJnWXo5X3FkeTJxSURtUFBqVlpyVlhFVHVHSGQ4Sy1mOTg0UTNHS0h4bHAybGFrQzFZejNrLVQ3cjByNWs5d19QT1NPMkhrc2VtMnE3MWg1SjlwdzdHS1BTZjA2a3ZsVjA?oc=5",
             "published_at": "2026-12-29T04:50:00.000Z"
-          },
-          {
-            "title": "Microsoft CEO Satya Nadella has a reality check for those investing millions into AI models to build bett",
-            "outlet": "The Times of India",
-            "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNUnBaZ0VvdzVxU1Zybkg0cVlXQUNTNXN5WFF3V0dsbXo0NmVwZEx3Znotc1BXT2pPRWVoVlFmSGVzQ2d5dUI2SGJUc1oyTVV5TzJQRjBWd2ZweVJUXzBJYmJ4d1dmU1BiT0dEa1NmSDc3amhENDB1VVcxYnlwSW1KeVJFYVVTZklCRWUzb0h5MGYzazFfZloxVFhYUDNqVnJpS21JZlc1N3lsQnZZT3ZjVDJNWnZCaXdHRnVIaHNMa19XaFdLeGY0amxJbDBIN0NKbU5EZEE1NUtRMmRsdjlEMzFrS0ZMLV9RZjlISFMtMUx6X1NYNkxxdkxVNjNybWxRWEhjWEl6SEhTV2lyMDBhbW1UVjA2RV9jczVUVFltWXQxa0tzQTBmVHpUTFIxWHdkeEc5cDJBRjcyYUQ5eEM3dEpTMXdoRFhseHRSSTVUTE9rWE1OVVHSAdsCQVVfeXFMTzJwVFpkMzBxU0FBejZrTkQ4dW5GVHVJb0JqanlvZ08zV1QxTkkzaUN0TzBiclp2ci1yOHFiMDNJOWhScEgxRUc1eThmMnJtNjZjWXlsUHNiRkE0T19DXzZWNWxxeEVqMWliSGk3TzZ6Z2d5cUJ0ZjN5ci1aR1U1Nnp3M3phTzVNVElOZUZoTTZRaWdVd1VPVlZhV3YwLUpwcmlUZS1USGdyVG5Qakc2RjVfbnZyeGhCZC03cjFsOHAzbzc3cFpMek0yUWZzcjV3YVJaVUpsQXlwMXBFam8teXhONUhXN0pvZ1k5RVBzSGRBd1JsWllkZEhoUmM3c2N3YlB0TVdiWmZNejJ5N3B6X3UyUThNZ3pFenNhUEhOOG5ET3NIbFFpTGxvdk5JR2NYNGNqSHB3NmFSVzMxaThva3FpVzlaOXpBSzhlVHd1T3lkTUNYZ0ZUNkhFeG8?oc=5",
-            "published_at": "2026-12-29T04:25:00.000Z"
           }
         ],
-        "count_24h": 29,
-        "count_7d": 127,
-        "count_prev_7d": 334,
+        "count_24h": 30,
+        "count_7d": 128,
+        "count_prev_7d": 332,
         "daily": [
           {
             "day": "2026-12-16",
@@ -1812,16 +1938,16 @@
           },
           {
             "day": "2026-12-29",
-            "n": 8
+            "n": 9
           }
         ],
         "trend": {
           "dir": "down",
-          "delta": -207,
-          "pct": -62,
+          "delta": -204,
+          "pct": -61,
           "baseline_complete": true
         },
-        "saturated": false,
+        "saturated": true,
         "tracking_since": "2026-10-02T19:17:51.654Z"
       }
     },
@@ -1880,7 +2006,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-29T14:32:38.693Z",
+          "fetched_at": "2026-12-29T15:13:37.648Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1895,7 +2021,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-29T14:32:38.723Z",
+          "fetched_at": "2026-12-29T15:13:37.672Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1910,7 +2036,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-29T14:32:38.885Z",
+          "fetched_at": "2026-12-29T15:13:37.827Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -1925,7 +2051,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-29T14:32:38.983Z",
+          "fetched_at": "2026-12-29T15:13:38.025Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -1947,8 +2073,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Sundar Pichai\"",
         "url": "https://news.google.com/rss/search?q=%22Sundar%20Pichai%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:38.788Z",
-        "fetched_at": "2026-12-29T14:32:38.788Z",
+        "attempted_at": "2026-12-29T15:13:37.813Z",
+        "fetched_at": "2026-12-29T15:13:37.813Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -1969,6 +2095,12 @@
             "outlet": "KarloBag.eu",
             "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHFNSnhnaUszM2JmT3VqMWh1NFFTYy1tWnV2RDlrQTZxV0dLaGl1ajB1SVVSZlg5OVdqTTBORVU1dndmb29tbWtmQjRxd0U4VGFsUWZtWHhybkZCbThzaHBZUGMtX2dZUHQ5S3ltams0RHRfanM3RzFOR212eXpFRkxjNElXMHlhTm9zR3NPclp4STdlNVJGTjVSRFdINmNMZmxoOG1rVEJXdzl0OFdWYzlWZlltUW8wcnl5Qg?oc=5",
             "published_at": "2026-12-29T08:32:26.000Z"
+          },
+          {
+            "title": "Google CEO Sundar Pichai outlines tech giant’s AI efforts across health, weather and learning",
+            "outlet": "DD News",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ3lhcTBHWWQ5a1VXVDhBbVlaN1hIU1dtNzNBc090RWNtZVlXUHFnWmdnYTVTc1dEWWg3N1VCS05xWVpESVllMUtGQXBGbjAxWTBPcjVqSUhWYUhqRk9ueGNwcEt4bGJwb1QxRW1yNVpZY21lVmpBTXhXLUl5OFV3TmR5RDVnQUo3elc5MFJJYVlVaTNSUXFhdXpFcUxhOEszUG81YmlIaUdpeE1XbnphRlRxMWZXRzBt?oc=5",
+            "published_at": "2026-12-29T06:11:57.000Z"
           },
           {
             "title": "Alphabet CEO Pichai Receives 37,253 Class C Shares",
@@ -1993,17 +2125,11 @@
             "outlet": "DD News",
             "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVjFOOS0ydGEtemtRNE4xNHh0UHF0U0JUV21WN3dxc2hUUXZGbzhVcFF4MGc1R1JhY1lzV3VpTGJlYjBqSEFFaGdUWTQzVHF0YUUxSmxYNXFxcW0zZUt3OWNOOFh5SzVqNHgxLVNhN2tBbE4wMG4wZ1pOWlhCZXlkQUFqbGFJb2tCeWp1ckN1LW82RmhCR0cybi13?oc=5",
             "published_at": "2026-12-28T19:14:05.000Z"
-          },
-          {
-            "title": "How Agentic AI defined shifting work trends and cybersecurity 2026: What to expect in 2027",
-            "outlet": "The Times of India",
-            "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNaERNTWdMcnd5azdDaUhDb1R3SVpWNi1tWkpjc2k4S0dwUkVjc2ZPSURmZDJ2UTlmNVRxb3EtdnVnNjNXbXFoWWstTWhEQmZoT0ZlNFM5RnJmU1dIXzRTZXZzRVBDb014LTMtUWtaRkdyZnBOQUh0cDZVNGZnNlB0d0laUUZfMTY1VGVwWThRb0VBX1FmUmVsS3BCdXptN0M5ajNnUnlwNWFVS1VMMUMtM1VfbllpbTVkTFVEQ1NHV3V1QWpsUXByWTgxSm1MUENTTHRxTVI0LXUtZ001UVVxSjJVVVVYNTNOM3ltNFRjYkhzbmhuRTIxQ2VhRmdqNmtCZlE?oc=5",
-            "published_at": "2026-12-28T12:45:00.000Z"
           }
         ],
         "count_24h": 6,
-        "count_7d": 80,
-        "count_prev_7d": 141,
+        "count_7d": 83,
+        "count_prev_7d": 139,
         "daily": [
           {
             "day": "2026-12-16",
@@ -2035,7 +2161,7 @@
           },
           {
             "day": "2026-12-23",
-            "n": 22
+            "n": 23
           },
           {
             "day": "2026-12-24",
@@ -2047,7 +2173,7 @@
           },
           {
             "day": "2026-12-26",
-            "n": 8
+            "n": 10
           },
           {
             "day": "2026-12-27",
@@ -2064,8 +2190,8 @@
         ],
         "trend": {
           "dir": "down",
-          "delta": -61,
-          "pct": -43,
+          "delta": -56,
+          "pct": -40,
           "baseline_complete": true
         },
         "saturated": false,
@@ -2127,7 +2253,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-29T14:32:38.819Z",
+          "fetched_at": "2026-12-29T15:13:37.782Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2142,7 +2268,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-29T14:32:38.869Z",
+          "fetched_at": "2026-12-29T15:13:37.787Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2157,7 +2283,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-29T14:32:38.985Z",
+          "fetched_at": "2026-12-29T15:13:38.034Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -2179,8 +2305,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Mustafa Suleyman\" AI",
         "url": "https://news.google.com/rss/search?q=%22Mustafa%20Suleyman%22%20AI%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:39.093Z",
-        "fetched_at": "2026-12-29T14:32:39.093Z",
+        "attempted_at": "2026-12-29T15:13:37.927Z",
+        "fetched_at": "2026-12-29T15:13:37.927Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -2234,8 +2360,8 @@
           }
         ],
         "count_24h": 7,
-        "count_7d": 61,
-        "count_prev_7d": 120,
+        "count_7d": 58,
+        "count_prev_7d": 122,
         "daily": [
           {
             "day": "2026-12-16",
@@ -2296,8 +2422,8 @@
         ],
         "trend": {
           "dir": "down",
-          "delta": -59,
-          "pct": -49,
+          "delta": -64,
+          "pct": -52,
           "baseline_complete": true
         },
         "saturated": false,
@@ -2360,7 +2486,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-29T14:32:38.528Z",
+          "fetched_at": "2026-12-29T15:13:37.637Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2375,7 +2501,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-29T14:32:38.693Z",
+          "fetched_at": "2026-12-29T15:13:37.648Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -2390,7 +2516,7 @@
           "ok": true,
           "error": null,
           "entries": 20,
-          "fetched_at": "2026-12-29T14:32:38.885Z",
+          "fetched_at": "2026-12-29T15:13:37.827Z",
           "attributed": 1,
           "newest_attributed_at": "2026-12-18T16:00:00.000Z"
         },
@@ -2405,7 +2531,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-29T14:32:38.975Z",
+          "fetched_at": "2026-12-29T15:13:38.015Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -2417,8 +2543,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Koray Kavukcuoglu\"",
         "url": "https://news.google.com/rss/search?q=%22Koray%20Kavukcuoglu%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:39.109Z",
-        "fetched_at": "2026-12-29T14:32:39.109Z",
+        "attempted_at": "2026-12-29T15:13:38.048Z",
+        "fetched_at": "2026-12-29T15:13:38.048Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -2605,8 +2731,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Yann LeCun\"",
         "url": "https://news.google.com/rss/search?q=%22Yann%20LeCun%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:39.128Z",
-        "fetched_at": "2026-12-29T14:32:39.128Z",
+        "attempted_at": "2026-12-29T15:13:38.115Z",
+        "fetched_at": "2026-12-29T15:13:38.115Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -2615,6 +2741,12 @@
             "outlet": "BNN Bloomberg",
             "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNLXpPenhScU81dVJjVFlET0xJLU12T2FYTEdnMnU3YWhJN3E5MkItaFpKYU1RSFBYVjYyR1NyTHU1TExWbm1hWDFyN2xxUHpKVElmLUcxRDNwUE5CcHl2cHhTSkZQVVF3UnhwY01yZng1SFJjR3ZxMGhIdTQyTEt5Mzl1N1UwNXZCQWRpMGJJNEtKYmpZYUxNQy1EYVgwWmtITElVcXZVcGJiSldDdk55bEZORXgyQXVCMkVLOVF1MUFWUFUwTjEyWDdGZkc4X2hZWVU0Q2V6RDlIOFlpUkRlUHJEdUpkdEk?oc=5",
             "published_at": "2026-12-29T11:19:31.000Z"
+          },
+          {
+            "title": "David Heinemeier Hansson Prediction tracker",
+            "outlet": "finance.biggo.com",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01NThzTkJRb2JfRU5nUmJzSkdBUTdRY3UwaDFGOTJobjNGeWk5ei14Q2VFa0V2NkxGNE81a0dWV2lpZ01STTNVcXJqZnh6LVI5SDhDSXVQblljNy1PYnpOWm5SMXAzOUpUcS1SaFhQY1ZPakt3SXBNMEE3MmNoUQ?oc=5",
+            "published_at": "2026-12-29T04:33:10.000Z"
           },
           {
             "title": "Geoffrey Hinton Net Worth",
@@ -2651,16 +2783,10 @@
             "outlet": "New Age BD",
             "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lTWRBQ2lnQXNMczhVSVctdUI3RlJjTVh1bnlnTDFUOE9lUzhsem8xOHo0My1tTnlZQlZmRmVEc0JNLWl0UVM1NThGWGMybk0yZG4wMVJMRnVidjR6eUQxcnFFUVpsYkVna0E?oc=5",
             "published_at": "2026-12-28T18:56:15.000Z"
-          },
-          {
-            "title": "Developers Fight Back as Anthropic Restricts AI Research",
-            "outlet": "조선일보",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZXVtNUlOX2RuNFctR2hJYTJERlN0SHoxVmY4NEFJTEROeEQ4U0ZfNWVNMXFMRS1valZ3cUlsbGw0VkJlcWUySHZuVUtxenQ3dE9yWjJLN0pLNng1dUZ0alUtcENPWFVTZHMyU1kwc0V1bnJMdUxKZHNra0s0eWl2OTQwQjdlUDA3?oc=5",
-            "published_at": "2026-12-28T15:42:26.000Z"
           }
         ],
-        "count_24h": 7,
-        "count_7d": 65,
+        "count_24h": 8,
+        "count_7d": 64,
         "count_prev_7d": 92,
         "daily": [
           {
@@ -2717,13 +2843,13 @@
           },
           {
             "day": "2026-12-29",
-            "n": 3
+            "n": 4
           }
         ],
         "trend": {
           "dir": "down",
-          "delta": -27,
-          "pct": -29,
+          "delta": -28,
+          "pct": -30,
           "baseline_complete": true
         },
         "saturated": false,
@@ -2786,7 +2912,7 @@
           "ok": false,
           "error": "HTTP 403 Forbidden from https://vectorinstitute.ai/feed/ — <!DOCTYPE html> <html> <head> <title>Just a moment...</title> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initi",
           "entries": null,
-          "fetched_at": "2026-12-29T14:32:39.144Z",
+          "fetched_at": "2026-12-29T15:13:38.240Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -2808,8 +2934,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Geoffrey Hinton\"",
         "url": "https://news.google.com/rss/search?q=%22Geoffrey%20Hinton%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:39.200Z",
-        "fetched_at": "2026-12-29T14:32:39.200Z",
+        "attempted_at": "2026-12-29T15:13:38.144Z",
+        "fetched_at": "2026-12-29T15:13:38.144Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -2862,7 +2988,7 @@
             "published_at": "2026-12-29T03:57:09.000Z"
           }
         ],
-        "count_24h": 18,
+        "count_24h": 17,
         "count_7d": 167,
         "count_prev_7d": 102,
         "daily": [
@@ -2988,7 +3114,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-29T14:32:38.148Z",
+          "fetched_at": "2026-12-29T15:13:37.099Z",
           "attributed": 10,
           "newest_attributed_at": "2026-12-09T18:55:31.000Z"
         },
@@ -3003,7 +3129,7 @@
           "ok": false,
           "error": "https://mila.quebec/en/feed/: served content-type \"text/html; charset=utf-8\" — this is an HTML page, not a feed (first 120 chars: <!DOCTYPE html> <html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/n",
           "entries": null,
-          "fetched_at": "2026-12-29T14:32:39.201Z",
+          "fetched_at": "2026-12-29T15:13:38.287Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -3025,11 +3151,17 @@
         "source": "Google News search (RSS)",
         "query": "\"Yoshua Bengio\"",
         "url": "https://news.google.com/rss/search?q=%22Yoshua%20Bengio%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:39.288Z",
-        "fetched_at": "2026-12-29T14:32:39.288Z",
+        "attempted_at": "2026-12-29T15:13:38.150Z",
+        "fetched_at": "2026-12-29T15:13:38.150Z",
         "error": null,
         "state": "ok",
         "headlines": [
+          {
+            "title": "Canada AI Investment: $1.6B Cohere Stake, $700M Regional",
+            "outlet": "shattered.io",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeS1UUWxpbGRuUkNaZWs1STIxbTAtRkMtRGRtWWszRjFrSXB0M2ZDdlE3QzZmUHBWUTJyZmt5WjVNdjBWTm1IY2ZmRnVXSDQxMWRScDVJVlNBZG0yM0tEMWtkbEJKRVplNGFwUVV1M3c3RUJqR0c1Mmpaa0NFbk95OC1VMzBSUWdSOTgwRms3SzFrX1FJSWJ3?oc=5",
+            "published_at": "2026-12-29T13:05:39.000Z"
+          },
           {
             "title": "\"As long as there is life, there is hope,\" says Yoshua Bengio at NeurIPS 2026",
             "outlet": "HackerNoon",
@@ -3071,16 +3203,10 @@
             "outlet": "StartupHub.ai",
             "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLUtsVjRTUmpxNGU4TjBtd1dVSjJDdy03TjdyNWwzTUxOYTg5YklBVFVINVVrV1NOS3RaZDViOTd1V3IwWTgxY2tHc09DVUgxVHJaSFJIUW93S1lsNkVmWFREMkM1VTc4N19CTUpmOFZLazhwRi1XWk9LRGEtT3ozT3J6WTFHcjBwSUV6VFlyZ3pkSFVjUTVHMExGbmJVWXlobFRz?oc=5",
             "published_at": "2026-12-26T21:34:47.000Z"
-          },
-          {
-            "title": "Sam Altman warned of the dangers of using artificial intelligence in important life decisions",
-            "outlet": "www.unian.info",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSnlfUUpPUWNnRlhFeGJVVFIzZDNjVWYtRVNUNTNHR1lqcXhQNmRaWFBmdUUzSk9HNk85SFZ6NkVTMV9FYnhzSllsX3c2OFExWHlETDVOdW04bmFkQUVtcURaTnBFN2dFZGREb1FrakJ4ZldYbmNfRjZhVmVrS3pXc2J2dFZ5QW14dVNsRUc3VkpWOVEzaGI3NlNWTmo?oc=5",
-            "published_at": "2026-12-24T18:02:00.000Z"
           }
         ],
-        "count_24h": 1,
-        "count_7d": 10,
+        "count_24h": 2,
+        "count_7d": 11,
         "count_prev_7d": 19,
         "daily": [
           {
@@ -3137,13 +3263,13 @@
           },
           {
             "day": "2026-12-29",
-            "n": 0
+            "n": 1
           }
         ],
         "trend": {
           "dir": "down",
-          "delta": -9,
-          "pct": -47,
+          "delta": -8,
+          "pct": -42,
           "baseline_complete": true
         },
         "saturated": false,
@@ -3206,7 +3332,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-29T14:32:38.931Z",
+          "fetched_at": "2026-12-29T15:13:37.910Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -3228,8 +3354,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Arthur Mensch\" Mistral",
         "url": "https://news.google.com/rss/search?q=%22Arthur%20Mensch%22%20Mistral%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:39.325Z",
-        "fetched_at": "2026-12-29T14:32:39.325Z",
+        "attempted_at": "2026-12-29T15:13:38.278Z",
+        "fetched_at": "2026-12-29T15:13:38.278Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -3408,8 +3534,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Liang Wenfeng\"",
         "url": "https://news.google.com/rss/search?q=%22Liang%20Wenfeng%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:39.385Z",
-        "fetched_at": "2026-12-29T14:32:39.385Z",
+        "attempted_at": "2026-12-29T15:13:38.378Z",
+        "fetched_at": "2026-12-29T15:13:38.378Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -3462,7 +3588,7 @@
             "published_at": "2026-12-24T21:38:38.000Z"
           }
         ],
-        "count_24h": 2,
+        "count_24h": 1,
         "count_7d": 11,
         "count_prev_7d": 28,
         "daily": [
@@ -3594,8 +3720,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Ilya Sutskever\"",
         "url": "https://news.google.com/rss/search?q=%22Ilya%20Sutskever%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:39.462Z",
-        "fetched_at": "2026-12-29T14:32:39.462Z",
+        "attempted_at": "2026-12-29T15:13:38.414Z",
+        "fetched_at": "2026-12-29T15:13:38.414Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -3767,7 +3893,7 @@
           "ok": false,
           "error": "HTTP 404 Not Found from https://thinkingmachines.ai/blog/index.xml — <!DOCTYPE html><html lang=\"en\" class=\"no-js\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width, initial",
           "entries": null,
-          "fetched_at": "2026-12-29T14:32:38.960Z",
+          "fetched_at": "2026-12-29T15:13:37.966Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -3789,8 +3915,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Mira Murati\"",
         "url": "https://news.google.com/rss/search?q=%22Mira%20Murati%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:39.509Z",
-        "fetched_at": "2026-12-29T14:32:39.509Z",
+        "attempted_at": "2026-12-29T15:13:38.489Z",
+        "fetched_at": "2026-12-29T15:13:38.489Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -3969,7 +4095,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-29T14:32:38.149Z",
+          "fetched_at": "2026-12-29T15:13:37.101Z",
           "attributed": 10,
           "newest_attributed_at": "2026-10-31T17:00:00.000Z"
         },
@@ -3984,7 +4110,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-29T14:32:38.149Z",
+          "fetched_at": "2026-12-29T15:13:37.101Z",
           "attributed": 10,
           "newest_attributed_at": "2026-02-12T07:00:00.000Z"
         },
@@ -3999,7 +4125,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-29T14:32:38.339Z",
+          "fetched_at": "2026-12-29T15:13:37.312Z",
           "attributed": 15,
           "newest_attributed_at": "2025-02-27T22:29:56.000Z"
         }
@@ -4021,8 +4147,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Andrej Karpathy\"",
         "url": "https://news.google.com/rss/search?q=%22Andrej%20Karpathy%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:39.566Z",
-        "fetched_at": "2026-12-29T14:32:39.566Z",
+        "attempted_at": "2026-12-29T15:13:38.507Z",
+        "fetched_at": "2026-12-29T15:13:38.507Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -4202,7 +4328,7 @@
           "ok": false,
           "error": "HTTP 404 Not Found from https://blog.gregbrockman.com/posts.atom — <!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <title>404 - Not found</title> <script>(function(d) {var config = {kit",
           "entries": null,
-          "fetched_at": "2026-12-29T14:32:38.410Z",
+          "fetched_at": "2026-12-29T15:13:37.382Z",
           "attributed": null,
           "newest_attributed_at": null
         },
@@ -4217,7 +4343,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-29T14:32:38.465Z",
+          "fetched_at": "2026-12-29T15:13:37.522Z",
           "attributed": 0,
           "newest_attributed_at": null
         },
@@ -4232,7 +4358,7 @@
           "ok": true,
           "error": null,
           "entries": 15,
-          "fetched_at": "2026-12-29T14:32:38.966Z",
+          "fetched_at": "2026-12-29T15:13:37.986Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -4254,8 +4380,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Greg Brockman\"",
         "url": "https://news.google.com/rss/search?q=%22Greg%20Brockman%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:39.585Z",
-        "fetched_at": "2026-12-29T14:32:39.585Z",
+        "attempted_at": "2026-12-29T15:13:38.563Z",
+        "fetched_at": "2026-12-29T15:13:38.563Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -4308,9 +4434,9 @@
             "published_at": "2026-12-28T17:16:52.000Z"
           }
         ],
-        "count_24h": 14,
-        "count_7d": 78,
-        "count_prev_7d": 193,
+        "count_24h": 13,
+        "count_7d": 79,
+        "count_prev_7d": 186,
         "daily": [
           {
             "day": "2026-12-16",
@@ -4354,7 +4480,7 @@
           },
           {
             "day": "2026-12-26",
-            "n": 7
+            "n": 8
           },
           {
             "day": "2026-12-27",
@@ -4371,8 +4497,8 @@
         ],
         "trend": {
           "dir": "down",
-          "delta": -115,
-          "pct": -60,
+          "delta": -107,
+          "pct": -58,
           "baseline_complete": true
         },
         "saturated": false,
@@ -4435,7 +4561,7 @@
           "ok": true,
           "error": null,
           "entries": 10,
-          "fetched_at": "2026-12-29T14:32:38.440Z",
+          "fetched_at": "2026-12-29T15:13:37.443Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -4457,8 +4583,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Alex Karp\"",
         "url": "https://news.google.com/rss/search?q=%22Alex%20Karp%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:39.727Z",
-        "fetched_at": "2026-12-29T14:32:39.727Z",
+        "attempted_at": "2026-12-29T15:13:38.702Z",
+        "fetched_at": "2026-12-29T15:13:38.702Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -4512,8 +4638,8 @@
           }
         ],
         "count_24h": 8,
-        "count_7d": 72,
-        "count_prev_7d": 111,
+        "count_7d": 70,
+        "count_prev_7d": 114,
         "daily": [
           {
             "day": "2026-12-16",
@@ -4557,11 +4683,11 @@
           },
           {
             "day": "2026-12-26",
-            "n": 16
+            "n": 17
           },
           {
             "day": "2026-12-27",
-            "n": 19
+            "n": 20
           },
           {
             "day": "2026-12-28",
@@ -4574,8 +4700,8 @@
         ],
         "trend": {
           "dir": "down",
-          "delta": -39,
-          "pct": -35,
+          "delta": -44,
+          "pct": -39,
           "baseline_complete": true
         },
         "saturated": false,
@@ -4638,7 +4764,7 @@
           "ok": false,
           "error": "https://hai.stanford.edu/news/rss.xml: served content-type \"text/html; charset=utf-8\" — this is an HTML page, not a feed (first 120 chars: <!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><",
           "entries": null,
-          "fetched_at": "2026-12-29T14:32:39.014Z",
+          "fetched_at": "2026-12-29T15:13:38.164Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -4660,8 +4786,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Fei-Fei Li\" AI",
         "url": "https://news.google.com/rss/search?q=%22Fei-Fei%20Li%22%20AI%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:39.755Z",
-        "fetched_at": "2026-12-29T14:32:39.755Z",
+        "attempted_at": "2026-12-29T15:13:38.741Z",
+        "fetched_at": "2026-12-29T15:13:38.741Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -4675,13 +4801,19 @@
             "title": "Mark Papermaster: AMD President and CTO's Career Path, Stock Holdings and AI Chip Leadership",
             "outlet": "BBN Times",
             "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWxmbms4WFZXemVQZkV3blZOa2EtMDVuOXVBVTRYdW1HeXh1S1liWWxMb3pXMWFTS2pZRkVGOFZaTDFaZUZrMUdZVW50NGN3a1ZCSzV6R0FYTkFRSWV1R25jc2kxVUZ3OVVjZWZFUG1TYk14YkFwQVdrT3k2eVlkTmhxZVdiTGl1ZzBkQnEwaHR4RnQ0Q2k3WEduMWRMQlB4ZFB5Y3prTlRYMWhnWjl0cjBn?oc=5",
-            "published_at": "2026-12-29T08:48:33.000Z"
+            "published_at": "2026-12-29T08:48:20.000Z"
           },
           {
             "title": "Sam Altman AI brief",
             "outlet": "finance.biggo.com",
             "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGTENfNnpvZzhNaTdNMGFOZ2lLeXU0UEx4Nm43WmdKaDVEc1J3SUFBbFZlTy1tYXFQWVlHeWRuS2pXcGI1eHhoWUVJVDl3VFpUbE1FOVNWMEN5WnVjVkNndDlBdG5jUQ?oc=5",
             "published_at": "2026-12-29T02:16:56.000Z"
+          },
+          {
+            "title": "Graham Neubig AI brief",
+            "outlet": "finance.biggo.com",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41eUZuSk1vRmZyU2lVbEtLdGRibmhuNk52YmljdVpuU0dXUGJReWVYY1hKYUhCdzUwVWZNQXBpc3NoOERjd0dRNnFtUkRkLXI1UUxJQjB5RHFvRm12dWVlcnJ0M3pmTk5RS1E?oc=5",
+            "published_at": "2026-12-28T14:17:25.000Z"
           },
           {
             "title": "10 Tech Deals That Would Have Been Unthinkable Before 2026",
@@ -4706,16 +4838,10 @@
             "outlet": "finance.biggo.com",
             "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wNnRYVldkekF4cnFONzdyMzVOQ1hBeHhZbVRNM3FCaXhsVnZIdXhqWHNhSzNINEZZWkZlVExYMDBNZ0MwbjkyeHdGS291ekt4WURKWUl4dTc5MWtVc0JtNXpJM1lZREVXYzhJ?oc=5",
             "published_at": "2026-12-26T11:08:14.000Z"
-          },
-          {
-            "title": "Lisa Su AI brief",
-            "outlet": "finance.biggo.com",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBTlk0aDk2MkNta2M0SlhKZUZWOWlXd0lDd2toS21LSnNOdkVOQmNXRW8xeTZHcnctVDJLNHEzNDd2Z01GblRhakw2OW9XcmcwV050RUNpbWU5UUl2MU5rOE5n?oc=5",
-            "published_at": "2026-12-25T17:06:32.000Z"
           }
         ],
         "count_24h": 2,
-        "count_7d": 15,
+        "count_7d": 16,
         "count_prev_7d": 32,
         "daily": [
           {
@@ -4768,7 +4894,7 @@
           },
           {
             "day": "2026-12-28",
-            "n": 1
+            "n": 2
           },
           {
             "day": "2026-12-29",
@@ -4777,8 +4903,8 @@
         ],
         "trend": {
           "dir": "down",
-          "delta": -17,
-          "pct": -53,
+          "delta": -16,
+          "pct": -50,
           "baseline_complete": true
         },
         "saturated": false,
@@ -4839,7 +4965,7 @@
           "ok": false,
           "error": "https://cohere.com/blog/rss.xml: served content-type \"text/html; charset=utf-8\" — this is an HTML page, not a feed (first 120 chars: <!DOCTYPE html><html lang=\"en-US\" dir=\"ltr\"><head><meta charSet=\"ut",
           "entries": null,
-          "fetched_at": "2026-12-29T14:32:39.054Z",
+          "fetched_at": "2026-12-29T15:13:38.185Z",
           "attributed": null,
           "newest_attributed_at": null
         }
@@ -4861,8 +4987,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Aidan Gomez\" Cohere",
         "url": "https://news.google.com/rss/search?q=%22Aidan%20Gomez%22%20Cohere%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:39.761Z",
-        "fetched_at": "2026-12-29T14:32:39.761Z",
+        "attempted_at": "2026-12-29T15:13:38.750Z",
+        "fetched_at": "2026-12-29T15:13:38.750Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -5042,7 +5168,7 @@
           "ok": true,
           "error": null,
           "entries": 60,
-          "fetched_at": "2026-12-29T14:32:39.057Z",
+          "fetched_at": "2026-12-29T15:13:38.209Z",
           "attributed": 0,
           "newest_attributed_at": null
         }
@@ -5064,8 +5190,8 @@
         "source": "Google News search (RSS)",
         "query": "\"Clem Delangue\"",
         "url": "https://news.google.com/rss/search?q=%22Clem%20Delangue%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-        "attempted_at": "2026-12-29T14:32:39.869Z",
-        "fetched_at": "2026-12-29T14:32:39.869Z",
+        "attempted_at": "2026-12-29T15:13:38.889Z",
+        "fetched_at": "2026-12-29T15:13:38.889Z",
         "error": null,
         "state": "ok",
         "headlines": [
@@ -5190,5 +5316,5 @@
       }
     }
   ],
-  "fingerprint": "cbe576fb7bc86823"
+  "fingerprint": "77292f1f4e77e3e2"
 }
