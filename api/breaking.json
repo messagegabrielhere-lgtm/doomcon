@@ -1149,7 +1149,7 @@
         "f13e020e58aee660"
       ],
       "latency_s": 0,
-      "live": true,
+      "live": false,
       "outlet": "theinformation.com",
       "outlets": [
         "github.com",
@@ -1579,8 +1579,8 @@
     }
   ],
   "fresh": "b9cec3c76b440",
-  "generated_at": "2026-12-29T01:27:28.627Z",
-  "live": 8,
+  "generated_at": "2026-12-29T01:38:28.174Z",
+  "live": 7,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1632,21 +1632,21 @@
     "by_source": [
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 1164,
-        "n": 46,
+        "median_s": 1142,
+        "n": 53,
         "source": "gnews-ai"
+      },
+      {
+        "label": "Hacker News — newest AI submissions (2h)",
+        "median_s": 3500,
+        "n": 2,
+        "source": "hn-fresh-ai"
       },
       {
         "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
         "median_s": 4785,
         "n": 14,
         "source": "wires-ai"
-      },
-      {
-        "label": "Hacker News — newest AI submissions (2h)",
-        "median_s": 6184,
-        "n": 1,
-        "source": "hn-fresh-ai"
       },
       {
         "label": "Bluesky — AI posts from vetted newsrooms and reporters",
@@ -1679,16 +1679,16 @@
         "source": "aws-ml"
       },
       {
+        "label": "Hacker News AI stories (72h)",
+        "median_s": 30865,
+        "n": 15,
+        "source": "hn-ai"
+      },
+      {
         "label": "Google AI blog (The Keyword)",
         "median_s": 32642,
         "n": 1,
         "source": "google-ai-blog"
-      },
-      {
-        "label": "Hacker News AI stories (72h)",
-        "median_s": 33186,
-        "n": 14,
-        "source": "hn-ai"
       },
       {
         "label": "Bloomberg Technology",
@@ -1772,8 +1772,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 10358,
-      "n": 154
+      "median_s": 9214,
+      "n": 163
     },
     "window_hours": 24
   }
