@@ -26,33 +26,33 @@ Also: [free tools](https://siren.watch/free-tools.html) · [verify a reading](ht
 
 ## Top 10 scored stories
 
-Newsroom window as of 2026-12-30 22:36 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
+Newsroom window as of 2026-12-30 22:47 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
 
 1. [Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's (New York Times)](https://techmeme.com/261230/p26) — Techmeme front page (AI-filtered) · 2026-12-30 15:45 UTC · score 100.0 · attention
-2. [Google reveals AI cyberattack: Hackers stole code from two Gemini models in December breach](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkEyNmtQdXEzY3lIbS05OXNFUnB2a1o0cUIzQWpOdWtWeHVGeFR4WUFWRk1uUXVlOUZCakR1ZkRxdGN5MlJHdWtTVzNzT3JMN0dyWnM3a2lNcXBZTzRvbXBJR3ZKaENZU0loX3ZVQkZWNldZZTBoOXl3d2Yzd1AwNVhwQWlSXy1m?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-29 19:17 UTC · score 88.6 · attention
-3. [Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027](https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-30 20:53 UTC · score 87.2 · attention
-4. [Meta AI Chief Mocks Humans as Stupid in Leaked Audio](https://news.google.com/rss/articles/CBMiugFBVV95cUxQcDJ0R0l1VzV3cUVyd1BfSHQ4U09EYkpJejQ1Z2FMalVnYkNYc1ZwYXBkT2p4bWc2NDNpN1RpOGl3VjlmOXg1QzFlZmJpeE51Vnc4MFRtLUJMNHRLS3NiWFRKZU1iRGNqNG82N2FUMU4tQkdKcHNURy11WlhkeW5tVDRnY2lCNkdZRjVQeURqaVZVZ2U2TzJwOWpNcmVQdHczeEFyeU1ieFJmTEhhSGlTSkctVXpfNVh4SGc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-29 21:45 UTC · score 79.6 · attention
-5. [Spain arrests man suspected of AI-powered cyberattack on traffic authority](https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-30 15:13 UTC · score 75.7 · attention
-6. [The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)](https://techmeme.com/261229/p8) — Techmeme front page (AI-filtered) · 2026-12-29 15:15 UTC · score 75.5 · governance
-7. [France, Italy Warn of Unprecedented AI-Fueled Cyberattacks](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVjdxRGhaUFpYNjVjdWlxUk45UGNBSFVYN0duNkMtejBaOE9EcVhUaVFOTUhwTWVqc3JISUp5Nkd2Zi0yS0pESWlwbGtwdnFBQUZKZGp2M0kxZnBEVVEzVm9nQ2tjRnlWVkpLdUdQSS1mRXlWZEsxX09Oekp3bDVUVHFGVEhZMUtzdzQxbjJRcHVGN1dLeE41TENrOWZxLUs4U0VEMEVRSEsyZjNEcTVaZDg5VmM3Zw?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-30 18:30 UTC · score 71.0 · attention
-8. [Google’s Gemini AI code breach is being investigated by the FBI](https://bsky.app/profile/theverge.com/post/3n5vfl3cxcr2j) — Bluesky — AI posts from vetted newsrooms and reporters · 2026-12-30 14:28 UTC · score 70.0 · attention
-9. [EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-30 19:59 UTC · score 68.3 · attention
-10. [Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-30 15:58 UTC · score 67.4 · attention
+2. [Meta AI Chief Mocks Humans as Stupid in Leaked Audio](https://news.google.com/rss/articles/CBMiugFBVV95cUxQcDJ0R0l1VzV3cUVyd1BfSHQ4U09EYkpJejQ1Z2FMalVnYkNYc1ZwYXBkT2p4bWc2NDNpN1RpOGl3VjlmOXg1QzFlZmJpeE51Vnc4MFRtLUJMNHRLS3NiWFRKZU1iRGNqNG82N2FUMU4tQkdKcHNURy11WlhkeW5tVDRnY2lCNkdZRjVQeURqaVZVZ2U2TzJwOWpNcmVQdHczeEFyeU1ieFJmTEhhSGlTSkctVXpfNVh4SGc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-29 21:45 UTC · score 89.0 · attention
+3. [Google reveals AI cyberattack: Hackers stole code from two Gemini models in December breach](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkEyNmtQdXEzY3lIbS05OXNFUnB2a1o0cUIzQWpOdWtWeHVGeFR4WUFWRk1uUXVlOUZCakR1ZkRxdGN5MlJHdWtTVzNzT3JMN0dyWnM3a2lNcXBZTzRvbXBJR3ZKaENZU0loX3ZVQkZWNldZZTBoOXl3d2Yzd1AwNVhwQWlSXy1m?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-29 19:17 UTC · score 88.6 · attention
+4. [Spain arrests man suspected of AI-powered cyberattack on traffic authority](https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-30 15:13 UTC · score 75.6 · attention
+5. [The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)](https://techmeme.com/261229/p8) — Techmeme front page (AI-filtered) · 2026-12-29 15:15 UTC · score 75.5 · governance
+6. [France, Italy Warn of Unprecedented AI-Fueled Cyberattacks](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVjdxRGhaUFpYNjVjdWlxUk45UGNBSFVYN0duNkMtejBaOE9EcVhUaVFOTUhwTWVqc3JISUp5Nkd2Zi0yS0pESWlwbGtwdnFBQUZKZGp2M0kxZnBEVVEzVm9nQ2tjRnlWVkpLdUdQSS1mRXlWZEsxX09Oekp3bDVUVHFGVEhZMUtzdzQxbjJRcHVGN1dLeE41TENrOWZxLUs4U0VEMEVRSEsyZjNEcTVaZDg5VmM3Zw?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-30 17:15 UTC · score 70.5 · attention
+7. [Google’s Gemini AI code breach is being investigated by the FBI](https://bsky.app/profile/theverge.com/post/3n5vfl3cxcr2j) — Bluesky — AI posts from vetted newsrooms and reporters · 2026-12-30 14:28 UTC · score 69.9 · attention
+8. [EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-30 19:59 UTC · score 68.2 · attention
+9. [Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-30 15:58 UTC · score 67.3 · attention
+10. [Anthropic Ends Claude Desktop Fraud Test After Privacy Concerns](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUy1NTmJ3SXR1SGhyNVRET1pmT2ZWX2ZXSDhGMUw2OW03N0FtYmRhcDVic0hwYnIyV2ZLY292WVR6UkpibVhCS0s4ODdmMFNxdEZJNUtHeXY3Rmp3WGtlb0NBdXp3anprX1V0UjRqVGo3VkNiWDM2U3U2Wi1BcE5RMGl4YzUzVGQtaW8taUg1ZXlYMmFPZlRZ?oc=5) — Google News — AI searches, last hour · 2026-12-29 01:18 UTC · score 66.1 · attention
 
 ## Leaders most covered this week
 
 Stories in the press naming each person over the last 7 days (Google News search). Coverage is not a statement by the person.
 
-- Sam Altman (OpenAI): 267+ stories
-- Mark Zuckerberg (Meta): 267+ stories
-- Dario Amodei (Anthropic): 251+ stories
+- Mark Zuckerberg (Meta): 272+ stories
+- Sam Altman (OpenAI): 263 stories
+- Dario Amodei (Anthropic): 252+ stories
 - Sundar Pichai (Alphabet): 197 stories
-- Geoffrey Hinton (University of Toronto): 166+ stories
-- Mustafa Suleyman (Microsoft AI): 162+ stories
-- Elon Musk (xAI): 147+ stories
-- Jensen Huang (Nvidia): 146 stories
-- Satya Nadella (Microsoft): 128+ stories
-- Greg Brockman (OpenAI): 90 stories
+- Geoffrey Hinton (University of Toronto): 167+ stories
+- Mustafa Suleyman (Microsoft AI): 166+ stories
+- Elon Musk (xAI): 148+ stories
+- Jensen Huang (Nvidia): 145 stories
+- Satya Nadella (Microsoft): 127+ stories
+- Greg Brockman (OpenAI): 91 stories
 
 ## Takeover Watch
 
