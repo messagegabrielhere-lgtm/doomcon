@@ -115,7 +115,7 @@
     },
     {
       "breaking_at": "2026-12-29T21:50:19.716Z",
-      "corroboration": 11,
+      "corroboration": 12,
       "earliest_published_at": "2026-12-29T21:14:43.711Z",
       "first_seen_at": "2026-12-29T21:14:43.711Z",
       "id": "bb7d386a8f792",
@@ -123,6 +123,7 @@
         "264ff285c472bddb",
         "26d33e6f02323864",
         "2de22a0f35b8ec2b",
+        "307960b2b7004a75",
         "4461bf32708201cd",
         "46edc6d56b59d78d",
         "6c9ea369cdf89d11",
@@ -148,6 +149,7 @@
         "nypost.com",
         "nytimes.com",
         "offgridsurvival.com",
+        "techcrunch.com",
         "theverge.com"
       ],
       "rule": [
@@ -257,12 +259,14 @@
         "bluesky-ai",
         "gnews-ai",
         "nyt-tech",
+        "techcrunch-ai",
         "techmeme",
         "verge-ai",
         "wires-ai"
       ],
       "tier1_outlets": [
         "nytimes.com",
+        "techcrunch.com",
         "theverge.com"
       ],
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -1977,7 +1981,7 @@
     }
   ],
   "fresh": null,
-  "generated_at": "2026-12-29T23:53:56.963Z",
+  "generated_at": "2026-12-30T00:06:33.841Z",
   "live": 7,
   "rules": {
     "keep": 30,
@@ -2029,6 +2033,12 @@
   "speed": {
     "by_source": [
       {
+        "label": "GitHub releases (AI basket)",
+        "median_s": 1059,
+        "n": 1,
+        "source": "github-releases"
+      },
+      {
         "label": "Google News — AI searches, last hour",
         "median_s": 1563,
         "n": 28,
@@ -2066,8 +2076,8 @@
       },
       {
         "label": "Bluesky — AI posts from vetted newsrooms and reporters",
-        "median_s": 8449,
-        "n": 21,
+        "median_s": 8416,
+        "n": 22,
         "source": "bluesky-ai"
       },
       {
@@ -2096,14 +2106,14 @@
       },
       {
         "label": "Techmeme front page (AI-filtered)",
-        "median_s": 22921,
-        "n": 24,
+        "median_s": 21960,
+        "n": 25,
         "source": "techmeme"
       },
       {
         "label": "TechCrunch — AI",
-        "median_s": 29160,
-        "n": 7,
+        "median_s": 28560,
+        "n": 8,
         "source": "techcrunch-ai"
       },
       {
@@ -2200,8 +2210,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 25502,
-      "n": 287
+      "median_s": 25259,
+      "n": 291
     },
     "window_hours": 24
   }
