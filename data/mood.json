@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-30T21:42:27.547Z",
-  "news_generated_at": "2026-12-30T21:42:27.547Z",
+  "generated_at": "2026-12-30T22:12:45.345Z",
+  "news_generated_at": "2026-12-30T22:12:45.345Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -21,13 +21,13 @@
     "headlines_naming_a_company": 148,
     "companies_on_roster": 10,
     "companies_with_headlines": 9,
-    "negative_pair_share": 0.245
+    "negative_pair_share": 0.255
   },
   "glance": {
     "leading": {
       "id": "apple",
       "name": "Apple",
-      "index": 12
+      "index": 3.2
     },
     "trailing": {
       "id": "google",
@@ -37,17 +37,30 @@
     "most_discussed": {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 62
+      "headlines": 60
     }
   },
   "companies": [
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 4,
-      "index": 12,
-      "mean_headline": 1.5,
+      "headlines": 5,
+      "index": 3.2,
+      "mean_headline": 0.4,
       "sample": [
+        {
+          "id": "82957f86337af3ff",
+          "title": "Tech Layoffs 2026: Losses in Spotify, Qualcomm, Amazon, Intel, Apple, Meta etc.",
+          "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-spotify-qualcomm-amazon-intel-apple-meta-and-others-131118644.html",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-30T21:38:42.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "fee92033f220c5fd",
           "title": "Testing Claude Opus 5.6's Kernel Limitations on Apple Silicon",
@@ -101,10 +114,21 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 15,
+      "headlines": 16,
       "index": -0.5,
       "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "15e29ab25609724a",
+          "title": "UNSW Signed With OpenAI Despite Its Own Privacy Fears, Emails Show",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUl1bFU2TkpMeEpaWWw0UEo0dngzNFFUd1JwY05oZWswY2YteTJfRlh1b0NiaWRhQkI0SVBkODJSeWwyMU9QWlc4YVMtdUtGZGxZSDVwY00yV3RPVEZBcUhIRmNKUTZSX1ZJM09NTnlVRFhOUFRnanZjNFJxSy16clNTWm1TWkNOZ3BNOWFxR2E2Rmc0NmMxNTdiMEZJMGZpRTFjajR5bG40aGZH?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T22:05:41.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "cf8f8170f66d22b2",
           "title": "Applied AI Foundations by OpenAI, a guide to the workflow course",
@@ -122,6 +146,17 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcmFRRU1KcWw4U3dDUGdFS0l0LWY4bDU0TDF5MkF5SnFkSU5OOGVpVk9hMGtib0k2QjJRMkxvZXViLVNvWHhCR1NNeGVwSVZabzlBU0YtYmI1SThUTlk2V3pKejA2VUpBSV81ZHdUWXpiNjlpWEhNbWFOZUdRNG1Mc2Rxc2ZBWkdBOWxJQWxjVFhyQQ?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-30T21:38:16.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "3a2b2a7d9ce95887",
+          "title": "CoreWeave shares fall on OpenAI miss and debt concerns",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdmVLQTNDY2tPeDlvakFkVkVZVURGQVlzdUZUUU9rS2xnRzZDVTd2d081YjdzcUM3S3hDRks0X3RYMnNDOGRiSklUc0QxTDdMdlJVWk9MNC16UDhKSkxLMnpyQ193SGc0RjJGNmFTNXpGQWpQbzRRYzA0V1lOYWlkYmtfRXRpQXNSdzlqQmtqTDRlOWdkUVA5Szl1Zm54ZHliMmpXMkMtcnVWYmpH?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T21:34:35.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -170,30 +205,6 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "e002a10aa27eeeae",
-          "title": "OpenAI's 2026 didn't go the way Instagram's boss expected",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOW45Y0dMS25yYkQ1TFBiZFZwTlFTeVFSbDRXS194djM1LWgwUzZCT2hia3dZVy1CUUtvSlU2M2FJNThsOUt0ZENCeFRBZjd0UHN4cFZaaFdWeTJlVkM1d2RUOFlnczJrOXI5a1RRUkdtZUxEOXdRWWtJYWd3bkYtTkJmVy1yQ3NtNnl5aWNBV1NlQjV6MzljRjFDU3pRQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T19:17:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b1efe44b558f1a82",
-          "title": "OpenAI User got banned for \"CSAM\" material from Medical Flashcards",
-          "url": "https://reddit.com/r/codex/comments/1yx4p9j/got_banned_for_csam_studying_as_a_med_student",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-30T13:38:21.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "banned"
-          ],
-          "clickbait": []
         }
       ]
     },
@@ -201,9 +212,20 @@
       "id": "nvidia",
       "name": "NVIDIA",
       "headlines": 16,
-      "index": -6.5,
-      "mean_headline": -0.8,
+      "index": -8,
+      "mean_headline": -1,
       "sample": [
+        {
+          "id": "7e3dc4e17bb6ec98",
+          "title": "NVIDIA releases Dory2.0, a 4B model with adjustable loops, HuggingPapers reports",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBxZHhZWFQyUUpVMjRBRXQ0UFhyOXlfaG9rNHVLWlpBXzY3YnZxSXFaWlNnaXQ2VFZhSG1oQU5qWEk3UQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T22:02:46.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "27983956f8320dfb",
           "title": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now",
@@ -280,27 +302,82 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "7a88887abcf8acc0",
-          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-          "url": "https://bsky.app/profile/theverge.com/post/3n5vak3ndf32j",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-30T13:00:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 62,
-      "index": -9.5,
+      "headlines": 60,
+      "index": -9.7,
       "mean_headline": -1.2,
       "sample": [
+        {
+          "id": "94c115d153ec8461",
+          "title": "Anthropic IPO: Market Impact",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uaXBnMjZ2RzBxX1hjTG9meXBmZWFXbTVTYWZqU2JOQzJNUkFuZU1xX203Q1JGdTAzRWM4eTJsVWptMFRMQ0ZIRFBvYWZfdkpPZ3lHaFVxTVplR295ME0xZG5IMEdPYkRlcnlobXBTZHNRbmJRMnRRSg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T22:02:19.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "f0b350e1838b5b85",
+          "title": "Dow Jones Futures: Market Rally At Critical Stage; SpaceX Falls On Anthropic Report, Palantir Breaks Out",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOTBWYXNNV1dPak03QzlWR25xc0hvMTE2OHNfVDFjR0RxMDhyWFk1ZGJXLUt4SzFnbzhVQ0tRWm5Gd3ByU281eTJKczdOcUI3cWFUNnNxUV9HMFNGSGdlRGhGT1pyVkpvS1Y5dGgtUmJTT0JST2RMU2xwemFOTDZlT2U2UjJSRXBmNXJxaTJ0Tjg4VW9Gcl9WbnVtSHA1VHdmZ2djeG1qMURKc0tMczdib0xlS1JHczRlN29iWDhPVzd5THEyeEU3bEhn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T21:58:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "56bd3af3459de378",
+          "title": "SPCX Stock Alert: Why Anthropic Just Blocked SpaceX from Using Its AI Models",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVk2UWxWREhQamRHOHJrdWhCWmJ6NGQ3bUg3MEJnVTdPSS1xc2hQOXZVa2lnOWhVWUJlM0ZGTWxqR1gxVnZRYnpPTmtOd0YweGhLRlFWdUd3ZlkwOXRlU2JwQ0tybHpzd014by1jb2lEcmhnV2ZibmNndzU5ZWlfbXpjNXh4eHpKMVQ1dEtScTY4MjA3TUpEMzg3TlRlbkdUb3o3cE1iakFtclFsenppRkhKMlNTTGJhNDNZ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T21:53:22.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "a3cab34364628add",
+          "title": "Anthropic stock lifted by cybersecurity trend, market expert says",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpUkNtdjV4QWh2RDdsT2puR3ZIQUJfbVFBM3VQTGVGbk5rUkZOX3JWSTZXa3RLZXBzbW9rR2ZGenFhUEx1Q0pwenpid3pnbk93cjE5TjNuSTFBa0VJeEpNXzN5UzRocGc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T21:50:08.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "83399d952827169f",
+          "title": "Anthropic Is Betting Nearly $901 Billion On AI Demand. But Its Own Tracking Tool Could Give Banks A Reason To Think Twice.",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVFF3NEVna1pMYVhpZUtPWkwwUFVfQUFWdVhISlhWWDRiZ3oxMlpQZGpOZmFkT0U2UW1CVTZ5eFhCemMxVnNYUEtnemptSFJPcV9uY0c4UmYzdGlKWmdjRXF4S1c1UjM0TVBQeVN0RGl5TzFkOUZRQUdkSHlWZjBWcFlFcm93a3VwX0RJ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T21:43:02.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8e808dd7c8eaa905",
+          "title": "SpaceX Faces Allegations of Unauthorized Use of Anthropic's AI; Musk Says 'Resolved'",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Xc3cxeEF3QWtJSGhpMmQ2YjNINVBYdFg3WTN3OWhoSzlVOHEweHBXX2dubVF4N3lBalBocHgxY3A1ZjgybHZVc2h3Y01FWVpCNV9wTnRJWHQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T21:32:04.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "19c7e89db095d413",
           "title": "David Sacks names Dario Amodei 2026's biggest business winner, warns of Anthropic monopoly",
@@ -324,79 +401,6 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "ca92b2e3ef94808c",
-          "title": "Anthropic thwarts hacking attempts after Google AI breach",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWkM1LXU2d1BQZkRqVkdfSTNvQnF2N0tsRk1OYWhSM1lVVjd3Z21FSHc5dzU2ZEZ2ek9xXzQ3LTIxeWNnLURqaEJBcjhnYy1QOTdrX2VjU1ZFZ3QtOTkwTHlnLXVSLWdfcWlrbGwwNTdidjVFczVtZ25jRlpXV0dIUjh2SXc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T20:39:20.000Z",
-          "score": -8,
-          "positive": [],
-          "negative": [
-            "breach",
-            "hacking"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "dff5776d91898b84",
-          "title": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzZ4MWVHbDZPUTdqRUxWVVR4Q2xPWFFUUmZPRnJoRWJfQVU3bjQ2RDVmcXNtem93SFdMZ1I1eUM3emQ3Z2w4RnZOaHc0TGxGZEg3aUZhSnBSVHEtbUtxOUREZ1lTWGVYSGQxRGkwUk14UldFcU1McTRDT2hMSlY5RW9WTU9qZHRN?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T20:34:00.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "cut"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "384a954339ccaff2",
-          "title": "AI giant Anthropic offers up to $295K for job preparing ‘rapid-response’ to ‘right-of-center critics’",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMkhQQzVUZmIxMlhFMzVuN0NxQlJMb3ZSelpEd01iazJZN1NaRzZVaGRjcWZsaVBVd3NWLUhLbFhhNGRlOEhfYUxmN1RSRXh4VDlUdHlZYU9JbXl5bUtUQXpoOXFFNmhiT3FwT2JacndHSEdnV2hJbTEtOWpaSjA1QVdXVG1leVFscWtoODlwS2hkOEQtN1dteHUwLXVxX3FBbFlHb1RRdDZXX1JRNXpsS2xKUdIBuAFBVV95cUxPbFRDNmxZLXNDNzNTdDZBVjRrMFZpaHc0RDU0dlV6YW9pSDJvMWJmaENHaGVqeDVacjExeWpKQkFpYXFnanBFdVRiR3BpTHBVLTdIVGVNNXI5UEZlYjNmYjJGT3o2OXN0cnNyTjlyMlVYYUFhTGN0Q0VvdGhndVVPTWFBVC1FSmo5R3FGNVoyRDRTYWE1QnZGa2k3cG9IUG9ucmxQa2hnbUx2TTN4aTM2QXpFeEJSSk10?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T20:32:17.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "42131de004c4fbd7",
-          "title": "Anthropic ends year in backlash over Claude safeguards and 'spyware' test",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVTRFUVhRQWFZUzBmb3l4ZUlSSzE2TWRFR2ZlbTF6MENsZnNaQXpHMEhOS3JnV0wyRUQ1aTdwb2hmZ1gxU1U3ck1ZTGtkWE1ydnpldEhFMEFCNzdzbldWeHNYaEktT3VjYTF5c3ZSOHFxWGpjUUh5d29lQ1A5UGdwVlRkNWdWWVhpdWxNNUg4ZFpiLTllZlN1VkRaT0NyekFYZmxMb2ZxY3E?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T20:20:17.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "backlash"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "55d6f39a630b82cd",
-          "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSE9uMk5sV1pFZE5TXzV3RTJadm5BYXVjZ2ZXT3ZHbEphblBFZ1NHeEFrdTNCYTN4aVk3TjYyUEJVeFVEOFZEOWw0RmVFYTRjOVpEblpLNFhscktLWVV6aVJVVy01YkR4WlVvY0lNemhJQkJuVHNqcU14X1ExdjBFNXdPSEpIR1k3UmF0RzlHd2VSaHhob1lNVnROUF8zZlYwY3BsMnhlU0tHUFQtOTlrMGxTamxFZw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T20:20:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b17e323a9cbbaf8a",
-          "title": "Anthropic Just Joined Nasdaq-100: Implications For 2027",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQkMzRndSU09UbnZtdWdxZHlaaVRlNUxLOVhOdVd2Y3ZPWHhDMVA2R2MwekNOMXdJM1V3a3hqSHpRT0lucVFUeGdNMEUzbTU2blNhNWg0Y2N2a0FkaHRKcm1sXzNOdF95M0xrWUVKS3Vkd0F6RjZaVzBQTktmTU91MDlSUGFoZ0VfN2k5RERQTkc4N0h1UDJRWXAwZw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T20:19:32.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
@@ -404,26 +408,28 @@
       "id": "meta",
       "name": "Meta",
       "headlines": 11,
-      "index": -8.7,
-      "mean_headline": -1.1,
+      "index": -11.6,
+      "mean_headline": -1.5,
       "sample": [
+        {
+          "id": "82957f86337af3ff",
+          "title": "Tech Layoffs 2026: Losses in Spotify, Qualcomm, Amazon, Intel, Apple, Meta etc.",
+          "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-spotify-qualcomm-amazon-intel-apple-meta-and-others-131118644.html",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-30T21:38:42.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "e836f38d4d4f11b0",
           "title": "Stock Movers: Crowdstrike, Micron, Meta",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV2l6WlJDMllkNTJNaS1fMnBwZU1vVHVxVk8tVGRtc0piTkZ1cHVDNlpTaldLTlJVbUhfeFJEUi1GOXpKakhZTzlKX3pWUlU3RUtqeHlLUzhVQTJQOGZCT3FaRzJXWm4tenlkY1ZhbG9rekQ5RFc2ei05SjFZNG5nUDdjTFNmYlpXMW1fcUFjQ0dMVWwxV0ow?oc=5",
           "source": "wires-ai",
           "published_at": "2026-12-30T20:15:21.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "4024909613de9b16",
-          "title": "Meta stock falls as AI chief apologizes for belittling remarks",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGJFTHB1cmlvdlhxZmlwd2xIbGlrd2JhVEs1ZnFSNDU5cTNDc003WjVFdUo0UTZBN0FpU1d1YlAwWXRJa3ZIbGs3S1VkSTRtUGRvd0lPYWUwcExGX1lXLWdoaUM0Tm45M1JRakM1Q0dNbzFJSkM4cmcycWNjaVF6SzR5MEN2ZHUyTEl4TkR3REc1c1c0X1VFWVJXbFJzUi1kTWdR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T19:04:54.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -519,6 +525,17 @@
       "mean_headline": -2.5,
       "sample": [
         {
+          "id": "547818a7e6791d4e",
+          "title": "Google discloses Christmas theft of Gemini 4 code",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QVmYzSkpzdkdURThLVTFsZXYyQ2ttaXFWczI5cHhvNlRTVlEzUFEzbDRac3h4aEVLeGVmUlM3SVdJVDl0VHJFczdPWXNMUzg3dG9kREU0SnJ4aG5WUVRleEpFQTFYbzNUdjFkdTc3bVQ4cC1xNGc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T22:03:32.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
           "id": "4f3408f7cf4d32da",
           "title": "Google's AI Boost Bites, a guide to the 41 short Gemini lessons",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUWF2OVBjcXJFRUp4eXJsb20zdVdZVTByaEFHbzFEeHNNM3pYSER2NGo0YlBkZXdxamFyQlRLcVNaak5ZbnIyUXBLX1k5UjNtTnhELVdJZFpITUhwMVFoN2ZBSS1lUkJ2cThxcmFqcUNXR25GblRWbmNNZE9fS3pCZmNtQVVFVDFiVGc?oc=5",
@@ -593,17 +610,6 @@
             "breach",
             "hacking"
           ],
-          "clickbait": []
-        },
-        {
-          "id": "f14e5476f439aacd",
-          "title": "Okta stock jumps as much as 8.9% after Google discloses theft of AI model code",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fdDlUeWpNQ3NsSkVmOURkZURyOVp4eFZPZWRnY3E5R2hPNENtVnBYSVJ4aGNKTGxuMU12RkVaTUJMcDRSNEhNREdYX19OenVIZVBOc0RRb2M3WW5rLVpqdk1YQW9mempMN2cxQmVwdnhhZ3M?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T19:36:43.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
           "clickbait": []
         },
         {
@@ -699,10 +705,23 @@
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 12,
-      "index": 2,
-      "mean_headline": 0.3,
+      "headlines": 13,
+      "index": -0.6,
+      "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "82957f86337af3ff",
+          "title": "Tech Layoffs 2026: Losses in Spotify, Qualcomm, Amazon, Intel, Apple, Meta etc.",
+          "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-spotify-qualcomm-amazon-intel-apple-meta-and-others-131118644.html",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-30T21:38:42.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "6e70aac713bf980f",
           "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
@@ -781,27 +800,27 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "cc8f8a0141c0f06b",
-          "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
-          "url": "https://techmeme.com/261228/p22",
-          "source": "techmeme",
-          "published_at": "2026-12-29T00:50:32.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "headlines": 2,
+      "headlines": 3,
       "index": 0,
       "mean_headline": 0,
       "sample": [
+        {
+          "id": "3e38e0218031919c",
+          "title": "US Says China’s Military Sought DeepSeek, Alibaba AI Models in 2025",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWlNMnVsNldLTG8yaXRhRmpwbU90R0FEVm5HUTBGY2hlLTJoZ3BlZTdWQ1VUOUdobVRnd0wxalM5UEk0UnE2QnpyTDRXYjlwZjd4bXVCMWhsSTRPS0ZxclRNOXJYSlpYSDloXzRfZ2F4eUR1cGpmczV6cnBCTUFWSV9VTHdVTTVXNEVRQ3hMMDNkRzFVQVNxcDBYUjNsMUdjd2xXVTJIQQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T22:03:02.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "ecd9762b6355ea59",
           "title": "Ask HN: DeepSeek v4.1 Flash 1214 ate through my monthly",
@@ -831,10 +850,23 @@
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 4,
-      "index": 12,
-      "mean_headline": 1.5,
+      "headlines": 5,
+      "index": 3.2,
+      "mean_headline": 0.4,
       "sample": [
+        {
+          "id": "82957f86337af3ff",
+          "title": "Tech Layoffs 2026: Losses in Spotify, Qualcomm, Amazon, Intel, Apple, Meta etc.",
+          "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-spotify-qualcomm-amazon-intel-apple-meta-and-others-131118644.html",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-30T21:38:42.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "fee92033f220c5fd",
           "title": "Testing Claude Opus 5.6's Kernel Limitations on Apple Silicon",
@@ -886,12 +918,164 @@
       ]
     },
     {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "headlines": 3,
+      "index": 0,
+      "mean_headline": 0,
+      "sample": [
+        {
+          "id": "3e38e0218031919c",
+          "title": "US Says China’s Military Sought DeepSeek, Alibaba AI Models in 2025",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWlNMnVsNldLTG8yaXRhRmpwbU90R0FEVm5HUTBGY2hlLTJoZ3BlZTdWQ1VUOUdobVRnd0wxalM5UEk0UnE2QnpyTDRXYjlwZjd4bXVCMWhsSTRPS0ZxclRNOXJYSlpYSDloXzRfZ2F4eUR1cGpmczV6cnBCTUFWSV9VTHdVTTVXNEVRQ3hMMDNkRzFVQVNxcDBYUjNsMUdjd2xXVTJIQQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T22:03:02.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "ecd9762b6355ea59",
+          "title": "Ask HN: DeepSeek v4.1 Flash 1214 ate through my monthly",
+          "url": "https://news.ycombinator.com/item?id=51123478",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-30T19:56:03.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "600f706a9e5ad5b8",
+          "title": "A DeepSeek employee's year-end review; insight into a specific current Chinese lab employee viewpoint",
+          "url": "https://lesswrong.com/posts/sbDACByuSCFoTMtrX/a-deepseek-employee-s-year-end-review-insight-into-a",
+          "source": "lesswrong",
+          "published_at": "2026-12-28T21:20:06.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "headlines": 16,
+      "index": -0.5,
+      "mean_headline": -0.1,
+      "sample": [
+        {
+          "id": "15e29ab25609724a",
+          "title": "UNSW Signed With OpenAI Despite Its Own Privacy Fears, Emails Show",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUl1bFU2TkpMeEpaWWw0UEo0dngzNFFUd1JwY05oZWswY2YteTJfRlh1b0NiaWRhQkI0SVBkODJSeWwyMU9QWlc4YVMtdUtGZGxZSDVwY00yV3RPVEZBcUhIRmNKUTZSX1ZJM09NTnlVRFhOUFRnanZjNFJxSy16clNTWm1TWkNOZ3BNOWFxR2E2Rmc0NmMxNTdiMEZJMGZpRTFjajR5bG40aGZH?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T22:05:41.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "cf8f8170f66d22b2",
+          "title": "Applied AI Foundations by OpenAI, a guide to the workflow course",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNby11YmxPMkFZdGRRWmVVRHJCVU9NcHRFVERXZFlPOThzRXlQOWt4QzA4V0kwT09uTktRbUZfWkwzMG9pYllyb2paQ3ViNzlCa0dqOHo2Ri1lLWlybnM1LXlsY1dYeXpyYldLMGgyQ3dneUJLZWJRb0pPS2JYb0c2MEpKYi1LU2J2RTBzcm9wQkh5Zm5MTUE?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T21:38:21.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "2481eb3808c89802",
+          "title": "OpenAI's AI Leadership, a guide to the course for AI decision makers",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcmFRRU1KcWw4U3dDUGdFS0l0LWY4bDU0TDF5MkF5SnFkSU5OOGVpVk9hMGtib0k2QjJRMkxvZXViLVNvWHhCR1NNeGVwSVZabzlBU0YtYmI1SThUTlk2V3pKejA2VUpBSV81ZHdUWXpiNjlpWEhNbWFOZUdRNG1Mc2Rxc2ZBWkdBOWxJQWxjVFhyQQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T21:38:16.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "3a2b2a7d9ce95887",
+          "title": "CoreWeave shares fall on OpenAI miss and debt concerns",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdmVLQTNDY2tPeDlvakFkVkVZVURGQVlzdUZUUU9rS2xnRzZDVTd2d081YjdzcUM3S3hDRks0X3RYMnNDOGRiSklUc0QxTDdMdlJVWk9MNC16UDhKSkxLMnpyQ193SGc0RjJGNmFTNXpGQWpQbzRRYzA0V1lOYWlkYmtfRXRpQXNSdzlqQmtqTDRlOWdkUVA5Szl1Zm54ZHliMmpXMkMtcnVWYmpH?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T21:34:35.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "953f7f7ea7c72b13",
+          "title": "OpenAI Exotic 4-Sphere Claim Leaves 11/8 Conjecture Open as John Baez Poses Poincaré Successor",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObTJMQ1c0bHZaT3ZmTzVOdGR0MlVXSjBOOEpBU1NkN0RkNnpKeG5vQ2FTVEgzRDI5RGNmRUVfX0VDcmp6dnZXaXN3dXZtcEd5UFFaMVFmSXFtc1FkUTJ5SFBmTmg1X2NKalY5amRscEJHUml6NE0wMjdvZ3IwUjVyNDhkR202d2hQNGJPNU51dnFCRkZPeDlYdVVRaGVmTjAyeUJWaWl0TGYwd040VVpHODA5V2RCeUFFbEQzQ0s5LTlqRmR1eFZNellKVXU4U1R0NGJwRW1YWlJHRGRLQWtj?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T21:29:30.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5413469af04fea88",
+          "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOHBpWWZVTEI2amtPMW9UZGhrZGtCU2h1RGptSDU3U2NlaFJ1TUllNnNUUEZhUENyRk10N2RPRUN1dFlwbUNBcUMxWDBVQjJITTJWZ0dwRG80ek9oOGxoQ0J4djZiWlZXQjFIXzBJVlhsajRrZlhhcXhXbzg4UF8xT3RtMVc3eHlpd0JXYXQ5VWlrSjJfSnQtQTk4aHdGalNOLTZSU1V5VVN3V2NzS1Fj?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T21:08:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8cbec9d0547da97d",
+          "title": "openai/openai-python v3.77.0",
+          "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+          "source": "github-releases",
+          "published_at": "2026-12-30T20:52:45.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "7f0ba3e3997e9040",
+          "title": "Why OpenAI’s IPO Tax Boost Could Come Later",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVkZscTdPd1hnaEtKb2hXWThrQ1BrWlNHVWd1Umg1UWxWelI2TWlHTjlKRm0yYzhKUnR3MFJ3NTdEVEw0TUJlVllHdWNGaklnTnQ5a2ltMmNZTFVEOU1UTnZoWVA1MEc2Uzc0MV9oU3hMdmM0UW51M3RRT3NpcE56OGR3Yw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T20:06:13.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        }
+      ]
+    },
+    {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 12,
-      "index": 2,
-      "mean_headline": 0.3,
+      "headlines": 13,
+      "index": -0.6,
+      "mean_headline": -0.1,
       "sample": [
+        {
+          "id": "82957f86337af3ff",
+          "title": "Tech Layoffs 2026: Losses in Spotify, Qualcomm, Amazon, Intel, Apple, Meta etc.",
+          "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-spotify-qualcomm-amazon-intel-apple-meta-and-others-131118644.html",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-30T21:38:42.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "6e70aac713bf980f",
           "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
@@ -969,147 +1153,6 @@
           "score": 0,
           "positive": [],
           "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "cc8f8a0141c0f06b",
-          "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
-          "url": "https://techmeme.com/261228/p22",
-          "source": "techmeme",
-          "published_at": "2026-12-29T00:50:32.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "deepseek",
-      "name": "DeepSeek",
-      "headlines": 2,
-      "index": 0,
-      "mean_headline": 0,
-      "sample": [
-        {
-          "id": "ecd9762b6355ea59",
-          "title": "Ask HN: DeepSeek v4.1 Flash 1214 ate through my monthly",
-          "url": "https://news.ycombinator.com/item?id=51123478",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-30T19:56:03.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "600f706a9e5ad5b8",
-          "title": "A DeepSeek employee's year-end review; insight into a specific current Chinese lab employee viewpoint",
-          "url": "https://lesswrong.com/posts/sbDACByuSCFoTMtrX/a-deepseek-employee-s-year-end-review-insight-into-a",
-          "source": "lesswrong",
-          "published_at": "2026-12-28T21:20:06.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
-      "id": "openai",
-      "name": "OpenAI",
-      "headlines": 15,
-      "index": -0.5,
-      "mean_headline": -0.1,
-      "sample": [
-        {
-          "id": "cf8f8170f66d22b2",
-          "title": "Applied AI Foundations by OpenAI, a guide to the workflow course",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNby11YmxPMkFZdGRRWmVVRHJCVU9NcHRFVERXZFlPOThzRXlQOWt4QzA4V0kwT09uTktRbUZfWkwzMG9pYllyb2paQ3ViNzlCa0dqOHo2Ri1lLWlybnM1LXlsY1dYeXpyYldLMGgyQ3dneUJLZWJRb0pPS2JYb0c2MEpKYi1LU2J2RTBzcm9wQkh5Zm5MTUE?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T21:38:21.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "2481eb3808c89802",
-          "title": "OpenAI's AI Leadership, a guide to the course for AI decision makers",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcmFRRU1KcWw4U3dDUGdFS0l0LWY4bDU0TDF5MkF5SnFkSU5OOGVpVk9hMGtib0k2QjJRMkxvZXViLVNvWHhCR1NNeGVwSVZabzlBU0YtYmI1SThUTlk2V3pKejA2VUpBSV81ZHdUWXpiNjlpWEhNbWFOZUdRNG1Mc2Rxc2ZBWkdBOWxJQWxjVFhyQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T21:38:16.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "953f7f7ea7c72b13",
-          "title": "OpenAI Exotic 4-Sphere Claim Leaves 11/8 Conjecture Open as John Baez Poses Poincaré Successor",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObTJMQ1c0bHZaT3ZmTzVOdGR0MlVXSjBOOEpBU1NkN0RkNnpKeG5vQ2FTVEgzRDI5RGNmRUVfX0VDcmp6dnZXaXN3dXZtcEd5UFFaMVFmSXFtc1FkUTJ5SFBmTmg1X2NKalY5amRscEJHUml6NE0wMjdvZ3IwUjVyNDhkR202d2hQNGJPNU51dnFCRkZPeDlYdVVRaGVmTjAyeUJWaWl0TGYwd040VVpHODA5V2RCeUFFbEQzQ0s5LTlqRmR1eFZNellKVXU4U1R0NGJwRW1YWlJHRGRLQWtj?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T21:29:30.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "5413469af04fea88",
-          "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOHBpWWZVTEI2amtPMW9UZGhrZGtCU2h1RGptSDU3U2NlaFJ1TUllNnNUUEZhUENyRk10N2RPRUN1dFlwbUNBcUMxWDBVQjJITTJWZ0dwRG80ek9oOGxoQ0J4djZiWlZXQjFIXzBJVlhsajRrZlhhcXhXbzg4UF8xT3RtMVc3eHlpd0JXYXQ5VWlrSjJfSnQtQTk4aHdGalNOLTZSU1V5VVN3V2NzS1Fj?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T21:08:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "8cbec9d0547da97d",
-          "title": "openai/openai-python v3.77.0",
-          "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
-          "source": "github-releases",
-          "published_at": "2026-12-30T20:52:45.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "7f0ba3e3997e9040",
-          "title": "Why OpenAI’s IPO Tax Boost Could Come Later",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVkZscTdPd1hnaEtKb2hXWThrQ1BrWlNHVWd1Umg1UWxWelI2TWlHTjlKRm0yYzhKUnR3MFJ3NTdEVEw0TUJlVllHdWNGaklnTnQ5a2ltMmNZTFVEOU1UTnZoWVA1MEc2Uzc0MV9oU3hMdmM0UW51M3RRT3NpcE56OGR3Yw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T20:06:13.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "e002a10aa27eeeae",
-          "title": "OpenAI's 2026 didn't go the way Instagram's boss expected",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOW45Y0dMS25yYkQ1TFBiZFZwTlFTeVFSbDRXS194djM1LWgwUzZCT2hia3dZVy1CUUtvSlU2M2FJNThsOUt0ZENCeFRBZjd0UHN4cFZaaFdWeTJlVkM1d2RUOFlnczJrOXI5a1RRUkdtZUxEOXdRWWtJYWd3bkYtTkJmVy1yQ3NtNnl5aWNBV1NlQjV6MzljRjFDU3pRQQ?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T19:17:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b1efe44b558f1a82",
-          "title": "OpenAI User got banned for \"CSAM\" material from Medical Flashcards",
-          "url": "https://reddit.com/r/codex/comments/1yx4p9j/got_banned_for_csam_studying_as_a_med_student",
-          "source": "hn-fresh-ai",
-          "published_at": "2026-12-30T13:38:21.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "banned"
-          ],
           "clickbait": []
         }
       ]
@@ -1195,9 +1238,20 @@
       "id": "nvidia",
       "name": "NVIDIA",
       "headlines": 16,
-      "index": -6.5,
-      "mean_headline": -0.8,
+      "index": -8,
+      "mean_headline": -1,
       "sample": [
+        {
+          "id": "7e3dc4e17bb6ec98",
+          "title": "NVIDIA releases Dory2.0, a 4B model with adjustable loops, HuggingPapers reports",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBxZHhZWFQyUUpVMjRBRXQ0UFhyOXlfaG9rNHVLWlpBXzY3YnZxSXFaWlNnaXQ2VFZhSG1oQU5qWEk3UQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T22:02:46.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "27983956f8320dfb",
           "title": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now",
@@ -1274,13 +1328,101 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "headlines": 60,
+      "index": -9.7,
+      "mean_headline": -1.2,
+      "sample": [
+        {
+          "id": "94c115d153ec8461",
+          "title": "Anthropic IPO: Market Impact",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uaXBnMjZ2RzBxX1hjTG9meXBmZWFXbTVTYWZqU2JOQzJNUkFuZU1xX203Q1JGdTAzRWM4eTJsVWptMFRMQ0ZIRFBvYWZfdkpPZ3lHaFVxTVplR295ME0xZG5IMEdPYkRlcnlobXBTZHNRbmJRMnRRSg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T22:02:19.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
         },
         {
-          "id": "7a88887abcf8acc0",
-          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-          "url": "https://bsky.app/profile/theverge.com/post/3n5vak3ndf32j",
-          "source": "bluesky-ai",
-          "published_at": "2026-12-30T13:00:00.000Z",
+          "id": "f0b350e1838b5b85",
+          "title": "Dow Jones Futures: Market Rally At Critical Stage; SpaceX Falls On Anthropic Report, Palantir Breaks Out",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOTBWYXNNV1dPak03QzlWR25xc0hvMTE2OHNfVDFjR0RxMDhyWFk1ZGJXLUt4SzFnbzhVQ0tRWm5Gd3ByU281eTJKczdOcUI3cWFUNnNxUV9HMFNGSGdlRGhGT1pyVkpvS1Y5dGgtUmJTT0JST2RMU2xwemFOTDZlT2U2UjJSRXBmNXJxaTJ0Tjg4VW9Gcl9WbnVtSHA1VHdmZ2djeG1qMURKc0tMczdib0xlS1JHczRlN29iWDhPVzd5THEyeEU3bEhn?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T21:58:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "56bd3af3459de378",
+          "title": "SPCX Stock Alert: Why Anthropic Just Blocked SpaceX from Using Its AI Models",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVk2UWxWREhQamRHOHJrdWhCWmJ6NGQ3bUg3MEJnVTdPSS1xc2hQOXZVa2lnOWhVWUJlM0ZGTWxqR1gxVnZRYnpPTmtOd0YweGhLRlFWdUd3ZlkwOXRlU2JwQ0tybHpzd014by1jb2lEcmhnV2ZibmNndzU5ZWlfbXpjNXh4eHpKMVQ1dEtScTY4MjA3TUpEMzg3TlRlbkdUb3o3cE1iakFtclFsenppRkhKMlNTTGJhNDNZ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T21:53:22.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "a3cab34364628add",
+          "title": "Anthropic stock lifted by cybersecurity trend, market expert says",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpUkNtdjV4QWh2RDdsT2puR3ZIQUJfbVFBM3VQTGVGbk5rUkZOX3JWSTZXa3RLZXBzbW9rR2ZGenFhUEx1Q0pwenpid3pnbk93cjE5TjNuSTFBa0VJeEpNXzN5UzRocGc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T21:50:08.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "83399d952827169f",
+          "title": "Anthropic Is Betting Nearly $901 Billion On AI Demand. But Its Own Tracking Tool Could Give Banks A Reason To Think Twice.",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVFF3NEVna1pMYVhpZUtPWkwwUFVfQUFWdVhISlhWWDRiZ3oxMlpQZGpOZmFkT0U2UW1CVTZ5eFhCemMxVnNYUEtnemptSFJPcV9uY0c4UmYzdGlKWmdjRXF4S1c1UjM0TVBQeVN0RGl5TzFkOUZRQUdkSHlWZjBWcFlFcm93a3VwX0RJ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T21:43:02.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "8e808dd7c8eaa905",
+          "title": "SpaceX Faces Allegations of Unauthorized Use of Anthropic's AI; Musk Says 'Resolved'",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Xc3cxeEF3QWtJSGhpMmQ2YjNINVBYdFg3WTN3OWhoSzlVOHEweHBXX2dubVF4N3lBalBocHgxY3A1ZjgybHZVc2h3Y01FWVpCNV9wTnRJWHQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T21:32:04.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "19c7e89db095d413",
+          "title": "David Sacks names Dario Amodei 2026's biggest business winner, warns of Anthropic monopoly",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WVUVDc2tFclc0MXVxVDE1MThDZjg4NFdDNDZaVDd4VUVReHBrQUI3UUhTNGQxd0Z6a1MwazZUeTgxcXhxQ0oyRXdfVTcxd2pURmZVU0J2YWxzQzZQck9uQmxyZVltQUFEcEhULXJlYzl0YnhXUEF1S2ZVYw?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T21:16:16.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warns"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "864040f1fcdd7550",
+          "title": "Musk: SpaceX’s Smaller Grok Is “Insanely Fast.” Anthropic’s Cheaper Sonnet Is the Obvious Target",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaWlYbjR1T2p0OS1HN0NKdXJMZHpWa0lfVGhwQUZBSEh1T3BfYkhjNnJ0VzNCTjVyY1ZTX1FqTWROWXBMVGZmUWhfX0U1ak53eGdDUWFPLW8taHBZSldaaVFyWFFTdHliNUxSdFpnLXJiSkFCQlI2QzFrRmtRNU9TRm1lemNVMXUyUUJFc0hBaTI1OWdaVTRRVEN3X21waFZGV3RmaU1CeTc5aVljTDBQZXYySnRWbjg?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T20:54:10.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1292,26 +1434,28 @@
       "id": "meta",
       "name": "Meta",
       "headlines": 11,
-      "index": -8.7,
-      "mean_headline": -1.1,
+      "index": -11.6,
+      "mean_headline": -1.5,
       "sample": [
+        {
+          "id": "82957f86337af3ff",
+          "title": "Tech Layoffs 2026: Losses in Spotify, Qualcomm, Amazon, Intel, Apple, Meta etc.",
+          "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-spotify-qualcomm-amazon-intel-apple-meta-and-others-131118644.html",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-30T21:38:42.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "layoffs"
+          ],
+          "clickbait": []
+        },
         {
           "id": "e836f38d4d4f11b0",
           "title": "Stock Movers: Crowdstrike, Micron, Meta",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV2l6WlJDMllkNTJNaS1fMnBwZU1vVHVxVk8tVGRtc0piTkZ1cHVDNlpTaldLTlJVbUhfeFJEUi1GOXpKakhZTzlKX3pWUlU3RUtqeHlLUzhVQTJQOGZCT3FaRzJXWm4tenlkY1ZhbG9rekQ5RFc2ei05SjFZNG5nUDdjTFNmYlpXMW1fcUFjQ0dMVWwxV0ow?oc=5",
           "source": "wires-ai",
           "published_at": "2026-12-30T20:15:21.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "4024909613de9b16",
-          "title": "Meta stock falls as AI chief apologizes for belittling remarks",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGJFTHB1cmlvdlhxZmlwd2xIbGlrd2JhVEs1ZnFSNDU5cTNDc003WjVFdUo0UTZBN0FpU1d1YlAwWXRJa3ZIbGs3S1VkSTRtUGRvd0lPYWUwcExGX1lXLWdoaUM0Tm45M1JRakM1Q0dNbzFJSkM4cmcycWNjaVF6SzR5MEN2ZHUyTEl4TkR3REc1c1c0X1VFWVJXbFJzUi1kTWdR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T19:04:54.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1392,118 +1536,23 @@
       ]
     },
     {
-      "id": "anthropic",
-      "name": "Anthropic",
-      "headlines": 62,
-      "index": -9.5,
-      "mean_headline": -1.2,
-      "sample": [
-        {
-          "id": "19c7e89db095d413",
-          "title": "David Sacks names Dario Amodei 2026's biggest business winner, warns of Anthropic monopoly",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WVUVDc2tFclc0MXVxVDE1MThDZjg4NFdDNDZaVDd4VUVReHBrQUI3UUhTNGQxd0Z6a1MwazZUeTgxcXhxQ0oyRXdfVTcxd2pURmZVU0J2YWxzQzZQck9uQmxyZVltQUFEcEhULXJlYzl0YnhXUEF1S2ZVYw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T21:16:16.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "warns"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "864040f1fcdd7550",
-          "title": "Musk: SpaceX’s Smaller Grok Is “Insanely Fast.” Anthropic’s Cheaper Sonnet Is the Obvious Target",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaWlYbjR1T2p0OS1HN0NKdXJMZHpWa0lfVGhwQUZBSEh1T3BfYkhjNnJ0VzNCTjVyY1ZTX1FqTWROWXBMVGZmUWhfX0U1ak53eGdDUWFPLW8taHBZSldaaVFyWFFTdHliNUxSdFpnLXJiSkFCQlI2QzFrRmtRNU9TRm1lemNVMXUyUUJFc0hBaTI1OWdaVTRRVEN3X21waFZGV3RmaU1CeTc5aVljTDBQZXYySnRWbjg?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T20:54:10.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "ca92b2e3ef94808c",
-          "title": "Anthropic thwarts hacking attempts after Google AI breach",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWkM1LXU2d1BQZkRqVkdfSTNvQnF2N0tsRk1OYWhSM1lVVjd3Z21FSHc5dzU2ZEZ2ek9xXzQ3LTIxeWNnLURqaEJBcjhnYy1QOTdrX2VjU1ZFZ3QtOTkwTHlnLXVSLWdfcWlrbGwwNTdidjVFczVtZ25jRlpXV0dIUjh2SXc?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T20:39:20.000Z",
-          "score": -8,
-          "positive": [],
-          "negative": [
-            "breach",
-            "hacking"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "dff5776d91898b84",
-          "title": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzZ4MWVHbDZPUTdqRUxWVVR4Q2xPWFFUUmZPRnJoRWJfQVU3bjQ2RDVmcXNtem93SFdMZ1I1eUM3emQ3Z2w4RnZOaHc0TGxGZEg3aUZhSnBSVHEtbUtxOUREZ1lTWGVYSGQxRGkwUk14UldFcU1McTRDT2hMSlY5RW9WTU9qZHRN?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T20:34:00.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "cut"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "384a954339ccaff2",
-          "title": "AI giant Anthropic offers up to $295K for job preparing ‘rapid-response’ to ‘right-of-center critics’",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMkhQQzVUZmIxMlhFMzVuN0NxQlJMb3ZSelpEd01iazJZN1NaRzZVaGRjcWZsaVBVd3NWLUhLbFhhNGRlOEhfYUxmN1RSRXh4VDlUdHlZYU9JbXl5bUtUQXpoOXFFNmhiT3FwT2JacndHSEdnV2hJbTEtOWpaSjA1QVdXVG1leVFscWtoODlwS2hkOEQtN1dteHUwLXVxX3FBbFlHb1RRdDZXX1JRNXpsS2xKUdIBuAFBVV95cUxPbFRDNmxZLXNDNzNTdDZBVjRrMFZpaHc0RDU0dlV6YW9pSDJvMWJmaENHaGVqeDVacjExeWpKQkFpYXFnanBFdVRiR3BpTHBVLTdIVGVNNXI5UEZlYjNmYjJGT3o2OXN0cnNyTjlyMlVYYUFhTGN0Q0VvdGhndVVPTWFBVC1FSmo5R3FGNVoyRDRTYWE1QnZGa2k3cG9IUG9ucmxQa2hnbUx2TTN4aTM2QXpFeEJSSk10?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T20:32:17.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "42131de004c4fbd7",
-          "title": "Anthropic ends year in backlash over Claude safeguards and 'spyware' test",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVTRFUVhRQWFZUzBmb3l4ZUlSSzE2TWRFR2ZlbTF6MENsZnNaQXpHMEhOS3JnV0wyRUQ1aTdwb2hmZ1gxU1U3ck1ZTGtkWE1ydnpldEhFMEFCNzdzbldWeHNYaEktT3VjYTF5c3ZSOHFxWGpjUUh5d29lQ1A5UGdwVlRkNWdWWVhpdWxNNUg4ZFpiLTllZlN1VkRaT0NyekFYZmxMb2ZxY3E?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T20:20:17.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "backlash"
-          ],
-          "clickbait": []
-        },
-        {
-          "id": "55d6f39a630b82cd",
-          "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSE9uMk5sV1pFZE5TXzV3RTJadm5BYXVjZ2ZXT3ZHbEphblBFZ1NHeEFrdTNCYTN4aVk3TjYyUEJVeFVEOFZEOWw0RmVFYTRjOVpEblpLNFhscktLWVV6aVJVVy01YkR4WlVvY0lNemhJQkJuVHNqcU14X1ExdjBFNXdPSEpIR1k3UmF0RzlHd2VSaHhob1lNVnROUF8zZlYwY3BsMnhlU0tHUFQtOTlrMGxTamxFZw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T20:20:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b17e323a9cbbaf8a",
-          "title": "Anthropic Just Joined Nasdaq-100: Implications For 2027",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQkMzRndSU09UbnZtdWdxZHlaaVRlNUxLOVhOdVd2Y3ZPWHhDMVA2R2MwekNOMXdJM1V3a3hqSHpRT0lucVFUeGdNMEUzbTU2blNhNWg0Y2N2a0FkaHRKcm1sXzNOdF95M0xrWUVKS3Vkd0F6RjZaVzBQTktmTU91MDlSUGFoZ0VfN2k5RERQTkc4N0h1UDJRWXAwZw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T20:19:32.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        }
-      ]
-    },
-    {
       "id": "google",
       "name": "Google",
       "headlines": 31,
       "index": -20.4,
       "mean_headline": -2.5,
       "sample": [
+        {
+          "id": "547818a7e6791d4e",
+          "title": "Google discloses Christmas theft of Gemini 4 code",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QVmYzSkpzdkdURThLVTFsZXYyQ2ttaXFWczI5cHhvNlRTVlEzUFEzbDRac3h4aEVLeGVmUlM3SVdJVDl0VHJFczdPWXNMUzg3dG9kREU0SnJ4aG5WUVRleEpFQTFYbzNUdjFkdTc3bVQ4cC1xNGc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T22:03:32.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "4f3408f7cf4d32da",
           "title": "Google's AI Boost Bites, a guide to the 41 short Gemini lessons",
@@ -1579,17 +1628,6 @@
             "breach",
             "hacking"
           ],
-          "clickbait": []
-        },
-        {
-          "id": "f14e5476f439aacd",
-          "title": "Okta stock jumps as much as 8.9% after Google discloses theft of AI model code",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fdDlUeWpNQ3NsSkVmOURkZURyOVp4eFZPZWRnY3E5R2hPNENtVnBYSVJ4aGNKTGxuMU12RkVaTUJMcDRSNEhNREdYX19OenVIZVBOc0RRb2M3WW5rLVpqdk1YQW9mempMN2cxQmVwdnhhZ3M?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T19:36:43.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
           "clickbait": []
         },
         {
