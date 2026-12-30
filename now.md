@@ -26,12 +26,12 @@ Also: [free tools](https://siren.watch/free-tools.html) · [verify a reading](ht
 
 ## Top 10 scored stories
 
-Newsroom window as of 2026-12-30 14:13 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
+Newsroom window as of 2026-12-30 14:24 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
 
-1. [Meta AI Chief Mocks Humans as Stupid in Leaked Audio](https://news.google.com/rss/articles/CBMiugFBVV95cUxQcDJ0R0l1VzV3cUVyd1BfSHQ4U09EYkpJejQ1Z2FMalVnYkNYc1ZwYXBkT2p4bWc2NDNpN1RpOGl3VjlmOXg1QzFlZmJpeE51Vnc4MFRtLUJMNHRLS3NiWFRKZU1iRGNqNG82N2FUMU4tQkdKcHNURy11WlhkeW5tVDRnY2lCNkdZRjVQeURqaVZVZ2U2TzJwOWpNcmVQdHczeEFyeU1ieFJmTEhhSGlTSkctVXpfNVh4SGc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-29 21:45 UTC · score 89.5 · attention
-2. [Hacker stole Gemini 4 AI code in Christmas intrusion, Google says](https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-29 15:15 UTC · score 86.0 · attention
-3. [Mistral AI discloses breach, asks users to rotate credentials](https://news.google.com/rss/articles/CBMisgFBVV95cUxPN21wTEh5U0pZU2JfNnFZVXNrX1lZOVJiZXRhTjZOdGxvNWt0X3JhaWMwOVNZOEx0dzdOempKb3pwVjg4eDh3ZjlVdjVwcngxeDRNak0zM0wySWZCMEY5dlRpWXhWT3h4N2VIZEpmNmU5VTNYbS0xTlYwVndYWGw4dW01NU1XUmNyd2dRUGJjNXJQb2g0OTB6TC1PVm41eVE3ZUFGRW15SW96Um5yZkFhM1hR0gG3AUFVX3lxTFByX2VrOTQ5RkU2bThtVFQtMndXdkFmNXJrejIwMnZyallpbjBtM1dINHRxQ0R5eTVWM3p4N2lwTXJnZl9DbXhqV0lOZElNdlVhZm5pbUlQMTdTMlUzU1A3U3FpOGlQeEhUdk9fVDdnSE9BV1FhTHM0UU11ZTVGdVlnZjBwUlFqYXdEcl80cUdsOFRZeHRlc3BqSk4yMEtCMlNzUktJZkx4QVYzNDNGZDQ1RUpXX2dDaw?oc=5) — Google News — AI searches, last hour · 2026-12-28 15:45 UTC · score 79.9 · attention
-4. [The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)](https://techmeme.com/261229/p8) — Techmeme front page (AI-filtered) · 2026-12-29 15:15 UTC · score 77.5 · governance
+1. [Meta AI Chief Mocks Humans as Stupid in Leaked Audio](https://news.google.com/rss/articles/CBMiugFBVV95cUxQcDJ0R0l1VzV3cUVyd1BfSHQ4U09EYkpJejQ1Z2FMalVnYkNYc1ZwYXBkT2p4bWc2NDNpN1RpOGl3VjlmOXg1QzFlZmJpeE51Vnc4MFRtLUJMNHRLS3NiWFRKZU1iRGNqNG82N2FUMU4tQkdKcHNURy11WlhkeW5tVDRnY2lCNkdZRjVQeURqaVZVZ2U2TzJwOWpNcmVQdHczeEFyeU1ieFJmTEhhSGlTSkctVXpfNVh4SGc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-29 21:45 UTC · score 89.4 · attention
+2. [Hacker stole Gemini 4 AI code in Christmas intrusion, Google says](https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-29 15:15 UTC · score 86.1 · attention
+3. [Mistral AI discloses breach, asks users to rotate credentials](https://news.google.com/rss/articles/CBMisgFBVV95cUxPN21wTEh5U0pZU2JfNnFZVXNrX1lZOVJiZXRhTjZOdGxvNWt0X3JhaWMwOVNZOEx0dzdOempKb3pwVjg4eDh3ZjlVdjVwcngxeDRNak0zM0wySWZCMEY5dlRpWXhWT3h4N2VIZEpmNmU5VTNYbS0xTlYwVndYWGw4dW01NU1XUmNyd2dRUGJjNXJQb2g0OTB6TC1PVm41eVE3ZUFGRW15SW96Um5yZkFhM1hR0gG3AUFVX3lxTFByX2VrOTQ5RkU2bThtVFQtMndXdkFmNXJrejIwMnZyallpbjBtM1dINHRxQ0R5eTVWM3p4N2lwTXJnZl9DbXhqV0lOZElNdlVhZm5pbUlQMTdTMlUzU1A3U3FpOGlQeEhUdk9fVDdnSE9BV1FhTHM0UU11ZTVGdVlnZjBwUlFqYXdEcl80cUdsOFRZeHRlc3BqSk4yMEtCMlNzUktJZkx4QVYzNDNGZDQ1RUpXX2dDaw?oc=5) — Google News — AI searches, last hour · 2026-12-28 15:45 UTC · score 79.8 · attention
+4. [The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)](https://techmeme.com/261229/p8) — Techmeme front page (AI-filtered) · 2026-12-29 15:15 UTC · score 77.4 · governance
 5. [Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUdsWUdFS294cnRnYno1UkFrc0xqQTJpbzhNWlRWaUs2bmdiSjhEVDc4QVVNcXFwMGtRVFRPOGEyVFZIRW5mTUVqR0FMWHM0T0c1MFJVcVVzWS1RM1lHaUZpRDRkRzJRa1VfNVBVX2tHMG8yT0lNbmdMeVJPbHJISnFfdmFNVlZoeWQ2WDV6M013b3BhV28wZmVR?oc=5) — Google News — AI searches, last hour · 2026-12-30 02:39 UTC · score 67.7 · compute
 6. [Anthropic Ends Claude Desktop Fraud Test After Privacy Concerns](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUy1NTmJ3SXR1SGhyNVRET1pmT2ZWX2ZXSDhGMUw2OW03N0FtYmRhcDVic0hwYnIyV2ZLY292WVR6UkpibVhCS0s4ODdmMFNxdEZJNUtHeXY3Rmp3WGtlb0NBdXp3anprX1V0UjRqVGo3VkNiWDM2U3U2Wi1BcE5RMGl4YzUzVGQtaW8taUg1ZXlYMmFPZlRZ?oc=5) — Google News — AI searches, last hour · 2026-12-29 01:18 UTC · score 67.6 · attention
 7. [US judge blocks Kalshi, Coinbase stock perpetuals](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZm9Uckp3ZUFKVmw1WkR3OWo0RGZpdUktdEJlR2NSMDVSSi1MSG1ZeTJsak5mNHN2OUJ6OWFWOVNQYWRiREVnaDhHR1d4anJJdmg5WFkwb0Y5cTNJUEtubzNUeGd4UEt3cXllbjFKVmplWktfbmd3VTJ5Q2RBSlhldmt6Rmc0ZWc1LWg4di1SU3FqMUJPYkZ1VDlMdXhJNnNLd2dBNw?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-29 21:58 UTC · score 67.4 · markets
@@ -43,15 +43,15 @@ Newsroom window as of 2026-12-30 14:13 UTC. Story score is the newsroom's own 0-
 
 Stories in the press naming each person over the last 7 days (Google News search). Coverage is not a statement by the person.
 
-- Sam Altman (OpenAI): 268+ stories
+- Sam Altman (OpenAI): 267+ stories
 - Mark Zuckerberg (Meta): 258+ stories
-- Dario Amodei (Anthropic): 248+ stories
-- Sundar Pichai (Alphabet): 196 stories
+- Dario Amodei (Anthropic): 247+ stories
+- Sundar Pichai (Alphabet): 198 stories
 - Geoffrey Hinton (University of Toronto): 165+ stories
-- Elon Musk (xAI): 155+ stories
+- Elon Musk (xAI): 154+ stories
 - Jensen Huang (Nvidia): 144+ stories
-- Mustafa Suleyman (Microsoft AI): 135 stories
-- Satya Nadella (Microsoft): 130+ stories
+- Mustafa Suleyman (Microsoft AI): 139 stories
+- Satya Nadella (Microsoft): 129+ stories
 - Greg Brockman (OpenAI): 90 stories
 
 ## Takeover Watch
