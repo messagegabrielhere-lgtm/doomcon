@@ -3,25 +3,29 @@
   "_disclaimer": "SIREN measures how much is happening, not how bad it is. Levels run from 5 (quietest) to 1 (loudest) and describe observable activity tempo against this index’s own record. They are not a probability of harm.",
   "_docs": "https://siren.watch/methodology.html",
   "_license": "CC BY 4.0",
-  "dark_pillars": [],
-  "degraded": false,
-  "delta_from_previous": -0.0278,
+  "dark_pillars": [
+    "markets"
+  ],
+  "degraded": true,
+  "delta_from_previous": -0.0543,
   "engine_version": "1.0.0",
-  "failed_sources": [],
-  "generated_at": "2026-12-30T17:39:23.082Z",
+  "failed_sources": [
+    "kalshi"
+  ],
+  "generated_at": "2026-12-30T18:12:13.579Z",
   "genesis_under_degradation": false,
   "health": {
-    "expected_next_run_utc": "2026-12-30T18:39:24.000Z",
-    "pillars_dark": 0,
+    "expected_next_run_utc": "2026-12-30T19:39:12.000Z",
+    "pillars_dark": 1,
     "pillars_live": 4,
     "pillars_total": 5,
-    "pillars_uncalibrated": 1,
+    "pillars_uncalibrated": 0,
     "schedule_cron": "7 * * * *",
-    "sources_failed": 0,
-    "sources_reporting": 18,
+    "sources_failed": 1,
+    "sources_reporting": 17,
     "sources_scored": 5,
     "sources_total": 18,
-    "typical_lag_minutes": 32.4
+    "typical_lag_minutes": 32.2
   },
   "level": 4,
   "level_name": "ROUTINE",
@@ -32,8 +36,8 @@
       "id": "capability",
       "in_composite": true,
       "name": "Capability",
-      "percentile": 0.253242,
-      "score": 42.5985,
+      "percentile": 0.239901,
+      "score": 42.1503,
       "sources_ok": 1,
       "sources_total": 5,
       "uncalibrated": false,
@@ -44,8 +48,8 @@
       "id": "compute",
       "in_composite": true,
       "name": "Compute & Capital",
-      "percentile": 0.458977,
-      "score": 48.5124,
+      "percentile": 0.440723,
+      "score": 48.4931,
       "sources_ok": 1,
       "sources_total": 4,
       "uncalibrated": false,
@@ -56,8 +60,8 @@
       "id": "attention",
       "in_composite": true,
       "name": "Attention",
-      "percentile": 0.050142,
-      "score": 23.2966,
+      "percentile": 0.051562,
+      "score": 23.3177,
       "sources_ok": 2,
       "sources_total": 4,
       "uncalibrated": false,
@@ -76,10 +80,7 @@
       "weight_share": 0.175
     },
     {
-      "baseline_days": 93,
-      "baseline_required": 300,
-      "baseline_since": "2026-09-24",
-      "dark": false,
+      "dark": true,
       "id": "markets",
       "in_composite": false,
       "name": "Markets",
@@ -87,18 +88,18 @@
       "score": null,
       "sources_ok": 0,
       "sources_total": 3,
-      "uncalibrated": true,
+      "uncalibrated": false,
       "weight_share": 0
     }
   ],
   "post_suppressed": false,
-  "prev_receipt_hash": "sha256:5c9fa73a449dde66c1424f11e571b9b6199b23fdd2f0f01e38da19d5c284f2b6",
+  "prev_receipt_hash": "sha256:2e3d78e669376b522436e47d2dfb61b7aaf185a7eaa53d24eead390a022eb06d",
   "previous_level": 3,
-  "receipt_hash": "sha256:a98e52d2b302491c7220c4d736ca7135ea8840cdd1e93d20bfa22e9fa21f55fb",
-  "receipt_id": "2026-12-30T17-39-23Z",
-  "rule_fired": "none",
+  "receipt_hash": "sha256:10c427fb36b46ec319114d3fedeee07fb7b9c4775144f23529390ce0bcc21584",
+  "receipt_id": "2026-12-30T18-12-13Z",
+  "rule_fired": "frozen_dark_pillar",
   "schema": 1,
-  "score": 42.2092,
+  "score": 42.1253,
   "shadow": {
     "addenda_built_at": "2026-10-08T03:08:24.187Z",
     "addenda_hash": "sha256:6f85af30f82e79df9bfbdc1b71271264368468c4bb297ac6acd1c01c651d1225",
@@ -106,8 +107,10 @@
       "stockanalysis"
     ],
     "addenda_version": "1.0.0",
-    "dark_pillars": [],
-    "delta_vs_official": -3.1064,
+    "dark_pillars": [
+      "markets"
+    ],
+    "delta_vs_official": -2.5869,
     "level_estimate": 4,
     "level_name_estimate": "ROUTINE",
     "note": "SHADOW. Scored against data/reference.json (v1, frozen) plus data/reference-addenda.json. Not the official index: no receipt, no level change, level is the band the shadow score falls in. See docs/REFERENCE-VERSIONING.md for the promotion rule.",
@@ -115,19 +118,19 @@
       {
         "dark": false,
         "id": "capability",
-        "score": 42.5985,
+        "score": 42.1503,
         "uncalibrated": false
       },
       {
         "dark": false,
         "id": "compute",
-        "score": 39.1414,
+        "score": 42.0575,
         "uncalibrated": false
       },
       {
         "dark": false,
         "id": "attention",
-        "score": 23.2966,
+        "score": 23.3177,
         "uncalibrated": false
       },
       {
@@ -137,16 +140,28 @@
         "uncalibrated": false
       },
       {
-        "dark": false,
+        "dark": true,
         "id": "markets",
         "score": null,
-        "uncalibrated": true
+        "uncalibrated": false
       }
     ],
     "reference": "v1+addenda",
     "reference_v1_hash": "sha256:f91658b2dc572ae2b5a74ff21e869dd9aa6f814ff68f1b66462708b91dfaf6e7",
-    "score": 39.1028,
+    "score": 39.5384,
     "series": [
+      {
+        "sources": {
+          "stockanalysis": 40.2586
+        },
+        "t": "2026-12-30T18:12:13.579Z"
+      },
+      {
+        "sources": {
+          "stockanalysis": 38.3859
+        },
+        "t": "2026-12-30T17:57:09.478Z"
+      },
       {
         "sources": {
           "stockanalysis": 29.6925
@@ -206,18 +221,6 @@
           "stockanalysis": 37.8387
         },
         "t": "2026-12-30T15:05:39.113Z"
-      },
-      {
-        "sources": {
-          "stockanalysis": 40.0286
-        },
-        "t": "2026-12-30T14:45:02.020Z"
-      },
-      {
-        "sources": {
-          "stockanalysis": 45.414
-        },
-        "t": "2026-12-30T14:29:53.980Z"
       }
     ],
     "sources": [
@@ -225,13 +228,11 @@
         "error": null,
         "id": "stockanalysis",
         "ok": true,
-        "percentile": 0.052124,
-        "score": 29.7705
+        "percentile": 0.217898,
+        "score": 35.6218
       }
     ],
-    "uncalibrated_pillars": [
-      "markets"
-    ]
+    "uncalibrated_pillars": []
   },
   "sources": [
     {
@@ -239,15 +240,15 @@
       "error": null,
       "id": "arxiv",
       "label": null,
-      "last_ok": "2026-12-30T17:39:23.100Z",
-      "observed_at": "2026-12-30T17:39:23.100Z",
+      "last_ok": "2026-12-30T18:12:13.606Z",
+      "observed_at": "2026-12-30T18:12:13.606Z",
       "ok": true,
-      "percentile": 0.253242,
+      "percentile": 0.239901,
       "pillar": "capability",
-      "score": 42.5985,
+      "score": 42.1503,
       "uncalibrated": false,
       "unit": "papers/7d",
-      "value": 1702
+      "value": 1691
     },
     {
       "age_seconds": 0,
@@ -255,7 +256,7 @@
       "id": "github-releases",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-30T17:39:23.104Z",
+      "observed_at": "2026-12-30T18:12:13.611Z",
       "ok": false,
       "percentile": null,
       "pillar": "capability",
@@ -270,14 +271,14 @@
       "id": "hf-datasets",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-30T17:39:23.105Z",
+      "observed_at": "2026-12-30T18:12:13.613Z",
       "ok": false,
       "percentile": null,
       "pillar": "capability",
       "score": null,
       "uncalibrated": true,
       "unit": "datasets/24h",
-      "value": 3718
+      "value": 3711
     },
     {
       "age_seconds": 0,
@@ -285,14 +286,14 @@
       "id": "huggingface",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-30T17:39:23.105Z",
+      "observed_at": "2026-12-30T18:12:13.613Z",
       "ok": false,
       "percentile": null,
       "pillar": "capability",
       "score": null,
       "uncalibrated": true,
       "unit": "models/24h",
-      "value": 4384
+      "value": 4440
     },
     {
       "age_seconds": 0,
@@ -300,7 +301,7 @@
       "id": "openrouter",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-30T17:39:23.106Z",
+      "observed_at": "2026-12-30T18:12:13.613Z",
       "ok": false,
       "percentile": null,
       "pillar": "capability",
@@ -315,7 +316,7 @@
       "id": "datacrunch",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-30T17:39:24.145Z",
+      "observed_at": "2026-12-30T18:12:14.470Z",
       "ok": false,
       "percentile": null,
       "pillar": "compute",
@@ -329,15 +330,15 @@
       "error": null,
       "id": "sec-fts",
       "label": null,
-      "last_ok": "2026-12-30T17:39:23.106Z",
-      "observed_at": "2026-12-30T17:39:23.106Z",
+      "last_ok": "2026-12-30T18:12:13.614Z",
+      "observed_at": "2026-12-30T18:12:13.614Z",
       "ok": true,
-      "percentile": 0.458977,
+      "percentile": 0.440723,
       "pillar": "compute",
-      "score": 48.5124,
+      "score": 48.4931,
       "uncalibrated": false,
       "unit": "filings/30d",
-      "value": 3374
+      "value": 3263
     },
     {
       "age_seconds": 0,
@@ -345,14 +346,14 @@
       "id": "stockanalysis",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-30T17:39:23.106Z",
+      "observed_at": "2026-12-30T18:12:13.614Z",
       "ok": false,
       "percentile": null,
       "pillar": "compute",
       "score": null,
       "uncalibrated": true,
       "unit": "mean_abs_percent_change",
-      "value": 0.7424999999999999
+      "value": 1.185
     },
     {
       "age_seconds": 0,
@@ -360,7 +361,7 @@
       "id": "vastai",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-30T17:39:23.664Z",
+      "observed_at": "2026-12-30T18:12:14.067Z",
       "ok": false,
       "percentile": null,
       "pillar": "compute",
@@ -374,15 +375,15 @@
       "error": null,
       "id": "hn",
       "label": null,
-      "last_ok": "2026-12-30T17:39:23.106Z",
-      "observed_at": "2026-12-30T17:39:23.106Z",
+      "last_ok": "2026-12-30T18:12:13.615Z",
+      "observed_at": "2026-12-30T18:12:13.615Z",
       "ok": true,
-      "percentile": 0.100284,
+      "percentile": 0.103125,
       "pillar": "attention",
-      "score": 34.037,
+      "score": 34.0791,
       "uncalibrated": false,
       "unit": "points/24h",
-      "value": 804
+      "value": 816
     },
     {
       "age_seconds": 0,
@@ -390,7 +391,7 @@
       "id": "intelligence-arena",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-30T17:39:32.887Z",
+      "observed_at": "2026-12-30T18:12:23.297Z",
       "ok": false,
       "percentile": null,
       "pillar": "attention",
@@ -400,7 +401,7 @@
       "value": 154944
     },
     {
-      "age_seconds": 63563,
+      "age_seconds": 65534,
       "error": null,
       "id": "wikipedia",
       "label": null,
@@ -420,7 +421,7 @@
       "id": "wikipedia-zh",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-30T17:39:23.362Z",
+      "observed_at": "2026-12-30T18:12:13.931Z",
       "ok": false,
       "percentile": null,
       "pillar": "attention",
@@ -434,8 +435,8 @@
       "error": null,
       "id": "federal-register",
       "label": null,
-      "last_ok": "2026-12-30T17:39:23.107Z",
-      "observed_at": "2026-12-30T17:39:23.107Z",
+      "last_ok": "2026-12-30T18:12:13.616Z",
+      "observed_at": "2026-12-30T18:12:13.616Z",
       "ok": true,
       "percentile": 0.305,
       "pillar": "governance",
@@ -450,7 +451,7 @@
       "id": "govuk",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-30T17:39:23.107Z",
+      "observed_at": "2026-12-30T18:12:13.616Z",
       "ok": false,
       "percentile": null,
       "pillar": "governance",
@@ -460,22 +461,19 @@
       "value": 194
     },
     {
-      "age_seconds": 0,
-      "baseline_days": 93,
-      "baseline_required": 300,
-      "baseline_since": "2026-09-24",
-      "error": "uncalibrated: \"kalshi\" has no entry in data/reference.json yet, so it is collected and published but not scored",
+      "age_seconds": null,
+      "error": "kalshi: 9 of 30 series probes failed (9 rate-limited); basket is incomplete and the weighted mean would not be comparable to previous runs. First failure: KXBUCKMASTERSUE — HTTP 429 Too Many Requests from https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXBUCKMASTERSUE&status=open&with_nested_markets=true&limit=200 — {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
       "id": "kalshi",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-30T17:39:33.032Z",
+      "observed_at": null,
       "ok": false,
       "percentile": null,
       "pillar": "markets",
       "score": null,
-      "uncalibrated": true,
-      "unit": "prob_points/day",
-      "value": 0.008024826932478156
+      "uncalibrated": false,
+      "unit": null,
+      "value": null
     },
     {
       "age_seconds": 0,
@@ -486,14 +484,14 @@
       "id": "manifold",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-30T17:39:24.423Z",
+      "observed_at": "2026-12-30T18:12:15.733Z",
       "ok": false,
       "percentile": null,
       "pillar": "markets",
       "score": null,
       "uncalibrated": true,
       "unit": "mana/24h",
-      "value": 47845.34140552296
+      "value": 48504.094315777904
     },
     {
       "age_seconds": 0,
@@ -504,19 +502,17 @@
       "id": "polymarket",
       "label": null,
       "last_ok": null,
-      "observed_at": "2026-12-30T17:39:27.865Z",
+      "observed_at": "2026-12-30T18:12:18.503Z",
       "ok": false,
       "percentile": null,
       "pillar": "markets",
       "score": null,
       "uncalibrated": true,
       "unit": "prob_points/day",
-      "value": 0.009743330596007287
+      "value": 0.011025279348942731
     }
   ],
-  "uncalibrated_pillars": [
-    "markets"
-  ],
+  "uncalibrated_pillars": [],
   "uncalibrated_sources": [
     "github-releases",
     "hf-datasets",
@@ -528,7 +524,6 @@
     "intelligence-arena",
     "wikipedia-zh",
     "govuk",
-    "kalshi",
     "manifold",
     "polymarket"
   ]
