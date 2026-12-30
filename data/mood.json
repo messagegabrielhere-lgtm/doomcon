@@ -2,8 +2,8 @@
   "schema": 1,
   "version": "1.0.0",
   "lexicon_version": "v1",
-  "generated_at": "2026-12-30T10:41:29.876Z",
-  "news_generated_at": "2026-12-30T10:41:29.876Z",
+  "generated_at": "2026-12-30T11:15:03.106Z",
+  "news_generated_at": "2026-12-30T11:15:03.106Z",
   "window_days": 7,
   "rule": {
     "statement": "Every headline naming a roster company is scanned for words on three fixed lists. Each of 51 positive terms adds 3; each of 69 negative terms subtracts 4; clickbait phrasing subtracts 12. One headline is capped at ±15. Those are averaged across the company's headlines and multiplied by 8, giving the -100 to 100 index.",
@@ -18,36 +18,49 @@
   },
   "totals": {
     "items_in_window": 800,
-    "headlines_naming_a_company": 138,
+    "headlines_naming_a_company": 136,
     "companies_on_roster": 10,
     "companies_with_headlines": 9,
-    "negative_pair_share": 0.195
+    "negative_pair_share": 0.219
   },
   "glance": {
     "leading": {
       "id": "apple",
       "name": "Apple",
-      "index": 16
+      "index": 4
     },
     "trailing": {
       "id": "google",
       "name": "Google",
-      "index": -18.5
+      "index": -19.9
     },
     "most_discussed": {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 41
+      "headlines": 39
     }
   },
   "companies": [
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 3,
-      "index": 16,
-      "mean_headline": 2,
+      "headlines": 4,
+      "index": 4,
+      "mean_headline": 0.5,
       "sample": [
+        {
+          "id": "fc240b82db6b2e42",
+          "title": "Judge Orders OpenAI to Hand Over Documents in Apple Trade Secret Lawsuit",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOblMxVWVzbUVwRmlKLWhwdWFrakRmdlZTOS1Pek1mNFMxVmEzaWhkN3c2d3B4OV9xWTkzVE1FMUhmTGVtYU1aS0REaWx4bU5SSHV2NlM3V1NGb2VNZkhzOHctc2JyZjV4UFg4N0NQVFNqNlQ5Q20wTFdRSC1mOHVIZF9mNUY4OGpESnpUaXZqTENWcElPWndSNk1nczI4cTU5cmY3ckt5Vmp2QQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T10:43:49.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "lawsuit"
+          ],
+          "clickbait": []
+        },
         {
           "id": "88a9b8857b1c384e",
           "title": "With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time",
@@ -90,10 +103,58 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 20,
-      "index": 4.8,
-      "mean_headline": 0.6,
+      "headlines": 21,
+      "index": 3,
+      "mean_headline": 0.4,
       "sample": [
+        {
+          "id": "c70bd3c6cfa81854",
+          "title": "OpenAI chair Bret Taylor says AI could replace sales development workers",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd2dNb3Zfa0ZYVXR2dFZrcXJodTAzTUd3T1dMMDBLb09KdVp3cFJoUTJxekE4dkZLMHNKeXFtYnRCYkhaOUk1MURVTGlZakxPcWZGQTZCVEZaWEp6bXNDbExicXFNdmdzYTlrbU8zZXkteVRtMnNXdElaVnMza0QzeUJmbU8?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T11:00:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "b1473b9bf1f4f65c",
+          "title": "Oracle Reportedly Seeks $16B Loan To Buy OpenAI’s AI Chips After Saying No More Capital Raises Till 2030 – ORCL Stock Heads For Worst Year Since 2001",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZVFscVAzaHJMSFNSUF9QQnpWeTVrQmhBUTQ3MDlyQTRXaThnekh6MGlHWnNVWFFUbzNhV2NRcDFqV1JsTmpJb3pSa0NSa0RvemhVTWdIcFpPeUg4V0FXVW1EeDl3X1VMMy13RThzSlJ5Y21NRmNiN0w1cnpLUmFUSG1SVjZLanVzSkFRM2VsVHBycTN0cFl3aDd1N3d0RFBkdXEzNzVZU28yVUlIUmpKZC1OZ3o0QWUtZUFnaA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T10:58:05.000Z",
+          "score": 3,
+          "positive": [
+            "raises"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "7edaf125c4d0872a",
+          "title": "ORCL: Oracle Lines Up $15.7B Loan for OpenAI Custom Chips",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXBTcnZhVzRzb1BpVTNWZGNLMnU1WXZqSU83blN3MTZDSnRRUUNuRGRGZGZaQ2tuNHdjNEJ2NVpycFZ3M0g1cXVCWFIxZUhIZDBleDItZ2pmckhjR2c0MFRMS29lMWViRkpDVDdQN05rV2l5ZWR1MjBZTEpYYldBVU4tN20xWFRyOHZ3QTVNRzd6azlVM2VxYQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T10:51:41.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "fc240b82db6b2e42",
+          "title": "Judge Orders OpenAI to Hand Over Documents in Apple Trade Secret Lawsuit",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOblMxVWVzbUVwRmlKLWhwdWFrakRmdlZTOS1Pek1mNFMxVmEzaWhkN3c2d3B4OV9xWTkzVE1FMUhmTGVtYU1aS0REaWx4bU5SSHV2NlM3V1NGb2VNZkhzOHctc2JyZjV4UFg4N0NQVFNqNlQ5Q20wTFdRSC1mOHVIZF9mNUY4OGpESnpUaXZqTENWcElPWndSNk1nczI4cTU5cmY3ckt5Vmp2QQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T10:43:49.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "lawsuit"
+          ],
+          "clickbait": []
+        },
         {
           "id": "f8f6aec9ed8a7ac6",
           "title": "Oracle's $15.7bn Broadcom Loan Raises Questions Over OpenAI's AI Infrastructure Expansion",
@@ -140,58 +201,14 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "6a6d420f2b08a689",
-          "title": "Free open-source alternative to OpenAI Skydive brings AI control to iPhones",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbjlsbERBQm9RVzdSSEVwZG9nTjlyaWs3YS1jMVk5NDhhREVkUm92b20tbEFkMUVZa3NQU2JCeTVXLVpYNm5HSnBwMlJHMU9HenRkazRfR054Yk56VlFjQmJjaDFoaFQ4cE5TX3VHWHpEWFNaRllrdklpTTBZd0duYmNSOFRScGtwSEJxaGlmSW5Tc1M0M0R3ckE4VVVmMlhrcEhDMjkzOS1rUDE5b19ha0pVYkdMQnBtTVhGOA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T09:24:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "775dbc157d529de0",
-          "title": "AcroMeta advances AI commercialisation through Microsoft Azure OpenAI agreement",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGFpd1JBbnhYNjJ3NEQ4X2gtaW5VZHU0SS0zWXN5Ym1EQ2pVRE4zRDdEQmttdTJiR05YZmxabjNvMWVpUDZvSlc4M3RHQW1pZC05MV9QMEpMRjIzSGRtb1Zlenp2VXpES0hXOEF2ZlMtUVdtMHZIbkhfZjFqOE10WnpyOFVGOWFhRUlIMFMySVJxRm9iQnhMVzdabFFFV0JfbUF3STFPSVllOVlaSE9IaHRR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T09:21:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "d05c74da6aea9433",
-          "title": "Andrew Garfield Extends Special Invitation To OpenAI Employees For 'Artificial' Screening",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb0xuZ1FMRXVNZXhfUE45ZE4yVDZGdGt5RjNZaUVYZ3h1N3RJakFBUEQ5dmkzeHczcjdWZWVqQ0NMV0ZINllGSkpEakxpUndRYjBQSDVfYlppT0o2NUZHb1BNTTFxZG5jVnFlX2RUcXFpQnFiUjJiQWktSlkwVWd0WTFnOEs4ZVR0TFZEVXo4eEhNa2dmYnlxalVaUF9tMFZOdDZQb2FNZFdlUjktblhfZV9SY9IBtgFBVV95cUxPWWgycEtBNUs1azdnc3hIYlBZYzNHOUhJSVBjakgtOWVjOVdiOFVjMmhnMnhUdm4zcmRMeWZsekFHVkxydS1vRzRscXdWOXdhWVc3UmxwcG5OLXRyblNGUVBRblo2YVRRSjJfTWt4cDBFNi1JdlROdTMtQnAzMEo5RUp6TjZFUFFPdWJHdWxmRk9MblZaMHlESzVrQnQ4OU9EN1FoelRNVzJXdHk1MS1aZnVBRVZfZw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T09:01:10.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "95f50c109ba95118",
-          "title": "OpenAI Foundation says it signed $1B in grants three months early",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXcySENZdl9pZkozZmhlUTdEVVNjVWhhejltYUtnNXQ2SDRNNlhjeHFuZjNWZXZTREtpS1ZDRDBkR1RvdlY0Q3VvVWRzZkNXWjRvcnFORFVHeUZWT3NreXdJWUg1aF9JOE54MlJPdnFxLVZRclZyVHVEV2JqRHBuQWVCZjZoSjdoaGdIMGZ3?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T08:53:48.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 21,
-      "index": -2.7,
+      "headlines": 20,
+      "index": -2.8,
       "mean_headline": -0.3,
       "sample": [
         {
@@ -293,10 +310,34 @@
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 41,
-      "index": -4.3,
+      "headlines": 39,
+      "index": -3.9,
       "mean_headline": -0.5,
       "sample": [
+        {
+          "id": "9fe75943700427c8",
+          "title": "Leading figures condemn Anthropic's reckless race to recursive self-improvement",
+          "url": "https://futureoflife.org/statement/leaders-condemn-anthropic-for-race-to-rsi",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-30T11:00:58.000Z",
+          "score": 3,
+          "positive": [
+            "leading"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "59caaf7cdf04bd4d",
+          "title": "Why Wall Street Loves Claude’s New 5.6 Models and What That Means for Anthropic Stock",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMXhLbmJzdTctNzNNNXRNSHR1WVY2akQ2VUM3X1lNOHZTd1NNVno0cXNuSVdieER2dVR6WklSZEJxaldtU01OWEtUWDNqTE14NGJWcHJQQ29fUlp1UWwzVEpEb1YzYW54OC1peG8yZTQ5M3d6V2dMd2NXSkpzUnVTaEhPX2pVbXNpZWFnOUEybTdMdjJoTmF4M2g2bk9WRkFkX25GZjlqS3RaNEQwRk1rU19IUTJRSXhOX0pPSmZOWWJpdG9FVzd3?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T10:47:33.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "a001f2acab29bc08",
           "title": "Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park — But Crypto Is Set For A ‘Great Comeback’",
@@ -364,28 +405,6 @@
           "positive": [
             "raises"
           ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b8908910973cae2e",
-          "title": "CIFR Stock’s Anthropic Rally Fades As Insider Sales, Rising Data Center Costs Weigh On Investors",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNalNmcmdiMFc1WjkzWlp5VWFoQUN0TExHYzMzTnQ1aEtUSXF6VW8xX2JPbm5rcUx6RkRMdlNXSThpeW9uWDJhbk9ON295MXczQmh4cnIxWjJWejdma3d0d2QxbWoxNjJsdzZlVWJnV05sS1F4ZFVVRWEybjRLWDBqS3pfRWVoZFlTOEhtRTlsaVpiaEoyTkM3NFlIdXRkdw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T09:27:40.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "34ad8e9585e5bf36",
-          "title": "About 18,000 GitHub Repositories Adopt MITNC License, Join Boycott of Anthropic",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbG5LNVBWNHlNMWxJUUtucDJ0RkV3WklOVG1hWWV3SHZGMVpBelo2R1I1SFp1QXNtQl95ZVJXSmtnQjhjX0hubk5XSkF2M09xRnBMTVFkdkxNQ01OajFvY3V1Z1haSS1lOTMtRDdTMC1NSF8wTjBjVjVsZURhYnNJMnh4TzhQaHJlaVQwOWlxWVQzX3RWUkVWOWdDZlp0LTQ0QklVdk1xVllnaGNnMjk0SG9xQ1BrYUpucXpMNnotaEhhVG1aQklYZG9LUWpwNU4t?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T08:57:16.000Z",
-          "score": 0,
-          "positive": [],
           "negative": [],
           "clickbait": []
         }
@@ -505,16 +524,55 @@
     {
       "id": "google",
       "name": "Google",
-      "headlines": 29,
-      "index": -18.5,
-      "mean_headline": -2.3,
+      "headlines": 27,
+      "index": -19.9,
+      "mean_headline": -2.5,
       "sample": [
+        {
+          "id": "a401dd833d256f11",
+          "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+          "url": "https://bsky.app/profile/theverge.com/post/3n5uztj2do72b",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-30T11:10:05.000Z",
+          "score": 3,
+          "positive": [
+            "launch"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5d16ce7110aebae4",
+          "title": "Google suffers AI breach affecting Gemini 4 Hydrogen, Carbon models",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSndUd2pQVjNCdnV3aC1rb2djYkpSbUFPaXdwX2FEVUxzRFIwNV9BR0ZyUklUVjdiUDVHNUdmNDVXeXVCRE1rQUEwQ2VVckNBNFFvRXUtWm5YTERrTG9uVlMwM1hVNTB4NXNFdWJQYnVlZnpqU1J3NkpKQWxFVngtZzJPRFhaWEE2ZHBJUGtselpGdl9Jb19salhVNmtQM2FCLWlDaHBmWHIteDk4Vnc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T11:08:26.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "breach"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "c9bede3c496d1b43",
+          "title": "AI encryption fears grow as Google investigates Gemini code theft",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWTlJXzd0OWRZRHEtcGE5V0w0ajdfOTVGRjVucW1iQ2hBdDFocE5CVFJuNnBuVi1tWWsyRVRSM1N6cEUwX2d4SnduNW5adFdWQlFHQ3FNYllETTJ3S0ZGeTdSakNYbkxBbkg0YW9lTDNIZGZmRGQxbXVXM3RsTldXejdqdWp6NU9iNExMaXJfUDNTX1RlVlpZeEdKS0ZMbmlXVTdFVmt4QVdzWEZMUFhnZTg0Mk5xQQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T11:00:00.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "investigates"
+          ],
+          "clickbait": []
+        },
         {
           "id": "b0a33cb73cc9eb28",
           "title": "Bloomberg Daybreak: Google AI Hack Stokes Fears",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSHYzRy1IbzVlWExub3hTa3RTeWNiTFNSWnQtT0RDSnVnUHVhM09EZHRKemtwcU1IUTZ5UUZ5VDVpZ0J4OXczcWJuZnBpVUgzTkZRY3M0Sm9jNnRkVVB5NTJpR0ptY0NqanBZNFZkTkh3Zmh4eWFYS1FQNmlsWGFBR1NueGpHN3dBX2gyZEtzelJrM1drNGt3anpMT1BISzZ1emtpUg?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-30T10:38:02.000Z",
+          "published_at": "2026-12-30T10:38:09.000Z",
           "score": -4,
           "positive": [],
           "negative": [
@@ -549,30 +607,6 @@
           "clickbait": []
         },
         {
-          "id": "d1116c109d4fc392",
-          "title": "Google Reports Theft of Gemini AI Model Code in Cyberattack",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXJmZDROY1JOVXdET3dSMHAyQ25zNGdSNmVFX1NueDlJdXdpa056THc0YjdXbW83YU1rV3p6YlEzUWdtaVRYWXhhemxqS1d6UlA5MjZsZlZodU5LRjNEYUJ1dWVyeUFtRG14RHk3OEczR3FVX01JOFc0WFdESzN5QmpONkFPXzJDQVh5OVF6Q1F6bDlwb1VN?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T10:07:42.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "9d148549699bfd1d",
-          "title": "Gemini Code Theft: Google Has Not Said Whether Christmas Hack Reached Model Weights",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdDBLTl9OY25ocm9GQkNJNEliSlM1aS02MGhXRVExd1VGcENFS2NNbTdKMHNROGRDS1ZOZkphb3YzWkZSTVAyTU51QU1qVXBGRU5TZVZKeHFVN3E5OW5WcV9PNmN6bEVrdV9tdTJ6ekJPMXo0M19WM0Z6UElBVWRBd055aURKZlprYW15bUlZbUgyc1BhRHREUENMVHJwVlJIeU02aHY2NS0yYmFfbGt4ZmxmUmUtODBsWlhnYVlJMm1aYWJDWGtDY3c3VEtNNHVtaXRB?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T09:40:19.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "hack"
-          ],
-          "clickbait": []
-        },
-        {
           "id": "e63366f4745e4efb",
           "title": "Google Eyes Nvidia-Scale AI Chip Output in 2027 as Buyers Seek Alternatives",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdVU0RDUzX2cweFh5akhFTlNVY1IxX1FqNTROMFpNWlhmSVFuN1Z0Tm14eC1ybGJNUFRGZ3ZFUEpoUG5BQWdWMzBVM0k2aEdKVVB3QTRwYWZITFdaRzM3dXd0MDJyZjN5V3MyTTdtNURDZTlUSFBoMkJ5R3R6SjJqMWQwWDQ1RjNURi1XY0l5M05GSjMyY0drWFI3MA?oc=5",
@@ -596,27 +630,29 @@
             "investigates"
           ],
           "clickbait": []
-        },
-        {
-          "id": "73d16a1d275cc7a9",
-          "title": "US authorities investigate theft of Google’s state-of-the-art AI model",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSUJyaVhId0huUXR1ZDV4V1phYUhmRmNUZGlHVzdrVFlGSnNOQVJuZWNUUTFiU0lQSW1FeHRkeTQ3MzNIeGVqME1zem9oblN2ZTlmZG1iRlRCV3hmblg0SzljVk5jNFJCMzZYckJ2ZlBiRWdjdHV3YU1QdVdFR2hzLU94clQ3ZElxVjJxYjZUaHpReTUzM05rVEpwMFZ6RlBEU3M3TkdNTlBjUGJHam9hLXNqZUY1R1B3?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T09:07:54.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 8,
-      "index": -12,
-      "mean_headline": -1.5,
+      "headlines": 9,
+      "index": -14.2,
+      "mean_headline": -1.8,
       "sample": [
+        {
+          "id": "d907f5b998cbbdaf",
+          "title": "Microsoft AI Chief Warns of ‘Alien Intelligence’ by End of 2027",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUGQyMDJYbFpTS0JmbkpRN2M3UlVlTVhBaVlNYzVzRUZDaENyT0E2ZEJTOU0tRzdZLVpBSF9iSUhRNWpnaTE5YXpQSloxZlAzZ0hQbEpUWS1wVE1ZVjk4RFpKb1RkbWNaVUh3ZjZNa0luV1BXamdIVzJKV3R2MVNkcm9jMUQtQVZMckJYMWlNWmQ2T19uSDV4cWgzNA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T10:45:00.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warns"
+          ],
+          "clickbait": []
+        },
         {
           "id": "d1d1703bca1851f7",
           "title": "Microsoft AI chief warns of potential AI disaster in 2027, outlines 15 predictions",
@@ -697,26 +733,13 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "f974fee18ef88cc4",
-          "title": "Windows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS (Yuval Goel/Notebookcheck)",
-          "url": "https://techmeme.com/261229/p2",
-          "source": "techmeme",
-          "published_at": "2026-12-29T09:40:01.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "leaked"
-          ],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 14,
+      "headlines": 13,
       "index": 0,
       "mean_headline": 0,
       "sample": [
@@ -726,17 +749,6 @@
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdW13emhqeGZaTTRfVmxpQml3aWw3UlpseHliQWNac3YwLUU3NGpFTFVNNHMyTk92U2d6UTdoekVmeUxpbmlYMXIwa2pxVFVWclBQZGh2WXk5R29hY0RZWHc3dWlsSHRMVFpUQzBqRXVPWWhxSzBIUVI3RERYaWk1N2laemlyV3U0N1hRNFR4Q1lkcWJyRTF4Sktn?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-30T10:26:32.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "6dafe8f6fb81d454",
-          "title": "Amazon Just Signed Up for 20 Years of Nuclear Power",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMXVaQ1pMOGVEV29ad3Y0T0lRTy1TYXdrTnpET3VKQXZNeDA5SFo1SHB3VVZ4SGQ1RHozTkI5TlV3WlFrVEc5QUlyUThmdS1CMW5DdVJfaVRjODNfRktpT21qdm80ODExbjhQR0FLeEMzQTN3dXNHZDVianZZc1Njd0twbHdlSEFURTVtQzNwOG1wTlpRRHl4aGhqdE5Nb25jOURfdHNHSzZSdlVPUm14bXdsdW5rdVZTY3BibFlSRzJqUEh3ZE5YYmlVVWtTNGxuVFJZag?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T08:35:02.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -807,6 +819,17 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        },
+        {
+          "id": "cc8f8a0141c0f06b",
+          "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
+          "url": "https://techmeme.com/261228/p22",
+          "source": "techmeme",
+          "published_at": "2026-12-29T00:50:32.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
         }
       ]
     },
@@ -846,10 +869,23 @@
     {
       "id": "apple",
       "name": "Apple",
-      "headlines": 3,
-      "index": 16,
-      "mean_headline": 2,
+      "headlines": 4,
+      "index": 4,
+      "mean_headline": 0.5,
       "sample": [
+        {
+          "id": "fc240b82db6b2e42",
+          "title": "Judge Orders OpenAI to Hand Over Documents in Apple Trade Secret Lawsuit",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOblMxVWVzbUVwRmlKLWhwdWFrakRmdlZTOS1Pek1mNFMxVmEzaWhkN3c2d3B4OV9xWTkzVE1FMUhmTGVtYU1aS0REaWx4bU5SSHV2NlM3V1NGb2VNZkhzOHctc2JyZjV4UFg4N0NQVFNqNlQ5Q20wTFdRSC1mOHVIZF9mNUY4OGpESnpUaXZqTENWcElPWndSNk1nczI4cTU5cmY3ckt5Vmp2QQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T10:43:49.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "lawsuit"
+          ],
+          "clickbait": []
+        },
         {
           "id": "88a9b8857b1c384e",
           "title": "With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time",
@@ -892,10 +928,58 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "headlines": 20,
-      "index": 4.8,
-      "mean_headline": 0.6,
+      "headlines": 21,
+      "index": 3,
+      "mean_headline": 0.4,
       "sample": [
+        {
+          "id": "c70bd3c6cfa81854",
+          "title": "OpenAI chair Bret Taylor says AI could replace sales development workers",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd2dNb3Zfa0ZYVXR2dFZrcXJodTAzTUd3T1dMMDBLb09KdVp3cFJoUTJxekE4dkZLMHNKeXFtYnRCYkhaOUk1MURVTGlZakxPcWZGQTZCVEZaWEp6bXNDbExicXFNdmdzYTlrbU8zZXkteVRtMnNXdElaVnMza0QzeUJmbU8?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T11:00:00.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "b1473b9bf1f4f65c",
+          "title": "Oracle Reportedly Seeks $16B Loan To Buy OpenAI’s AI Chips After Saying No More Capital Raises Till 2030 – ORCL Stock Heads For Worst Year Since 2001",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZVFscVAzaHJMSFNSUF9QQnpWeTVrQmhBUTQ3MDlyQTRXaThnekh6MGlHWnNVWFFUbzNhV2NRcDFqV1JsTmpJb3pSa0NSa0RvemhVTWdIcFpPeUg4V0FXVW1EeDl3X1VMMy13RThzSlJ5Y21NRmNiN0w1cnpLUmFUSG1SVjZLanVzSkFRM2VsVHBycTN0cFl3aDd1N3d0RFBkdXEzNzVZU28yVUlIUmpKZC1OZ3o0QWUtZUFnaA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T10:58:05.000Z",
+          "score": 3,
+          "positive": [
+            "raises"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "7edaf125c4d0872a",
+          "title": "ORCL: Oracle Lines Up $15.7B Loan for OpenAI Custom Chips",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXBTcnZhVzRzb1BpVTNWZGNLMnU1WXZqSU83blN3MTZDSnRRUUNuRGRGZGZaQ2tuNHdjNEJ2NVpycFZ3M0g1cXVCWFIxZUhIZDBleDItZ2pmckhjR2c0MFRMS29lMWViRkpDVDdQN05rV2l5ZWR1MjBZTEpYYldBVU4tN20xWFRyOHZ3QTVNRzd6azlVM2VxYQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T10:51:41.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "fc240b82db6b2e42",
+          "title": "Judge Orders OpenAI to Hand Over Documents in Apple Trade Secret Lawsuit",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOblMxVWVzbUVwRmlKLWhwdWFrakRmdlZTOS1Pek1mNFMxVmEzaWhkN3c2d3B4OV9xWTkzVE1FMUhmTGVtYU1aS0REaWx4bU5SSHV2NlM3V1NGb2VNZkhzOHctc2JyZjV4UFg4N0NQVFNqNlQ5Q20wTFdRSC1mOHVIZF9mNUY4OGpESnpUaXZqTENWcElPWndSNk1nczI4cTU5cmY3ckt5Vmp2QQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T10:43:49.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "lawsuit"
+          ],
+          "clickbait": []
+        },
         {
           "id": "f8f6aec9ed8a7ac6",
           "title": "Oracle's $15.7bn Broadcom Loan Raises Questions Over OpenAI's AI Infrastructure Expansion",
@@ -942,57 +1026,13 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "6a6d420f2b08a689",
-          "title": "Free open-source alternative to OpenAI Skydive brings AI control to iPhones",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbjlsbERBQm9RVzdSSEVwZG9nTjlyaWs3YS1jMVk5NDhhREVkUm92b20tbEFkMUVZa3NQU2JCeTVXLVpYNm5HSnBwMlJHMU9HenRkazRfR054Yk56VlFjQmJjaDFoaFQ4cE5TX3VHWHpEWFNaRllrdklpTTBZd0duYmNSOFRScGtwSEJxaGlmSW5Tc1M0M0R3ckE4VVVmMlhrcEhDMjkzOS1rUDE5b19ha0pVYkdMQnBtTVhGOA?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T09:24:00.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "775dbc157d529de0",
-          "title": "AcroMeta advances AI commercialisation through Microsoft Azure OpenAI agreement",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGFpd1JBbnhYNjJ3NEQ4X2gtaW5VZHU0SS0zWXN5Ym1EQ2pVRE4zRDdEQmttdTJiR05YZmxabjNvMWVpUDZvSlc4M3RHQW1pZC05MV9QMEpMRjIzSGRtb1Zlenp2VXpES0hXOEF2ZlMtUVdtMHZIbkhfZjFqOE10WnpyOFVGOWFhRUlIMFMySVJxRm9iQnhMVzdabFFFV0JfbUF3STFPSVllOVlaSE9IaHRR?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T09:21:14.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "d05c74da6aea9433",
-          "title": "Andrew Garfield Extends Special Invitation To OpenAI Employees For 'Artificial' Screening",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb0xuZ1FMRXVNZXhfUE45ZE4yVDZGdGt5RjNZaUVYZ3h1N3RJakFBUEQ5dmkzeHczcjdWZWVqQ0NMV0ZINllGSkpEakxpUndRYjBQSDVfYlppT0o2NUZHb1BNTTFxZG5jVnFlX2RUcXFpQnFiUjJiQWktSlkwVWd0WTFnOEs4ZVR0TFZEVXo4eEhNa2dmYnlxalVaUF9tMFZOdDZQb2FNZFdlUjktblhfZV9SY9IBtgFBVV95cUxPWWgycEtBNUs1azdnc3hIYlBZYzNHOUhJSVBjakgtOWVjOVdiOFVjMmhnMnhUdm4zcmRMeWZsekFHVkxydS1vRzRscXdWOXdhWVc3UmxwcG5OLXRyblNGUVBRblo2YVRRSjJfTWt4cDBFNi1JdlROdTMtQnAzMEo5RUp6TjZFUFFPdWJHdWxmRk9MblZaMHlESzVrQnQ4OU9EN1FoelRNVzJXdHk1MS1aZnVBRVZfZw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T09:01:10.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "95f50c109ba95118",
-          "title": "OpenAI Foundation says it signed $1B in grants three months early",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXcySENZdl9pZkozZmhlUTdEVVNjVWhhejltYUtnNXQ2SDRNNlhjeHFuZjNWZXZTREtpS1ZDRDBkR1RvdlY0Q3VvVWRzZkNXWjRvcnFORFVHeUZWT3NreXdJWUg1aF9JOE54MlJPdnFxLVZRclZyVHVEV2JqRHBuQWVCZjZoSjdoaGdIMGZ3?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T08:53:48.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "amazon",
       "name": "Amazon",
-      "headlines": 14,
+      "headlines": 13,
       "index": 0,
       "mean_headline": 0,
       "sample": [
@@ -1002,17 +1042,6 @@
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdW13emhqeGZaTTRfVmxpQml3aWw3UlpseHliQWNac3YwLUU3NGpFTFVNNHMyTk92U2d6UTdoekVmeUxpbmlYMXIwa2pxVFVWclBQZGh2WXk5R29hY0RZWHc3dWlsSHRMVFpUQzBqRXVPWWhxSzBIUVI3RERYaWk1N2laemlyV3U0N1hRNFR4Q1lkcWJyRTF4Sktn?oc=5",
           "source": "gnews-ai",
           "published_at": "2026-12-30T10:26:32.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "6dafe8f6fb81d454",
-          "title": "Amazon Just Signed Up for 20 Years of Nuclear Power",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMXVaQ1pMOGVEV29ad3Y0T0lRTy1TYXdrTnpET3VKQXZNeDA5SFo1SHB3VVZ4SGQ1RHozTkI5TlV3WlFrVEc5QUlyUThmdS1CMW5DdVJfaVRjODNfRktpT21qdm80ODExbjhQR0FLeEMzQTN3dXNHZDVianZZc1Njd0twbHdlSEFURTVtQzNwOG1wTlpRRHl4aGhqdE5Nb25jOURfdHNHSzZSdlVPUm14bXdsdW5rdVZTY3BibFlSRzJqUEh3ZE5YYmlVVWtTNGxuVFJZag?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T08:35:02.000Z",
           "score": 0,
           "positive": [],
           "negative": [],
@@ -1083,6 +1112,17 @@
           "positive": [],
           "negative": [],
           "clickbait": []
+        },
+        {
+          "id": "cc8f8a0141c0f06b",
+          "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
+          "url": "https://techmeme.com/261228/p22",
+          "source": "techmeme",
+          "published_at": "2026-12-29T00:50:32.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
         }
       ]
     },
@@ -1120,8 +1160,8 @@
     {
       "id": "nvidia",
       "name": "NVIDIA",
-      "headlines": 21,
-      "index": -2.7,
+      "headlines": 20,
+      "index": -2.8,
       "mean_headline": -0.3,
       "sample": [
         {
@@ -1223,10 +1263,34 @@
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "headlines": 41,
-      "index": -4.3,
+      "headlines": 39,
+      "index": -3.9,
       "mean_headline": -0.5,
       "sample": [
+        {
+          "id": "9fe75943700427c8",
+          "title": "Leading figures condemn Anthropic's reckless race to recursive self-improvement",
+          "url": "https://futureoflife.org/statement/leaders-condemn-anthropic-for-race-to-rsi",
+          "source": "hn-fresh-ai",
+          "published_at": "2026-12-30T11:00:58.000Z",
+          "score": 3,
+          "positive": [
+            "leading"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "59caaf7cdf04bd4d",
+          "title": "Why Wall Street Loves Claude’s New 5.6 Models and What That Means for Anthropic Stock",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMXhLbmJzdTctNzNNNXRNSHR1WVY2akQ2VUM3X1lNOHZTd1NNVno0cXNuSVdieER2dVR6WklSZEJxaldtU01OWEtUWDNqTE14NGJWcHJQQ29fUlp1UWwzVEpEb1YzYW54OC1peG8yZTQ5M3d6V2dMd2NXSkpzUnVTaEhPX2pVbXNpZWFnOUEybTdMdjJoTmF4M2g2bk9WRkFkX25GZjlqS3RaNEQwRk1rU19IUTJRSXhOX0pPSmZOWWJpdG9FVzd3?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T10:47:33.000Z",
+          "score": 0,
+          "positive": [],
+          "negative": [],
+          "clickbait": []
+        },
         {
           "id": "a001f2acab29bc08",
           "title": "Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park — But Crypto Is Set For A ‘Great Comeback’",
@@ -1294,28 +1358,6 @@
           "positive": [
             "raises"
           ],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "b8908910973cae2e",
-          "title": "CIFR Stock’s Anthropic Rally Fades As Insider Sales, Rising Data Center Costs Weigh On Investors",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNalNmcmdiMFc1WjkzWlp5VWFoQUN0TExHYzMzTnQ1aEtUSXF6VW8xX2JPbm5rcUx6RkRMdlNXSThpeW9uWDJhbk9ON295MXczQmh4cnIxWjJWejdma3d0d2QxbWoxNjJsdzZlVWJnV05sS1F4ZFVVRWEybjRLWDBqS3pfRWVoZFlTOEhtRTlsaVpiaEoyTkM3NFlIdXRkdw?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T09:27:40.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "34ad8e9585e5bf36",
-          "title": "About 18,000 GitHub Repositories Adopt MITNC License, Join Boycott of Anthropic",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbG5LNVBWNHlNMWxJUUtucDJ0RkV3WklOVG1hWWV3SHZGMVpBelo2R1I1SFp1QXNtQl95ZVJXSmtnQjhjX0hubk5XSkF2M09xRnBMTVFkdkxNQ01OajFvY3V1Z1haSS1lOTMtRDdTMC1NSF8wTjBjVjVsZURhYnNJMnh4TzhQaHJlaVQwOWlxWVQzX3RWUkVWOWdDZlp0LTQ0QklVdk1xVllnaGNnMjk0SG9xQ1BrYUpucXpMNnotaEhhVG1aQklYZG9LUWpwNU4t?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T08:57:16.000Z",
-          "score": 0,
-          "positive": [],
           "negative": [],
           "clickbait": []
         }
@@ -1427,10 +1469,23 @@
     {
       "id": "microsoft",
       "name": "Microsoft",
-      "headlines": 8,
-      "index": -12,
-      "mean_headline": -1.5,
+      "headlines": 9,
+      "index": -14.2,
+      "mean_headline": -1.8,
       "sample": [
+        {
+          "id": "d907f5b998cbbdaf",
+          "title": "Microsoft AI Chief Warns of ‘Alien Intelligence’ by End of 2027",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUGQyMDJYbFpTS0JmbkpRN2M3UlVlTVhBaVlNYzVzRUZDaENyT0E2ZEJTOU0tRzdZLVpBSF9iSUhRNWpnaTE5YXpQSloxZlAzZ0hQbEpUWS1wVE1ZVjk4RFpKb1RkbWNaVUh3ZjZNa0luV1BXamdIVzJKV3R2MVNkcm9jMUQtQVZMckJYMWlNWmQ2T19uSDV4cWgzNA?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T10:45:00.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "warns"
+          ],
+          "clickbait": []
+        },
         {
           "id": "d1d1703bca1851f7",
           "title": "Microsoft AI chief warns of potential AI disaster in 2027, outlines 15 predictions",
@@ -1511,35 +1566,61 @@
           "positive": [],
           "negative": [],
           "clickbait": []
-        },
-        {
-          "id": "f974fee18ef88cc4",
-          "title": "Windows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS (Yuval Goel/Notebookcheck)",
-          "url": "https://techmeme.com/261229/p2",
-          "source": "techmeme",
-          "published_at": "2026-12-29T09:40:01.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "leaked"
-          ],
-          "clickbait": []
         }
       ]
     },
     {
       "id": "google",
       "name": "Google",
-      "headlines": 29,
-      "index": -18.5,
-      "mean_headline": -2.3,
+      "headlines": 27,
+      "index": -19.9,
+      "mean_headline": -2.5,
       "sample": [
+        {
+          "id": "a401dd833d256f11",
+          "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+          "url": "https://bsky.app/profile/theverge.com/post/3n5uztj2do72b",
+          "source": "bluesky-ai",
+          "published_at": "2026-12-30T11:10:05.000Z",
+          "score": 3,
+          "positive": [
+            "launch"
+          ],
+          "negative": [],
+          "clickbait": []
+        },
+        {
+          "id": "5d16ce7110aebae4",
+          "title": "Google suffers AI breach affecting Gemini 4 Hydrogen, Carbon models",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSndUd2pQVjNCdnV3aC1rb2djYkpSbUFPaXdwX2FEVUxzRFIwNV9BR0ZyUklUVjdiUDVHNUdmNDVXeXVCRE1rQUEwQ2VVckNBNFFvRXUtWm5YTERrTG9uVlMwM1hVNTB4NXNFdWJQYnVlZnpqU1J3NkpKQWxFVngtZzJPRFhaWEE2ZHBJUGtselpGdl9Jb19salhVNmtQM2FCLWlDaHBmWHIteDk4Vnc?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T11:08:26.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "breach"
+          ],
+          "clickbait": []
+        },
+        {
+          "id": "c9bede3c496d1b43",
+          "title": "AI encryption fears grow as Google investigates Gemini code theft",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWTlJXzd0OWRZRHEtcGE5V0w0ajdfOTVGRjVucW1iQ2hBdDFocE5CVFJuNnBuVi1tWWsyRVRSM1N6cEUwX2d4SnduNW5adFdWQlFHQ3FNYllETTJ3S0ZGeTdSakNYbkxBbkg0YW9lTDNIZGZmRGQxbXVXM3RsTldXejdqdWp6NU9iNExMaXJfUDNTX1RlVlpZeEdKS0ZMbmlXVTdFVmt4QVdzWEZMUFhnZTg0Mk5xQQ?oc=5",
+          "source": "gnews-ai",
+          "published_at": "2026-12-30T11:00:00.000Z",
+          "score": -4,
+          "positive": [],
+          "negative": [
+            "investigates"
+          ],
+          "clickbait": []
+        },
         {
           "id": "b0a33cb73cc9eb28",
           "title": "Bloomberg Daybreak: Google AI Hack Stokes Fears",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSHYzRy1IbzVlWExub3hTa3RTeWNiTFNSWnQtT0RDSnVnUHVhM09EZHRKemtwcU1IUTZ5UUZ5VDVpZ0J4OXczcWJuZnBpVUgzTkZRY3M0Sm9jNnRkVVB5NTJpR0ptY0NqanBZNFZkTkh3Zmh4eWFYS1FQNmlsWGFBR1NueGpHN3dBX2gyZEtzelJrM1drNGt3anpMT1BISzZ1emtpUg?oc=5",
           "source": "wires-ai",
-          "published_at": "2026-12-30T10:38:02.000Z",
+          "published_at": "2026-12-30T10:38:09.000Z",
           "score": -4,
           "positive": [],
           "negative": [
@@ -1574,30 +1655,6 @@
           "clickbait": []
         },
         {
-          "id": "d1116c109d4fc392",
-          "title": "Google Reports Theft of Gemini AI Model Code in Cyberattack",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXJmZDROY1JOVXdET3dSMHAyQ25zNGdSNmVFX1NueDlJdXdpa056THc0YjdXbW83YU1rV3p6YlEzUWdtaVRYWXhhemxqS1d6UlA5MjZsZlZodU5LRjNEYUJ1dWVyeUFtRG14RHk3OEczR3FVX01JOFc0WFdESzN5QmpONkFPXzJDQVh5OVF6Q1F6bDlwb1VN?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T10:07:42.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
-          "clickbait": []
-        },
-        {
-          "id": "9d148549699bfd1d",
-          "title": "Gemini Code Theft: Google Has Not Said Whether Christmas Hack Reached Model Weights",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdDBLTl9OY25ocm9GQkNJNEliSlM1aS02MGhXRVExd1VGcENFS2NNbTdKMHNROGRDS1ZOZkphb3YzWkZSTVAyTU51QU1qVXBGRU5TZVZKeHFVN3E5OW5WcV9PNmN6bEVrdV9tdTJ6ekJPMXo0M19WM0Z6UElBVWRBd055aURKZlprYW15bUlZbUgyc1BhRHREUENMVHJwVlJIeU02aHY2NS0yYmFfbGt4ZmxmUmUtODBsWlhnYVlJMm1aYWJDWGtDY3c3VEtNNHVtaXRB?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T09:40:19.000Z",
-          "score": -4,
-          "positive": [],
-          "negative": [
-            "hack"
-          ],
-          "clickbait": []
-        },
-        {
           "id": "e63366f4745e4efb",
           "title": "Google Eyes Nvidia-Scale AI Chip Output in 2027 as Buyers Seek Alternatives",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdVU0RDUzX2cweFh5akhFTlNVY1IxX1FqNTROMFpNWlhmSVFuN1Z0Tm14eC1ybGJNUFRGZ3ZFUEpoUG5BQWdWMzBVM0k2aEdKVVB3QTRwYWZITFdaRzM3dXd0MDJyZjN5V3MyTTdtNURDZTlUSFBoMkJ5R3R6SjJqMWQwWDQ1RjNURi1XY0l5M05GSjMyY0drWFI3MA?oc=5",
@@ -1620,17 +1677,6 @@
             "hack",
             "investigates"
           ],
-          "clickbait": []
-        },
-        {
-          "id": "73d16a1d275cc7a9",
-          "title": "US authorities investigate theft of Google’s state-of-the-art AI model",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSUJyaVhId0huUXR1ZDV4V1phYUhmRmNUZGlHVzdrVFlGSnNOQVJuZWNUUTFiU0lQSW1FeHRkeTQ3MzNIeGVqME1zem9oblN2ZTlmZG1iRlRCV3hmblg0SzljVk5jNFJCMzZYckJ2ZlBiRWdjdHV3YU1QdVdFR2hzLU94clQ3ZElxVjJxYjZUaHpReTUzM05rVEpwMFZ6RlBEU3M3TkdNTlBjUGJHam9hLXNqZUY1R1B3?oc=5",
-          "source": "gnews-ai",
-          "published_at": "2026-12-30T09:07:54.000Z",
-          "score": 0,
-          "positive": [],
-          "negative": [],
           "clickbait": []
         }
       ]
