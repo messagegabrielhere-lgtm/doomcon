@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "engine_version": "1.0.0",
-  "generated_at": "2026-12-30T07:54:05.839Z",
+  "generated_at": "2026-12-30T08:28:20.443Z",
   "index": {
     "name": "SUBSTRATE",
     "question": "How loaded is the physical substrate the models are being built on?",
     "feeds_main_index": false
   },
-  "score": 44.2,
+  "score": 44.9,
   "level": 4,
   "level_name": "STEADY",
   "level_gloss": "Ordinary. This is where most observations sit.",
@@ -19,16 +19,16 @@
     "level": 4,
     "level_name": "STEADY",
     "level_since": "2026-11-29T00:00:06.103Z",
-    "score": 44.2,
-    "generated_at": "2026-12-30T07:54:05.839Z"
+    "score": 44.9,
+    "generated_at": "2026-12-30T08:28:20.443Z"
   },
-  "degraded": false,
+  "degraded": true,
   "dark_pillars": [],
   "awaiting_pillars": [],
   "counts": {
-    "live": 9,
+    "live": 8,
     "awaiting_baseline": 0,
-    "dark": 0,
+    "dark": 1,
     "total": 9
   },
   "levels": [
@@ -73,12 +73,12 @@
       "id": "grid",
       "name": "The grid",
       "blurb": "How much load never switches off, and how little slack is left over it.",
-      "score": 52,
+      "score": 53.3,
       "state": "live",
       "dark": false,
-      "sources_live": 4,
+      "sources_live": 3,
       "sources_awaiting": 0,
-      "sources_dark": 0,
+      "sources_dark": 1,
       "sources_total": 4
     },
     {
@@ -112,40 +112,23 @@
       "pillar": "grid",
       "label": "CAISO overnight floor",
       "region": "CAISO · California",
-      "unit": "MW",
+      "unit": null,
       "unit_label": "MW",
       "cadence": "daily, settles at 06:00 Pacific",
       "direction": "higher = more load that never switches off",
-      "state": "live",
-      "value": 20497,
-      "score": 49.3,
-      "percentile": 0.4792,
-      "baseline_n": 97,
-      "baseline_origin": "accumulated",
-      "baseline_source": "one reading per UTC day, recorded by this collector",
-      "baseline_span": "2026-09-24 to 2026-12-29",
-      "baseline_note": "this feed publishes no usable history, so the baseline is grown a day at a time",
-      "observed_at": "2026-12-30T07:54:06.493Z",
-      "error": null,
-      "meta": {
-        "baseline_day": "2026-12-29",
-        "local_day_derived": "2026-12-29",
-        "floor_at_local": "04:00 PT",
-        "floor_local_naive_iso": "2026-12-29T04:00:00",
-        "window_local": "00:00–06:00 PT",
-        "intervals_used": 72,
-        "intervals_expected": 72,
-        "blank_intervals": 1,
-        "window_high_mw": 22785,
-        "window_range_mw": 2288,
-        "direction": "higher = more always-on load",
-        "source_note": "CAISO publishes the current Pacific day only and carries no offset in the file; the calendar day is derived from the run clock and observed_at is the run instant"
-      },
-      "ms": 638,
-      "z": -0.052051,
-      "baseline_min": 18564,
-      "baseline_median": 20525,
-      "baseline_max": 25834
+      "state": "dark",
+      "value": null,
+      "score": null,
+      "percentile": null,
+      "baseline_n": 0,
+      "baseline_origin": null,
+      "baseline_source": null,
+      "baseline_span": null,
+      "baseline_note": null,
+      "observed_at": null,
+      "error": "caiso-baseload: overnight window incomplete — 4 of 72 intervals present (need 68), 69 still blank. CAISO publishes the current Pacific day only, so this is the normal state between 00:00 and 06:00 Pacific and an outage at any other hour.",
+      "meta": {},
+      "ms": 424
     },
     {
       "id": "ercot-baseload",
@@ -180,11 +163,11 @@
           "2026-12-30",
           "2026-12-29"
         ],
-        "feed_last_updated": "2026-12-30 01:51:00-0600",
+        "feed_last_updated": "2026-12-30 02:26:00-0600",
         "direction": "higher = more always-on load",
         "source_note": "net generation summed across all fuel categories, five-minute resolution; Power Storage is negative while batteries charge and that sign is kept"
       },
-      "ms": 162,
+      "ms": 190,
       "z": 1.018762,
       "baseline_min": 38492.9,
       "baseline_median": 44148.4,
@@ -200,32 +183,32 @@
       "cadence": "every 5 minutes",
       "direction": "higher = less slack between load and the committed fleet",
       "state": "live",
-      "value": 65.543,
-      "score": 29.7,
-      "percentile": 0.0525,
+      "value": 66.027,
+      "score": 30.8,
+      "percentile": 0.0623,
       "baseline_n": 96,
       "baseline_origin": "accumulated",
       "baseline_source": "one reading per UTC day, recorded by this collector",
       "baseline_span": "2026-09-24 to 2026-12-29",
       "baseline_note": "this feed publishes no usable history, so the baseline is grown a day at a time",
-      "observed_at": "2026-12-30T07:50:00.000Z",
+      "observed_at": "2026-12-30T08:25:00.000Z",
       "error": null,
       "meta": {
-        "demand_mw": 52649,
-        "committed_capacity_mw": 80328,
-        "headroom_mw": 27679,
-        "interval_local": "2026-12-30 01:50:00-0600",
-        "intervals_today": 23,
+        "demand_mw": 52429,
+        "committed_capacity_mw": 79405,
+        "headroom_mw": 26976,
+        "interval_local": "2026-12-30 02:25:00-0600",
+        "intervals_today": 30,
         "intervals_in_feed": 289,
-        "intervals_dropped_forecast": 266,
+        "intervals_dropped_forecast": 259,
         "today_high_pct": 68.715,
-        "today_low_pct": 65.495,
-        "feed_last_updated": "2026-12-30 01:50:00-0600",
+        "today_low_pct": 65.469,
+        "feed_last_updated": "2026-12-30 02:25:00-0600",
         "prc": {
-          "current_mw": 15861,
+          "current_mw": 16784,
           "day_low_mw": 12329,
           "day_low_at_local": "2026-12-30 00:04:44-0600",
-          "samples": 682,
+          "samples": 888,
           "ercot_state": "normal",
           "ercot_title": "Normal Conditions",
           "ercot_note": "There is enough power for current demand.",
@@ -234,8 +217,8 @@
         "direction": "higher = tighter",
         "source_note": "capacity is COMMITTED capacity, which follows expected load, so this ratio understates the swing in physical margin; PRC is enrichment and never scored; rows ERCOT flags as forecast, and any row stamped after the run clock, are dropped before the ratio and the day high and low are computed"
       },
-      "ms": 177,
-      "z": -1.621036,
+      "ms": 213,
+      "z": -1.535643,
       "baseline_min": 60.766,
       "baseline_median": 75.718,
       "baseline_max": 85.06
@@ -271,12 +254,12 @@
         "floor_at_local": "12/29/2026 03:35:00",
         "time_zone": "EST",
         "attempts": [
-          "20261230pal.csv: 33 complete intervals (need 66)"
+          "20261230pal.csv: 40 complete intervals (need 66)"
         ],
         "direction": "higher = more always-on load",
         "source_note": "statewide sum of all eleven NYISO load zones; a timestamp missing any zone is discarded rather than summed short"
       },
-      "ms": 592,
+      "ms": 716,
       "z": 1.310035,
       "baseline_min": 12109.1,
       "baseline_median": 13095,
@@ -435,7 +418,7 @@
         "direction": "higher = drier",
         "source_note": "US Drought Monitor, produced weekly by NDMC, USDA and NOAA; an expert assessment, not an instrument reading, and averaged here without area or population weighting"
       },
-      "ms": 1365,
+      "ms": 2356,
       "z": -1.323792,
       "baseline_min": 1.539,
       "baseline_median": 18.546,
@@ -587,7 +570,7 @@
         "direction": "higher = drier",
         "source_note": "denominator is the USGS published median for that gauge on that day of the year, over the gauge’s full period of record; it is not computed by this project"
       },
-      "ms": 8343,
+      "ms": 9552,
       "z": -0.494122,
       "baseline_min": -139.437,
       "baseline_median": 10.42,
@@ -611,7 +594,7 @@
       "baseline_source": "the same 180-day rolling count taken at weekly anchors across the fetched corpus",
       "baseline_span": "2022-06-28 to 2026-12-23",
       "baseline_note": "windows overlap, so these points are strongly autocorrelated and the effective sample size is much smaller than the count",
-      "observed_at": "2026-12-30T07:54:05.869Z",
+      "observed_at": "2026-12-30T08:28:20.466Z",
       "error": null,
       "meta": {
         "term": "data center",
@@ -626,7 +609,7 @@
         "direction": "higher = more federal documents mention datacentres",
         "source_note": "the noisiest source in this index: \"data center\" also matches the National Climatic Data Center, federal facility consolidation notices and every agency building with the words in its name"
       },
-      "ms": 1845,
+      "ms": 1750,
       "z": 0.179491,
       "baseline_min": 93,
       "baseline_median": 128,
@@ -650,7 +633,7 @@
       "baseline_source": "one reading per UTC day, recorded by this collector",
       "baseline_span": "2026-09-24 to 2026-12-29",
       "baseline_note": "this feed publishes no usable history, so the baseline is grown a day at a time",
-      "observed_at": "2026-12-30T07:54:07.345Z",
+      "observed_at": "2026-12-30T08:28:21.737Z",
       "error": null,
       "meta": {
         "phrase": "data centers",
@@ -661,7 +644,7 @@
         "direction": "higher = more filings mention datacentres",
         "source_note": "efts.sec.gov full-text search; a count of matching filings, not of dollars, and it carries EDGAR’s own filing calendar — 10-K season lifts every phrase"
       },
-      "ms": 1476,
+      "ms": 1271,
       "z": -1.98941,
       "baseline_min": 1085,
       "baseline_median": 1779.5,
@@ -685,7 +668,7 @@
       "baseline_source": "one reading per UTC day, recorded by this collector",
       "baseline_span": "2026-09-24 to 2026-12-29",
       "baseline_note": "this feed publishes no usable history, so the baseline is grown a day at a time",
-      "observed_at": "2026-12-30T07:54:07.729Z",
+      "observed_at": "2026-12-30T08:28:22.500Z",
       "error": null,
       "meta": {
         "phrase": "power purchase agreement",
@@ -696,7 +679,7 @@
         "direction": "higher = more bulk power contracted",
         "source_note": "efts.sec.gov full-text search; PPAs are signed by every heavy industry, and nothing in a phrase count separates a datacentre’s from a smelter’s"
       },
-      "ms": 1860,
+      "ms": 2034,
       "z": -2.55437,
       "baseline_min": 266,
       "baseline_median": 284.5,
@@ -712,11 +695,6 @@
     "normalisation": "empirical percentile -> inverse normal CDF -> 50 + 12.5z, clamped to [0,100]"
   },
   "history": [
-    {
-      "generated_at": "2026-12-17T05:57:54.904Z",
-      "score": 48,
-      "level": 4
-    },
     {
       "generated_at": "2026-12-17T06:35:12.008Z",
       "score": 47.8,
@@ -3111,6 +3089,11 @@
       "generated_at": "2026-12-30T07:54:05.839Z",
       "score": 44.2,
       "level": 4
+    },
+    {
+      "generated_at": "2026-12-30T08:28:20.443Z",
+      "score": 44.9,
+      "level": 4
     }
   ],
   "baselines": {
@@ -4290,7 +4273,7 @@
         },
         {
           "d": "2026-12-30",
-          "v": 65.543
+          "v": 66.027
         }
       ]
     },
