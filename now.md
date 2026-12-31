@@ -26,9 +26,9 @@ Also: [free tools](https://siren.watch/free-tools.html) · [verify a reading](ht
 
 ## Top 10 scored stories
 
-Newsroom window as of 2026-12-31 10:20 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
+Newsroom window as of 2026-12-31 10:31 UTC. Story score is the newsroom's own 0-100 ranking, not a rating of the story's truth or importance.
 
-1. [Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's (New York Times)](https://techmeme.com/261230/p26) — Techmeme front page (AI-filtered) · 2026-12-30 15:45 UTC · score 96.5 · attention
+1. [Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's (New York Times)](https://techmeme.com/261230/p26) — Techmeme front page (AI-filtered) · 2026-12-30 15:45 UTC · score 96.4 · attention
 2. [Meta AI Chief Mocks Humans as Stupid in Leaked Audio](https://news.google.com/rss/articles/CBMiugFBVV95cUxQcDJ0R0l1VzV3cUVyd1BfSHQ4U09EYkpJejQ1Z2FMalVnYkNYc1ZwYXBkT2p4bWc2NDNpN1RpOGl3VjlmOXg1QzFlZmJpeE51Vnc4MFRtLUJMNHRLS3NiWFRKZU1iRGNqNG82N2FUMU4tQkdKcHNURy11WlhkeW5tVDRnY2lCNkdZRjVQeURqaVZVZ2U2TzJwOWpNcmVQdHczeEFyeU1ieFJmTEhhSGlTSkctVXpfNVh4SGc?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-29 21:45 UTC · score 86.9 · attention
 3. [Google reveals AI cyberattack: Hackers stole code from two Gemini models in December breach](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkEyNmtQdXEzY3lIbS05OXNFUnB2a1o0cUIzQWpOdWtWeHVGeFR4WUFWRk1uUXVlOUZCakR1ZkRxdGN5MlJHdWtTVzNzT3JMN0dyWnM3a2lNcXBZTzRvbXBJR3ZKaENZU0loX3ZVQkZWNldZZTBoOXl3d2Yzd1AwNVhwQWlSXy1m?oc=5) — Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News) · 2026-12-29 19:17 UTC · score 86.2 · attention
 4. [The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)](https://techmeme.com/261229/p8) — Techmeme front page (AI-filtered) · 2026-12-29 15:15 UTC · score 73.3 · governance
