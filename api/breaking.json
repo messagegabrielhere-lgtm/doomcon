@@ -119,7 +119,7 @@
         "fc8dadcce3d460f4"
       ],
       "latency_s": 0,
-      "live": true,
+      "live": false,
       "outlet": "theverge.com",
       "outlets": [
         "databreaches.net",
@@ -340,7 +340,7 @@
     {
       "breaking_at": "2026-12-31T20:29:55.851Z",
       "clock_skew": true,
-      "corroboration": 7,
+      "corroboration": 8,
       "earliest_published_at": "2026-12-31T21:02:43.000Z",
       "first_seen_at": "2026-12-30T15:50:11.790Z",
       "id": "b7c933a1abb72",
@@ -354,6 +354,7 @@
         "8d3ba730bd875b4c",
         "97d7a68d789cb825",
         "a6447928aaa8cf96",
+        "a7cd1a308f83dc09",
         "ded3234cd0c54686",
         "f41c9c03ba1d5dfd"
       ],
@@ -364,6 +365,7 @@
         "arageek.com",
         "biggo.com",
         "clashreport.com",
+        "cwibc.co.id",
         "fxleaders.com",
         "invenglobal.com",
         "marketbeat.com",
@@ -436,6 +438,14 @@
           "tier1": false,
           "title": "\"There is now a clear path to #1\": Musk touts SpaceX's Grok 5",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc3o3OU1zS0NRbWVNMWJFUzNWNDB3dFVxZUJYeER5MjVyYW1ENG5LR0c5NzUteDlheFBBOFRhQTg2WVZXRzJiYUR5TlYtWDdTWW9TQW9kWDRYSEQxc1RhOENyam1adWpiSnUzdFdYX0ZNZDRUb1I1ZnY5T0R4UUxyZHM3anpKd2dGWGhCNk1vS0Nsbl9qTU93RldrQVNiVWRY?oc=5"
+        },
+        {
+          "outlet": "cwibc.co.id",
+          "published_at": "2026-12-31T22:20:00.000Z",
+          "source": "gnews-ai",
+          "tier1": false,
+          "title": "SpaceX Shares Fall After Engineers Use Claude to Train Grok",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45OC1kWENWVVpVUjhpbXBEbTdGdjh5UXdSNGEzY1lDc2ZWTk9qRmxMTGR1YUxXNFVfU2ppX3lSbDVOcW1NYjljcDZTd0E2R0h0RXR2N21PeTVMdGhjMGdV?oc=5"
         },
         {
           "outlet": "marketbeat.com",
@@ -1741,8 +1751,8 @@
     }
   ],
   "fresh": "b1bc6ed1ef2f5",
-  "generated_at": "2026-12-31T22:23:34.132Z",
-  "live": 6,
+  "generated_at": "2026-12-31T22:34:36.959Z",
+  "live": 5,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1794,8 +1804,8 @@
     "by_source": [
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 1175,
-        "n": 251,
+        "median_s": 1162,
+        "n": 259,
         "source": "gnews-ai"
       },
       {
@@ -1805,21 +1815,21 @@
         "source": "register-ai"
       },
       {
+        "label": "Hacker News — newest AI submissions (2h)",
+        "median_s": 1928,
+        "n": 17,
+        "source": "hn-fresh-ai"
+      },
+      {
         "label": "Anthropic / Claude incident history",
         "median_s": 2032,
         "n": 1,
         "source": "anthropic-status"
       },
       {
-        "label": "Hacker News — newest AI submissions (2h)",
-        "median_s": 2137,
-        "n": 16,
-        "source": "hn-fresh-ai"
-      },
-      {
         "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
-        "median_s": 3652,
-        "n": 71,
+        "median_s": 3569,
+        "n": 74,
         "source": "wires-ai"
       },
       {
@@ -1848,8 +1858,8 @@
       },
       {
         "label": "Bluesky — AI posts from vetted newsrooms and reporters",
-        "median_s": 7565,
-        "n": 23,
+        "median_s": 7556,
+        "n": 24,
         "source": "bluesky-ai"
       },
       {
@@ -1919,16 +1929,16 @@
         "source": "govuk-ai"
       },
       {
+        "label": "Hacker News AI stories (72h)",
+        "median_s": 36698,
+        "n": 21,
+        "source": "hn-ai"
+      },
+      {
         "label": "The New York Times — Technology",
         "median_s": 38333,
         "n": 4,
         "source": "nyt-tech"
-      },
-      {
-        "label": "Hacker News AI stories (72h)",
-        "median_s": 39534,
-        "n": 20,
-        "source": "hn-ai"
       },
       {
         "label": "GitHub releases (AI basket)",
@@ -1994,8 +2004,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 3364,
-      "n": 620
+      "median_s": 3308,
+      "n": 634
     },
     "window_hours": 24
   }
