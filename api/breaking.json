@@ -55,7 +55,7 @@
         "f625e747950fba80"
       ],
       "latency_s": 204,
-      "live": true,
+      "live": false,
       "outlet": "247wallst.com",
       "outlets": [
         "247wallst.com",
@@ -421,14 +421,6 @@
           "url": "https://bsky.app/profile/theverge.com/post/3n62ov333nl2o"
         },
         {
-          "outlet": "theverge.com",
-          "published_at": "2027-01-01T16:58:24.737Z",
-          "source": "hn-fresh-ai",
-          "tier1": true,
-          "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
-          "url": "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
-        },
-        {
           "outlet": "digg.com",
           "published_at": "2027-01-01T17:10:28.000Z",
           "source": "gnews-ai",
@@ -457,7 +449,6 @@
       "sources": [
         "bluesky-ai",
         "gnews-ai",
-        "hn-fresh-ai",
         "techmeme",
         "verge-ai"
       ],
@@ -519,14 +510,6 @@
           "tier1": true,
           "title": "Top Democrat Jeffries Calls for AI Development Pause, FT Says",
           "url": "https://bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says"
-        },
-        {
-          "outlet": "bloomberg.com",
-          "published_at": "2027-01-01T17:38:20.000Z",
-          "source": "wires-ai",
-          "tier1": true,
-          "title": "Top Democrat Jeffries Calls for AI Development Pause, Report Says",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWnpEbUdkXzdFTFhuYUN6TER6Y3BZaDhLN3NQWkZGRXVPeUVsWE1IQXdWZS1Hcmg2VV9QVmpTV2tDWHhCNnVYOWpmZTJPZWJneGprSnF0bHdyTmkxcFFMcnRKQVZhZ2FlRGpfNGtRSjlmYzEyTG5BWjM1V2I2YmhzaEY2QmhSOE9NZGZLZXJnQmZDWlRBSDA0aEVwTDg4NGI1YzdzaldoT0FVeEdFMVFOcg?oc=5"
         }
       ],
       "source": "wires-ai",
@@ -1636,8 +1619,8 @@
     }
   ],
   "fresh": "bb3c1e11cb5d6",
-  "generated_at": "2027-01-01T19:09:45.342Z",
-  "live": 8,
+  "generated_at": "2027-01-01T19:22:16.230Z",
+  "live": 7,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1690,20 +1673,20 @@
       {
         "label": "Techmeme front page (AI-filtered)",
         "median_s": 80,
-        "n": 26,
+        "n": 27,
         "source": "techmeme"
+      },
+      {
+        "label": "Bluesky — AI posts from vetted newsrooms and reporters",
+        "median_s": 87,
+        "n": 45,
+        "source": "bluesky-ai"
       },
       {
         "label": "The Guardian — AI",
         "median_s": 87,
         "n": 17,
         "source": "guardian-ai"
-      },
-      {
-        "label": "Bluesky — AI posts from vetted newsrooms and reporters",
-        "median_s": 91,
-        "n": 44,
-        "source": "bluesky-ai"
       },
       {
         "label": "The Verge — AI",
@@ -1754,16 +1737,16 @@
         "source": "github-releases"
       },
       {
+        "label": "Google News — AI searches, last hour",
+        "median_s": 629,
+        "n": 818,
+        "source": "gnews-ai"
+      },
+      {
         "label": "Simon Willison",
         "median_s": 634,
         "n": 1,
         "source": "simon-willison"
-      },
-      {
-        "label": "Google News — AI searches, last hour",
-        "median_s": 635,
-        "n": 814,
-        "source": "gnews-ai"
       },
       {
         "label": "The Register — AI/ML",
@@ -1791,8 +1774,8 @@
       },
       {
         "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
-        "median_s": 3069,
-        "n": 149,
+        "median_s": 3076,
+        "n": 150,
         "source": "wires-ai"
       },
       {
@@ -1889,8 +1872,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 1174,
-      "n": 1359
+      "median_s": 1149,
+      "n": 1366
     },
     "window_hours": 24
   }
