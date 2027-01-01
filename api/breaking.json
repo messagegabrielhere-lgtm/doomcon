@@ -536,13 +536,12 @@
     {
       "breaking_at": "2027-01-01T01:36:27.109Z",
       "clock_skew": true,
-      "corroboration": 4,
+      "corroboration": 3,
       "earliest_published_at": "2027-01-01T02:03:22.000Z",
       "first_seen_at": "2026-12-30T11:15:03.106Z",
       "id": "b4b3013fa611e",
       "item_ids": [
         "072f81161dfbfe85",
-        "3b8391c9e8288ac5",
         "5e7af262321cfaed",
         "799b2f000207c35a",
         "8d3ba730bd875b4c",
@@ -558,7 +557,6 @@
       "outlets": [
         "benzinga.com",
         "latent.space",
-        "newsbytesapp.com",
         "themarysue.com"
       ],
       "rule": [
@@ -572,14 +570,6 @@
           "tier1": false,
           "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
           "url": "https://latent.space/p/ainews-grok-5"
-        },
-        {
-          "outlet": "newsbytesapp.com",
-          "published_at": "2027-01-01T05:42:39.000Z",
-          "source": "gnews-ai",
-          "tier1": false,
-          "title": "SpaceXSI launches Grok 5 beta, claims it outperforms rival models",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZV95T0lIYklkRWFFQTZCUnBHSjloTmhXTHJsX3pxQU1yOXQwRVdDeTFmLV9sS05tREFYd0lwXzd1ZDRmWWRoVW5PRVBaMFVmbC1VdU5ocXNzNFlla2F5ejFBMnhEUTg3Rmh2QS1WWG5CUG4zVGdFX2E3ampEenFIZC1KSlNvUHlpTHRsSWRscDlKUm1wbEtONkJpNVdrZzFTQkFEOTdn?oc=5"
         },
         {
           "outlet": "themarysue.com",
@@ -1639,8 +1629,8 @@
     {
       "breaking_at": "2026-12-31T20:06:07.728Z",
       "clock_skew": true,
-      "corroboration": 3,
-      "earliest_published_at": "2027-01-01T01:28:28.653Z",
+      "corroboration": 2,
+      "earliest_published_at": "2027-01-01T06:38:02.000Z",
       "first_seen_at": "2026-12-29T21:50:19.716Z",
       "id": "b5f19b2c5fb72",
       "item_ids": [
@@ -1657,30 +1647,12 @@
       "outlet": "bbc.co.uk",
       "outlets": [
         "asiae.co.kr",
-        "karlobag.eu",
-        "nytimes.com"
+        "karlobag.eu"
       ],
       "rule": [
-        "two outlets within 20 min",
-        "tier-one outlet plus one more"
+        "two outlets within 20 min"
       ],
       "sightings": [
-        {
-          "outlet": "nytimes.com",
-          "published_at": "2027-01-01T01:28:28.653Z",
-          "source": "nyt-tech",
-          "tier1": true,
-          "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
-          "url": "https://nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html"
-        },
-        {
-          "outlet": "nytimes.com",
-          "published_at": "2027-01-01T01:28:28.653Z",
-          "source": "bluesky-ai",
-          "tier1": true,
-          "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
-          "url": "https://bsky.app/profile/nytimes.com/post/3n5z3zvaa3a2l"
-        },
         {
           "outlet": "karlobag.eu",
           "published_at": "2027-01-01T06:38:02.000Z",
@@ -1700,13 +1672,9 @@
       ],
       "source": "bbc-tech",
       "sources": [
-        "bluesky-ai",
-        "gnews-ai",
-        "nyt-tech"
+        "gnews-ai"
       ],
-      "tier1_outlets": [
-        "nytimes.com"
-      ],
+      "tier1_outlets": [],
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "url": "https://bbc.co.uk/news/articles/c6877pgrel7jo"
     },
@@ -1952,7 +1920,7 @@
     }
   ],
   "fresh": null,
-  "generated_at": "2027-01-01T07:27:20.434Z",
+  "generated_at": "2027-01-01T07:38:19.979Z",
   "live": 4,
   "rules": {
     "keep": 30,
@@ -2005,8 +1973,8 @@
     "by_source": [
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 865,
-        "n": 519,
+        "median_s": 861,
+        "n": 527,
         "source": "gnews-ai"
       },
       {
@@ -2035,14 +2003,20 @@
       },
       {
         "label": "Bluesky — AI posts from vetted newsrooms and reporters",
-        "median_s": 3523,
-        "n": 34,
+        "median_s": 3050,
+        "n": 35,
         "source": "bluesky-ai"
       },
       {
+        "label": "Techmeme front page (AI-filtered)",
+        "median_s": 3367,
+        "n": 31,
+        "source": "techmeme"
+      },
+      {
         "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
-        "median_s": 3681,
-        "n": 112,
+        "median_s": 3652,
+        "n": 113,
         "source": "wires-ai"
       },
       {
@@ -2050,12 +2024,6 @@
         "median_s": 3777,
         "n": 6,
         "source": "lobsters-ai"
-      },
-      {
-        "label": "Techmeme front page (AI-filtered)",
-        "median_s": 3831,
-        "n": 30,
-        "source": "techmeme"
       },
       {
         "label": "TechCrunch — AI",
@@ -2211,8 +2179,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 2701,
-      "n": 1139
+      "median_s": 2671,
+      "n": 1150
     },
     "window_hours": 24
   }
