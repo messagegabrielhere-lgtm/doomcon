@@ -881,7 +881,7 @@
     {
       "breaking_at": "2026-12-31T20:29:55.851Z",
       "clock_skew": true,
-      "corroboration": 4,
+      "corroboration": 5,
       "earliest_published_at": "2026-12-31T21:02:43.000Z",
       "first_seen_at": "2026-12-30T15:50:11.790Z",
       "id": "b7c933a1abb72",
@@ -890,6 +890,7 @@
         "111705e6f82eb64d",
         "5e7af262321cfaed",
         "8d3ba730bd875b4c",
+        "bff0c76c6943a34e",
         "ded3234cd0c54686",
         "efc7735ea2f7f5ed",
         "efeb513ad8ba16e8",
@@ -902,6 +903,7 @@
         "36kr.com",
         "breitbart.com",
         "latent.space",
+        "nacionale.com",
         "twitter.com"
       ],
       "rule": [
@@ -947,6 +949,14 @@
           "tier1": false,
           "title": "Elon Musk Trained Grok 5 Using 220,000 GB300 Chips in Just 11 Days on New Year's Eve, Breaking Silicon Valley's Big 3 Tech Giants' Long-Standing Dominant Pattern",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTa3VCLV9oRm80LUFrN2V4dGdsU1BQclhCQnBPdExXRzVaSkVqa0sxSklxeWw5Y0EtX0NvVWR2ZmN6VGhOUlJyUlRvZFRjWVlWNnJj?oc=5"
+        },
+        {
+          "outlet": "nacionale.com",
+          "published_at": "2027-01-01T02:30:03.000Z",
+          "source": "gnews-ai",
+          "tier1": false,
+          "title": "Who makes Grok 5? SpaceX's AI arm, once xAI and now called SpaceX Super Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGtjMk41M0VXRGwzZU1IM3VOVnVKMW14RnVVejlyaGx4QzFPUnRZb2xVS3Zra1NmVU82ZWhncDlnelRNUU9SZjN1d0YtS0xLUmFkWHctV3hfNDcwSWljTEhnalFEM2o0UjkzQmpZRnpSZndhSERPRFo5UE0zUGZGR3R6RWJxSkJuNWU3dDFIdmxSeXZFNWFlSjhIVjhpU1hZbm53?oc=5"
         }
       ],
       "source": "wires-ai",
@@ -1204,7 +1214,7 @@
         "e51b169b0b30b834"
       ],
       "latency_s": 0,
-      "live": true,
+      "live": false,
       "outlet": "nytimes.com",
       "outlets": [
         "nytimes.com",
@@ -1230,10 +1240,19 @@
           "tier1": true,
           "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
           "url": "https://nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html"
+        },
+        {
+          "outlet": "nytimes.com",
+          "published_at": "2027-01-01T01:28:28.653Z",
+          "source": "bluesky-ai",
+          "tier1": true,
+          "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+          "url": "https://bsky.app/profile/nytimes.com/post/3n5z3zvaa3a2l"
         }
       ],
       "source": "nyt-tech",
       "sources": [
+        "bluesky-ai",
         "gnews-ai",
         "nyt-tech"
       ],
@@ -1765,8 +1784,8 @@
     }
   ],
   "fresh": "bb9765a78e805",
-  "generated_at": "2027-01-01T02:31:12.741Z",
-  "live": 6,
+  "generated_at": "2027-01-01T02:42:13.362Z",
+  "live": 5,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1818,8 +1837,8 @@
     "by_source": [
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 1207,
-        "n": 350,
+        "median_s": 1185,
+        "n": 353,
         "source": "gnews-ai"
       },
       {
@@ -1830,8 +1849,8 @@
       },
       {
         "label": "Hacker News — newest AI submissions (2h)",
-        "median_s": 1791,
-        "n": 29,
+        "median_s": 1541,
+        "n": 30,
         "source": "hn-fresh-ai"
       },
       {
@@ -1986,8 +2005,8 @@
       },
       {
         "label": "arXiv cs.AI / cs.LG / cs.CL (newest)",
-        "median_s": 49384,
-        "n": 60,
+        "median_s": 50873,
+        "n": 78,
         "source": "arxiv-newest"
       },
       {
@@ -2024,8 +2043,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 2709,
-      "n": 769
+      "median_s": 2848,
+      "n": 791
     },
     "window_hours": 24
   }
