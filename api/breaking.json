@@ -52,13 +52,14 @@
     {
       "breaking_at": "2027-01-01T05:36:49.176Z",
       "clock_skew": true,
-      "corroboration": 20,
+      "corroboration": 21,
       "earliest_published_at": "2027-01-01T02:25:45.000Z",
       "first_seen_at": "2026-12-31T10:58:56.847Z",
       "id": "b38c83422fc24",
       "item_ids": [
         "04d73910b68201b4",
         "1d22cc23e5585208",
+        "30a0cffb7d833dd1",
         "3c11879bd4f68df0",
         "44493078e6356c5b",
         "854772b1d7555f28",
@@ -87,6 +88,7 @@
         "moneycontrol.com",
         "reuters.com",
         "srnnews.com",
+        "the-decoder.com",
         "thehindu.com",
         "tradersunion.com",
         "twitter.com",
@@ -201,6 +203,7 @@
         "gnews-ai",
         "hn-fresh-ai",
         "techmeme",
+        "the-decoder",
         "wires-ai"
       ],
       "tier1_outlets": [
@@ -553,7 +556,7 @@
         "f41c9c03ba1d5dfd"
       ],
       "latency_s": 0,
-      "live": true,
+      "live": false,
       "outlet": "reuters.com",
       "outlets": [
         "benzinga.com",
@@ -1645,7 +1648,7 @@
         "fb22bf8ea15cbb7b"
       ],
       "latency_s": 0,
-      "live": true,
+      "live": false,
       "outlet": "bbc.co.uk",
       "outlets": [
         "aaj.tv",
@@ -1931,8 +1934,8 @@
     }
   ],
   "fresh": null,
-  "generated_at": "2027-01-01T08:00:16.214Z",
-  "live": 4,
+  "generated_at": "2027-01-01T08:12:27.687Z",
+  "live": 2,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1983,9 +1986,51 @@
   "speed": {
     "by_source": [
       {
+        "label": "Techmeme front page (AI-filtered)",
+        "median_s": 87,
+        "n": 20,
+        "source": "techmeme"
+      },
+      {
+        "label": "The Decoder",
+        "median_s": 100,
+        "n": 2,
+        "source": "the-decoder"
+      },
+      {
+        "label": "Latent Space (newsletter)",
+        "median_s": 131,
+        "n": 3,
+        "source": "latent-space"
+      },
+      {
+        "label": "The New York Times — Technology",
+        "median_s": 253,
+        "n": 1,
+        "source": "nyt-tech"
+      },
+      {
+        "label": "Bluesky — AI posts from vetted newsrooms and reporters",
+        "median_s": 314,
+        "n": 26,
+        "source": "bluesky-ai"
+      },
+      {
+        "label": "GitHub releases (AI basket)",
+        "median_s": 564,
+        "n": 1,
+        "source": "github-releases"
+      },
+      {
+        "label": "Simon Willison",
+        "median_s": 634,
+        "n": 1,
+        "source": "simon-willison"
+      },
+      {
         "label": "Google News — AI searches, last hour",
-        "median_s": 861,
-        "n": 545,
+        "median_s": 780,
+        "n": 525,
         "source": "gnews-ai"
       },
       {
@@ -1996,8 +2041,8 @@
       },
       {
         "label": "Hacker News — newest AI submissions (2h)",
-        "median_s": 1791,
-        "n": 35,
+        "median_s": 1651,
+        "n": 34,
         "source": "hn-fresh-ai"
       },
       {
@@ -2007,52 +2052,64 @@
         "source": "anthropic-status"
       },
       {
-        "label": "Latent Space (newsletter)",
-        "median_s": 2952,
-        "n": 6,
-        "source": "latent-space"
-      },
-      {
-        "label": "Bluesky — AI posts from vetted newsrooms and reporters",
-        "median_s": 3050,
-        "n": 35,
-        "source": "bluesky-ai"
-      },
-      {
-        "label": "Techmeme front page (AI-filtered)",
-        "median_s": 3367,
-        "n": 31,
-        "source": "techmeme"
-      },
-      {
         "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
-        "median_s": 3488,
-        "n": 116,
+        "median_s": 3217,
+        "n": 97,
         "source": "wires-ai"
       },
       {
         "label": "Lobsters — AI",
-        "median_s": 3777,
-        "n": 6,
+        "median_s": 3335,
+        "n": 4,
         "source": "lobsters-ai"
       },
       {
         "label": "TechCrunch — AI",
-        "median_s": 5768,
-        "n": 3,
+        "median_s": 4029,
+        "n": 2,
         "source": "techcrunch-ai"
       },
       {
         "label": "LessWrong",
-        "median_s": 10731,
-        "n": 15,
+        "median_s": 4577,
+        "n": 11,
         "source": "lesswrong"
       },
       {
         "label": "Financial Times — AI",
-        "median_s": 11194,
-        "n": 12,
+        "median_s": 6345,
+        "n": 6,
         "source": "ft-ai"
+      },
+      {
+        "label": "AWS Machine Learning Blog",
+        "median_s": 7793,
+        "n": 1,
+        "source": "aws-ml"
+      },
+      {
+        "label": "Bloomberg Technology",
+        "median_s": 7947,
+        "n": 8,
+        "source": "bloomberg-tech"
+      },
+      {
+        "label": "The Guardian — AI",
+        "median_s": 9153,
+        "n": 8,
+        "source": "guardian-ai"
+      },
+      {
+        "label": "Hacker News AI stories (72h)",
+        "median_s": 9825,
+        "n": 17,
+        "source": "hn-ai"
+      },
+      {
+        "label": "SCMP — Tech",
+        "median_s": 11949,
+        "n": 4,
+        "source": "scmp-tech"
       },
       {
         "label": "MIT News — AI",
@@ -2067,10 +2124,10 @@
         "source": "openai-status"
       },
       {
-        "label": "SCMP — Tech",
-        "median_s": 16601,
-        "n": 8,
-        "source": "scmp-tech"
+        "label": "WIRED — AI",
+        "median_s": 16563,
+        "n": 2,
+        "source": "wired-ai"
       },
       {
         "label": "InfoQ — AI/ML",
@@ -2079,34 +2136,16 @@
         "source": "infoq-ai"
       },
       {
-        "label": "GitHub releases (AI basket)",
-        "median_s": 20510,
-        "n": 2,
-        "source": "github-releases"
+        "label": "IEEE Spectrum — AI",
+        "median_s": 21965,
+        "n": 1,
+        "source": "ieee-ai"
       },
       {
-        "label": "The Guardian — AI",
-        "median_s": 21915,
-        "n": 19,
-        "source": "guardian-ai"
-      },
-      {
-        "label": "Hacker News AI stories (72h)",
-        "median_s": 24316,
-        "n": 31,
-        "source": "hn-ai"
-      },
-      {
-        "label": "Bloomberg Technology",
-        "median_s": 25814,
-        "n": 16,
-        "source": "bloomberg-tech"
-      },
-      {
-        "label": "The New York Times — Technology",
-        "median_s": 27954,
-        "n": 5,
-        "source": "nyt-tech"
+        "label": "GOV.UK — AI",
+        "median_s": 23572,
+        "n": 1,
+        "source": "govuk-ai"
       },
       {
         "label": "Ahead of AI",
@@ -2115,46 +2154,16 @@
         "source": "ahead-of-ai"
       },
       {
+        "label": "The Verge — AI",
+        "median_s": 29168,
+        "n": 1,
+        "source": "verge-ai"
+      },
+      {
         "label": "Hugging Face Daily Papers",
-        "median_s": 29221,
-        "n": 47,
+        "median_s": 36177,
+        "n": 19,
         "source": "hf-daily-papers"
-      },
-      {
-        "label": "WIRED — AI",
-        "median_s": 32768,
-        "n": 3,
-        "source": "wired-ai"
-      },
-      {
-        "label": "GOV.UK — AI",
-        "median_s": 34620,
-        "n": 3,
-        "source": "govuk-ai"
-      },
-      {
-        "label": "Simon Willison",
-        "median_s": 35197,
-        "n": 2,
-        "source": "simon-willison"
-      },
-      {
-        "label": "IEEE Spectrum — AI",
-        "median_s": 43846,
-        "n": 2,
-        "source": "ieee-ai"
-      },
-      {
-        "label": "AWS Machine Learning Blog",
-        "median_s": 45638,
-        "n": 5,
-        "source": "aws-ml"
-      },
-      {
-        "label": "arXiv cs.AI / cs.LG / cs.CL (newest)",
-        "median_s": 50873,
-        "n": 198,
-        "source": "arxiv-newest"
       },
       {
         "label": "Hugging Face trending models",
@@ -2163,35 +2172,17 @@
         "source": "hf-trending-models"
       },
       {
-        "label": "The Decoder",
-        "median_s": 62437,
-        "n": 9,
-        "source": "the-decoder"
-      },
-      {
-        "label": "BBC News — Technology",
-        "median_s": 68224,
-        "n": 2,
-        "source": "bbc-tech"
-      },
-      {
-        "label": "The Verge — AI",
-        "median_s": 68821,
-        "n": 5,
-        "source": "verge-ai"
-      },
-      {
-        "label": "Rest of World",
-        "median_s": 76021,
-        "n": 1,
-        "source": "restofworld"
+        "label": "arXiv cs.AI / cs.LG / cs.CL (newest)",
+        "median_s": 60643,
+        "n": 138,
+        "source": "arxiv-newest"
       }
     ],
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 2656,
-      "n": 1172
+      "median_s": 1844,
+      "n": 943
     },
     "window_hours": 24
   }
