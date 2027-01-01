@@ -249,7 +249,7 @@
         "b37af2cf57649fd4"
       ],
       "latency_s": 0,
-      "live": true,
+      "live": false,
       "outlet": "testingcatalog.com",
       "outlets": [
         "testingcatalog.com",
@@ -1094,34 +1094,29 @@
     },
     {
       "breaking_at": "2027-01-01T09:41:46.686Z",
+      "clock_skew": true,
       "corroboration": 2,
-      "earliest_published_at": "2027-01-01T07:08:21.086Z",
+      "earliest_published_at": "2027-01-01T09:18:00.000Z",
       "first_seen_at": "2027-01-01T07:08:21.086Z",
       "id": "bd6e8f66e8de7",
       "item_ids": [
         "4b6eb7a6ebc3cdd3",
         "68a43b7ed2a90a2d",
-        "b4e1bf90cfce3a21"
+        "7359c919219619f2",
+        "b4e1bf90cfce3a21",
+        "ed7e20de690f2757"
       ],
       "latency_s": 0,
-      "live": false,
+      "live": true,
       "outlet": "apnews.com",
       "outlets": [
-        "apnews.com",
-        "ft.com"
+        "ft.com",
+        "theguardian.com"
       ],
       "rule": [
         "tier-one outlet plus one more"
       ],
       "sightings": [
-        {
-          "outlet": "apnews.com",
-          "published_at": "2027-01-01T07:08:21.086Z",
-          "source": "bluesky-ai",
-          "tier1": true,
-          "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
-          "url": "https://bsky.app/profile/apnews.com/post/3n5znydklsk2g"
-        },
         {
           "outlet": "ft.com",
           "published_at": "2027-01-01T09:18:00.000Z",
@@ -1145,18 +1140,26 @@
           "tier1": false,
           "title": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)",
           "url": "https://techmeme.com/270101/p6"
+        },
+        {
+          "outlet": "theguardian.com",
+          "published_at": "2027-01-01T14:11:33.000Z",
+          "source": "guardian-ai",
+          "tier1": true,
+          "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+          "url": "https://theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
         }
       ],
       "source": "wires-ai",
       "sources": [
-        "bluesky-ai",
         "ft-ai",
+        "guardian-ai",
         "techmeme",
         "wires-ai"
       ],
       "tier1_outlets": [
-        "apnews.com",
-        "ft.com"
+        "ft.com",
+        "theguardian.com"
       ],
       "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ?oc=5"
@@ -1926,7 +1929,7 @@
     }
   ],
   "fresh": "b1119f4506db9",
-  "generated_at": "2027-01-01T14:02:22.673Z",
+  "generated_at": "2027-01-01T14:14:35.818Z",
   "live": 7,
   "rules": {
     "keep": 30,
@@ -1985,21 +1988,21 @@
       },
       {
         "label": "The Guardian — AI",
-        "median_s": 96,
-        "n": 12,
+        "median_s": 93,
+        "n": 13,
         "source": "guardian-ai"
+      },
+      {
+        "label": "Bluesky — AI posts from vetted newsrooms and reporters",
+        "median_s": 101,
+        "n": 31,
+        "source": "bluesky-ai"
       },
       {
         "label": "The Decoder",
         "median_s": 106,
         "n": 3,
         "source": "the-decoder"
-      },
-      {
-        "label": "Bluesky — AI posts from vetted newsrooms and reporters",
-        "median_s": 111,
-        "n": 30,
-        "source": "bluesky-ai"
       },
       {
         "label": "Latent Space (newsletter)",
@@ -2027,8 +2030,8 @@
       },
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 579,
-        "n": 649,
+        "median_s": 575,
+        "n": 658,
         "source": "gnews-ai"
       },
       {
@@ -2069,8 +2072,8 @@
       },
       {
         "label": "Wires & business papers — Reuters, AP, AFP, WSJ, FT, Bloomberg, Telegraph (via Google News)",
-        "median_s": 3082,
-        "n": 125,
+        "median_s": 3099,
+        "n": 126,
         "source": "wires-ai"
       },
       {
@@ -2179,8 +2182,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 1346,
-      "n": 1113
+      "median_s": 1313,
+      "n": 1125
     },
     "window_hours": 24
   }
