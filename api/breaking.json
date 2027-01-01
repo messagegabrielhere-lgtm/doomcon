@@ -265,7 +265,7 @@
         "ee0736694be6eb5b"
       ],
       "latency_s": 0,
-      "live": true,
+      "live": false,
       "outlet": "thehansindia.com",
       "outlets": [
         "newsbytesapp.com",
@@ -1639,7 +1639,7 @@
     {
       "breaking_at": "2026-12-31T20:06:07.728Z",
       "clock_skew": true,
-      "corroboration": 2,
+      "corroboration": 3,
       "earliest_published_at": "2027-01-01T01:28:28.653Z",
       "first_seen_at": "2026-12-29T21:50:19.716Z",
       "id": "b5f19b2c5fb72",
@@ -1649,16 +1649,19 @@
         "525045c8a5d3108d",
         "8d25cafdd98c316f",
         "b6dfabe43b13ac41",
-        "e51b169b0b30b834"
+        "e51b169b0b30b834",
+        "fb22bf8ea15cbb7b"
       ],
       "latency_s": 0,
       "live": true,
       "outlet": "bbc.co.uk",
       "outlets": [
         "asiae.co.kr",
+        "karlobag.eu",
         "nytimes.com"
       ],
       "rule": [
+        "two outlets within 20 min",
         "tier-one outlet plus one more"
       ],
       "sightings": [
@@ -1671,12 +1674,12 @@
           "url": "https://nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html"
         },
         {
-          "outlet": "nytimes.com",
-          "published_at": "2027-01-01T01:28:28.653Z",
-          "source": "bluesky-ai",
-          "tier1": true,
-          "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
-          "url": "https://bsky.app/profile/nytimes.com/post/3n5z3zvaa3a2l"
+          "outlet": "karlobag.eu",
+          "published_at": "2027-01-01T06:38:02.000Z",
+          "source": "gnews-ai",
+          "tier1": false,
+          "title": "Meta AI Chief Alexandr Wang Apologizes for Leaked Remarks",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVZjdzJxcm1kRHJIUEVBc2tuT1liTmVhWFpDcm00RnNkUm9HbGI2TEpGOVRxRGF6bHhGa2Z3YVRBQ01qRmNXVlNRbUZ3Z1gycDM0NDdoX25iSHRRVE1xUnBOUmJRYVNPUFB5ZldjZGFlazV2WlR6WjZjc21WNmFISFpuMUZqdUNCYVlvQXZ5Qk5Uc1pfa0czT1pNRU1NZTUtVHgzNHZHSEhXMUFFTWpVNVRybjd0UHpMUUVGV1dB?oc=5"
         },
         {
           "outlet": "asiae.co.kr",
@@ -1689,7 +1692,6 @@
       ],
       "source": "bbc-tech",
       "sources": [
-        "bluesky-ai",
         "gnews-ai",
         "nyt-tech"
       ],
@@ -1941,8 +1943,8 @@
     }
   ],
   "fresh": "b74ec13ecfc3c",
-  "generated_at": "2027-01-01T06:53:54.471Z",
-  "live": 7,
+  "generated_at": "2027-01-01T07:04:53.997Z",
+  "live": 6,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1994,8 +1996,8 @@
     "by_source": [
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 926,
-        "n": 496,
+        "median_s": 902,
+        "n": 502,
         "source": "gnews-ai"
       },
       {
@@ -2035,16 +2037,16 @@
         "source": "lobsters-ai"
       },
       {
+        "label": "Techmeme front page (AI-filtered)",
+        "median_s": 3831,
+        "n": 30,
+        "source": "techmeme"
+      },
+      {
         "label": "Bluesky — AI posts from vetted newsrooms and reporters",
         "median_s": 3996,
         "n": 33,
         "source": "bluesky-ai"
-      },
-      {
-        "label": "Techmeme front page (AI-filtered)",
-        "median_s": 4294,
-        "n": 29,
-        "source": "techmeme"
       },
       {
         "label": "TechCrunch — AI",
@@ -2200,8 +2202,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 2871,
-      "n": 1110
+      "median_s": 2848,
+      "n": 1117
     },
     "window_hours": 24
   }
