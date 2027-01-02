@@ -101,7 +101,7 @@
         "f5b8cffdd913245e"
       ],
       "latency_s": 349,
-      "live": true,
+      "live": false,
       "outlet": "forbes.com",
       "outlets": [
         "forbes.com",
@@ -886,7 +886,7 @@
     {
       "breaking_at": "2027-01-01T17:07:24.682Z",
       "clock_skew": true,
-      "corroboration": 7,
+      "corroboration": 5,
       "earliest_published_at": "2027-01-01T20:12:38.000Z",
       "first_seen_at": "2026-12-31T09:14:51.639Z",
       "id": "bd2905d11f18c",
@@ -898,8 +898,6 @@
         "8c05c40bc1481994",
         "a6201793f5872fef",
         "b5e9493a0ced2645",
-        "c2fac84493a8e58d",
-        "c36367222287df53",
         "cd6df1c14dd86d05",
         "da9a2d8bcb039129",
         "f00e33dbab509934"
@@ -910,8 +908,6 @@
       "outlets": [
         "blogspot.com",
         "bloomberg.com",
-        "breitbart.com",
-        "buttondown.com",
         "explainx.ai",
         "shattered.io",
         "theinformation.com"
@@ -936,22 +932,6 @@
           "tier1": false,
           "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
           "url": "https://news.ycombinator.com/item?id=51153304"
-        },
-        {
-          "outlet": "buttondown.com",
-          "published_at": "2027-01-01T23:20:38.000Z",
-          "source": "gnews-ai",
-          "tier1": false,
-          "title": "Anthropic: Admits Sending Chat Titles to Fraud Vendor Sift for…",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2hkbkY0WFhFX1hQMTJBdmlEOU5BMXVxcW44YzZfa0Z5dDctbGJzMDJZSDIxT201YWpQZTVOWTJleDEtUHo1SnRlMnk4NXFreGNoZG53aGdHb1Q2VXM5bXo2LWZFN0hqZmNDd1hybnlZZWkzaWxZbUZPNkdJMTNCOUFuNl9SRTFpN0sxbWVVRDlwZFBpWE9oZw?oc=5"
-        },
-        {
-          "outlet": "breitbart.com",
-          "published_at": "2027-01-01T23:34:30.473Z",
-          "source": "gnews-ai",
-          "tier1": false,
-          "title": "AI Snoops: Anthropic Admits Sending Sensitive User Data to Vendors Without Consent",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc0hMZTZRS2FfYmZFLTZOdjM3b1hHMUlKWGR5ZEV3YVc2dkdGbFo2LXVQbG5LZ1VObnVKQ0xGT0c2QUVleXJ2WmM1S2lPOXZWeVJzaFBtVlFBY1BZQW9yaVcwMEluTFFYN2luYkNjWXpRdWxURkJIM0FBanZJYXQ0WUR5Tk5BaEIyNU1LZ3lmaUJOT19MZFBBU1ZBalBZcG5Ha2hvalcwQmZQd2FZa2dPY0NDbEZab1pQbU1HbXZKQzZYdw?oc=5"
         },
         {
           "outlet": "explainx.ai",
@@ -1604,9 +1584,9 @@
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNy15eTVwdks5RDVpTGVGTF9ObVNyWTdxUkpEbFBCUGNWU0pHVUNqYXZIYThQSFM4YUZEOEdyNGthaTIwR0owX0xnd1pKY3FVQ3gtSXR4UHRBYmpJRXhLNkdwbFBYdnNvSDZmSElLTTRlQ0ptampVVFJfTUwzNWJIdDY3RjBtTnJxM1I2OEVwbDA4T0hDVWU5Q0VDTnRPOUhJQXlBY2xId1FPdENBanRsZ3NFNVlXd1RuRU1NQXpLa3JrcW9tX0hyZlpCWVRpU0VySmJjbGpIMW96bEEtcUZMU01n?oc=5"
     }
   ],
-  "fresh": "b9949a4395ffb",
-  "generated_at": "2027-01-02T01:47:50.461Z",
-  "live": 5,
+  "fresh": null,
+  "generated_at": "2027-01-02T01:58:50.112Z",
+  "live": 4,
   "rules": {
     "keep": 30,
     "pair_minutes": 20,
@@ -1724,7 +1704,7 @@
       },
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 519,
+        "median_s": 520,
         "n": 819,
         "source": "gnews-ai"
       },
@@ -1736,8 +1716,8 @@
       },
       {
         "label": "Hacker News — newest AI submissions (2h)",
-        "median_s": 1427,
-        "n": 40,
+        "median_s": 1390,
+        "n": 39,
         "source": "hn-fresh-ai"
       },
       {
@@ -1772,8 +1752,8 @@
       },
       {
         "label": "Hacker News AI stories (72h)",
-        "median_s": 11941,
-        "n": 24,
+        "median_s": 11263,
+        "n": 23,
         "source": "hn-ai"
       },
       {
@@ -1792,8 +1772,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 764,
-      "n": 1276
+      "median_s": 761,
+      "n": 1274
     },
     "window_hours": 24
   }
