@@ -886,14 +886,13 @@
     {
       "breaking_at": "2027-01-01T17:07:24.682Z",
       "clock_skew": true,
-      "corroboration": 9,
+      "corroboration": 7,
       "earliest_published_at": "2027-01-01T20:12:38.000Z",
       "first_seen_at": "2026-12-31T09:14:51.639Z",
       "id": "bd2905d11f18c",
       "item_ids": [
         "30a0cffb7d833dd1",
         "370867f0ec601c2d",
-        "5fb98e9276712612",
         "824792cffd7085a0",
         "8af79d8266a563eb",
         "8c05c40bc1481994",
@@ -909,13 +908,11 @@
       "live": true,
       "outlet": "bloomberg.com",
       "outlets": [
-        "aol.com",
         "blogspot.com",
         "bloomberg.com",
         "breitbart.com",
         "buttondown.com",
         "explainx.ai",
-        "moneywise.com",
         "shattered.io",
         "theinformation.com"
       ],
@@ -941,28 +938,12 @@
           "url": "https://news.ycombinator.com/item?id=51153304"
         },
         {
-          "outlet": "moneywise.com",
-          "published_at": "2027-01-01T23:18:23.000Z",
-          "source": "gnews-ai",
-          "tier1": false,
-          "title": "'We’re fixing the issue for all users’: Anthropic plans audit after Claude chat titles and location data shared over years",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRXlKRVBXVU9XRmc3VnZDYWViS3Y4NXFMRzZCalBZVlJ4QklkR3gtbk5ZUlBVOVFyUEhJTEtzTnFSWmF4Y1lKWVk2WlF1V2VLVXdIRGxYWTZMMnNONlpDNU9jNnE2eWo3WDFQRG9ydDR6Z1pOZGhjNlFnMWUyOFV0U3pjenFCd3VsbDhGS2ppVkVPdllEczVuT0RMVQ?oc=5"
-        },
-        {
           "outlet": "buttondown.com",
           "published_at": "2027-01-01T23:20:38.000Z",
           "source": "gnews-ai",
           "tier1": false,
           "title": "Anthropic: Admits Sending Chat Titles to Fraud Vendor Sift for…",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2hkbkY0WFhFX1hQMTJBdmlEOU5BMXVxcW44YzZfa0Z5dDctbGJzMDJZSDIxT201YWpQZTVOWTJleDEtUHo1SnRlMnk4NXFreGNoZG53aGdHb1Q2VXM5bXo2LWZFN0hqZmNDd1hybnlZZWkzaWxZbUZPNkdJMTNCOUFuNl9SRTFpN0sxbWVVRDlwZFBpWE9oZw?oc=5"
-        },
-        {
-          "outlet": "aol.com",
-          "published_at": "2027-01-01T23:20:44.000Z",
-          "source": "gnews-ai",
-          "tier1": false,
-          "title": "'We’re fixing the issue for all users’: Anthropic plans audit after Claude chat titles and location data shared over years",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVWhyWnRIbE12SEUwVXBuT3R5VWVhc3lHOWM5dGo4N1lLaGIzNmhOZHlFN1kyVXB3cUVoblNZM0htT3NVVXpmMHJTSkpjRkJ0Ry1UNXpTemZYbmo4SUNCYTVXQWNHNmgxRWgyZl84R1pJZFRkeFN3SjdEMXdmSnRlQ19hMkc?oc=5"
         },
         {
           "outlet": "breitbart.com",
@@ -1624,7 +1605,7 @@
     }
   ],
   "fresh": "b9949a4395ffb",
-  "generated_at": "2027-01-02T01:36:50.459Z",
+  "generated_at": "2027-01-02T01:47:50.461Z",
   "live": 5,
   "rules": {
     "keep": 30,
@@ -1682,16 +1663,16 @@
         "source": "latent-space"
       },
       {
+        "label": "Techmeme front page (AI-filtered)",
+        "median_s": 68,
+        "n": 15,
+        "source": "techmeme"
+      },
+      {
         "label": "The Guardian — AI",
         "median_s": 70,
         "n": 13,
         "source": "guardian-ai"
-      },
-      {
-        "label": "Techmeme front page (AI-filtered)",
-        "median_s": 72,
-        "n": 14,
-        "source": "techmeme"
       },
       {
         "label": "The Verge — AI",
@@ -1701,8 +1682,8 @@
       },
       {
         "label": "Bluesky — AI posts from vetted newsrooms and reporters",
-        "median_s": 84,
-        "n": 36,
+        "median_s": 85,
+        "n": 37,
         "source": "bluesky-ai"
       },
       {
@@ -1743,8 +1724,8 @@
       },
       {
         "label": "Google News — AI searches, last hour",
-        "median_s": 522,
-        "n": 823,
+        "median_s": 519,
+        "n": 819,
         "source": "gnews-ai"
       },
       {
@@ -1791,8 +1772,8 @@
       },
       {
         "label": "Hacker News AI stories (72h)",
-        "median_s": 11347,
-        "n": 25,
+        "median_s": 11941,
+        "n": 24,
         "source": "hn-ai"
       },
       {
@@ -1811,8 +1792,8 @@
     "definition": "Median time from the timestamp an outlet put on an item to the moment SIREN first saw it, per source, over the last 24 hours. It includes the outlet's own feed delay and SIREN's polling interval. It is not a comparison with any other service. Items more than 24 hours old when first seen, and everything from a source's first fetch, are left out. GDELT items are timed from GDELT's own crawl, not the outlet's; X items from the post id.",
     "ledger_started_at": "2026-10-09T21:32:46.106Z",
     "overall": {
-      "median_s": 773,
-      "n": 1279
+      "median_s": 764,
+      "n": 1276
     },
     "window_hours": 24
   }
